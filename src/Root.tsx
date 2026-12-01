@@ -1,0 +1,181 @@
+import React from 'react';
+import { Composition } from 'remotion';
+import { z } from 'zod';
+import timelinePart1Raw from './generated/timeline_part1.json';
+import timelinePart2Raw from './generated/timeline_part2.json';
+import timelinePart3Raw from './generated/timeline_part3.json';
+import timelinePart4Raw from './generated/timeline_part4.json';
+import { TimelineData } from './types';
+import {
+  CharacterShowcase,
+  FullSeries16x9,
+  Master16x9,
+  Part2AssetShowcase,
+  Part3AssetShowcase,
+  Part4AssetShowcase,
+  StudioOptions,
+  TikTok9x16,
+  computeCombinedDuration,
+} from './MainVideo';
+
+const timelinePart1 = timelinePart1Raw as unknown as TimelineData;
+const timelinePart2 = timelinePart2Raw as unknown as TimelineData;
+const timelinePart3 = timelinePart3Raw as unknown as TimelineData;
+const timelinePart4 = timelinePart4Raw as unknown as TimelineData;
+
+const CHAPTERS: { partNum: number; timeline: TimelineData }[] = [
+  { partNum: 1, timeline: timelinePart1 },
+  { partNum: 2, timeline: timelinePart2 },
+  { partNum: 3, timeline: timelinePart3 },
+  { partNum: 4, timeline: timelinePart4 },
+];
+
+export const studioSchema = z.object({
+  characterPreset: z.enum(['mc_adit', 'npc_dodi', 'mc_elder']),
+  showHud: z.boolean(),
+  showSubtitles: z.boolean(),
+  enableLighting: z.boolean(),
+});
+
+const defaultStudioProps: z.infer<typeof studioSchema> = {
+  characterPreset: 'mc_adit',
+  showHud: true,
+  showSubtitles: true,
+  enableLighting: true,
+};
+
+const makeMasterComponent =
+  (tl: TimelineData): React.FC<StudioOptions> =>
+  (props) =>
+    <Master16x9 {...props} timeline={tl} />;
+
+const makeTikTokComponent =
+  (tl: TimelineData): React.FC<StudioOptions> =>
+  (props) =>
+    <TikTok9x16 {...props} timeline={tl} />;
+
+const activeTimelines = CHAPTERS.map((c) => c.timeline).filter((t) => t.scenes.length > 0);
+const FullSeriesComponent: React.FC<StudioOptions> = (props) => (
+  <FullSeries16x9 {...props} timelines={activeTimelines} />
+);
+
+export const RemotionRoot: React.FC = () => {
+  const fullSeriesDuration = computeCombinedDuration(activeTimelines);
+  const fullSeriesFps = activeTimelines[0]?.fps ?? 30;
+
+  return (
+    <>
+      {CHAPTERS.filter(({ timeline }) => timeline.scenes.length > 0).map(
+        ({ partNum, timeline }) => {
+          const defaultPreset =
+            timeline.defaultCharacter === 'mc_elder' || timeline.defaultCharacter === 'npc_dodi'
+              ? timeline.defaultCharacter
+              : 'mc_adit';
+          const partDefaultProps: z.infer<typeof studioSchema> = {
+            ...defaultStudioProps,
+            characterPreset: defaultPreset,
+          };
+
+          return (
+            <React.Fragment key={`part_${partNum}`}>
+              <Composition
+                id={`Part${partNum}-TikTok9x16`}
+                component={makeTikTokComponent(timeline)}
+                schema={studioSchema}
+                defaultProps={partDefaultProps}
+                durationInFrames={timeline.totalDurationInFrames}
+                fps={timeline.fps}
+                width={1080}
+                height={1920}
+              />
+              <Composition
+                id={`Part${partNum}-Master16x9`}
+                component={makeMasterComponent(timeline)}
+                schema={studioSchema}
+                defaultProps={partDefaultProps}
+                durationInFrames={timeline.totalDurationInFrames}
+                fps={timeline.fps}
+                width={1920}
+                height={1080}
+              />
+            </React.Fragment>
+          );
+        }
+      )}
+
+      {/* Full Series Combined 16:9 for YouTube (Part 1-4 active chapters) */}
+      <Composition
+        id="FullSeries-YouTube16x9"
+        component={FullSeriesComponent}
+        schema={studioSchema}
+        defaultProps={defaultStudioProps}
+        durationInFrames={fullSeriesDuration}
+        fps={fullSeriesFps}
+        width={1920}
+        height={1080}
+      />
+
+      {/* Backward-Compatible Part 1 Aliases */}
+      <Composition
+        id="TikTok9x16"
+        component={makeTikTokComponent(timelinePart1)}
+        schema={studioSchema}
+        defaultProps={defaultStudioProps}
+        durationInFrames={timelinePart1.totalDurationInFrames}
+        fps={timelinePart1.fps}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Master16x9"
+        component={makeMasterComponent(timelinePart1)}
+        schema={studioSchema}
+        defaultProps={defaultStudioProps}
+        durationInFrames={timelinePart1.totalDurationInFrames}
+        fps={timelinePart1.fps}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="CharacterShowcase"
+        component={CharacterShowcase}
+        schema={studioSchema}
+        defaultProps={defaultStudioProps}
+        durationInFrames={175}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="Part2-AssetShowcase"
+        component={Part2AssetShowcase}
+        schema={studioSchema}
+        defaultProps={defaultStudioProps}
+        durationInFrames={270}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="Part3-AssetShowcase"
+        component={Part3AssetShowcase}
+        schema={studioSchema}
+        defaultProps={defaultStudioProps}
+        durationInFrames={252}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="Part4-AssetShowcase"
+        component={Part4AssetShowcase}
+        schema={studioSchema}
+        defaultProps={{ ...defaultStudioProps, characterPreset: 'mc_elder' }}
+        durationInFrames={225}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+    </>
+  );
+};

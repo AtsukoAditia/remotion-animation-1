@@ -1,0 +1,43 @@
+{
+  "name": "sendirian-di-dunia-3d-wannabe",
+  "version": "2.0.0",
+  "private": true,
+  "description": "3D-Wannabe Cinematic Remotion Storytelling Pipeline (Zero-AI Animation, Procedural Audio, Multi-Shot Parallax)",
+  "scripts": {
+    "build:assets": "node scripts/run_py.mjs scripts/build_assets.py",
+    "build:sfx": "node scripts/run_py.mjs scripts/build_assets.py --sfx-only",
+    "build:part1": "node scripts/run_py.mjs scripts/build_assets.py --part 1",
+    "build:part2": "node scripts/run_py.mjs scripts/build_assets.py --part 2",
+    "build:part3": "node scripts/run_py.mjs scripts/build_assets.py --part 3",
+    "build:part4": "node scripts/run_py.mjs scripts/build_assets.py --part 4",
+    "build:all": "node scripts/run_py.mjs scripts/build_assets.py --part all",
+    "dev": "npx remotion studio src/index.ts",
+    "watch:story": "npx nodemon --watch story/ --ext json --exec \"node scripts/run_py.mjs scripts/build_assets.py --part all\"",
+    "typecheck": "npx tsc --noEmit",
+    "render:tiktok": "npx remotion render src/index.ts Part1-TikTok9x16 out/part1_tiktok_9x16.mp4 --concurrency=4",
+    "render:youtube": "npx remotion render src/index.ts Part1-Master16x9 out/part1_youtube_16x9.mp4 --concurrency=4",
+    "render:part1:tiktok": "npx remotion render src/index.ts Part1-TikTok9x16 out/part1_tiktok_9x16.mp4 --concurrency=4",
+    "render:part1:youtube": "npx remotion render src/index.ts Part1-Master16x9 out/part1_youtube_16x9.mp4 --concurrency=4",
+    "render:part2:tiktok": "npx remotion render src/index.ts Part2-TikTok9x16 out/part2_tiktok_9x16.mp4 --concurrency=4",
+    "render:part2:youtube": "npx remotion render src/index.ts Part2-Master16x9 out/part2_youtube_16x9.mp4 --concurrency=4",
+    "render:part3:tiktok": "npx remotion render src/index.ts Part3-TikTok9x16 out/part3_tiktok_9x16.mp4 --concurrency=4",
+    "render:part3:youtube": "npx remotion render src/index.ts Part3-Master16x9 out/part3_youtube_16x9.mp4 --concurrency=4",
+    "render:part4:tiktok": "npx remotion render src/index.ts Part4-TikTok9x16 out/part4_tiktok_9x16.mp4 --concurrency=4",
+    "render:part4:youtube": "npx remotion render src/index.ts Part4-Master16x9 out/part4_youtube_16x9.mp4 --concurrency=4",
+    "render:fullseries": "npx remotion render src/index.ts FullSeries-YouTube16x9 out/fullseries_youtube_16x9.mp4 --concurrency=4",
+    "render:showcase": "npx remotion render src/index.ts CharacterShowcase out/character_showcase.mp4 --concurrency=4",
+    "render:all": "npm run render:tiktok && npm run render:youtube"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.220",
+    "@remotion/cli": "4.0.220",
+    "@remotion/transitions": "4.0.220",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}

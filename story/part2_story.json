@@ -1,0 +1,1415 @@
+{
+  "seriesTitle": "GIMANA KALO LU HIDUP SENDIRIAN DI DUNIA?",
+  "partLabel": "PART 2 · TAHUN KE-2 — TAHUN KE-5",
+  "ctaText": "Kira-kira Kopi dan Adit selamat dari infeksi? Tulis tebakan lu di komentar 👇",
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultVoice": "id-ID-ArdiNeural",
+  "defaultCharacter": "mc_adit",
+  "scenes": [
+    {
+      "id": "p2_scene_01_bensin_basi",
+      "background": "p2_garage_fuel",
+      "timeBadge": "TAHUN KE-2 · 08.10",
+      "bgm": "bgm_tense",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(253, 224, 175, 0.08)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.42
+      },
+      "hud": {
+        "age": 24,
+        "phys": 94,
+        "mental": 76,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "BENSIN: KEDALUWARSA",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Di film kiamat, orang masih enak nyetir mobil bensin lima tahun setelah dunia hancur. Faktanya? Itu mustahil.",
+          "rate": "+28%",
+          "pitch": "-2Hz",
+          "sfx": "liquid_sludge",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.14,
+            "panXFrom": 24,
+            "panXTo": -12,
+            "panYFrom": 4,
+            "panYTo": -8,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.6
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "disgusted",
+            "pose": "inspect_fuel",
+            "lookX": -0.35,
+            "lookY": 0.35,
+            "beardLevel": 2,
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Dalam enam sampai dua belas bulan, bensin teroksidasi berubah jadi gel kental yang langsung menghancurkan mesin. Di Tahun Kedua, semua mobil bensin di bumi resmi jadi besi tua.",
+          "rate": "+28%",
+          "pitch": "-3Hz",
+          "sfx": "pop",
+          "sfxEvents": [
+            {
+              "file": "ding",
+              "atProgress": 0.42,
+              "volume": 0.6
+            }
+          ],
+          "infoCard": {
+            "header": "FAKTA KIMIA BAHAN BAKAR",
+            "lines": [
+              "BENSIN: 6–12 BULAN",
+              "SOLAR: 1–2 TAHUN"
+            ],
+            "tone": "danger"
+          },
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.44,
+            "panXFrom": 10,
+            "panXTo": 45,
+            "panYFrom": -45,
+            "panYTo": -72,
+            "tiltDeg": -1.4,
+            "dofBlurBg": 3.8,
+            "midShot": {
+              "atProgress": 0.4,
+              "zoomTo": 1.52,
+              "panXTo": 60,
+              "panYTo": -80,
+              "tiltDeg": -1.8,
+              "dofBlurBg": 4.2
+            }
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "disgusted",
+            "pose": "inspect_fuel",
+            "lookX": 0.1,
+            "lookY": 0.05,
+            "beardLevel": 2,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.45,
+              "mood": "worried",
+              "lookX": 0.35,
+              "lookY": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2_scene_02_mobil_listrik_sepeda",
+      "background": "p2_ev_solar_road",
+      "timeBadge": "TAHUN KE-2 · 13.30",
+      "bgm": "bgm_epic",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(186, 230, 253, 0.08)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.32
+      },
+      "hud": {
+        "age": 24,
+        "phys": 95,
+        "mental": 82,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "MODE EV + SEPEDA AKTIF",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Solusinya? Lu tinggalin mobil bensin dan pindah ke mobil listrik yang bisa lu cas gratis pakai pembangkit panel surya di rumah.",
+          "rate": "+28%",
+          "pitch": "-1Hz",
+          "sfx": "ev_hum",
+          "sfxEvents": [
+            {
+              "file": "ding",
+              "atProgress": 0.35,
+              "volume": 0.55
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.02,
+            "zoomTo": 1.18,
+            "panXFrom": -28,
+            "panXTo": 16,
+            "panYFrom": 0,
+            "panYTo": -12,
+            "tiltDeg": 0.6,
+            "dofBlurBg": 1.0
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 790,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "smirk",
+            "pose": "smirk",
+            "lookX": 0.4,
+            "lookY": 0.0,
+            "beardLevel": 2,
+            "entrance": "pop_up"
+          }
+        },
+        {
+          "text": "Plus satu sepeda gunung sebagai cadangan paling awet. Nggak butuh bahan bakar, nggak butuh listrik, dan bisa nembus jalanan yang mulai ketutup ilalang tinggi.",
+          "rate": "+28%",
+          "pitch": "-1Hz",
+          "sfx": "bike_bell",
+          "sfxEvents": [
+            {
+              "file": "bike_bell",
+              "atProgress": 0.55,
+              "volume": 0.55
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.04,
+            "zoomTo": 1.16,
+            "panXFrom": 45,
+            "panXTo": -35,
+            "panYFrom": 6,
+            "panYTo": -4,
+            "tiltDeg": -1.0,
+            "dofBlurBg": 1.4
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "side",
+            "facing": 1,
+            "x": 760,
+            "moveToX": 1060,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "happy",
+            "pose": "ride_bike",
+            "lookX": 0.6,
+            "lookY": -0.05,
+            "beardLevel": 2,
+            "entrance": "slide_left"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2_scene_03_kaleng_obat_basi",
+      "background": "p2_rusted_pantry",
+      "timeBadge": "TAHUN KE-3 · 09.45",
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(120, 53, 15, 0.16)",
+        "rimColor": "#FDBA74",
+        "vignette": 0.58
+      },
+      "hud": {
+        "age": 25,
+        "phys": 88,
+        "mental": 78,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "STOK KALENG MENIPIS",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Masuk Tahun Ketiga, masalah baru datang. Kaleng makanan yang kena lembap mulai berkarat dan bocor. Stok supermarket nggak akan bertahan selamanya.",
+          "rate": "+28%",
+          "pitch": "-3Hz",
+          "sfx": "pop",
+          "shot": {
+            "zoomFrom": 1.04,
+            "zoomTo": 1.18,
+            "panXFrom": -24,
+            "panXTo": 18,
+            "panYFrom": 0,
+            "panYTo": -12,
+            "tiltDeg": 0.8,
+            "dofBlurBg": 1.2
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 920,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "worried",
+            "pose": "inspect_can",
+            "lookX": -0.25,
+            "lookY": 0.4,
+            "beardLevel": 2,
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Lebih gawat lagi, sebagian besar obat cair dan antibiotik di apotek mulai melewati masa kedaluwarsanya. Mulai sekarang, satu kesalahan kecil bisa fatal.",
+          "rate": "+28%",
+          "pitch": "-4Hz",
+          "sfx": "heartbeat",
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.5,
+            "panXFrom": 8,
+            "panXTo": 24,
+            "panYFrom": -54,
+            "panYTo": -84,
+            "tiltDeg": -1.5,
+            "dofBlurBg": 4.0
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 920,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "worried",
+            "pose": "hold_medicine",
+            "lookX": 0.3,
+            "lookY": 0.35,
+            "beardLevel": 2,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2_scene_04_berkebun_ternak",
+      "background": "p2_homestead_farm",
+      "timeBadge": "TAHUN KE-3 · 16.00",
+      "bgm": "bgm_epic",
+      "transition": "wipe",
+      "transitionDirection": "from-left",
+      "exitSfx": "ding",
+      "particles": "fireflies",
+      "lighting": {
+        "ambientTint": "rgba(251, 146, 60, 0.12)",
+        "rimColor": "#FDBA74",
+        "godRays": true,
+        "vignette": 0.3
+      },
+      "hud": {
+        "age": 25,
+        "phys": 94,
+        "mental": 86,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "SWASEMBADA PANGAN",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Supaya nggak kelaparan di dekade berikutnya, lu wajib berubah dari pemburu supermarket jadi petani sejati.",
+          "rate": "+28%",
+          "pitch": "-1Hz",
+          "sfx": "hoe_dirt",
+          "sfxEvents": [
+            {
+              "file": "hoe_dirt",
+              "atProgress": 0.55,
+              "volume": 0.65
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.16,
+            "zoomTo": 1.28,
+            "panXFrom": 30,
+            "panXTo": 10,
+            "panYFrom": -12,
+            "panYTo": -22,
+            "tiltDeg": 0.5,
+            "dofBlurBg": 1.4
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 860,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "survival_tee",
+            "mood": "happy",
+            "pose": "farming_hoe",
+            "lookX": 0.1,
+            "lookY": 0.35,
+            "beardLevel": 2,
+            "entrance": "slide_left"
+          }
+        },
+        {
+          "text": "Lu mulai menanam singkong, bayam, cabai, dan tomat di halaman, sambil beternak ayam kampung dan ikan lele sebagai sumber protein jangka panjang.",
+          "rate": "+28%",
+          "pitch": "+0Hz",
+          "sfx": "ding",
+          "shot": {
+            "zoomFrom": 1.2,
+            "zoomTo": 0.94,
+            "panXFrom": 10,
+            "panXTo": 0,
+            "panYFrom": -18,
+            "panYTo": 0,
+            "tiltDeg": 0,
+            "dofBlurBg": 0
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 860,
+            "y": 650,
+            "scale": 0.96,
+            "outfit": "survival_tee",
+            "mood": "happy",
+            "pose": "farming_hoe",
+            "lookX": 0.25,
+            "lookY": -0.05,
+            "beardLevel": 2,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.45,
+              "pose": "celebrate",
+              "mood": "happy",
+              "lookX": 0.0,
+              "lookY": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2_scene_05_jarahan_perpustakaan",
+      "background": "p2_silent_library",
+      "timeBadge": "TAHUN KE-3 · 11.20",
+      "bgm": "bgm_chill",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(254, 243, 199, 0.08)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.42
+      },
+      "hud": {
+        "age": 25,
+        "phys": 94,
+        "mental": 88,
+        "power": true
+      },
+      "dialogues": [
+        {
+          "text": "Karena internet udah mati total, lu berpacu dengan waktu menjarah perpustakaan sebelum kelembapan dan rayap menghancurkan semua kertas.",
+          "rate": "+28%",
+          "pitch": "-2Hz",
+          "sfx": "pop",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.14,
+            "panXFrom": 40,
+            "panXTo": -30,
+            "panYFrom": 4,
+            "panYTo": -10,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.8
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "propVariant": "books",
+            "view": "side",
+            "facing": 1,
+            "x": 540,
+            "moveToX": 960,
+            "y": 652,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "neutral",
+            "pose": "carry_box",
+            "lookX": 0.5,
+            "lookY": 0.0,
+            "beardLevel": 2,
+            "entrance": "slide_left"
+          }
+        },
+        {
+          "text": "Buku medis, anatomi, pertanian, sampai perbaikan panel surya sekarang jadi harta paling berharga di muka bumi.",
+          "rate": "+28%",
+          "pitch": "-2Hz",
+          "sfx": "pen_write",
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.44,
+            "panXFrom": -12,
+            "panXTo": 8,
+            "panYFrom": -46,
+            "panYTo": -70,
+            "tiltDeg": 0.8,
+            "dofBlurBg": 3.6
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 652,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "neutral",
+            "pose": "read_book",
+            "lookX": 0.0,
+            "lookY": 0.42,
+            "beardLevel": 2,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2_scene_06_kaca_gedung_runtuh",
+      "background": "p2_cracking_skyscrapers",
+      "timeBadge": "TAHUN KE-4 · 14.15",
+      "bgm": "bgm_tense",
+      "transition": "shock_cut",
+      "transitionFrames": 6,
+      "exitSfx": "glass_shatter",
+      "particles": "glass",
+      "lighting": {
+        "ambientTint": "rgba(148, 163, 184, 0.14)",
+        "rimColor": "#BAE6FD",
+        "godRays": true,
+        "vignette": 0.54
+      },
+      "hud": {
+        "age": 26,
+        "phys": 93,
+        "mental": 82,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "KOTA MULAI RUNTUH",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Sementara itu, di luar sana kota mulai sekarat. Tanpa AC dan perawatan sealant, perubahan suhu siang dan malam bikin kaca gedung pencakar langit retak lalu berjatuhan kayak hujan peluru.",
+          "rate": "+28%",
+          "pitch": "-3Hz",
+          "sfx": "glass_shatter",
+          "sfxEvents": [
+            {
+              "file": "glass_shatter",
+              "atProgress": 0.52,
+              "volume": 0.72
+            }
+          ],
+          "shot": {
+            "zoomFrom": 0.96,
+            "zoomTo": 1.16,
+            "panXFrom": 0,
+            "panXTo": -18,
+            "panYFrom": 24,
+            "panYTo": -22,
+            "tiltDeg": -2.0,
+            "shakeIntensity": 5,
+            "dofBlurBg": 0.4,
+            "midShot": {
+              "atProgress": 0.48,
+              "zoomTo": 1.24,
+              "panXTo": -24,
+              "panYTo": -32,
+              "tiltDeg": -2.6,
+              "shakeIntensity": 10,
+              "dofBlurBg": 0.8
+            }
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "back",
+            "facing": 1,
+            "x": 920,
+            "y": 660,
+            "scale": 0.95,
+            "outfit": "survival_jacket",
+            "mood": "shock",
+            "pose": "look_around",
+            "lookX": 0.0,
+            "lookY": -0.8,
+            "beardLevel": 2,
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Akar pohon beringin mulai membelah aspal jalan tol. Pelan-pelan, kota beton tempat lu dulu macet-macetan berubah jadi hutan rimba.",
+          "rate": "+28%",
+          "pitch": "-3Hz",
+          "sfx": "wind_eerie",
+          "shot": {
+            "zoomFrom": 1.22,
+            "zoomTo": 1.38,
+            "panXFrom": 110,
+            "panXTo": 160,
+            "panYFrom": -28,
+            "panYTo": -48,
+            "tiltDeg": 1.5,
+            "shakeIntensity": 3.5,
+            "dofBlurBg": 2.6
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 420,
+            "y": 655,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "shock",
+            "pose": "cautious_retreat",
+            "lookX": 0.35,
+            "lookY": -0.8,
+            "beardLevel": 2,
+            "entrance": "slide_left"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2_scene_07_krisis_mental",
+      "background": "p2_loneliness_night",
+      "timeBadge": "TAHUN KE-5 · 02.15",
+      "bgm": "bgm_tense",
+      "transition": "blackout",
+      "transitionFrames": 8,
+      "exitSfx": "ding",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(15, 23, 42, 0.44)",
+        "rimColor": "#64748B",
+        "hallucinationPulse": true,
+        "vignette": 0.78
+      },
+      "hud": {
+        "age": 27,
+        "phys": 86,
+        "mental": 45,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "KRISIS KEWARASAN",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Tapi di Tahun Kelima, musuh terbesar lu bukan lapar atau hewan liar... melainkan kesepian total.",
+          "rate": "+26%",
+          "pitch": "-4Hz",
+          "sfx": "eerie_whisper",
+          "sfxEvents": [
+            {
+              "file": "heartbeat",
+              "atProgress": 0.32,
+              "volume": 0.72
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.06,
+            "zoomTo": 1.24,
+            "panXFrom": -15,
+            "panXTo": 18,
+            "panYFrom": -12,
+            "panYTo": -32,
+            "tiltDeg": -2.4,
+            "shakeIntensity": 2.5,
+            "dofBlurBg": 1.6,
+            "midShot": {
+              "atProgress": 0.55,
+              "zoomTo": 1.32,
+              "panXTo": 24,
+              "panYTo": -42,
+              "tiltDeg": 2.2,
+              "shakeIntensity": 3.5,
+              "dofBlurBg": 2.8
+            }
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 780,
+            "y": 655,
+            "scale": 1.02,
+            "outfit": "casual_hoodie",
+            "mood": "panic",
+            "pose": "hallucinate_head",
+            "lookX": 0.7,
+            "lookY": 0.1,
+            "beardLevel": 2,
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Lima tahun tanpa mendengar satu pun suara manusia lain bikin otak lu mulai memicu halusinasi. Kadang lu merasa ada yang memanggil nama lu dari luar pintu... padahal cuma suara angin.",
+          "rate": "+26%",
+          "pitch": "-4Hz",
+          "sfx": "eerie_whisper",
+          "sfxEvents": [
+            {
+              "file": "wind_eerie",
+              "atProgress": 0.5,
+              "volume": 0.45
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.36,
+            "zoomTo": 1.56,
+            "panXFrom": 45,
+            "panXTo": 70,
+            "panYFrom": -68,
+            "panYTo": -88,
+            "tiltDeg": -1.8,
+            "dofBlurBg": 4.4
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 780,
+            "y": 655,
+            "scale": 1.02,
+            "outfit": "casual_hoodie",
+            "mood": "worried",
+            "pose": "hallucinate_head",
+            "lookX": 0.85,
+            "lookY": -0.05,
+            "beardLevel": 2,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.55,
+              "pose": "idle",
+              "mood": "worried",
+              "lookX": 0.9,
+              "lookY": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2_scene_08_infografis_gigi_fisik",
+      "background": "p2_health_infographic",
+      "timeBadge": "ATURAN KESEHATAN · THN 5",
+      "bgm": "bgm_chill",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.06)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.4
+      },
+      "hud": {
+        "age": 27,
+        "phys": 92,
+        "mental": 72,
+        "power": true
+      },
+      "infographic": {
+        "title": "FAKTA RAHASIA #4 · PROTOKOL MEDIS & MENTAL",
+        "ruleBanner": "TANPA DOKTER & RUMAH SAKIT · DISIPLIN HARIAN ADALAH OBAT UTAMA",
+        "goodTitle": "WAJIB SETIAP HARI",
+        "goodItems": [
+          "Sikat Gigi & Flossing Disiplin",
+          "Angkat Beban & Kardio 45 Menit",
+          "Tidur Ikut Matahari",
+          "Menulis Jurnal Suara / Teks"
+        ],
+        "badTitle": "PEMBUNUH SENYAP",
+        "badItems": [
+          "Gigi Berlubang / Infeksi Gusi (Menjalar ke Darah/Otak!)",
+          "Depresi & Tanpa Rutinitas",
+          "Cedera Tanpa Pertolongan"
+        ],
+        "activeBeats": [0]
+      },
+      "dialogues": [
+        {
+          "text": "Untuk melawan depresi sekaligus bertahan hidup, lu menerapkan jadwal militer: olahraga angkat beban tiap pagi supaya hormon stres turun dan imun tetap kuat.",
+          "rate": "+28%",
+          "pitch": "-2Hz",
+          "sfx": "ding",
+          "sfxEvents": [
+            {
+              "file": "pop",
+              "atProgress": 0.28,
+              "volume": 0.55
+            },
+            {
+              "file": "pop",
+              "atProgress": 0.52,
+              "volume": 0.55
+            },
+            {
+              "file": "pop",
+              "atProgress": 0.76,
+              "volume": 0.55
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.05,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": 0,
+            "panYTo": -4,
+            "tiltDeg": 0,
+            "dofBlurBg": 0
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 185,
+            "y": 835,
+            "scale": 0.55,
+            "outfit": "survival_tee",
+            "mood": "smirk",
+            "pose": "workout_dumbbell",
+            "lookX": 0.4,
+            "lookY": -0.35,
+            "beardLevel": 2,
+            "entrance": "pop_up"
+          }
+        },
+        {
+          "text": "Dan satu fakta medis yang jarang disadari orang: di dunia tanpa dokter, sakit gigi sepele bisa membunuhmu karena infeksi bisa menyebar ke aliran darah. Jadi sikat gigi sekarang adalah ritual penyelamat nyawa.",
+          "rate": "+28%",
+          "pitch": "-2Hz",
+          "sfx": "pop",
+          "sfxEvents": [
+            {
+              "file": "ding",
+              "atProgress": 0.58,
+              "volume": 0.6
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.18,
+            "zoomTo": 1.32,
+            "panXFrom": -20,
+            "panXTo": 12,
+            "panYFrom": -34,
+            "panYTo": -48,
+            "tiltDeg": 0.8,
+            "dofBlurBg": 2.2
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 650,
+            "scale": 1.02,
+            "outfit": "survival_tee",
+            "mood": "neutral",
+            "pose": "brush_teeth",
+            "lookX": 0.0,
+            "lookY": 0.0,
+            "beardLevel": 2,
+            "entrance": "pop_up",
+            "midChange": {
+              "atProgress": 0.58,
+              "pose": "workout_dumbbell",
+              "mood": "smirk",
+              "lookX": 0.1,
+              "lookY": -0.05
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2_scene_09_bertemu_kopi",
+      "background": "p2_rainy_porch_kopi",
+      "timeBadge": "TAHUN KE-5 · 17.20",
+      "bgm": "bgm_epic",
+      "transition": "fade",
+      "exitSfx": "dog_happy_bark",
+      "particles": "rain",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.12)",
+        "rimColor": "#FDE047",
+        "vignette": 0.44
+      },
+      "hud": {
+        "age": 27,
+        "phys": 95,
+        "mental": 88,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "TEMAN BARU: KOPI",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Sampai suatu sore yang hujan, seekor anak anjing liar terpisah dari kawanannya dan menggigil di depan pagar rumah lu.",
+          "rate": "+27%",
+          "pitch": "-1Hz",
+          "sfx": "rain_ambient",
+          "sfxEvents": [
+            {
+              "file": "puppy_whimper",
+              "atProgress": 0.34,
+              "volume": 0.82
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.14,
+            "panXFrom": -28,
+            "panXTo": -48,
+            "panYFrom": -8,
+            "panYTo": -24,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.0
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "side",
+            "facing": 1,
+            "x": 760,
+            "y": 655,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "worried",
+            "pose": "pet_dog",
+            "lookX": 0.85,
+            "lookY": 0.35,
+            "beardLevel": 2,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 1190,
+            "y": 890,
+            "scale": 0.82,
+            "facing": -1,
+            "pose": "shiver_puppy",
+            "stage": "puppy",
+            "mood": "scared",
+            "earState": "down",
+            "zOrder": "behind",
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Pelan-pelan lu beri dia makan dan merawatnya. Lu kasih dia nama Kopi. Mungkin dia nggak bisa membalas obrolan lu... tapi malam itu, untuk pertama kalinya dalam lima tahun, lu nggak lagi sendirian.",
+          "rate": "+27%",
+          "pitch": "-1Hz",
+          "sfx": "rain_ambient",
+          "sfxEvents": [
+            {
+              "file": "dog_happy_bark",
+              "atProgress": 0.42,
+              "volume": 0.78
+            },
+            {
+              "file": "ding",
+              "atProgress": 0.48,
+              "volume": 0.6
+            }
+          ],
+          "hud": {
+            "mental": 95
+          },
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.42,
+            "panXFrom": -18,
+            "panXTo": -48,
+            "panYFrom": -42,
+            "panYTo": -58,
+            "tiltDeg": 0.8,
+            "dofBlurBg": 3.4
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "side",
+            "facing": 1,
+            "x": 820,
+            "y": 655,
+            "scale": 1.02,
+            "outfit": "survival_jacket",
+            "mood": "happy",
+            "pose": "pet_dog",
+            "lookX": 0.8,
+            "lookY": 0.4,
+            "beardLevel": 2,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 1080,
+            "y": 890,
+            "scale": 0.86,
+            "facing": -1,
+            "pose": "eat_bowl",
+            "stage": "puppy",
+            "mood": "happy",
+            "earState": "up",
+            "zOrder": "behind",
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.42,
+              "pose": "sit_happy",
+              "mood": "happy",
+              "earState": "up"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2_scene_10_kota_hutan",
+      "background": "p2_overgrown_flyover",
+      "timeBadge": "TAHUN KE-5 · 09.00",
+      "bgm": "bgm_epic",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "fireflies",
+      "lighting": {
+        "ambientTint": "rgba(186, 230, 253, 0.08)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.3
+      },
+      "hud": {
+        "age": 27,
+        "phys": 97,
+        "mental": 95,
+        "power": true
+      },
+      "dialogues": [
+        {
+          "text": "Bersama Kopi, rutinitas mencari persediaan terasa jauh lebih ringan. Udara kota kini sejernih pegunungan tanpa asap knalpot.",
+          "rate": "+28%",
+          "pitch": "-1Hz",
+          "sfx": "dog_happy_bark",
+          "shot": {
+            "zoomFrom": 0.94,
+            "zoomTo": 1.04,
+            "panXFrom": 36,
+            "panXTo": -24,
+            "panYFrom": 6,
+            "panYTo": -4,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.4
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "side",
+            "facing": 1,
+            "x": 660,
+            "moveToX": 840,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "happy",
+            "pose": "walk",
+            "lookX": 0.65,
+            "lookY": -0.05,
+            "beardLevel": 2,
+            "entrance": "slide_left"
+          },
+          "dog": {
+            "x": 920,
+            "moveToX": 1140,
+            "y": 895,
+            "scale": 0.94,
+            "facing": 1,
+            "pose": "walk_beside",
+            "stage": "adult",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "slide_left"
+          }
+        },
+        {
+          "text": "Lu merasa udah berhasil menaklukkan dunia baru ini... sampai satu kecelakaan sepele di halaman rumah hampir mengakhiri segalanya.",
+          "rate": "+28%",
+          "pitch": "-3Hz",
+          "sfx": "whoosh",
+          "sfxEvents": [
+            {
+              "file": "heartbeat",
+              "atProgress": 0.68,
+              "volume": 0.65
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.06,
+            "zoomTo": 1.2,
+            "panXFrom": -24,
+            "panXTo": 10,
+            "panYFrom": -4,
+            "panYTo": -16,
+            "tiltDeg": -1.2,
+            "dofBlurBg": 1.8
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "side",
+            "facing": 1,
+            "x": 840,
+            "moveToX": 960,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "survival_jacket",
+            "mood": "happy",
+            "pose": "walk",
+            "lookX": 0.7,
+            "lookY": 0.0,
+            "beardLevel": 2,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.65,
+              "mood": "worried",
+              "lookX": 0.75,
+              "lookY": 0.1
+            }
+          },
+          "dog": {
+            "x": 1140,
+            "moveToX": 1260,
+            "y": 895,
+            "scale": 0.94,
+            "facing": 1,
+            "pose": "walk_beside",
+            "stage": "adult",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2_scene_11_kecelakaan_besi",
+      "background": "p2_fence_accident",
+      "timeBadge": "TAHUN KE-5 · 15.40",
+      "bgm": "bgm_tense",
+      "transition": "shock_cut",
+      "transitionFrames": 5,
+      "exitSfx": "heartbeat",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(220, 38, 38, 0.14)",
+        "rimColor": "#EF4444",
+        "injuryFlash": true,
+        "vignette": 0.62
+      },
+      "hud": {
+        "age": 27,
+        "phys": 62,
+        "mental": 70,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "DARURAT: LUKA DALAM!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Di penghujung Tahun Kelima, saat memperbaiki pagar kebun, kaki lu terpeleset dan tertusuk besi tua berkarat cukup dalam.",
+          "rate": "+28%",
+          "pitch": "-3Hz",
+          "sfx": "pop",
+          "sfxEvents": [
+            {
+              "file": "metal_snap_pain",
+              "atProgress": 0.42,
+              "volume": 0.9
+            },
+            {
+              "file": "heartbeat",
+              "atProgress": 0.68,
+              "volume": 0.7
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.04,
+            "zoomTo": 1.18,
+            "panXFrom": 10,
+            "panXTo": -12,
+            "panYFrom": 0,
+            "panYTo": -10,
+            "tiltDeg": 0.8,
+            "dofBlurBg": 1.0,
+            "midShot": {
+              "atProgress": 0.45,
+              "zoomTo": 1.36,
+              "panXTo": -18,
+              "panYTo": -20,
+              "tiltDeg": -3.2,
+              "shakeIntensity": 14,
+              "dofBlurBg": 2.8
+            }
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 860,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "survival_tee",
+            "mood": "neutral",
+            "pose": "cut_metal_hurt",
+            "lookX": 0.1,
+            "lookY": 0.5,
+            "beardLevel": 2,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.45,
+              "mood": "panic",
+              "pose": "cut_metal_hurt",
+              "lookX": 0.0,
+              "lookY": 0.7
+            }
+          },
+          "dog": {
+            "x": 1220,
+            "y": 895,
+            "scale": 0.94,
+            "facing": -1,
+            "pose": "sit_happy",
+            "stage": "adult",
+            "mood": "neutral",
+            "earState": "up",
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.48,
+              "pose": "bark_alert",
+              "mood": "alert",
+              "earState": "alert"
+            }
+          }
+        },
+        {
+          "text": "Darah mengalir deras. Nggak ada ambulans, nggak ada IGD, dan nggak ada dokter yang bisa lu panggil.",
+          "rate": "+28%",
+          "pitch": "-4Hz",
+          "sfx": "dog_alert_bark",
+          "sfxEvents": [
+            {
+              "file": "heartbeat",
+              "atProgress": 0.45,
+              "volume": 0.78
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.28,
+            "zoomTo": 1.48,
+            "panXFrom": 10,
+            "panXTo": 24,
+            "panYFrom": 10,
+            "panYTo": -6,
+            "tiltDeg": -2.2,
+            "shakeIntensity": 4,
+            "dofBlurBg": 3.8
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 860,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "survival_tee",
+            "mood": "panic",
+            "pose": "cut_metal_hurt",
+            "lookX": 0.2,
+            "lookY": 0.65,
+            "beardLevel": 2,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 1160,
+            "y": 895,
+            "scale": 0.94,
+            "facing": -1,
+            "pose": "bark_alert",
+            "stage": "adult",
+            "mood": "alert",
+            "earState": "alert",
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2_scene_12_cliffhanger_antibiotik",
+      "background": "p2_antibiotic_desk_night",
+      "timeBadge": "TAHUN KE-5 · 20.00",
+      "bgm": "bgm_tense",
+      "tailPadFrames": 28,
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(15, 23, 42, 0.34)",
+        "rimColor": "#F59E0B",
+        "vignette": 0.76
+      },
+      "hud": {
+        "age": 27,
+        "phys": 54,
+        "mental": 60,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "EXP: 2 TAHUN LALU",
+        "color": "danger"
+      },
+      "endCard": {
+        "title": "BERSAMBUNG KE PART 3",
+        "subtitle": "TAHUN KE-10 s/d KE-50"
+      },
+      "dialogues": [
+        {
+          "text": "Satu-satunya harapan lu untuk mencegah infeksi mematikan hanyalah strip antibiotik dari apotek... yang tanggal kedaluwarsanya udah lewat dua tahun lalu.",
+          "rate": "+27%",
+          "pitch": "-4Hz",
+          "sfx": "heartbeat",
+          "shot": {
+            "zoomFrom": 1.3,
+            "zoomTo": 1.48,
+            "panXFrom": 12,
+            "panXTo": 32,
+            "panYFrom": -54,
+            "panYTo": -78,
+            "tiltDeg": -2.5,
+            "dofBlurBg": 4.5
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 860,
+            "y": 655,
+            "scale": 1.02,
+            "outfit": "survival_tee",
+            "mood": "worried",
+            "pose": "hold_medicine",
+            "lookX": 0.45,
+            "lookY": 0.32,
+            "beardLevel": 2,
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Kalau lu minum, apakah obat ini masih bekerja, atau justru jadi akhir hidup lu di Tahun Kelima? Lanjut Part 3.",
+          "rate": "+28%",
+          "pitch": "-4Hz",
+          "sfx": "heartbeat",
+          "sfxEvents": [
+            {
+              "file": "power_down",
+              "atProgress": 0.72,
+              "volume": 0.45
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.48,
+            "zoomTo": 1.62,
+            "panXFrom": 32,
+            "panXTo": 48,
+            "panYFrom": -78,
+            "panYTo": -92,
+            "tiltDeg": -2.5,
+            "shakeIntensity": 2.5,
+            "dofBlurBg": 4.8
+          },
+          "actor": {
+            "ageStage": "year2_5",
+            "view": "front",
+            "facing": 1,
+            "x": 860,
+            "y": 655,
+            "scale": 1.02,
+            "outfit": "survival_tee",
+            "mood": "worried",
+            "pose": "hold_medicine",
+            "lookX": 0.0,
+            "lookY": 0.0,
+            "beardLevel": 2,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.45,
+              "mood": "panic",
+              "lookX": 0.0,
+              "lookY": 0.05
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

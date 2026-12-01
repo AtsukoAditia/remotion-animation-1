@@ -1,0 +1,2539 @@
+{
+  "seriesTitle": "GIMANA KALO LU HIDUP SENDIRIAN DI DUNIA?",
+  "partLabel": "PART 4 (FINALE) · TAHUN KE-70 — TAHUN KE-100",
+  "ctaText": "Seratus tahun tanpa kita, bumi justru sembuh. Kalau kotak besi Adit ditemukan suatu hari nanti, pesan apa yang pengen lu tulis di dalamnya? 👇",
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultCharacter": "mc_elder",
+  "totalDurationInFrames": 3419,
+  "totalDurationSec": 113.97,
+  "scenes": [
+    {
+      "id": "p4_scene_01_usia_92",
+      "background": "p4_overgrown_terrace_morning",
+      "timeBadge": "TAHUN KE-70 · 06.45",
+      "bgm": "bgm_emotional_piano",
+      "transition": "fade",
+      "transitionFrames": 12,
+      "exitSfx": "wind_chime_peaceful",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(254, 243, 199, 0.12)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.28
+      },
+      "hud": {
+        "age": 92,
+        "ageText": "92",
+        "phys": 42,
+        "mental": 100,
+        "power": false,
+        "calmMode": true
+      },
+      "floatingLabel": {
+        "text": "REKOR: 70 TAHUN SENDIRIAN",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Tujuh puluh tahun setelah seluruh manusia menghilang... di usia sembilan puluh dua tahun, lu berhasil memecahkan batas yang nggak pernah dibayangkan siapa pun.",
+          "rate": "+24%",
+          "pitch": "-3Hz",
+          "sfx": "wind_chime_peaceful",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.12,
+            "panXFrom": 60,
+            "panXTo": -18,
+            "panYFrom": 6,
+            "panYTo": -8,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.6
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "side",
+            "facing": 1,
+            "x": 520,
+            "moveToX": 780,
+            "y": 595,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "walk_cane",
+            "lookX": 0.55,
+            "lookY": 0.05,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 690,
+            "moveToX": 965,
+            "y": 805,
+            "scale": 1.12,
+            "facing": 1,
+            "pose": "walk_beside",
+            "stage": "adult",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "tailWagSpeed": 0.28,
+            "zOrder": "front",
+            "entrance": "none"
+          },
+          "audioFile": "generated/audio/part4/p4_scene_01_usia_92_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 198,
+          "durationSec": 6.528,
+          "words": [
+            {
+              "text": "Tujuh",
+              "startSec": 0.1,
+              "endSec": 0.282
+            },
+            {
+              "text": "puluh",
+              "startSec": 0.282,
+              "endSec": 0.423
+            },
+            {
+              "text": "tahun",
+              "startSec": 0.423,
+              "endSec": 0.655
+            },
+            {
+              "text": "setelah",
+              "startSec": 0.655,
+              "endSec": 0.897
+            },
+            {
+              "text": "seluruh",
+              "startSec": 0.897,
+              "endSec": 1.129
+            },
+            {
+              "text": "manusia",
+              "startSec": 1.129,
+              "endSec": 1.441
+            },
+            {
+              "text": "menghilang",
+              "startSec": 1.441,
+              "endSec": 1.875
+            },
+            {
+              "text": "di",
+              "startSec": 1.875,
+              "endSec": 1.975
+            },
+            {
+              "text": "usia",
+              "startSec": 1.975,
+              "endSec": 2.207
+            },
+            {
+              "text": "sembilan",
+              "startSec": 2.207,
+              "endSec": 2.449
+            },
+            {
+              "text": "puluh",
+              "startSec": 2.449,
+              "endSec": 2.58
+            },
+            {
+              "text": "dua",
+              "startSec": 2.58,
+              "endSec": 2.691
+            },
+            {
+              "text": "tahun",
+              "startSec": 2.691,
+              "endSec": 3.094
+            },
+            {
+              "text": "lu",
+              "startSec": 3.336,
+              "endSec": 3.457
+            },
+            {
+              "text": "berhasil",
+              "startSec": 3.457,
+              "endSec": 3.77
+            },
+            {
+              "text": "memecahkan",
+              "startSec": 3.77,
+              "endSec": 4.183
+            },
+            {
+              "text": "batas",
+              "startSec": 4.183,
+              "endSec": 4.465
+            },
+            {
+              "text": "yang",
+              "startSec": 4.465,
+              "endSec": 4.556
+            },
+            {
+              "text": "nggak",
+              "startSec": 4.556,
+              "endSec": 4.677
+            },
+            {
+              "text": "pernah",
+              "startSec": 4.677,
+              "endSec": 4.879
+            },
+            {
+              "text": "dibayangkan",
+              "startSec": 4.879,
+              "endSec": 5.282
+            },
+            {
+              "text": "siapa",
+              "startSec": 5.282,
+              "endSec": 5.524
+            },
+            {
+              "text": "pun",
+              "startSec": 5.524,
+              "endSec": 5.836
+            }
+          ]
+        },
+        {
+          "text": "Berkat udara nol polusi, makanan organik dari kebun sendiri, dan disiplin fisik puluhan tahun, lu bertahan jauh lebih lama dari perkiraan.",
+          "rate": "+24%",
+          "pitch": "-2Hz",
+          "sfx": "ding",
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.48,
+            "panXFrom": 120,
+            "panXTo": 152,
+            "panYFrom": -12,
+            "panYTo": -42,
+            "tiltDeg": 0.6,
+            "dofBlurBg": 3.2
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "front",
+            "facing": 1,
+            "x": 780,
+            "y": 595,
+            "scale": 1.02,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "walk_cane",
+            "lookX": 0.05,
+            "lookY": 0.0,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 1035,
+            "y": 805,
+            "scale": 1.12,
+            "facing": -1,
+            "pose": "sit_happy",
+            "stage": "adult",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "tailWagSpeed": 0.34,
+            "zOrder": "front",
+            "entrance": "none"
+          },
+          "audioFile": "generated/audio/part4/p4_scene_01_usia_92_line_02.mp3",
+          "startFrame": 206,
+          "durationInFrames": 217,
+          "durationSec": 7.152,
+          "words": [
+            {
+              "text": "Berkat",
+              "startSec": 0.1,
+              "endSec": 0.362
+            },
+            {
+              "text": "udara",
+              "startSec": 0.362,
+              "endSec": 0.584
+            },
+            {
+              "text": "nol",
+              "startSec": 0.584,
+              "endSec": 0.715
+            },
+            {
+              "text": "polusi",
+              "startSec": 0.715,
+              "endSec": 1.209
+            },
+            {
+              "text": "makanan",
+              "startSec": 1.441,
+              "endSec": 1.723
+            },
+            {
+              "text": "organik",
+              "startSec": 1.723,
+              "endSec": 2.066
+            },
+            {
+              "text": "dari",
+              "startSec": 2.066,
+              "endSec": 2.207
+            },
+            {
+              "text": "kebun",
+              "startSec": 2.207,
+              "endSec": 2.389
+            },
+            {
+              "text": "sendiri",
+              "startSec": 2.389,
+              "endSec": 2.852
+            },
+            {
+              "text": "dan",
+              "startSec": 3.084,
+              "endSec": 3.256
+            },
+            {
+              "text": "disiplin",
+              "startSec": 3.256,
+              "endSec": 3.568
+            },
+            {
+              "text": "fisik",
+              "startSec": 3.568,
+              "endSec": 3.79
+            },
+            {
+              "text": "puluhan",
+              "startSec": 3.79,
+              "endSec": 4.052
+            },
+            {
+              "text": "tahun",
+              "startSec": 4.052,
+              "endSec": 4.465
+            },
+            {
+              "text": "lu",
+              "startSec": 4.697,
+              "endSec": 4.818
+            },
+            {
+              "text": "bertahan",
+              "startSec": 4.818,
+              "endSec": 5.131
+            },
+            {
+              "text": "jauh",
+              "startSec": 5.131,
+              "endSec": 5.373
+            },
+            {
+              "text": "lebih",
+              "startSec": 5.373,
+              "endSec": 5.544
+            },
+            {
+              "text": "lama",
+              "startSec": 5.544,
+              "endSec": 5.746
+            },
+            {
+              "text": "dari",
+              "startSec": 5.746,
+              "endSec": 5.877
+            },
+            {
+              "text": "perkiraan",
+              "startSec": 5.877,
+              "endSec": 6.461
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 434
+    },
+    {
+      "id": "p4_scene_02_kotak_besi_jurnal",
+      "background": "p4_terrace_steel_box",
+      "timeBadge": "TAHUN KE-70 · 16.30",
+      "bgm": "bgm_emotional_piano",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(251, 191, 36, 0.12)",
+        "rimColor": "#FDBA74",
+        "godRays": true,
+        "vignette": 0.34
+      },
+      "hud": {
+        "age": 92,
+        "ageText": "92",
+        "phys": 36,
+        "mental": 100,
+        "power": false,
+        "calmMode": true
+      },
+      "floatingLabel": {
+        "text": "WARISAN MANUSIA TERAKHIR",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Sore itu, lu tahu tenaga lu udah sampai di penghujung jalan. Lu masukkan seluruh buku jurnal tujuh puluh tahun hidup lu ke dalam kotak besi kedap udara.",
+          "rate": "+24%",
+          "pitch": "-3Hz",
+          "sfx": "page_turn",
+          "sfxEvents": [
+            {
+              "file": "box_latch",
+              "atProgress": 0.64,
+              "volume": 0.88
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.02,
+            "zoomTo": 1.18,
+            "panXFrom": -18,
+            "panXTo": 8,
+            "panYFrom": 4,
+            "panYTo": -14,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.4
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 625,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "neutral",
+            "pose": "seal_steel_box",
+            "lookX": 0.0,
+            "lookY": 0.38,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "audioFile": "generated/audio/part4/p4_scene_02_kotak_besi_jurnal_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 231,
+          "durationSec": 7.632,
+          "words": [
+            {
+              "text": "Sore",
+              "startSec": 0.095,
+              "endSec": 0.317
+            },
+            {
+              "text": "itu",
+              "startSec": 0.317,
+              "endSec": 0.7
+            },
+            {
+              "text": "lu",
+              "startSec": 0.942,
+              "endSec": 1.063
+            },
+            {
+              "text": "tahu",
+              "startSec": 1.063,
+              "endSec": 1.234
+            },
+            {
+              "text": "tenaga",
+              "startSec": 1.234,
+              "endSec": 1.496
+            },
+            {
+              "text": "lu",
+              "startSec": 1.496,
+              "endSec": 1.597
+            },
+            {
+              "text": "udah",
+              "startSec": 1.597,
+              "endSec": 1.748
+            },
+            {
+              "text": "sampai",
+              "startSec": 1.748,
+              "endSec": 1.99
+            },
+            {
+              "text": "di",
+              "startSec": 1.99,
+              "endSec": 2.061
+            },
+            {
+              "text": "penghujung",
+              "startSec": 2.061,
+              "endSec": 2.394
+            },
+            {
+              "text": "jalan",
+              "startSec": 2.394,
+              "endSec": 2.807
+            },
+            {
+              "text": "Lu",
+              "startSec": 3.473,
+              "endSec": 3.624
+            },
+            {
+              "text": "masukkan",
+              "startSec": 3.624,
+              "endSec": 3.977
+            },
+            {
+              "text": "seluruh",
+              "startSec": 3.977,
+              "endSec": 4.198
+            },
+            {
+              "text": "buku",
+              "startSec": 4.198,
+              "endSec": 4.37
+            },
+            {
+              "text": "jurnal",
+              "startSec": 4.37,
+              "endSec": 4.692
+            },
+            {
+              "text": "tujuh",
+              "startSec": 4.692,
+              "endSec": 4.904
+            },
+            {
+              "text": "puluh",
+              "startSec": 4.904,
+              "endSec": 5.045
+            },
+            {
+              "text": "tahun",
+              "startSec": 5.045,
+              "endSec": 5.237
+            },
+            {
+              "text": "hidup",
+              "startSec": 5.237,
+              "endSec": 5.458
+            },
+            {
+              "text": "lu",
+              "startSec": 5.458,
+              "endSec": 5.61
+            },
+            {
+              "text": "ke",
+              "startSec": 5.61,
+              "endSec": 5.71
+            },
+            {
+              "text": "dalam",
+              "startSec": 5.71,
+              "endSec": 5.902
+            },
+            {
+              "text": "kotak",
+              "startSec": 5.902,
+              "endSec": 6.104
+            },
+            {
+              "text": "besi",
+              "startSec": 6.104,
+              "endSec": 6.305
+            },
+            {
+              "text": "kedap",
+              "startSec": 6.305,
+              "endSec": 6.507
+            },
+            {
+              "text": "udara",
+              "startSec": 6.507,
+              "endSec": 6.95
+            }
+          ]
+        },
+        {
+          "text": "Entah untuk siapa... mungkin untuk peradaban baru jutaan tahun lagi, atau sekadar bukti bahwa kita pernah ada.",
+          "rate": "+23%",
+          "pitch": "-2Hz",
+          "sfx": "wind_chime_peaceful",
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.56,
+            "panXFrom": 6,
+            "panXTo": 0,
+            "panYFrom": 12,
+            "panYTo": 68,
+            "tiltDeg": -0.6,
+            "dofBlurBg": 3.6
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 625,
+            "scale": 1.02,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "seal_steel_box",
+            "lookX": 0.0,
+            "lookY": 0.32,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "audioFile": "generated/audio/part4/p4_scene_02_kotak_besi_jurnal_line_02.mp3",
+          "startFrame": 239,
+          "durationInFrames": 167,
+          "durationSec": 5.496,
+          "words": [
+            {
+              "text": "Entah",
+              "startSec": 0.101,
+              "endSec": 0.284
+            },
+            {
+              "text": "untuk",
+              "startSec": 0.284,
+              "endSec": 0.446
+            },
+            {
+              "text": "siapa",
+              "startSec": 0.446,
+              "endSec": 0.873
+            },
+            {
+              "text": "mungkin",
+              "startSec": 1.036,
+              "endSec": 1.341
+            },
+            {
+              "text": "untuk",
+              "startSec": 1.341,
+              "endSec": 1.493
+            },
+            {
+              "text": "peradaban",
+              "startSec": 1.493,
+              "endSec": 1.849
+            },
+            {
+              "text": "baru",
+              "startSec": 1.849,
+              "endSec": 1.991
+            },
+            {
+              "text": "jutaan",
+              "startSec": 1.991,
+              "endSec": 2.276
+            },
+            {
+              "text": "tahun",
+              "startSec": 2.276,
+              "endSec": 2.469
+            },
+            {
+              "text": "lagi",
+              "startSec": 2.469,
+              "endSec": 2.855
+            },
+            {
+              "text": "atau",
+              "startSec": 3.089,
+              "endSec": 3.292
+            },
+            {
+              "text": "sekadar",
+              "startSec": 3.292,
+              "endSec": 3.566
+            },
+            {
+              "text": "bukti",
+              "startSec": 3.566,
+              "endSec": 3.851
+            },
+            {
+              "text": "bahwa",
+              "startSec": 3.851,
+              "endSec": 4.064
+            },
+            {
+              "text": "kita",
+              "startSec": 4.064,
+              "endSec": 4.237
+            },
+            {
+              "text": "pernah",
+              "startSec": 4.237,
+              "endSec": 4.44
+            },
+            {
+              "text": "ada",
+              "startSec": 4.44,
+              "endSec": 4.816
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 417
+    },
+    {
+      "id": "p4_scene_03_perpisahan_damai",
+      "background": "p4_terrace_sunset_farewell",
+      "timeBadge": "TAHUN KE-70 · 17.55",
+      "bgm": "bgm_emotional_piano",
+      "transition": "fade",
+      "transitionFrames": 18,
+      "tailPadFrames": 30,
+      "exitSfx": "wind_chime_peaceful",
+      "particles": "fireflies",
+      "lighting": {
+        "ambientTint": "rgba(192, 132, 252, 0.12)",
+        "rimColor": "#FDBA74",
+        "sunsetGlow": true,
+        "twilightFade": true,
+        "vignette": 0.42
+      },
+      "hud": {
+        "age": 92,
+        "ageText": "92",
+        "phys": 32,
+        "mental": 100,
+        "power": false,
+        "calmMode": true
+      },
+      "dialogues": [
+        {
+          "text": "Lu duduk di kursi teras favorit lu, ditemani keturunan terakhir Kopi yang menyandarkan kepalanya di lutut lu.",
+          "rate": "+22%",
+          "pitch": "-2Hz",
+          "sfx": "wind_chime_peaceful",
+          "shot": {
+            "zoomFrom": 1.06,
+            "zoomTo": 1.18,
+            "panXFrom": 60,
+            "panXTo": 105,
+            "panYFrom": -8,
+            "panYTo": -24,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.0
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "side",
+            "facing": 1,
+            "x": 670,
+            "y": 635,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "peaceful_chair",
+            "lookX": 0.72,
+            "lookY": 0.08,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 850,
+            "y": 815,
+            "scale": 1.14,
+            "facing": -1,
+            "pose": "rest_knee",
+            "stage": "adult",
+            "mood": "neutral",
+            "earState": "down",
+            "tailWagSpeed": 0.14,
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "none"
+          },
+          "audioFile": "generated/audio/part4/p4_scene_03_perpisahan_damai_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 155,
+          "durationSec": 5.088,
+          "words": [
+            {
+              "text": "Lu",
+              "startSec": 0.101,
+              "endSec": 0.224
+            },
+            {
+              "text": "duduk",
+              "startSec": 0.224,
+              "endSec": 0.439
+            },
+            {
+              "text": "di",
+              "startSec": 0.439,
+              "endSec": 0.511
+            },
+            {
+              "text": "kursi",
+              "startSec": 0.511,
+              "endSec": 0.736
+            },
+            {
+              "text": "teras",
+              "startSec": 0.736,
+              "endSec": 0.952
+            },
+            {
+              "text": "favorit",
+              "startSec": 0.952,
+              "endSec": 1.259
+            },
+            {
+              "text": "lu",
+              "startSec": 1.259,
+              "endSec": 1.525
+            },
+            {
+              "text": "ditemani",
+              "startSec": 1.751,
+              "endSec": 2.089
+            },
+            {
+              "text": "keturunan",
+              "startSec": 2.089,
+              "endSec": 2.427
+            },
+            {
+              "text": "terakhir",
+              "startSec": 2.427,
+              "endSec": 2.652
+            },
+            {
+              "text": "Kopi",
+              "startSec": 2.652,
+              "endSec": 2.909
+            },
+            {
+              "text": "yang",
+              "startSec": 2.909,
+              "endSec": 2.98
+            },
+            {
+              "text": "menyandarkan",
+              "startSec": 2.98,
+              "endSec": 3.411
+            },
+            {
+              "text": "kepalanya",
+              "startSec": 3.411,
+              "endSec": 3.81
+            },
+            {
+              "text": "di",
+              "startSec": 3.81,
+              "endSec": 3.892
+            },
+            {
+              "text": "lutut",
+              "startSec": 3.892,
+              "endSec": 4.107
+            },
+            {
+              "text": "lu",
+              "startSec": 4.107,
+              "endSec": 4.384
+            }
+          ]
+        },
+        {
+          "text": "Menatap matahari terbenam yang paling tenang sepanjang sejarah... akhirnya, mata lu terpejam untuk selamanya. Sejarah manusia resmi berakhir.",
+          "rate": "+21%",
+          "pitch": "-3Hz",
+          "sfx": "wind_chime_peaceful",
+          "hud": {
+            "mode": "fade_to_zero",
+            "phys": 0,
+            "mental": 0,
+            "power": false,
+            "calmMode": true
+          },
+          "shot": {
+            "zoomFrom": 1.2,
+            "zoomTo": 0.94,
+            "panXFrom": 108,
+            "panXTo": -18,
+            "panYFrom": -28,
+            "panYTo": 8,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.4
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "side",
+            "facing": 1,
+            "x": 670,
+            "y": 635,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "peaceful_chair",
+            "lookX": 0.68,
+            "lookY": 0.0,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 850,
+            "y": 815,
+            "scale": 1.14,
+            "facing": -1,
+            "pose": "rest_knee",
+            "stage": "adult",
+            "mood": "neutral",
+            "earState": "down",
+            "tailWagSpeed": 0.08,
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "none"
+          },
+          "audioFile": "generated/audio/part4/p4_scene_03_perpisahan_damai_line_02.mp3",
+          "startFrame": 163,
+          "durationInFrames": 230,
+          "durationSec": 7.584,
+          "words": [
+            {
+              "text": "Menatap",
+              "startSec": 0.102,
+              "endSec": 0.391
+            },
+            {
+              "text": "matahari",
+              "startSec": 0.391,
+              "endSec": 0.701
+            },
+            {
+              "text": "terbenam",
+              "startSec": 0.701,
+              "endSec": 1.052
+            },
+            {
+              "text": "yang",
+              "startSec": 1.052,
+              "endSec": 1.166
+            },
+            {
+              "text": "paling",
+              "startSec": 1.166,
+              "endSec": 1.341
+            },
+            {
+              "text": "tenang",
+              "startSec": 1.341,
+              "endSec": 1.538
+            },
+            {
+              "text": "sepanjang",
+              "startSec": 1.538,
+              "endSec": 1.878
+            },
+            {
+              "text": "sejarah",
+              "startSec": 1.879,
+              "endSec": 2.333
+            },
+            {
+              "text": "akhirnya",
+              "startSec": 2.395,
+              "endSec": 2.994
+            },
+            {
+              "text": "mata",
+              "startSec": 3.232,
+              "endSec": 3.449
+            },
+            {
+              "text": "lu",
+              "startSec": 3.449,
+              "endSec": 3.531
+            },
+            {
+              "text": "terpejam",
+              "startSec": 3.531,
+              "endSec": 3.924
+            },
+            {
+              "text": "untuk",
+              "startSec": 3.924,
+              "endSec": 4.1
+            },
+            {
+              "text": "selamanya",
+              "startSec": 4.1,
+              "endSec": 4.647
+            },
+            {
+              "text": "Sejarah",
+              "startSec": 5.335,
+              "endSec": 5.707
+            },
+            {
+              "text": "manusia",
+              "startSec": 5.707,
+              "endSec": 6.099
+            },
+            {
+              "text": "resmi",
+              "startSec": 6.099,
+              "endSec": 6.347
+            },
+            {
+              "text": "berakhir",
+              "startSec": 6.347,
+              "endSec": 6.874
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 427
+    },
+    {
+      "id": "p4_scene_04_timelapse_mulai",
+      "background": "p4_basecamp_overgrown_ruin",
+      "timeBadge": "TAHUN KE-70 -> TAHUN KE-80",
+      "timelapseCounter": {
+        "fromYear": 70,
+        "toYear": 80,
+        "subtitle": "TIME-LAPSE · TANPA MANUSIA",
+        "showMilestones": true
+      },
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "transitionFrames": 12,
+      "exitSfx": "whoosh",
+      "particles": "spores",
+      "lighting": {
+        "ambientTint": "rgba(74, 222, 128, 0.06)",
+        "rimColor": "#86EFAC",
+        "godRays": true,
+        "vignette": 0.38
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "dialogues": [
+        {
+          "text": "Tapi waktu nggak berhenti berputar. Mari kita percepat tiga puluh tahun ke depan... untuk melihat wajah bumi tepat di Tahun Keseratus.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "whoosh",
+          "sfxEvents": [
+            {
+              "file": "birds_forest",
+              "atProgress": 0.28,
+              "volume": 0.58
+            },
+            {
+              "file": "wind_eerie",
+              "atProgress": 0.65,
+              "volume": 0.52
+            }
+          ],
+          "shot": {
+            "zoomFrom": 0.96,
+            "zoomTo": 1.14,
+            "panXFrom": -125,
+            "panXTo": 125,
+            "panYFrom": 10,
+            "panYTo": -16,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.6
+          },
+          "audioFile": "generated/audio/part4/p4_scene_04_timelapse_mulai_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 191,
+          "durationSec": 6.288,
+          "words": [
+            {
+              "text": "Tapi",
+              "startSec": 0.095,
+              "endSec": 0.333
+            },
+            {
+              "text": "waktu",
+              "startSec": 0.333,
+              "endSec": 0.561
+            },
+            {
+              "text": "nggak",
+              "startSec": 0.561,
+              "endSec": 0.69
+            },
+            {
+              "text": "berhenti",
+              "startSec": 0.69,
+              "endSec": 0.968
+            },
+            {
+              "text": "berputar",
+              "startSec": 0.968,
+              "endSec": 1.514
+            },
+            {
+              "text": "Mari",
+              "startSec": 2.168,
+              "endSec": 2.366
+            },
+            {
+              "text": "kita",
+              "startSec": 2.366,
+              "endSec": 2.525
+            },
+            {
+              "text": "percepat",
+              "startSec": 2.525,
+              "endSec": 2.842
+            },
+            {
+              "text": "tiga",
+              "startSec": 2.842,
+              "endSec": 3.001
+            },
+            {
+              "text": "puluh",
+              "startSec": 3.001,
+              "endSec": 3.14
+            },
+            {
+              "text": "tahun",
+              "startSec": 3.14,
+              "endSec": 3.319
+            },
+            {
+              "text": "ke",
+              "startSec": 3.319,
+              "endSec": 3.368
+            },
+            {
+              "text": "depan",
+              "startSec": 3.368,
+              "endSec": 3.706
+            },
+            {
+              "text": "untuk",
+              "startSec": 3.706,
+              "endSec": 3.924
+            },
+            {
+              "text": "melihat",
+              "startSec": 3.924,
+              "endSec": 4.152
+            },
+            {
+              "text": "wajah",
+              "startSec": 4.152,
+              "endSec": 4.38
+            },
+            {
+              "text": "bumi",
+              "startSec": 4.38,
+              "endSec": 4.539
+            },
+            {
+              "text": "tepat",
+              "startSec": 4.539,
+              "endSec": 4.787
+            },
+            {
+              "text": "di",
+              "startSec": 4.787,
+              "endSec": 4.856
+            },
+            {
+              "text": "Tahun",
+              "startSec": 4.856,
+              "endSec": 5.055
+            },
+            {
+              "text": "Keseratus",
+              "startSec": 5.055,
+              "endSec": 5.61
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 206
+    },
+    {
+      "id": "p4_scene_05_hujan_satelit",
+      "background": "p4_satellite_meteor_shower",
+      "timeBadge": "TAHUN KE-82 · MALAM",
+      "timelapseCounter": {
+        "fromYear": 80,
+        "toYear": 82,
+        "subtitle": "DEKADE KE-8 · LANGIT BEBAS POLUSI CAHAYA",
+        "showMilestones": true
+      },
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "transitionFrames": 12,
+      "exitSfx": "meteor_whoosh",
+      "particles": "meteors",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.08)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.45
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "floatingLabel": {
+        "text": "ORBIT BUMI: RUNTUH",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Di dekade kedelapan, langit malam tanpa polusi cahaya berubah jadi pertunjukan spektakuler. Ribuan satelit yang kehabisan bahan bakar koreksi orbit mulai tertarik gravitasi.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "meteor_whoosh",
+          "infoCard": {
+            "header": "FAKTA RAHASIA #5 · ORBIT BUMI",
+            "lines": [
+              "SATELIT TANPA KOREKSI ORBIT",
+              "JATUH TERBAKAR DI ATMOSFER"
+            ],
+            "tone": "info"
+          },
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.12,
+            "panXFrom": -65,
+            "panXTo": 40,
+            "panYFrom": 32,
+            "panYTo": -24,
+            "tiltDeg": -1.8,
+            "dofBlurBg": 0.2
+          },
+          "audioFile": "generated/audio/part4/p4_scene_05_hujan_satelit_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 260,
+          "durationSec": 8.568,
+          "words": [
+            {
+              "text": "Di",
+              "startSec": 0.1,
+              "endSec": 0.209
+            },
+            {
+              "text": "dekade",
+              "startSec": 0.209,
+              "endSec": 0.447
+            },
+            {
+              "text": "kedelapan",
+              "startSec": 0.447,
+              "endSec": 0.963
+            },
+            {
+              "text": "langit",
+              "startSec": 1.221,
+              "endSec": 1.459
+            },
+            {
+              "text": "malam",
+              "startSec": 1.459,
+              "endSec": 1.657
+            },
+            {
+              "text": "tanpa",
+              "startSec": 1.657,
+              "endSec": 1.865
+            },
+            {
+              "text": "polusi",
+              "startSec": 1.865,
+              "endSec": 2.113
+            },
+            {
+              "text": "cahaya",
+              "startSec": 2.114,
+              "endSec": 2.431
+            },
+            {
+              "text": "berubah",
+              "startSec": 2.431,
+              "endSec": 2.758
+            },
+            {
+              "text": "jadi",
+              "startSec": 2.758,
+              "endSec": 2.967
+            },
+            {
+              "text": "pertunjukan",
+              "startSec": 2.967,
+              "endSec": 3.393
+            },
+            {
+              "text": "spektakuler",
+              "startSec": 3.393,
+              "endSec": 4.038
+            },
+            {
+              "text": "Ribuan",
+              "startSec": 4.698,
+              "endSec": 5.005
+            },
+            {
+              "text": "satelit",
+              "startSec": 5.005,
+              "endSec": 5.323
+            },
+            {
+              "text": "yang",
+              "startSec": 5.323,
+              "endSec": 5.422
+            },
+            {
+              "text": "kehabisan",
+              "startSec": 5.422,
+              "endSec": 5.769
+            },
+            {
+              "text": "bahan",
+              "startSec": 5.769,
+              "endSec": 5.958
+            },
+            {
+              "text": "bakar",
+              "startSec": 5.958,
+              "endSec": 6.156
+            },
+            {
+              "text": "koreksi",
+              "startSec": 6.156,
+              "endSec": 6.394
+            },
+            {
+              "text": "orbit",
+              "startSec": 6.394,
+              "endSec": 6.721
+            },
+            {
+              "text": "mulai",
+              "startSec": 6.721,
+              "endSec": 6.91
+            },
+            {
+              "text": "tertarik",
+              "startSec": 6.91,
+              "endSec": 7.237
+            },
+            {
+              "text": "gravitasi",
+              "startSec": 7.237,
+              "endSec": 7.892
+            }
+          ]
+        },
+        {
+          "text": "Satu per satu mereka jatuh terbakar di atmosfer... menciptakan hujan bintang jatuh buatan dari sisa teknologi manusia.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "meteor_whoosh",
+          "sfxEvents": [
+            {
+              "file": "spark",
+              "atProgress": 0.42,
+              "volume": 0.45
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.12,
+            "zoomTo": 1.24,
+            "panXFrom": 40,
+            "panXTo": 120,
+            "panYFrom": -24,
+            "panYTo": -56,
+            "tiltDeg": -2.4,
+            "dofBlurBg": 0.4
+          },
+          "audioFile": "generated/audio/part4/p4_scene_05_hujan_satelit_line_02.mp3",
+          "startFrame": 268,
+          "durationInFrames": 159,
+          "durationSec": 5.232,
+          "words": [
+            {
+              "text": "Satu",
+              "startSec": 0.095,
+              "endSec": 0.343
+            },
+            {
+              "text": "per",
+              "startSec": 0.343,
+              "endSec": 0.432
+            },
+            {
+              "text": "satu",
+              "startSec": 0.432,
+              "endSec": 0.64
+            },
+            {
+              "text": "mereka",
+              "startSec": 0.64,
+              "endSec": 0.849
+            },
+            {
+              "text": "jatuh",
+              "startSec": 0.849,
+              "endSec": 1.047
+            },
+            {
+              "text": "terbakar",
+              "startSec": 1.047,
+              "endSec": 1.355
+            },
+            {
+              "text": "di",
+              "startSec": 1.355,
+              "endSec": 1.424
+            },
+            {
+              "text": "atmosfer",
+              "startSec": 1.424,
+              "endSec": 1.861
+            },
+            {
+              "text": "menciptakan",
+              "startSec": 1.871,
+              "endSec": 2.287
+            },
+            {
+              "text": "hujan",
+              "startSec": 2.287,
+              "endSec": 2.535
+            },
+            {
+              "text": "bintang",
+              "startSec": 2.535,
+              "endSec": 2.763
+            },
+            {
+              "text": "jatuh",
+              "startSec": 2.764,
+              "endSec": 2.962
+            },
+            {
+              "text": "buatan",
+              "startSec": 2.962,
+              "endSec": 3.269
+            },
+            {
+              "text": "dari",
+              "startSec": 3.269,
+              "endSec": 3.398
+            },
+            {
+              "text": "sisa",
+              "startSec": 3.398,
+              "endSec": 3.636
+            },
+            {
+              "text": "teknologi",
+              "startSec": 3.636,
+              "endSec": 4.033
+            },
+            {
+              "text": "manusia",
+              "startSec": 4.033,
+              "endSec": 4.559
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 438
+    },
+    {
+      "id": "p4_scene_06_pencakar_langit_roboh",
+      "background": "p4_skyscraper_collapse",
+      "timeBadge": "TAHUN KE-90",
+      "timelapseCounter": {
+        "fromYear": 82,
+        "toYear": 90,
+        "subtitle": "KOROSI BAJA BETON · STRUKTUR RUNTUH",
+        "showMilestones": true
+      },
+      "bgm": "bgm_tense",
+      "transition": "shock_cut",
+      "transitionFrames": 8,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(180, 83, 9, 0.12)",
+        "rimColor": "#FDBA74",
+        "vignette": 0.52
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "floatingLabel": {
+        "text": "BETON & BAJA HANCUR",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Memasuki Tahun Kesembilan Puluh, air hujan yang meresap selama hampir satu abad membuat rangka baja di dalam beton berkarat, mengembang, lalu memecahkan beton dari dalam.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "metal_groan",
+          "shot": {
+            "zoomFrom": 1.04,
+            "zoomTo": 1.16,
+            "panXFrom": 45,
+            "panXTo": -25,
+            "panYFrom": 12,
+            "panYTo": -12,
+            "tiltDeg": -0.6,
+            "shakeIntensity": 2.5,
+            "dofBlurBg": 0.4
+          },
+          "audioFile": "generated/audio/part4/p4_scene_06_pencakar_langit_roboh_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 234,
+          "durationSec": 7.704,
+          "words": [
+            {
+              "text": "Memasuki",
+              "startSec": 0.1,
+              "endSec": 0.447
+            },
+            {
+              "text": "Tahun",
+              "startSec": 0.447,
+              "endSec": 0.645
+            },
+            {
+              "text": "Kesembilan",
+              "startSec": 0.645,
+              "endSec": 0.943
+            },
+            {
+              "text": "Puluh",
+              "startSec": 0.943,
+              "endSec": 1.32
+            },
+            {
+              "text": "air",
+              "startSec": 1.508,
+              "endSec": 1.687
+            },
+            {
+              "text": "hujan",
+              "startSec": 1.687,
+              "endSec": 1.955
+            },
+            {
+              "text": "yang",
+              "startSec": 1.955,
+              "endSec": 2.044
+            },
+            {
+              "text": "meresap",
+              "startSec": 2.044,
+              "endSec": 2.312
+            },
+            {
+              "text": "selama",
+              "startSec": 2.312,
+              "endSec": 2.54
+            },
+            {
+              "text": "hampir",
+              "startSec": 2.54,
+              "endSec": 2.768
+            },
+            {
+              "text": "satu",
+              "startSec": 2.768,
+              "endSec": 2.977
+            },
+            {
+              "text": "abad",
+              "startSec": 2.977,
+              "endSec": 3.205
+            },
+            {
+              "text": "membuat",
+              "startSec": 3.205,
+              "endSec": 3.433
+            },
+            {
+              "text": "rangka",
+              "startSec": 3.433,
+              "endSec": 3.611
+            },
+            {
+              "text": "baja",
+              "startSec": 3.611,
+              "endSec": 3.909
+            },
+            {
+              "text": "di",
+              "startSec": 3.909,
+              "endSec": 3.979
+            },
+            {
+              "text": "dalam",
+              "startSec": 3.979,
+              "endSec": 4.137
+            },
+            {
+              "text": "beton",
+              "startSec": 4.137,
+              "endSec": 4.306
+            },
+            {
+              "text": "berkarat",
+              "startSec": 4.306,
+              "endSec": 4.742
+            },
+            {
+              "text": "mengembang",
+              "startSec": 4.951,
+              "endSec": 5.437
+            },
+            {
+              "text": "lalu",
+              "startSec": 5.655,
+              "endSec": 5.854
+            },
+            {
+              "text": "memecahkan",
+              "startSec": 5.854,
+              "endSec": 6.27
+            },
+            {
+              "text": "beton",
+              "startSec": 6.27,
+              "endSec": 6.508
+            },
+            {
+              "text": "dari",
+              "startSec": 6.508,
+              "endSec": 6.637
+            },
+            {
+              "text": "dalam",
+              "startSec": 6.637,
+              "endSec": 7.044
+            }
+          ]
+        },
+        {
+          "text": "Satu per satu, gedung pencakar langit kebanggaan manusia roboh rata dengan tanah... mengubur sisa zaman modern.",
+          "rate": "+26%",
+          "pitch": "-3Hz",
+          "sfx": "concrete_collapse",
+          "shot": {
+            "zoomFrom": 1.08,
+            "zoomTo": 0.94,
+            "panXFrom": 0,
+            "panXTo": -18,
+            "panYFrom": -12,
+            "panYTo": 24,
+            "tiltDeg": 1.8,
+            "shakeIntensity": 18,
+            "dofBlurBg": 0.2,
+            "midShot": {
+              "atProgress": 0.36,
+              "zoomTo": 1.02,
+              "panXTo": 12,
+              "panYTo": 30,
+              "tiltDeg": -1.4,
+              "shakeIntensity": 22
+            }
+          },
+          "audioFile": "generated/audio/part4/p4_scene_06_pencakar_langit_roboh_line_02.mp3",
+          "startFrame": 242,
+          "durationInFrames": 161,
+          "durationSec": 5.28,
+          "words": [
+            {
+              "text": "Satu",
+              "startSec": 0.1,
+              "endSec": 0.308
+            },
+            {
+              "text": "per",
+              "startSec": 0.308,
+              "endSec": 0.397
+            },
+            {
+              "text": "satu",
+              "startSec": 0.397,
+              "endSec": 0.834
+            },
+            {
+              "text": "gedung",
+              "startSec": 1.052,
+              "endSec": 1.28
+            },
+            {
+              "text": "pencakar",
+              "startSec": 1.28,
+              "endSec": 1.578
+            },
+            {
+              "text": "langit",
+              "startSec": 1.578,
+              "endSec": 1.786
+            },
+            {
+              "text": "kebanggaan",
+              "startSec": 1.786,
+              "endSec": 2.123
+            },
+            {
+              "text": "manusia",
+              "startSec": 2.123,
+              "endSec": 2.431
+            },
+            {
+              "text": "roboh",
+              "startSec": 2.431,
+              "endSec": 2.61
+            },
+            {
+              "text": "rata",
+              "startSec": 2.61,
+              "endSec": 2.808
+            },
+            {
+              "text": "dengan",
+              "startSec": 2.808,
+              "endSec": 2.996
+            },
+            {
+              "text": "tanah",
+              "startSec": 2.996,
+              "endSec": 3.383
+            },
+            {
+              "text": "mengubur",
+              "startSec": 3.383,
+              "endSec": 3.711
+            },
+            {
+              "text": "sisa",
+              "startSec": 3.711,
+              "endSec": 3.929
+            },
+            {
+              "text": "zaman",
+              "startSec": 3.929,
+              "endSec": 4.177
+            },
+            {
+              "text": "modern",
+              "startSec": 4.177,
+              "endSec": 4.604
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 414
+    },
+    {
+      "id": "p4_scene_07_bendungan_jebol",
+      "background": "p4_dam_breach_new_lake",
+      "timeBadge": "TAHUN KE-95",
+      "timelapseCounter": {
+        "fromYear": 90,
+        "toYear": 95,
+        "subtitle": "BENDUNGAN JEBOL · GEOGRAFI BARU",
+        "showMilestones": true
+      },
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "transitionFrames": 12,
+      "exitSfx": "birds_forest",
+      "particles": "water_rush",
+      "lighting": {
+        "ambientTint": "rgba(14, 165, 233, 0.10)",
+        "rimColor": "#7DD3FC",
+        "vignette": 0.4
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "floatingLabel": {
+        "text": "GEOGRAFI BERUBAH",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Tanpa penjaga yang mengatur pintu air, bendungan-bendungan raksasa akhirnya jebol oleh tekanan air dan erosi.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "dam_flood",
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.04,
+            "panXFrom": -20,
+            "panXTo": 14,
+            "panYFrom": -25,
+            "panYTo": 10,
+            "tiltDeg": -1.0,
+            "shakeIntensity": 11,
+            "dofBlurBg": 0.3
+          },
+          "audioFile": "generated/audio/part4/p4_scene_07_bendungan_jebol_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 159,
+          "durationSec": 5.208,
+          "words": [
+            {
+              "text": "Tanpa",
+              "startSec": 0.1,
+              "endSec": 0.298
+            },
+            {
+              "text": "penjaga",
+              "startSec": 0.298,
+              "endSec": 0.625
+            },
+            {
+              "text": "yang",
+              "startSec": 0.625,
+              "endSec": 0.725
+            },
+            {
+              "text": "mengatur",
+              "startSec": 0.725,
+              "endSec": 0.973
+            },
+            {
+              "text": "pintu",
+              "startSec": 0.973,
+              "endSec": 1.161
+            },
+            {
+              "text": "air",
+              "startSec": 1.161,
+              "endSec": 1.538
+            },
+            {
+              "text": "bendungan-bendungan",
+              "startSec": 1.766,
+              "endSec": 2.322
+            },
+            {
+              "text": "raksasa",
+              "startSec": 2.322,
+              "endSec": 2.669
+            },
+            {
+              "text": "akhirnya",
+              "startSec": 2.669,
+              "endSec": 2.977
+            },
+            {
+              "text": "jebol",
+              "startSec": 2.977,
+              "endSec": 3.254
+            },
+            {
+              "text": "oleh",
+              "startSec": 3.254,
+              "endSec": 3.393
+            },
+            {
+              "text": "tekanan",
+              "startSec": 3.393,
+              "endSec": 3.651
+            },
+            {
+              "text": "air",
+              "startSec": 3.651,
+              "endSec": 3.929
+            },
+            {
+              "text": "dan",
+              "startSec": 3.929,
+              "endSec": 4.078
+            },
+            {
+              "text": "erosi",
+              "startSec": 4.078,
+              "endSec": 4.544
+            }
+          ]
+        },
+        {
+          "text": "Lembah bekas kota besar terendam, melahirkan danau-danau alami baru tempat ribuan spesies ikan dan burung berkembang biak.",
+          "rate": "+25%",
+          "pitch": "-1Hz",
+          "sfx": "river_stream",
+          "sfxEvents": [
+            {
+              "file": "birds_forest",
+              "atProgress": 0.35,
+              "volume": 0.68
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.04,
+            "zoomTo": 0.94,
+            "panXFrom": 14,
+            "panXTo": 0,
+            "panYFrom": 10,
+            "panYTo": -10,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.2
+          },
+          "audioFile": "generated/audio/part4/p4_scene_07_bendungan_jebol_line_02.mp3",
+          "startFrame": 167,
+          "durationInFrames": 167,
+          "durationSec": 5.472,
+          "words": [
+            {
+              "text": "Lembah",
+              "startSec": 0.1,
+              "endSec": 0.3
+            },
+            {
+              "text": "bekas",
+              "startSec": 0.3,
+              "endSec": 0.49
+            },
+            {
+              "text": "kota",
+              "startSec": 0.49,
+              "endSec": 0.64
+            },
+            {
+              "text": "besar",
+              "startSec": 0.64,
+              "endSec": 0.83
+            },
+            {
+              "text": "terendam",
+              "startSec": 0.83,
+              "endSec": 1.28
+            },
+            {
+              "text": "melahirkan",
+              "startSec": 1.53,
+              "endSec": 1.92
+            },
+            {
+              "text": "danau-danau",
+              "startSec": 1.92,
+              "endSec": 2.3
+            },
+            {
+              "text": "alami",
+              "startSec": 2.3,
+              "endSec": 2.56
+            },
+            {
+              "text": "baru",
+              "startSec": 2.56,
+              "endSec": 2.76
+            },
+            {
+              "text": "tempat",
+              "startSec": 2.76,
+              "endSec": 3.0
+            },
+            {
+              "text": "ribuan",
+              "startSec": 3.0,
+              "endSec": 3.22
+            },
+            {
+              "text": "spesies",
+              "startSec": 3.22,
+              "endSec": 3.56
+            },
+            {
+              "text": "ikan",
+              "startSec": 3.56,
+              "endSec": 3.84
+            },
+            {
+              "text": "dan",
+              "startSec": 3.84,
+              "endSec": 3.97
+            },
+            {
+              "text": "burung",
+              "startSec": 3.97,
+              "endSec": 4.17
+            },
+            {
+              "text": "berkembang",
+              "startSec": 4.17,
+              "endSec": 4.48
+            },
+            {
+              "text": "biak",
+              "startSec": 4.48,
+              "endSec": 4.8
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 345
+    },
+    {
+      "id": "p4_scene_08_bumi_tahun_100",
+      "background": "p4_jakarta_emerald_jungle",
+      "timeBadge": "TAHUN KE-100",
+      "timelapseCounter": {
+        "fromYear": 95,
+        "toYear": 100,
+        "subtitle": "SATU ABAD KEMUDIAN · RIMBA ZAMRUD",
+        "showMilestones": true
+      },
+      "bgm": "bgm_emotional_piano",
+      "transition": "fade",
+      "transitionFrames": 16,
+      "exitSfx": "wind_chime_peaceful",
+      "particles": "fireflies",
+      "lighting": {
+        "ambientTint": "rgba(74, 222, 128, 0.08)",
+        "rimColor": "#FDE047",
+        "godRays": true,
+        "vignette": 0.28
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "floatingLabel": {
+        "text": "BUMI TELAH SEMBUH",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Tepat seratus tahun setelah hari itu, hampir seluruh jejak manusia lenyap ditelan rimba hijau. Yang tersisa di permukaan bumi hanyalah plastik, kaca, dan patung batu atau perunggu.",
+          "rate": "+24%",
+          "pitch": "-2Hz",
+          "sfx": "birds_forest",
+          "sfxEvents": [
+            {
+              "file": "wind_chime_peaceful",
+              "atProgress": 0.52,
+              "volume": 0.58
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.12,
+            "zoomTo": 0.95,
+            "panXFrom": -85,
+            "panXTo": 70,
+            "panYFrom": 56,
+            "panYTo": -42,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.2
+          },
+          "audioFile": "generated/audio/part4/p4_scene_08_bumi_tahun_100_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 285,
+          "durationSec": 9.408,
+          "words": [
+            {
+              "text": "Tepat",
+              "startSec": 0.1,
+              "endSec": 0.292
+            },
+            {
+              "text": "seratus",
+              "startSec": 0.292,
+              "endSec": 0.534
+            },
+            {
+              "text": "tahun",
+              "startSec": 0.534,
+              "endSec": 0.766
+            },
+            {
+              "text": "setelah",
+              "startSec": 0.766,
+              "endSec": 0.998
+            },
+            {
+              "text": "hari",
+              "startSec": 0.998,
+              "endSec": 1.108
+            },
+            {
+              "text": "itu",
+              "startSec": 1.108,
+              "endSec": 1.481
+            },
+            {
+              "text": "hampir",
+              "startSec": 1.733,
+              "endSec": 2.006
+            },
+            {
+              "text": "seluruh",
+              "startSec": 2.006,
+              "endSec": 2.268
+            },
+            {
+              "text": "jejak",
+              "startSec": 2.268,
+              "endSec": 2.53
+            },
+            {
+              "text": "manusia",
+              "startSec": 2.53,
+              "endSec": 2.852
+            },
+            {
+              "text": "lenyap",
+              "startSec": 2.852,
+              "endSec": 3.104
+            },
+            {
+              "text": "ditelan",
+              "startSec": 3.104,
+              "endSec": 3.387
+            },
+            {
+              "text": "rimba",
+              "startSec": 3.387,
+              "endSec": 3.588
+            },
+            {
+              "text": "hijau",
+              "startSec": 3.588,
+              "endSec": 4.042
+            },
+            {
+              "text": "Yang",
+              "startSec": 4.718,
+              "endSec": 4.859
+            },
+            {
+              "text": "tersisa",
+              "startSec": 4.859,
+              "endSec": 5.181
+            },
+            {
+              "text": "di",
+              "startSec": 5.181,
+              "endSec": 5.232
+            },
+            {
+              "text": "permukaan",
+              "startSec": 5.232,
+              "endSec": 5.595
+            },
+            {
+              "text": "bumi",
+              "startSec": 5.595,
+              "endSec": 5.796
+            },
+            {
+              "text": "hanyalah",
+              "startSec": 5.796,
+              "endSec": 6.069
+            },
+            {
+              "text": "plastik",
+              "startSec": 6.069,
+              "endSec": 6.522
+            },
+            {
+              "text": "kaca",
+              "startSec": 6.734,
+              "endSec": 7.208
+            },
+            {
+              "text": "dan",
+              "startSec": 7.409,
+              "endSec": 7.601
+            },
+            {
+              "text": "patung",
+              "startSec": 7.601,
+              "endSec": 7.823
+            },
+            {
+              "text": "batu",
+              "startSec": 7.823,
+              "endSec": 8.054
+            },
+            {
+              "text": "atau",
+              "startSec": 8.054,
+              "endSec": 8.246
+            },
+            {
+              "text": "perunggu",
+              "startSec": 8.246,
+              "endSec": 8.71
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 300
+    },
+    {
+      "id": "p4_scene_09_kotak_besi_di_hutan",
+      "background": "p4_forest_steel_box_relic",
+      "timeBadge": "TAHUN KE-100",
+      "bgm": "bgm_emotional_piano",
+      "transition": "fade",
+      "transitionFrames": 18,
+      "exitSfx": "wind_chime_peaceful",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(253, 224, 71, 0.08)",
+        "rimColor": "#FEF08A",
+        "godRays": true,
+        "vignette": 0.46
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "dialogues": [
+        {
+          "text": "Dan di suatu sudut hutan yang dulu bernama Jakarta... tergeletak sebuah kotak besi kedap udara berisi seluruh catatan hidupmu.",
+          "rate": "+23%",
+          "pitch": "-2Hz",
+          "sfx": "wind_chime_peaceful",
+          "shot": {
+            "zoomFrom": 0.96,
+            "zoomTo": 1.44,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": -16,
+            "panYTo": 32,
+            "tiltDeg": 0,
+            "dofBlurBg": 2.8
+          },
+          "audioFile": "generated/audio/part4/p4_scene_09_kotak_besi_di_hutan_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 177,
+          "durationSec": 5.808,
+          "words": [
+            {
+              "text": "Dan",
+              "startSec": 0.101,
+              "endSec": 0.284
+            },
+            {
+              "text": "di",
+              "startSec": 0.284,
+              "endSec": 0.335
+            },
+            {
+              "text": "suatu",
+              "startSec": 0.335,
+              "endSec": 0.538
+            },
+            {
+              "text": "sudut",
+              "startSec": 0.538,
+              "endSec": 0.731
+            },
+            {
+              "text": "hutan",
+              "startSec": 0.731,
+              "endSec": 0.965
+            },
+            {
+              "text": "yang",
+              "startSec": 0.965,
+              "endSec": 1.087
+            },
+            {
+              "text": "dulu",
+              "startSec": 1.087,
+              "endSec": 1.239
+            },
+            {
+              "text": "bernama",
+              "startSec": 1.239,
+              "endSec": 1.483
+            },
+            {
+              "text": "Jakarta",
+              "startSec": 1.483,
+              "endSec": 1.971
+            },
+            {
+              "text": "tergeletak",
+              "startSec": 2.326,
+              "endSec": 2.723
+            },
+            {
+              "text": "sebuah",
+              "startSec": 2.723,
+              "endSec": 2.957
+            },
+            {
+              "text": "kotak",
+              "startSec": 2.957,
+              "endSec": 3.15
+            },
+            {
+              "text": "besi",
+              "startSec": 3.15,
+              "endSec": 3.332
+            },
+            {
+              "text": "kedap",
+              "startSec": 3.333,
+              "endSec": 3.515
+            },
+            {
+              "text": "udara",
+              "startSec": 3.515,
+              "endSec": 3.759
+            },
+            {
+              "text": "berisi",
+              "startSec": 3.759,
+              "endSec": 4.024
+            },
+            {
+              "text": "seluruh",
+              "startSec": 4.024,
+              "endSec": 4.308
+            },
+            {
+              "text": "catatan",
+              "startSec": 4.308,
+              "endSec": 4.623
+            },
+            {
+              "text": "hidupmu",
+              "startSec": 4.623,
+              "endSec": 5.121
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 192
+    },
+    {
+      "id": "p4_scene_10_punchline_penutup",
+      "background": "p4_finale_sky_epilogue",
+      "timeBadge": "TAHUN KE-100 · TAMAT",
+      "hideHud": true,
+      "bgm": "bgm_emotional_piano",
+      "bgmFadeOut": true,
+      "tailPadFrames": 75,
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(253, 224, 71, 0.06)",
+        "rimColor": "#FEF08A",
+        "godRays": true,
+        "vignette": 0.24
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "endCard": {
+        "title": "TAMAT · TERIMA KASIH SUDAH MENONTON",
+        "subtitle": "GIMANA KALO LU HIDUP SENDIRIAN DI DUNIA? · PART 1–4 FINALE",
+        "variant": "finale",
+        "badge": "SERIAL SELESAI · 100 TAHUN"
+      },
+      "dialogues": [
+        {
+          "text": "Seratus tahun tanpa kita, bumi tidak mati. Bumi justru sembuh.",
+          "rate": "+22%",
+          "pitch": "-2Hz",
+          "sfx": "wind_chime_peaceful",
+          "shot": {
+            "zoomFrom": 0.98,
+            "zoomTo": 1.06,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": 12,
+            "panYTo": -6,
+            "tiltDeg": 0,
+            "dofBlurBg": 0
+          },
+          "audioFile": "generated/audio/part4/p4_scene_10_punchline_penutup_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 146,
+          "durationSec": 4.776,
+          "words": [
+            {
+              "text": "Seratus",
+              "startSec": 0.096,
+              "endSec": 0.413
+            },
+            {
+              "text": "tahun",
+              "startSec": 0.413,
+              "endSec": 0.659
+            },
+            {
+              "text": "tanpa",
+              "startSec": 0.659,
+              "endSec": 0.864
+            },
+            {
+              "text": "kita",
+              "startSec": 0.864,
+              "endSec": 1.284
+            },
+            {
+              "text": "bumi",
+              "startSec": 1.489,
+              "endSec": 1.725
+            },
+            {
+              "text": "tidak",
+              "startSec": 1.725,
+              "endSec": 1.909
+            },
+            {
+              "text": "mati",
+              "startSec": 1.909,
+              "endSec": 2.309
+            },
+            {
+              "text": "Bumi",
+              "startSec": 2.991,
+              "endSec": 3.318
+            },
+            {
+              "text": "justru",
+              "startSec": 3.318,
+              "endSec": 3.626
+            },
+            {
+              "text": "sembuh",
+              "startSec": 3.626,
+              "endSec": 4.087
+            }
+          ]
+        },
+        {
+          "text": "Satu-satunya yang benar-benar hilang... hanyalah seseorang untuk menceritakan kisahnya.",
+          "rate": "+21%",
+          "pitch": "-3Hz",
+          "sfx": "ding",
+          "shot": {
+            "zoomFrom": 1.06,
+            "zoomTo": 1.14,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": -6,
+            "panYTo": -18,
+            "tiltDeg": 0,
+            "dofBlurBg": 0
+          },
+          "audioFile": "generated/audio/part4/p4_scene_10_punchline_penutup_line_02.mp3",
+          "startFrame": 154,
+          "durationInFrames": 131,
+          "durationSec": 4.272,
+          "words": [
+            {
+              "text": "Satu-satunya",
+              "startSec": 0.102,
+              "endSec": 0.659
+            },
+            {
+              "text": "yang",
+              "startSec": 0.659,
+              "endSec": 0.773
+            },
+            {
+              "text": "benar-benar",
+              "startSec": 0.773,
+              "endSec": 1.145
+            },
+            {
+              "text": "hilang",
+              "startSec": 1.145,
+              "endSec": 1.517
+            },
+            {
+              "text": "hanyalah",
+              "startSec": 1.734,
+              "endSec": 2.023
+            },
+            {
+              "text": "seseorang",
+              "startSec": 2.023,
+              "endSec": 2.405
+            },
+            {
+              "text": "untuk",
+              "startSec": 2.405,
+              "endSec": 2.581
+            },
+            {
+              "text": "menceritakan",
+              "startSec": 2.581,
+              "endSec": 3.036
+            },
+            {
+              "text": "kisahnya",
+              "startSec": 3.036,
+              "endSec": 3.583
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 364
+    }
+  ]
+}

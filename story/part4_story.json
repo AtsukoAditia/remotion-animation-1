@@ -1,0 +1,816 @@
+{
+  "seriesTitle": "GIMANA KALO LU HIDUP SENDIRIAN DI DUNIA?",
+  "partLabel": "PART 4 (FINALE) · TAHUN KE-70 — TAHUN KE-100",
+  "ctaText": "Seratus tahun tanpa kita, bumi justru sembuh. Kalau kotak besi Adit ditemukan suatu hari nanti, pesan apa yang pengen lu tulis di dalamnya? 👇",
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultVoice": "id-ID-ArdiNeural",
+  "defaultCharacter": "mc_elder",
+  "scenes": [
+    {
+      "id": "p4_scene_01_usia_92",
+      "background": "p4_overgrown_terrace_morning",
+      "timeBadge": "TAHUN KE-70 · 06.45",
+      "bgm": "bgm_emotional_piano",
+      "transition": "fade",
+      "transitionFrames": 12,
+      "exitSfx": "wind_chime_peaceful",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(254, 243, 199, 0.12)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.28
+      },
+      "hud": {
+        "age": 92,
+        "ageText": "92",
+        "phys": 42,
+        "mental": 100,
+        "power": false,
+        "calmMode": true
+      },
+      "floatingLabel": {
+        "text": "REKOR: 70 TAHUN SENDIRIAN",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Tujuh puluh tahun setelah seluruh manusia menghilang... di usia sembilan puluh dua tahun, lu berhasil memecahkan batas yang nggak pernah dibayangkan siapa pun.",
+          "rate": "+24%",
+          "pitch": "-3Hz",
+          "sfx": "wind_chime_peaceful",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.12,
+            "panXFrom": 60,
+            "panXTo": -18,
+            "panYFrom": 6,
+            "panYTo": -8,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.6
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "side",
+            "facing": 1,
+            "x": 520,
+            "moveToX": 780,
+            "y": 595,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "walk_cane",
+            "lookX": 0.55,
+            "lookY": 0.05,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 690,
+            "moveToX": 965,
+            "y": 805,
+            "scale": 1.12,
+            "facing": 1,
+            "pose": "walk_beside",
+            "stage": "adult",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "tailWagSpeed": 0.28,
+            "zOrder": "front",
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Berkat udara nol polusi, makanan organik dari kebun sendiri, dan disiplin fisik puluhan tahun, lu bertahan jauh lebih lama dari perkiraan.",
+          "rate": "+24%",
+          "pitch": "-2Hz",
+          "sfx": "ding",
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.48,
+            "panXFrom": 120,
+            "panXTo": 152,
+            "panYFrom": -12,
+            "panYTo": -42,
+            "tiltDeg": 0.6,
+            "dofBlurBg": 3.2
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "front",
+            "facing": 1,
+            "x": 780,
+            "y": 595,
+            "scale": 1.02,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "walk_cane",
+            "lookX": 0.05,
+            "lookY": 0.0,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 1035,
+            "y": 805,
+            "scale": 1.12,
+            "facing": -1,
+            "pose": "sit_happy",
+            "stage": "adult",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "tailWagSpeed": 0.34,
+            "zOrder": "front",
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4_scene_02_kotak_besi_jurnal",
+      "background": "p4_terrace_steel_box",
+      "timeBadge": "TAHUN KE-70 · 16.30",
+      "bgm": "bgm_emotional_piano",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(251, 191, 36, 0.12)",
+        "rimColor": "#FDBA74",
+        "godRays": true,
+        "vignette": 0.34
+      },
+      "hud": {
+        "age": 92,
+        "ageText": "92",
+        "phys": 36,
+        "mental": 100,
+        "power": false,
+        "calmMode": true
+      },
+      "floatingLabel": {
+        "text": "WARISAN MANUSIA TERAKHIR",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Sore itu, lu tahu tenaga lu udah sampai di penghujung jalan. Lu masukkan seluruh buku jurnal tujuh puluh tahun hidup lu ke dalam kotak besi kedap udara.",
+          "rate": "+24%",
+          "pitch": "-3Hz",
+          "sfx": "page_turn",
+          "sfxEvents": [
+            {
+              "file": "box_latch",
+              "atProgress": 0.64,
+              "volume": 0.88
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.02,
+            "zoomTo": 1.18,
+            "panXFrom": -18,
+            "panXTo": 8,
+            "panYFrom": 4,
+            "panYTo": -14,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.4
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 625,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "neutral",
+            "pose": "seal_steel_box",
+            "lookX": 0.0,
+            "lookY": 0.38,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Entah untuk siapa... mungkin untuk peradaban baru jutaan tahun lagi, atau sekadar bukti bahwa kita pernah ada.",
+          "rate": "+23%",
+          "pitch": "-2Hz",
+          "sfx": "wind_chime_peaceful",
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.56,
+            "panXFrom": 6,
+            "panXTo": 0,
+            "panYFrom": 12,
+            "panYTo": 68,
+            "tiltDeg": -0.6,
+            "dofBlurBg": 3.6
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 625,
+            "scale": 1.02,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "seal_steel_box",
+            "lookX": 0.0,
+            "lookY": 0.32,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4_scene_03_perpisahan_damai",
+      "background": "p4_terrace_sunset_farewell",
+      "timeBadge": "TAHUN KE-70 · 17.55",
+      "bgm": "bgm_emotional_piano",
+      "transition": "fade",
+      "transitionFrames": 18,
+      "tailPadFrames": 30,
+      "exitSfx": "wind_chime_peaceful",
+      "particles": "fireflies",
+      "lighting": {
+        "ambientTint": "rgba(192, 132, 252, 0.12)",
+        "rimColor": "#FDBA74",
+        "sunsetGlow": true,
+        "twilightFade": true,
+        "vignette": 0.42
+      },
+      "hud": {
+        "age": 92,
+        "ageText": "92",
+        "phys": 32,
+        "mental": 100,
+        "power": false,
+        "calmMode": true
+      },
+      "dialogues": [
+        {
+          "text": "Lu duduk di kursi teras favorit lu, ditemani keturunan terakhir Kopi yang menyandarkan kepalanya di lutut lu.",
+          "rate": "+22%",
+          "pitch": "-2Hz",
+          "sfx": "wind_chime_peaceful",
+          "shot": {
+            "zoomFrom": 1.06,
+            "zoomTo": 1.18,
+            "panXFrom": 60,
+            "panXTo": 105,
+            "panYFrom": -8,
+            "panYTo": -24,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.0
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "side",
+            "facing": 1,
+            "x": 670,
+            "y": 635,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "peaceful_chair",
+            "lookX": 0.72,
+            "lookY": 0.08,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 850,
+            "y": 815,
+            "scale": 1.14,
+            "facing": -1,
+            "pose": "rest_knee",
+            "stage": "adult",
+            "mood": "neutral",
+            "earState": "down",
+            "tailWagSpeed": 0.14,
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Menatap matahari terbenam yang paling tenang sepanjang sejarah... akhirnya, mata lu terpejam untuk selamanya. Sejarah manusia resmi berakhir.",
+          "rate": "+21%",
+          "pitch": "-3Hz",
+          "sfx": "wind_chime_peaceful",
+          "hud": {
+            "mode": "fade_to_zero",
+            "phys": 0,
+            "mental": 0,
+            "power": false,
+            "calmMode": true
+          },
+          "shot": {
+            "zoomFrom": 1.2,
+            "zoomTo": 0.94,
+            "panXFrom": 108,
+            "panXTo": -18,
+            "panYFrom": -28,
+            "panYTo": 8,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.4
+          },
+          "actor": {
+            "ageStage": "elder_92",
+            "glasses": true,
+            "view": "side",
+            "facing": 1,
+            "x": 670,
+            "y": 635,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "peaceful_chair",
+            "lookX": 0.68,
+            "lookY": 0.0,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 850,
+            "y": 815,
+            "scale": 1.14,
+            "facing": -1,
+            "pose": "rest_knee",
+            "stage": "adult",
+            "mood": "neutral",
+            "earState": "down",
+            "tailWagSpeed": 0.08,
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4_scene_04_timelapse_mulai",
+      "background": "p4_basecamp_overgrown_ruin",
+      "timeBadge": "TAHUN KE-70 -> TAHUN KE-80",
+      "timelapseCounter": {
+        "fromYear": 70,
+        "toYear": 80,
+        "subtitle": "TIME-LAPSE · TANPA MANUSIA",
+        "showMilestones": true
+      },
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "transitionFrames": 12,
+      "exitSfx": "whoosh",
+      "particles": "spores",
+      "lighting": {
+        "ambientTint": "rgba(74, 222, 128, 0.06)",
+        "rimColor": "#86EFAC",
+        "godRays": true,
+        "vignette": 0.38
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "dialogues": [
+        {
+          "text": "Tapi waktu nggak berhenti berputar. Mari kita percepat tiga puluh tahun ke depan... untuk melihat wajah bumi tepat di Tahun Keseratus.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "whoosh",
+          "sfxEvents": [
+            {
+              "file": "birds_forest",
+              "atProgress": 0.28,
+              "volume": 0.58
+            },
+            {
+              "file": "wind_eerie",
+              "atProgress": 0.65,
+              "volume": 0.52
+            }
+          ],
+          "shot": {
+            "zoomFrom": 0.96,
+            "zoomTo": 1.14,
+            "panXFrom": -125,
+            "panXTo": 125,
+            "panYFrom": 10,
+            "panYTo": -16,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4_scene_05_hujan_satelit",
+      "background": "p4_satellite_meteor_shower",
+      "timeBadge": "TAHUN KE-82 · MALAM",
+      "timelapseCounter": {
+        "fromYear": 80,
+        "toYear": 82,
+        "subtitle": "DEKADE KE-8 · LANGIT BEBAS POLUSI CAHAYA",
+        "showMilestones": true
+      },
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "transitionFrames": 12,
+      "exitSfx": "meteor_whoosh",
+      "particles": "meteors",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.08)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.45
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "floatingLabel": {
+        "text": "ORBIT BUMI: RUNTUH",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Di dekade kedelapan, langit malam tanpa polusi cahaya berubah jadi pertunjukan spektakuler. Ribuan satelit yang kehabisan bahan bakar koreksi orbit mulai tertarik gravitasi.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "meteor_whoosh",
+          "infoCard": {
+            "header": "FAKTA RAHASIA #5 · ORBIT BUMI",
+            "lines": [
+              "SATELIT TANPA KOREKSI ORBIT",
+              "JATUH TERBAKAR DI ATMOSFER"
+            ],
+            "tone": "info"
+          },
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.12,
+            "panXFrom": -65,
+            "panXTo": 40,
+            "panYFrom": 32,
+            "panYTo": -24,
+            "tiltDeg": -1.8,
+            "dofBlurBg": 0.2
+          }
+        },
+        {
+          "text": "Satu per satu mereka jatuh terbakar di atmosfer... menciptakan hujan bintang jatuh buatan dari sisa teknologi manusia.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "meteor_whoosh",
+          "sfxEvents": [
+            {
+              "file": "spark",
+              "atProgress": 0.42,
+              "volume": 0.45
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.12,
+            "zoomTo": 1.24,
+            "panXFrom": 40,
+            "panXTo": 120,
+            "panYFrom": -24,
+            "panYTo": -56,
+            "tiltDeg": -2.4,
+            "dofBlurBg": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4_scene_06_pencakar_langit_roboh",
+      "background": "p4_skyscraper_collapse",
+      "timeBadge": "TAHUN KE-90",
+      "timelapseCounter": {
+        "fromYear": 82,
+        "toYear": 90,
+        "subtitle": "KOROSI BAJA BETON · STRUKTUR RUNTUH",
+        "showMilestones": true
+      },
+      "bgm": "bgm_tense",
+      "transition": "shock_cut",
+      "transitionFrames": 8,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(180, 83, 9, 0.12)",
+        "rimColor": "#FDBA74",
+        "vignette": 0.52
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "floatingLabel": {
+        "text": "BETON & BAJA HANCUR",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Memasuki Tahun Kesembilan Puluh, air hujan yang meresap selama hampir satu abad membuat rangka baja di dalam beton berkarat, mengembang, lalu memecahkan beton dari dalam.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "metal_groan",
+          "shot": {
+            "zoomFrom": 1.04,
+            "zoomTo": 1.16,
+            "panXFrom": 45,
+            "panXTo": -25,
+            "panYFrom": 12,
+            "panYTo": -12,
+            "tiltDeg": -0.6,
+            "shakeIntensity": 2.5,
+            "dofBlurBg": 0.4
+          }
+        },
+        {
+          "text": "Satu per satu, gedung pencakar langit kebanggaan manusia roboh rata dengan tanah... mengubur sisa zaman modern.",
+          "rate": "+26%",
+          "pitch": "-3Hz",
+          "sfx": "concrete_collapse",
+          "shot": {
+            "zoomFrom": 1.08,
+            "zoomTo": 0.94,
+            "panXFrom": 0,
+            "panXTo": -18,
+            "panYFrom": -12,
+            "panYTo": 24,
+            "tiltDeg": 1.8,
+            "shakeIntensity": 18,
+            "dofBlurBg": 0.2,
+            "midShot": {
+              "atProgress": 0.36,
+              "zoomTo": 1.02,
+              "panXTo": 12,
+              "panYTo": 30,
+              "tiltDeg": -1.4,
+              "shakeIntensity": 22
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4_scene_07_bendungan_jebol",
+      "background": "p4_dam_breach_new_lake",
+      "timeBadge": "TAHUN KE-95",
+      "timelapseCounter": {
+        "fromYear": 90,
+        "toYear": 95,
+        "subtitle": "BENDUNGAN JEBOL · GEOGRAFI BARU",
+        "showMilestones": true
+      },
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "transitionFrames": 12,
+      "exitSfx": "birds_forest",
+      "particles": "water_rush",
+      "lighting": {
+        "ambientTint": "rgba(14, 165, 233, 0.10)",
+        "rimColor": "#7DD3FC",
+        "vignette": 0.4
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "floatingLabel": {
+        "text": "GEOGRAFI BERUBAH",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Tanpa penjaga yang mengatur pintu air, bendungan-bendungan raksasa akhirnya jebol oleh tekanan air dan erosi.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "dam_flood",
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.04,
+            "panXFrom": -20,
+            "panXTo": 14,
+            "panYFrom": -25,
+            "panYTo": 10,
+            "tiltDeg": -1.0,
+            "shakeIntensity": 11,
+            "dofBlurBg": 0.3
+          }
+        },
+        {
+          "text": "Lembah bekas kota besar terendam, melahirkan danau-danau alami baru tempat ribuan spesies ikan dan burung berkembang biak.",
+          "rate": "+25%",
+          "pitch": "-1Hz",
+          "sfx": "river_stream",
+          "sfxEvents": [
+            {
+              "file": "birds_forest",
+              "atProgress": 0.35,
+              "volume": 0.68
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.04,
+            "zoomTo": 0.94,
+            "panXFrom": 14,
+            "panXTo": 0,
+            "panYFrom": 10,
+            "panYTo": -10,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4_scene_08_bumi_tahun_100",
+      "background": "p4_jakarta_emerald_jungle",
+      "timeBadge": "TAHUN KE-100",
+      "timelapseCounter": {
+        "fromYear": 95,
+        "toYear": 100,
+        "subtitle": "SATU ABAD KEMUDIAN · RIMBA ZAMRUD",
+        "showMilestones": true
+      },
+      "bgm": "bgm_emotional_piano",
+      "transition": "fade",
+      "transitionFrames": 16,
+      "exitSfx": "wind_chime_peaceful",
+      "particles": "fireflies",
+      "lighting": {
+        "ambientTint": "rgba(74, 222, 128, 0.08)",
+        "rimColor": "#FDE047",
+        "godRays": true,
+        "vignette": 0.28
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "floatingLabel": {
+        "text": "BUMI TELAH SEMBUH",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Tepat seratus tahun setelah hari itu, hampir seluruh jejak manusia lenyap ditelan rimba hijau. Yang tersisa di permukaan bumi hanyalah plastik, kaca, dan patung batu atau perunggu.",
+          "rate": "+24%",
+          "pitch": "-2Hz",
+          "sfx": "birds_forest",
+          "sfxEvents": [
+            {
+              "file": "wind_chime_peaceful",
+              "atProgress": 0.52,
+              "volume": 0.58
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.12,
+            "zoomTo": 0.95,
+            "panXFrom": -85,
+            "panXTo": 70,
+            "panYFrom": 56,
+            "panYTo": -42,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4_scene_09_kotak_besi_di_hutan",
+      "background": "p4_forest_steel_box_relic",
+      "timeBadge": "TAHUN KE-100",
+      "bgm": "bgm_emotional_piano",
+      "transition": "fade",
+      "transitionFrames": 18,
+      "exitSfx": "wind_chime_peaceful",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(253, 224, 71, 0.08)",
+        "rimColor": "#FEF08A",
+        "godRays": true,
+        "vignette": 0.46
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "dialogues": [
+        {
+          "text": "Dan di suatu sudut hutan yang dulu bernama Jakarta... tergeletak sebuah kotak besi kedap udara berisi seluruh catatan hidupmu.",
+          "rate": "+23%",
+          "pitch": "-2Hz",
+          "sfx": "wind_chime_peaceful",
+          "shot": {
+            "zoomFrom": 0.96,
+            "zoomTo": 1.44,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": -16,
+            "panYTo": 32,
+            "tiltDeg": 0,
+            "dofBlurBg": 2.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4_scene_10_punchline_penutup",
+      "background": "p4_finale_sky_epilogue",
+      "timeBadge": "TAHUN KE-100 · TAMAT",
+      "hideHud": true,
+      "bgm": "bgm_emotional_piano",
+      "bgmFadeOut": true,
+      "tailPadFrames": 75,
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(253, 224, 71, 0.06)",
+        "rimColor": "#FEF08A",
+        "godRays": true,
+        "vignette": 0.24
+      },
+      "hud": {
+        "age": 92,
+        "phys": 0,
+        "mental": 0,
+        "power": false,
+        "mode": "population_zero"
+      },
+      "endCard": {
+        "title": "TAMAT · TERIMA KASIH SUDAH MENONTON",
+        "subtitle": "GIMANA KALO LU HIDUP SENDIRIAN DI DUNIA? · PART 1–4 FINALE",
+        "variant": "finale",
+        "badge": "SERIAL SELESAI · 100 TAHUN"
+      },
+      "dialogues": [
+        {
+          "text": "Seratus tahun tanpa kita, bumi tidak mati. Bumi justru sembuh.",
+          "rate": "+22%",
+          "pitch": "-2Hz",
+          "sfx": "wind_chime_peaceful",
+          "shot": {
+            "zoomFrom": 0.98,
+            "zoomTo": 1.06,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": 12,
+            "panYTo": -6,
+            "tiltDeg": 0,
+            "dofBlurBg": 0
+          }
+        },
+        {
+          "text": "Satu-satunya yang benar-benar hilang... hanyalah seseorang untuk menceritakan kisahnya.",
+          "rate": "+21%",
+          "pitch": "-3Hz",
+          "sfx": "ding",
+          "shot": {
+            "zoomFrom": 1.06,
+            "zoomTo": 1.14,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": -6,
+            "panYTo": -18,
+            "tiltDeg": 0,
+            "dofBlurBg": 0
+          }
+        }
+      ]
+    }
+  ]
+}

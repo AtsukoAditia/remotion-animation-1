@@ -1,0 +1,1228 @@
+{
+  "seriesTitle": "GIMANA KALO LU HIDUP SENDIRIAN DI DUNIA?",
+  "partLabel": "PART 3 · TAHUN KE-10 — TAHUN KE-50",
+  "ctaText": "Kalau lu hidup sendirian sampai umur 72 di bumi, apa yang paling lu kangenin? Tulis di komentar 👇",
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultVoice": "id-ID-ArdiNeural",
+  "defaultCharacter": "mc_adit",
+  "scenes": [
+    {
+      "id": "p3_scene_01_selamat_infografis_slep",
+      "background": "p3_medical_infographic",
+      "timeBadge": "TAHUN KE-10 · 08.00",
+      "bgm": "bgm_epic",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.06)",
+        "rimColor": "#4ADE80",
+        "vignette": 0.36
+      },
+      "hud": {
+        "age": 32,
+        "phys": 100,
+        "mental": 96,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "FAKTANYA: MASIH AMPUH!",
+        "color": "gold"
+      },
+      "infographic": {
+        "title": "FAKTA MEDIS SLEP · OBAT KEDALUWARSA",
+        "ruleBanner": "SHELF-LIFE EXTENSION PROGRAM · 70–80% EFEKTIF BERTAHAN BERTAHUN-TAHUN",
+        "goodTitle": "TABLET & KAPSUL KERING",
+        "goodItems": [
+          "Antibiotik Tablet & Kapsul Kering",
+          "70–80% Potensi Bertahan Bertahun-Tahun",
+          "Disimpan di Tempat Sejuk & Gelap",
+          "Penyelamat Nyawa dari Infeksi Berat"
+        ],
+        "badTitle": "OBAT CAIR & CEPAT RUSAK",
+        "badItems": [
+          "Obat Cair / Sirup (Cepat Terurai)",
+          "Insulin (Wajib Suhu Dingin Stabil)",
+          "Tetrasiklin Lama (Berisiko Toksik)"
+        ],
+        "activeBeats": [0]
+      },
+      "dialogues": [
+        {
+          "text": "Lima tahun setelah luka besi berkarat itu... lu masih hidup. Ternyata berdasarkan riset medis Shelf-Life Extension Program, sebagian besar obat tablet dan kapsul kering yang disimpan di tempat sejuk dan gelap masih menyimpan tujuh puluh hingga delapan puluh persen efektivitasnya bertahun-tahun lewat tanggal kedaluwarsa.",
+          "rate": "+29%",
+          "pitch": "-1Hz",
+          "sfx": "ding",
+          "sfxEvents": [
+            {
+              "file": "pop",
+              "atProgress": 0.35,
+              "volume": 0.55
+            },
+            {
+              "file": "pop",
+              "atProgress": 0.68,
+              "volume": 0.55
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.05,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": 0,
+            "panYTo": -4,
+            "tiltDeg": 0,
+            "dofBlurBg": 0
+          },
+          "actor": {
+            "ageStage": "prime_32",
+            "view": "front",
+            "facing": 1,
+            "x": 185,
+            "y": 835,
+            "scale": 0.55,
+            "outfit": "outdoor_vest",
+            "mood": "smirk",
+            "pose": "thumbs_up",
+            "lookX": 0.38,
+            "lookY": -0.3,
+            "beardLevel": 3,
+            "entrance": "pop_up"
+          }
+        },
+        {
+          "text": "Obat itulah yang menyelamatkan nyawa lu. Dan sekarang, di Tahun Kesepuluh, tubuh lu justru berada di kondisi terbaik sepanjang hidup lu.",
+          "rate": "+29%",
+          "pitch": "-1Hz",
+          "sfx": "whoosh",
+          "sfxEvents": [
+            {
+              "file": "ding",
+              "atProgress": 0.45,
+              "volume": 0.65
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.08,
+            "zoomTo": 1.32,
+            "panXFrom": -28,
+            "panXTo": 0,
+            "panYFrom": -10,
+            "panYTo": -32,
+            "tiltDeg": 0.6,
+            "dofBlurBg": 2.4
+          },
+          "actor": {
+            "ageStage": "prime_32",
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 648,
+            "scale": 1.04,
+            "outfit": "outdoor_vest",
+            "mood": "smirk",
+            "pose": "thumbs_up",
+            "lookX": 0.0,
+            "lookY": 0.0,
+            "beardLevel": 3,
+            "entrance": "pop_up"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3_scene_02_puncak_fisik",
+      "background": "p3_morning_gym_yard",
+      "timeBadge": "TAHUN KE-10 · 06.30",
+      "bgm": "bgm_epic",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(253, 230, 138, 0.10)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.3
+      },
+      "hud": {
+        "age": 32,
+        "phys": 100,
+        "mental": 98,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "NOL POLUSI · NOL JUNK FOOD",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Nol polusi udara, nol gula olahan dan junk food, tidur teratur ikut matahari, plus kerja fisik setiap hari membuat tubuh lu di usia tiga puluh dua jauh lebih kuat dan berotot dibanding zaman dulu.",
+          "rate": "+28%",
+          "pitch": "-1Hz",
+          "sfx": "pop",
+          "sfxEvents": [
+            {
+              "file": "dog_happy_bark",
+              "atProgress": 0.56,
+              "volume": 0.72
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.15,
+            "panXFrom": 28,
+            "panXTo": -18,
+            "panYFrom": 4,
+            "panYTo": -10,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.8
+          },
+          "actor": {
+            "ageStage": "prime_32",
+            "view": "front",
+            "facing": 1,
+            "x": 860,
+            "y": 650,
+            "scale": 1.02,
+            "outfit": "outdoor_vest",
+            "mood": "happy",
+            "pose": "workout_dumbbell",
+            "lookX": 0.1,
+            "lookY": 0.0,
+            "beardLevel": 3,
+            "entrance": "slide_left"
+          },
+          "dog": {
+            "x": 1180,
+            "y": 878,
+            "scale": 1.25,
+            "facing": -1,
+            "pose": "sit_happy",
+            "stage": "adult",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "pop_up"
+          }
+        },
+        {
+          "text": "Nggak ada lagi flu musiman karena nggak ada manusia lain yang menularkan virus. Lu resmi jadi predator puncak di bumi.",
+          "rate": "+28%",
+          "pitch": "-2Hz",
+          "sfx": "ding",
+          "shot": {
+            "zoomFrom": 1.26,
+            "zoomTo": 1.48,
+            "panXFrom": 10,
+            "panXTo": 24,
+            "panYFrom": -46,
+            "panYTo": -72,
+            "tiltDeg": -1.2,
+            "dofBlurBg": 3.4
+          },
+          "actor": {
+            "ageStage": "prime_32",
+            "view": "front",
+            "facing": 1,
+            "x": 860,
+            "y": 650,
+            "scale": 1.04,
+            "outfit": "outdoor_vest",
+            "mood": "smirk",
+            "pose": "flex_healthy",
+            "lookX": 0.0,
+            "lookY": -0.05,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 1180,
+            "y": 878,
+            "scale": 1.25,
+            "facing": -1,
+            "pose": "bark_alert",
+            "stage": "adult",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3_scene_03_alam_pulih_sungai",
+      "background": "p3_crystal_river_wild",
+      "timeBadge": "TAHUN KE-10 · 11.00",
+      "bgm": "bgm_chill",
+      "transition": "fade",
+      "exitSfx": "whoosh",
+      "particles": "fireflies",
+      "lighting": {
+        "ambientTint": "rgba(186, 230, 253, 0.08)",
+        "rimColor": "#BAE6FD",
+        "godRays": true,
+        "vignette": 0.28
+      },
+      "hud": {
+        "age": 32,
+        "phys": 100,
+        "mental": 98,
+        "power": true
+      },
+      "dialogues": [
+        {
+          "text": "Sementara itu, alam merayakan hilangnya manusia. Sungai yang dulu hitam penuh limbah kini sejernih kaca dan dipenuhi ikan.",
+          "rate": "+28%",
+          "pitch": "-1Hz",
+          "sfx": "river_stream",
+          "sfxEvents": [
+            {
+              "file": "birds_forest",
+              "atProgress": 0.14,
+              "volume": 0.65
+            }
+          ],
+          "shot": {
+            "zoomFrom": 0.94,
+            "zoomTo": 1.04,
+            "panXFrom": 140,
+            "panXTo": -30,
+            "panYFrom": 8,
+            "panYTo": -4,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.4
+          },
+          "actor": {
+            "ageStage": "prime_32",
+            "view": "side",
+            "facing": 1,
+            "x": 560,
+            "y": 640,
+            "scale": 0.98,
+            "outfit": "outdoor_vest",
+            "mood": "happy",
+            "pose": "fishing_river",
+            "lookX": 0.65,
+            "lookY": 0.12,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 340,
+            "y": 835,
+            "scale": 1.25,
+            "facing": 1,
+            "pose": "sit_happy",
+            "stage": "adult",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Populasi rusa, burung, dan satwa liar meledak drastis. Mobil-mobil mewah di jalanan kini cuma jadi rongsokan berkarat tempat lumut dan bunga liar tumbuh.",
+          "rate": "+28%",
+          "pitch": "-1Hz",
+          "sfx": "birds_forest",
+          "sfxEvents": [
+            {
+              "file": "river_stream",
+              "atProgress": 0.2,
+              "volume": 0.52
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.04,
+            "zoomTo": 1.14,
+            "panXFrom": -30,
+            "panXTo": -155,
+            "panYFrom": -4,
+            "panYTo": -16,
+            "tiltDeg": 0.4,
+            "dofBlurBg": 0.6
+          },
+          "actor": {
+            "ageStage": "prime_32",
+            "view": "side",
+            "facing": 1,
+            "x": 560,
+            "y": 640,
+            "scale": 0.98,
+            "outfit": "outdoor_vest",
+            "mood": "happy",
+            "pose": "fishing_river",
+            "lookX": 0.72,
+            "lookY": 0.05,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 340,
+            "y": 835,
+            "scale": 1.25,
+            "facing": 1,
+            "pose": "sit_happy",
+            "stage": "adult",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3_scene_04_lompatan_waktu_50",
+      "background": "p3_timelapse_aging",
+      "timeBadge": "TAHUN KE-10 -> TAHUN KE-50",
+      "timeCounter": {
+        "fromYear": 10,
+        "toYear": 50,
+        "atBeat": 0
+      },
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(253, 224, 71, 0.08)",
+        "rimColor": "#E2E8F0",
+        "godRays": true,
+        "vignette": 0.44
+      },
+      "hud": {
+        "age": 32,
+        "phys": 100,
+        "mental": 98,
+        "power": true
+      },
+      "dialogues": [
+        {
+          "text": "Sepuluh tahun... dua puluh tahun... lima puluh tahun berlalu. Alam makin muda, tapi tubuh manusia punya hukum biologis yang nggak bisa lu lawan.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "wind_eerie",
+          "sfxEvents": [
+            {
+              "file": "whoosh",
+              "atProgress": 0.25,
+              "volume": 0.55
+            },
+            {
+              "file": "whoosh",
+              "atProgress": 0.58,
+              "volume": 0.55
+            }
+          ],
+          "hud": {
+            "age": 72,
+            "phys": 74,
+            "mental": 90
+          },
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.18,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": 6,
+            "panYTo": -18,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.2
+          },
+          "actor": {
+            "ageStage": "prime_32",
+            "glasses": false,
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "outdoor_vest",
+            "mood": "neutral",
+            "pose": "idle",
+            "lookX": 0.0,
+            "lookY": 0.0,
+            "beardLevel": 3,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.22,
+              "ageStage": "elder_72",
+              "outfit": "elder_cardigan",
+              "mood": "neutral",
+              "glasses": false
+            }
+          }
+        },
+        {
+          "text": "Di Tahun Kelima Puluh, umur lu kini tujuh puluh dua tahun. Dan di usia senja, musuh terbesar lu bukan lagi dunia luar... melainkan gravitasi.",
+          "rate": "+26%",
+          "pitch": "-3Hz",
+          "sfx": "heartbeat",
+          "hud": {
+            "age": 72,
+            "phys": 74,
+            "mental": 90
+          },
+          "shot": {
+            "zoomFrom": 1.22,
+            "zoomTo": 1.44,
+            "panXFrom": 0,
+            "panXTo": 14,
+            "panYFrom": -28,
+            "panYTo": -60,
+            "tiltDeg": -1.2,
+            "dofBlurBg": 3.4
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": false,
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 652,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "worried",
+            "pose": "idle",
+            "lookX": 0.0,
+            "lookY": 0.1,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3_scene_05_rumah_lansia_anti_jatuh",
+      "background": "p3_elder_safe_house",
+      "timeBadge": "TAHUN KE-50 · 08.30",
+      "bgm": "bgm_chill",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "door_open",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(254, 243, 199, 0.10)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.36
+      },
+      "hud": {
+        "age": 72,
+        "phys": 72,
+        "mental": 88,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "BAHAYA UTAMA: PATAH PINGGUL",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Di usia tujuh puluhan tanpa satu pun orang yang bisa menggotong lu, sekali terpeleset dan mengalami patah pinggul artinya tamat.",
+          "rate": "+27%",
+          "pitch": "-3Hz",
+          "sfx": "heartbeat",
+          "shot": {
+            "zoomFrom": 1.02,
+            "zoomTo": 1.14,
+            "panXFrom": 32,
+            "panXTo": -36,
+            "panYFrom": 4,
+            "panYTo": -8,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.8
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": false,
+            "view": "side",
+            "facing": 1,
+            "x": 660,
+            "moveToX": 990,
+            "y": 655,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "worried",
+            "pose": "hold_handrail",
+            "lookX": 0.65,
+            "lookY": 0.2,
+            "beardLevel": 3,
+            "entrance": "slide_left"
+          }
+        },
+        {
+          "text": "Di sinilah investasi latihan otot dan kepadatan tulang sejak Tahun Kesepuluh terbayar lunas. Lu juga merombak rumah jadi satu lantai tanpa tangga, dengan pegangan tangan di setiap dinding.",
+          "rate": "+27%",
+          "pitch": "-2Hz",
+          "sfx": "pop",
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.44,
+            "panXFrom": -16,
+            "panXTo": 12,
+            "panYFrom": -42,
+            "panYTo": -68,
+            "tiltDeg": 0.8,
+            "dofBlurBg": 3.4
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": false,
+            "view": "front",
+            "facing": 1,
+            "x": 990,
+            "y": 655,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "worried",
+            "pose": "idle",
+            "lookX": 0.15,
+            "lookY": 0.05,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3_scene_06_toko_optik",
+      "background": "p3_dusty_optik_shop",
+      "timeBadge": "TAHUN KE-50 · 14.00",
+      "bgm": "bgm_chill",
+      "transition": "fade",
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(254, 243, 199, 0.08)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.48
+      },
+      "hud": {
+        "age": 72,
+        "phys": 72,
+        "mental": 90,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "RABUN DEKAT · CARI +2.5",
+        "color": "gold"
+      },
+      "opticalFocus": {
+        "enabled": true,
+        "targetDiopter": "+2.5"
+      },
+      "dialogues": [
+        {
+          "text": "Saat mata lu mulai rabun dekat dan huruf di buku jurnal nggak lagi terbaca, lu jalan pelan ke toko optik tua yang udah tertutup debu lima puluh tahun.",
+          "rate": "+27%",
+          "pitch": "-2Hz",
+          "sfx": "pop",
+          "sfxEvents": [
+            {
+              "file": "glasses_click",
+              "atProgress": 0.62,
+              "volume": 0.85
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.06,
+            "zoomTo": 1.2,
+            "panXFrom": 24,
+            "panXTo": 8,
+            "panYFrom": -8,
+            "panYTo": -24,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.8
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": false,
+            "view": "front",
+            "facing": 1,
+            "x": 580,
+            "y": 655,
+            "scale": 1.02,
+            "outfit": "elder_cardigan",
+            "mood": "worried",
+            "pose": "try_glasses",
+            "lookX": 0.45,
+            "lookY": 0.12,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Lu coba satu per satu kacamata baca dari plus satu sampai plus dua koma lima... sampai akhirnya teks di depan mata kembali tajam sempurna.",
+          "rate": "+27%",
+          "pitch": "-1Hz",
+          "sfxEvents": [
+            {
+              "file": "glasses_click",
+              "atProgress": 0.34,
+              "volume": 0.88
+            },
+            {
+              "file": "ding",
+              "atProgress": 0.38,
+              "volume": 0.68
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.22,
+            "zoomTo": 1.42,
+            "panXFrom": 12,
+            "panXTo": 40,
+            "panYFrom": -28,
+            "panYTo": -54,
+            "tiltDeg": 0.8,
+            "dofBlurBg": 3.0
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": false,
+            "view": "front",
+            "facing": 1,
+            "x": 580,
+            "y": 655,
+            "scale": 1.04,
+            "outfit": "elder_cardigan",
+            "mood": "worried",
+            "pose": "try_glasses",
+            "lookX": 0.45,
+            "lookY": 0.12,
+            "beardLevel": 3,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.34,
+              "glasses": true,
+              "mood": "happy",
+              "lookX": 0.35,
+              "lookY": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3_scene_07_ganti_panel_surya",
+      "background": "p3_solar_replace_yard",
+      "timeBadge": "TAHUN KE-50 · 16.20",
+      "bgm": "bgm_epic",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "sparks",
+      "lighting": {
+        "ambientTint": "rgba(251, 146, 60, 0.10)",
+        "rimColor": "#FDE047",
+        "godRays": true,
+        "vignette": 0.32
+      },
+      "hud": {
+        "age": 72,
+        "phys": 70,
+        "mental": 88,
+        "power": false
+      },
+      "dialogues": [
+        {
+          "text": "Panel surya yang lu pasang di Tahun Pertama nggak abadi; efisiensinya anjlok parah setelah dua puluh lima sampai tiga puluh tahun.",
+          "rate": "+28%",
+          "pitch": "-2Hz",
+          "sfx": "power_down",
+          "sfxEvents": [
+            {
+              "file": "switch_click",
+              "atProgress": 0.84,
+              "volume": 0.85
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.14,
+            "panXFrom": -28,
+            "panXTo": 16,
+            "panYFrom": 4,
+            "panYTo": -10,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.8
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": true,
+            "view": "front",
+            "facing": 1,
+            "x": 1020,
+            "y": 652,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "neutral",
+            "pose": "carry_new_solar",
+            "lookX": -0.35,
+            "lookY": 0.1,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Untungnya, sejak masih kuat dulu lu udah menyimpan stok panel dan aki cadangan yang masih tersegel rapat di ruang kering. Listrik kembali menyala.",
+          "rate": "+28%",
+          "pitch": "-1Hz",
+          "sfx": "switch_click",
+          "sfxEvents": [
+            {
+              "file": "ding",
+              "atProgress": 0.35,
+              "volume": 0.68
+            }
+          ],
+          "hud": {
+            "power": true
+          },
+          "shot": {
+            "zoomFrom": 1.14,
+            "zoomTo": 0.96,
+            "panXFrom": 16,
+            "panXTo": 0,
+            "panYFrom": -10,
+            "panYTo": 0,
+            "tiltDeg": 0,
+            "dofBlurBg": 0
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": true,
+            "view": "front",
+            "facing": 1,
+            "x": 1020,
+            "y": 652,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "thumbs_up",
+            "lookX": -0.25,
+            "lookY": 0.0,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3_scene_08_jembatan_ambruk",
+      "background": "p3_bridge_collapse",
+      "timeBadge": "TAHUN KE-50 · 17.45",
+      "bgm": "bgm_tense",
+      "transition": "shock_cut",
+      "transitionFrames": 7,
+      "exitSfx": "wind_eerie",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(180, 83, 9, 0.14)",
+        "rimColor": "#FDBA74",
+        "vignette": 0.56
+      },
+      "hud": {
+        "age": 72,
+        "phys": 70,
+        "mental": 84,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "KOROSI 50 TAHUN",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Di kejauhan, terdengar suara logam berderit memekakkan telinga. Setelah setengah abad digerogoti hujan dan korosi tanpa cat pelindung, jembatan baja raksasa akhirnya patah dan ambruk ke sungai.",
+          "rate": "+27%",
+          "pitch": "-3Hz",
+          "sfx": "metal_groan",
+          "sfxEvents": [
+            {
+              "file": "bridge_collapse",
+              "atProgress": 0.44,
+              "volume": 0.94
+            }
+          ],
+          "shot": {
+            "zoomFrom": 0.94,
+            "zoomTo": 1.05,
+            "panXFrom": 0,
+            "panXTo": -12,
+            "panYFrom": 16,
+            "panYTo": -8,
+            "tiltDeg": -0.8,
+            "shakeIntensity": 3,
+            "dofBlurBg": 0.2,
+            "midShot": {
+              "atProgress": 0.44,
+              "zoomTo": 1.15,
+              "panXTo": -18,
+              "panYTo": 6,
+              "tiltDeg": -2.4,
+              "shakeIntensity": 15,
+              "dofBlurBg": 0.4
+            }
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": true,
+            "view": "back",
+            "facing": 1,
+            "x": 520,
+            "y": 745,
+            "scale": 0.78,
+            "outfit": "elder_cardigan",
+            "mood": "shock",
+            "pose": "look_around",
+            "lookX": 0.0,
+            "lookY": -0.25,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Sebagian besar rumah kayu udah rata dengan tanah. Peradaban manusia pelan-pelan sedang dihapus dari peta.",
+          "rate": "+26%",
+          "pitch": "-3Hz",
+          "sfx": "wind_eerie",
+          "shot": {
+            "zoomFrom": 1.12,
+            "zoomTo": 1.26,
+            "panXFrom": -18,
+            "panXTo": 18,
+            "panYFrom": 6,
+            "panYTo": -18,
+            "tiltDeg": 0.6,
+            "shakeIntensity": 3,
+            "dofBlurBg": 1.4
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": true,
+            "view": "back",
+            "facing": 1,
+            "x": 520,
+            "y": 745,
+            "scale": 0.78,
+            "outfit": "elder_cardigan",
+            "mood": "worried",
+            "pose": "idle",
+            "lookX": 0.0,
+            "lookY": -0.1,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3_scene_09_generasi_kelima_kopi",
+      "background": "p3_kopi_gen5_sunset",
+      "timeBadge": "TAHUN KE-50 · 18.30",
+      "bgm": "bgm_epic",
+      "transition": "fade",
+      "exitSfx": "ding",
+      "particles": "fireflies",
+      "lighting": {
+        "ambientTint": "rgba(251, 146, 60, 0.14)",
+        "rimColor": "#FDE047",
+        "sunsetGlow": true,
+        "vignette": 0.36
+      },
+      "hud": {
+        "age": 72,
+        "phys": 70,
+        "mental": 94,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "GENERASI KE-5 KOPI",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Di usia tujuh puluh dua, Kopi yang dulu lu temukan di Tahun Kelima tentu udah lama tiada. Tapi garis keturunannya tetap setia menemani lu sampai generasi kelima.",
+          "rate": "+26%",
+          "pitch": "-1Hz",
+          "sfx": "dog_happy_bark",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.15,
+            "panXFrom": 24,
+            "panXTo": -16,
+            "panYFrom": 4,
+            "panYTo": -10,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.8
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": true,
+            "view": "side",
+            "facing": 1,
+            "x": 850,
+            "y": 655,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "pet_dog",
+            "lookX": 0.78,
+            "lookY": 0.4,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 1190,
+            "moveToX": 1085,
+            "y": 890,
+            "scale": 0.84,
+            "facing": -1,
+            "pose": "walk_beside",
+            "stage": "puppy",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "slide_right",
+            "midChange": {
+              "atProgress": 0.45,
+              "pose": "sit_happy",
+              "mood": "happy",
+              "earState": "up"
+            }
+          }
+        },
+        {
+          "text": "Merekalah alasan satu-satunya kenapa suara tawa masih pernah terdengar di planet ini.",
+          "rate": "+25%",
+          "pitch": "-1Hz",
+          "sfx": "ding",
+          "shot": {
+            "zoomFrom": 1.08,
+            "zoomTo": 0.96,
+            "panXFrom": -12,
+            "panXTo": 12,
+            "panYFrom": -8,
+            "panYTo": 6,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.6
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": true,
+            "view": "side",
+            "facing": 1,
+            "x": 880,
+            "y": 670,
+            "scale": 0.98,
+            "outfit": "elder_cardigan",
+            "mood": "happy",
+            "pose": "sit_journals",
+            "lookX": 0.85,
+            "lookY": -0.05,
+            "beardLevel": 3,
+            "entrance": "none"
+          },
+          "dog": {
+            "x": 1065,
+            "y": 885,
+            "scale": 0.86,
+            "facing": 1,
+            "pose": "sit_happy",
+            "stage": "puppy",
+            "mood": "happy",
+            "earState": "up",
+            "hasCollar": true,
+            "zOrder": "front",
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3_scene_10_tumpukan_jurnal",
+      "background": "p3_journals_stack_night",
+      "timeBadge": "TAHUN KE-50 · 21.00",
+      "bgm": "bgm_chill",
+      "transition": "fade",
+      "exitSfx": "wind_eerie",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(251, 191, 36, 0.08)",
+        "rimColor": "#FDE68A",
+        "vignette": 0.64
+      },
+      "hud": {
+        "age": 72,
+        "phys": 68,
+        "mental": 92,
+        "power": true
+      },
+      "dialogues": [
+        {
+          "text": "Malam itu, lu duduk di depan tumpukan buku jurnal yang udah lu tulis selama lima puluh tahun penuh. Semua pelajaran, semua kesepian, dan semua keajaiban bumi terekam di sini.",
+          "rate": "+26%",
+          "pitch": "-2Hz",
+          "sfx": "page_turn",
+          "sfxEvents": [
+            {
+              "file": "page_turn",
+              "atProgress": 0.56,
+              "volume": 0.72
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.04,
+            "zoomTo": 1.22,
+            "panXFrom": -16,
+            "panXTo": 8,
+            "panYFrom": 4,
+            "panYTo": -24,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.8
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": true,
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "elder_cardigan",
+            "mood": "neutral",
+            "pose": "sit_journals",
+            "lookX": 0.0,
+            "lookY": 0.34,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Secara biologis, lu tahu waktu lu nggak akan cukup lama untuk menyaksikan segalanya.",
+          "rate": "+25%",
+          "pitch": "-3Hz",
+          "sfx": "heartbeat",
+          "shot": {
+            "zoomFrom": 1.28,
+            "zoomTo": 1.56,
+            "panXFrom": 8,
+            "panXTo": 0,
+            "panYFrom": -44,
+            "panYTo": -82,
+            "tiltDeg": -0.8,
+            "dofBlurBg": 4.2
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": true,
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 650,
+            "scale": 1.02,
+            "outfit": "elder_cardigan",
+            "mood": "worried",
+            "pose": "sit_journals",
+            "lookX": 0.0,
+            "lookY": 0.0,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3_scene_11_cliffhanger_100",
+      "background": "p3_starry_sky_orbit",
+      "timeBadge": "TAHUN KE-50 -> ???",
+      "bgm": "bgm_tense",
+      "tailPadFrames": 36,
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(15, 23, 42, 0.28)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.68
+      },
+      "hud": {
+        "age": 72,
+        "ageText": "72 -> ???",
+        "phys": 68,
+        "mental": 92,
+        "power": true
+      },
+      "floatingLabel": {
+        "text": "FINALE: TAHUN KE-100",
+        "color": "gold"
+      },
+      "endCard": {
+        "title": "BERSAMBUNG KE PART 4 (FINALE)",
+        "subtitle": "BATAS BIOLOGIS & BUMI DI TAHUN KE-100"
+      },
+      "dialogues": [
+        {
+          "text": "Berapa lama lagi manusia terakhir di bumi bisa bertahan... dan apa yang tersisa dari peradaban kita saat jam akhirnya menyentuh Tahun Keseratus? Saksikan penutupnya di Part 4 Finale.",
+          "rate": "+26%",
+          "pitch": "-3Hz",
+          "sfx": "wind_eerie",
+          "sfxEvents": [
+            {
+              "file": "heartbeat",
+              "atProgress": 0.45,
+              "volume": 0.7
+            },
+            {
+              "file": "ding",
+              "atProgress": 0.85,
+              "volume": 0.6
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.38,
+            "zoomTo": 1.0,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": -135,
+            "panYTo": 145,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.4
+          },
+          "actor": {
+            "ageStage": "elder_72",
+            "glasses": true,
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 735,
+            "scale": 0.92,
+            "outfit": "elder_cardigan",
+            "mood": "neutral",
+            "pose": "idle",
+            "lookX": 0.15,
+            "lookY": -0.82,
+            "beardLevel": 3,
+            "entrance": "none"
+          }
+        }
+      ]
+    }
+  ]
+}

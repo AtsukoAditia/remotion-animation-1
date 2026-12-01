@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Remotion Studio (Dev)",
+      "type": "shell",
+      "command": "npm run dev",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Watch Story JSON -> Auto Build Audio",
+      "type": "shell",
+      "command": "npm run watch:story",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Build All Assets (VO + SFX + Timeline)",
+      "type": "shell",
+      "command": "npm run build:assets",
+      "problemMatcher": []
+    }
+  ]
+}
