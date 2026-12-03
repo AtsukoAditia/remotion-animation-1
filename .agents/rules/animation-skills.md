@@ -68,6 +68,7 @@ This project (`sendirian-di-dunia-3d-wannabe-v2`) combines the **Remotion 3D-Wan
    - Keep Indonesian narration/captions consistent with `SERIES_BIBLE.md`.
 
 ## Cross-Platform Notes (Windows ↔ macOS)
+- When starting or resuming work on a new machine (MacBook ↔ Windows PC), always read `.antigravity/HANDOFF.md` and `.antigravity/SERIES_MEMORY.md` first, and run `npm run sync:machine` if generated audio/dependencies are missing.
 - Always invoke Python via `node scripts/run_py.mjs <script.py>` (automatically prefers `.venv` on both Windows and macOS, then falls back to `py -3.12`/`python`/`python3`).
 - Always render Remotion via `node scripts/render_production.mjs <CompositionId> <outPath>` (or `npm run render:*`) so output directories are created automatically on any OS.
 - Large generated audio/preview/render folders (`out/`, `animation/`, `stickman-videos/`, `public/previews/`, `public/generated/audio/`, `.venv/`) are git-ignored; run `npm run build:all` when setting up on a new machine.

@@ -43,6 +43,7 @@
     "render:hachiko": "node scripts/render_production.mjs Animation-Hachiko animation/hachiko/hachiko_9x16.mp4",
     "render:adit-station": "node scripts/render_production.mjs Animation-AditStation animation/adit-station/adit_station_9x16.mp4",
     "preview:sync": "node scripts/sync_skill_preview.mjs",
+    "sync:machine": "node scripts/sync_workspace.mjs",
     "render:all": "npm run render:tiktok && npm run render:youtube",
     "skill:graph": "node scripts/run_py.mjs .agents/skills/graph/build.py",
     "skill:map-route": "node scripts/run_py.mjs .agents/skills/map-route/build.py",
