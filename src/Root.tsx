@@ -10,6 +10,11 @@ import timelineOneshotTimestopRaw from './generated/timeline_oneshot_timestop.js
 import timelineOneshot10MiliarRaw from './generated/timeline_oneshot_10miliar.json';
 import { TimelineData } from './types';
 import {
+  SkillReelComposition,
+  skillReelSchema,
+} from './components/SkillReelComposition';
+import { SKILL_PRODUCTIONS, SkillProductionEntry } from './productions/registry';
+import {
   CharacterShowcase,
   FullSeries16x9,
   Master16x9,
@@ -69,6 +74,18 @@ const activeTimelines = CHAPTERS.map((c) => c.timeline).filter((t) => t.scenes.l
 const FullSeriesComponent: React.FC<StudioOptions> = (props) => (
   <FullSeries16x9 {...props} timelines={activeTimelines} />
 );
+
+const makeSkillReelComponent =
+  (prod: SkillProductionEntry): React.FC<{ showSubtitles: boolean }> =>
+  ({ showSubtitles }) => (
+    <SkillReelComposition
+      videoPath={prod.videoPath}
+      audioPath={prod.audioPath}
+      subtitles={prod.subtitles}
+      words={prod.words}
+      showSubtitles={showSubtitles}
+    />
+  );
 
 export const RemotionRoot: React.FC = () => {
   const fullSeriesDuration = computeCombinedDuration(activeTimelines);
@@ -240,6 +257,21 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
       />
+      {SKILL_PRODUCTIONS.map((prod) => (
+        <Composition
+          key={prod.id}
+          id={prod.id}
+          component={makeSkillReelComponent(prod)}
+          schema={skillReelSchema}
+          defaultProps={{
+            showSubtitles: true,
+          }}
+          durationInFrames={prod.durationInFrames}
+          fps={prod.fps}
+          width={prod.width}
+          height={prod.height}
+        />
+      ))}
     </>
   );
 };

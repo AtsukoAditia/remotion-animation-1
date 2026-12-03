@@ -1,4 +1,10 @@
 import { spawnSync } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
 
 const args = process.argv.slice(2);
 if (args.length === 0) {
@@ -6,19 +12,31 @@ if (args.length === 0) {
   process.exit(1);
 }
 
-const candidates =
+const venvPython =
   process.platform === 'win32'
-    ? [
-        { cmd: 'py', prefix: ['-3.12'] },
-        { cmd: 'python', prefix: [] },
-        { cmd: 'python3', prefix: [] },
-      ]
-    : [
-        { cmd: 'python3.9', prefix: [] },
-        { cmd: '/opt/homebrew/bin/python3.9', prefix: [] },
-        { cmd: 'python3', prefix: [] },
-        { cmd: 'python', prefix: [] },
-      ];
+    ? path.join(ROOT, '.venv', 'Scripts', 'python.exe')
+    : path.join(ROOT, '.venv', 'bin', 'python3');
+
+const candidates = [];
+if (fs.existsSync(venvPython)) {
+  candidates.push({ cmd: venvPython, prefix: [] });
+}
+
+if (process.platform === 'win32') {
+  candidates.push(
+    { cmd: 'py', prefix: ['-3.12'] },
+    { cmd: 'python', prefix: [] },
+    { cmd: 'python3', prefix: [] },
+  );
+} else {
+  candidates.push(
+    { cmd: 'python3', prefix: [] },
+    { cmd: '/opt/homebrew/bin/python3', prefix: [] },
+    { cmd: 'python3.9', prefix: [] },
+    { cmd: '/opt/homebrew/bin/python3.9', prefix: [] },
+    { cmd: 'python', prefix: [] },
+  );
+}
 
 for (const { cmd, prefix } of candidates) {
   const probe = spawnSync(cmd, [...prefix, '--version'], { stdio: 'ignore' });
@@ -28,5 +46,5 @@ for (const { cmd, prefix } of candidates) {
   }
 }
 
-console.error('ERROR: Python 3 tidak ditemukan. Pastikan py -3.12 (Windows) atau python3 (macOS/Linux) terinstall.');
+console.error('ERROR: Python 3 tidak ditemukan. Pastikan .venv, py -3.12 (Windows), atau python3 (macOS/Linux) terinstall.');
 process.exit(1);

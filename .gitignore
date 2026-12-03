@@ -1,6 +1,33 @@
+# Dependencies & Python venv
 node_modules/
+.venv/
+
+# Render outputs (separated by mode)
 out/
+animation/
+stickman-videos/
+
+# Remotion & skill caches / staging previews
 .remotion/
+.work/
+*.snaps/
+public/previews/
+public/generated/audio/
+
+# Skill-specific temp/output inside productions/
+productions/**/.work/
+productions/**/output/
+productions/**/*.mp4
+productions/**/*.wav
+productions/**/*.m4a
+productions/**/*.sheet.jpg
+
+# Skill vendor/models
+.agents/skills/kit/vendor/
+.agents/skills/kit/models/
+.agents/skills/kit/.venv/
+
+# OS & Python cache
 __pycache__/
 *.pyc
 .DS_Store
