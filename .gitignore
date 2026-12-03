@@ -23,9 +23,10 @@ productions/**/*.m4a
 productions/**/*.sheet.jpg
 
 # Skill vendor/models
-.agents/skills/kit/vendor/
-.agents/skills/kit/models/
-.agents/skills/kit/.venv/
+.agents/kit/vendor/
+.agents/kit/models/
+.agents/kit/.venv/
+.agents/kit/node_modules/
 
 # OS & Python cache
 __pycache__/

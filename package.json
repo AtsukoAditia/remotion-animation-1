@@ -52,7 +52,7 @@
     "skill:kurzgesagt": "node scripts/run_py.mjs .agents/skills/kurzgesagt/build.py",
     "skill:low-poly": "node scripts/run_py.mjs .agents/skills/low-poly/build.py",
     "skill:minecraft": "node scripts/run_py.mjs .agents/skills/minecraft/build.py",
-    "skill:vo:id": "node scripts/run_py.mjs .agents/skills/kit/tts_edge_id.py"
+    "skill:vo:id": "node scripts/run_py.mjs .agents/kit/tts_edge_id.py"
   },
   "dependencies": {
     "react": "18.3.1",

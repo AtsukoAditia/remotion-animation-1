@@ -12,6 +12,26 @@ This project (`sendirian-di-dunia-3d-wannabe-v2`) combines the **Remotion 3D-Wan
   - `stick-figure`: Stick-figure explainer reel (canvas engine + whip transitions + procedural SFX)
 - **Quick Spec-to-MP4 Skills (1080x1920 @ 30fps):**
   - `graph`, `map-route`, `breakdown`, `minimalistic-graphics`, `dan-koe`, `kurzgesagt`, `low-poly`, `minecraft`
+
+### Referensi Cepat `claude-animation-skills` (10 Command & Alur Produksi)
+- **Full Reel Engines:**
+  - `/zach-d-films` (atau `/zach-3d-films`): 3D cartoon "what if" explainer (`three.js` + slow-mo impact + caption).
+  - `/stick-figure`: Stick-figure explainer reel (canvas engine + whip transition + procedural SFX).
+- **Quick Spec-to-MP4 (`build.py` + HyperFrames):**
+  - `/minimalistic-graphics`: Garis hitam-putih minimalis (steps & orbit).
+  - `/map-route`: Rute peta 3D + pin drop + ETA.
+  - `/breakdown`: 3D exploded view dengan leader lines & label.
+  - `/graph`: Grafik garis minimalis + angka counting.
+  - `/low-poly`: 3D retro PS1/N64 low-poly dengan dithering.
+  - `/minecraft`: Animasi voxel blok-demi-blok.
+  - `/kurzgesagt`: Flat-vector luar angkasa & planet glowing.
+  - `/dan-koe`: Line art pohon bercabang hitam-putih.
+- **Alur Produksi `claude-animation-skills`:**
+  1. Siapkan proyek di `productions/animation/<nama>/` (spec JSON + `script.json` Bahasa Indonesia).
+  2. Render visual mentah via `build.py` (HyperFrames) atau engine `/zach-d-films` / `/stick-figure`.
+  3. Generate VO & word timestamps Bahasa Indonesia via `npm run skill:vo:id -- productions/animation/<nama>/script.json --voice id-ID-ArdiNeural` (`tts_edge_id.py`).
+  4. Sinkronkan ke `public/previews/animation/<nama>/` via `npm run preview:sync -- animation <nama>`, daftarkan di `src/productions/registry.ts`, lalu cek di Remotion Studio (`npm run dev`).
+  5. Render final ke `animation/<nama>/` via `npm run render:animation -- Animation-<Nama> animation/<nama>/<nama>_9x16.mp4`.
 - **Stickman Video Director (`stickman-video-director`):**
   - `directing-stickman-videos`: Full stickman video director supporting **Model Engine (A1–A9)** and **Code Engine (B1–B9)** (B1 Minimal Line Art, B2 Colorful Hand-Drawn, B3 Retro TV, B4 Survival Thriller, B5 Avatar Explainer, B6 Dynamic Meme, B7 Pixel Theater, B8 Greek Mythology, B9 Whiteboard Animation).
 

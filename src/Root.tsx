@@ -9,6 +9,7 @@ import timelinePart4Raw from './generated/timeline_part4.json';
 import timelineOneshotTimestopRaw from './generated/timeline_oneshot_timestop.json';
 import timelineOneshot10MiliarRaw from './generated/timeline_oneshot_10miliar.json';
 import { TimelineData } from './types';
+import { HachikoStickmanShort } from './HachikoStickmanShort';
 import {
   SkillReelComposition,
   skillReelSchema,
@@ -256,6 +257,14 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="HachikoStickmanShort"
+        component={HachikoStickmanShort}
+        durationInFrames={804}
+        fps={30}
+        width={1080}
+        height={1920}
       />
       {SKILL_PRODUCTIONS.map((prod) => (
         <Composition
