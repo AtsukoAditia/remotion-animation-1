@@ -1020,7 +1020,105 @@ def generate_all_sfx():
         ctick.append(max(-0.95, min(0.95, 0.78 * (tick1 + 0.52 * tick2))))
     write_wav(SFX_OUT / "clock_tick.wav", ctick)
 
-    print(f"      -> 46 file SFX & BGM selesai di {SFX_OUT}")
+    # 47. cash_ding.wav (0.45s: bright incoming transfer / cha-ching chime 1568Hz -> 2093Hz)
+    dur = 0.45
+    n = int(SAMPLE_RATE * dur)
+    cding = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        # First metallic note: G6 (1568Hz)
+        env1 = min(1.0, t / 0.004) * math.exp(-t * 14.0)
+        n1 = (
+            0.56 * math.sin(2 * math.pi * 1568.0 * t)
+            + 0.28 * math.sin(2 * math.pi * 3136.0 * t)
+            + 0.14 * math.sin(2 * math.pi * 4704.0 * t)
+        ) * env1
+        # Second bright resolving note: C7 (2093Hz) starting at 0.105s
+        dt2 = max(0.0, t - 0.105)
+        env2 = (min(1.0, dt2 / 0.004) * math.exp(-dt2 * 10.5)) if t >= 0.105 else 0.0
+        n2 = (
+            0.62 * math.sin(2 * math.pi * 2093.0 * dt2)
+            + 0.30 * math.sin(2 * math.pi * 4186.0 * dt2)
+            + 0.16 * math.sin(2 * math.pi * 6279.0 * dt2)
+        ) * env2
+        fade = min(1.0, (dur - t) / 0.03)
+        cding.append(max(-0.95, min(0.95, 0.62 * (n1 + n2) * fade)))
+    write_wav(SFX_OUT / "cash_ding.wav", cding)
+
+    # 48. price_spike.wav (0.55s: 6 rapid ascending digital blips 400Hz -> 1400Hz)
+    dur = 0.55
+    n = int(SAMPLE_RATE * dur)
+    pspike = [0.0] * n
+    step_freqs = [400.0, 560.0, 740.0, 940.0, 1160.0, 1400.0]
+    step_spacing = 0.082
+    blip_dur = 0.078
+    for s_idx, freq in enumerate(step_freqs):
+        st_i = int(s_idx * step_spacing * SAMPLE_RATE)
+        blen = int(blip_dur * SAMPLE_RATE)
+        for j in range(blen):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.003) * math.exp(-dt * 28.0)
+            tone = (
+                0.70 * math.sin(2 * math.pi * freq * dt)
+                + 0.25 * math.sin(2 * math.pi * (freq * 2.0) * dt)
+                + 0.10 * math.sin(2 * math.pi * (freq * 3.0) * dt)
+            )
+            pspike[idx] += 0.55 * tone * env
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        fade = min(1.0, (dur - t) / 0.025)
+        pspike[i] = max(-0.95, min(0.95, pspike[i] * fade))
+    write_wav(SFX_OUT / "price_spike.wav", pspike)
+
+    # 49. alarm_crisis.wav (0.70s: heavy sub-bass thud + twin low warning pulses)
+    dur = 0.70
+    n = int(SAMPLE_RATE * dur)
+    acrisis, ph_sub = [], 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        # Sub-bass thud sweeping 115Hz -> 34Hz
+        f_sub = 34.0 + 81.0 * math.exp(-t * 9.0)
+        ph_sub += 2 * math.pi * f_sub / SAMPLE_RATE
+        thud = 0.78 * math.sin(ph_sub) * min(1.0, t / 0.005) * math.exp(-t * 4.5)
+        # Low ominous warning double-pulse (0.06..0.32s & 0.36..0.64s)
+        pulse_val = 0.0
+        for st, pdur, f_warn in [(0.06, 0.26, 175.0), (0.36, 0.28, 165.0)]:
+            dt = t - st
+            if 0.0 <= dt < pdur:
+                penv = math.sin(math.pi * (dt / pdur)) ** 0.7
+                warn_wave = (
+                    0.55 * math.sin(2 * math.pi * f_warn * dt)
+                    + 0.32 * math.sin(2 * math.pi * (f_warn * 1.5) * dt)
+                    + 0.18 * math.sin(2 * math.pi * (f_warn * 2.0) * dt)
+                )
+                pulse_val += 0.44 * warn_wave * penv
+        fade = min(1.0, (dur - t) / 0.04)
+        acrisis.append(max(-0.95, min(0.95, (thud + pulse_val) * fade)))
+    write_wav(SFX_OUT / "alarm_crisis.wav", acrisis)
+
+    # 50. paper_wind.wav (0.80s: smooth filtered noise sweep + paper flutter rustle)
+    dur = 0.80
+    n = int(SAMPLE_RATE * dur)
+    pwind, lp1, lp2 = [], 0.0, 0.0
+    rng = random.Random(6304)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        alpha_hi = 0.18 + 0.24 * math.sin(math.pi * p)
+        alpha_lo = 0.04 + 0.06 * math.sin(math.pi * p)
+        lp1 += alpha_hi * (noise - lp1)
+        lp2 += alpha_lo * (lp1 - lp2)
+        bp = lp1 - lp2 * 0.75
+        flutter = 0.68 + 0.32 * math.sin(2 * math.pi * 13.5 * t) * math.sin(2 * math.pi * 21.0 * t + 0.8)
+        env = (math.sin(math.pi * p) ** 1.05) * min(1.0, t / 0.04) * min(1.0, (dur - t) / 0.06)
+        pwind.append(max(-0.95, min(0.95, 1.15 * bp * flutter * env)))
+    write_wav(SFX_OUT / "paper_wind.wav", pwind)
+
+    print(f"      -> 50 file SFX & BGM selesai di {SFX_OUT}")
 
 
 def _pure_python_mp3_duration(path: Path) -> float:
@@ -1193,8 +1291,8 @@ async def build_all_audio(
 
     # Padding designed for snappy <= 2 min pacing while TransitionSeries overlaps NEVER clip dialogue
     scene_lead_pad = int(0.14 * fps)
-    gap_between_lines = int(0.22 * fps) if is_fast_pacing else int(0.14 * fps)
-    default_tail_pad = int(0.32 * fps) if is_fast_pacing else int(0.24 * fps)
+    gap_between_lines = int(0.18 * fps) if is_fast_pacing else int(0.14 * fps)
+    default_tail_pad = int(0.28 * fps) if is_fast_pacing else int(0.24 * fps)
 
     sem = asyncio.Semaphore(6)
     tasks = []

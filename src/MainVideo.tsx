@@ -78,7 +78,7 @@ const SingleScene: React.FC<{
   options: StudioOptions;
   transitionFrames: number;
   uidPrefix?: string;
-  hudMode?: 'survival' | 'timestop';
+  hudMode?: 'survival' | 'timestop' | 'inflation';
 }> = ({ scene, options, transitionFrames, uidPrefix = '', hudMode = 'survival' }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -312,6 +312,17 @@ const SingleScene: React.FC<{
       }
     : scene.hud;
 
+  const resolvedInflationHud = scene.inflationHud
+    ? {
+        ...scene.inflationHud,
+        ...(activeBeat.inflationHud ?? {}),
+      }
+    : undefined;
+
+  const activeFloatingLabel =
+    activeBeat.floatingLabel ??
+    (beatIdx >= 1 && scene.floatingLabelBeat2 ? scene.floatingLabelBeat2 : scene.floatingLabel);
+
   // Mini pop-up info card animation
   const infoCardPop = activeBeat.infoCard
     ? spring({
@@ -425,12 +436,27 @@ const SingleScene: React.FC<{
       ? interpolate(moveEase, [0, 1], [resolvedActor.y, resolvedActor.moveToY])
       : resolvedActor.y
     : 650;
+  const currentNpcX = resolvedNpc
+    ? resolvedNpc.moveToX !== undefined
+      ? interpolate(moveEase, [0, 1], [resolvedNpc.x, resolvedNpc.moveToX])
+      : resolvedNpc.x
+    : 1280;
+  const currentNpcY = resolvedNpc
+    ? resolvedNpc.moveToY !== undefined
+      ? interpolate(moveEase, [0, 1], [resolvedNpc.y, resolvedNpc.moveToY])
+      : resolvedNpc.y
+    : 650;
 
   const badgePop = spring({ frame: frame - 8, fps, config: { damping: 12, stiffness: 180 } });
+  const badgeBeatPop =
+    beatIdx >= 1 && (activeBeat.floatingLabel || scene.floatingLabelBeat2)
+      ? spring({ frame: beatLocalFrame, fps, config: { damping: 11, stiffness: 210 } })
+      : badgePop;
   const badgeStyleMap = {
     gold: { bg: '#F59E0B', border: '#FEF08A', text: '#111827', glow: '0 0 28px rgba(245,158,11,0.7)' },
     danger: { bg: '#DC2626', border: '#FCA5A5', text: '#FFFFFF', glow: '0 0 28px rgba(220,38,38,0.7)' },
     neutral: { bg: '#334155', border: '#94A3B8', text: '#F8FAFC', glow: 'none' },
+    gray: { bg: '#4B5563', border: '#9CA3AF', text: '#F3F4F6', glow: 'none' },
   };
 
   // Dynamic time badge (supports Scene 14 Beat 1 -> Beat 2 flip + Part 3 & Part 4 rapid year counters!)
@@ -736,16 +762,16 @@ const SingleScene: React.FC<{
         )}
 
         {/* World-Anchored Floating Badge (Stays locked above head during camera zoom & movement!) */}
-        {scene.floatingLabel && resolvedActor && (
+        {activeFloatingLabel && resolvedActor && (
           <div
             style={{
               position: 'absolute',
               left: currentActorX,
               top: currentActorY - 235 * (resolvedActor.scale ?? 1),
-              transform: `translate(-50%, -50%) scale(${badgePop})`,
-              backgroundColor: badgeStyleMap[scene.floatingLabel.color].bg,
-              border: `3px solid ${badgeStyleMap[scene.floatingLabel.color].border}`,
-              color: badgeStyleMap[scene.floatingLabel.color].text,
+              transform: `translate(-50%, -50%) scale(${badgeBeatPop})`,
+              backgroundColor: badgeStyleMap[activeFloatingLabel.color].bg,
+              border: `3px solid ${badgeStyleMap[activeFloatingLabel.color].border}`,
+              color: badgeStyleMap[activeFloatingLabel.color].text,
               padding: '10px 26px',
               borderRadius: 999,
               fontSize: 26,
@@ -753,10 +779,35 @@ const SingleScene: React.FC<{
               letterSpacing: 0.9,
               whiteSpace: 'nowrap',
               fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, sans-serif',
-              boxShadow: badgeStyleMap[scene.floatingLabel.color].glow,
+              boxShadow: badgeStyleMap[activeFloatingLabel.color].glow,
             }}
           >
-            {scene.floatingLabel.text}
+            {activeFloatingLabel.text}
+          </div>
+        )}
+
+        {/* World-Anchored NPC Badge (e.g. TABUNGAN 10 THN: HANCUR above Dodi) */}
+        {scene.npcFloatingLabel && resolvedNpc && (
+          <div
+            style={{
+              position: 'absolute',
+              left: currentNpcX,
+              top: currentNpcY - 225 * (resolvedNpc.scale ?? 1),
+              transform: `translate(-50%, -50%) scale(${badgePop})`,
+              backgroundColor: badgeStyleMap[scene.npcFloatingLabel.color].bg,
+              border: `3px solid ${badgeStyleMap[scene.npcFloatingLabel.color].border}`,
+              color: badgeStyleMap[scene.npcFloatingLabel.color].text,
+              padding: '8px 20px',
+              borderRadius: 999,
+              fontSize: 21,
+              fontWeight: 900,
+              letterSpacing: 0.7,
+              whiteSpace: 'nowrap',
+              fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, sans-serif',
+              boxShadow: badgeStyleMap[scene.npcFloatingLabel.color].glow,
+            }}
+          >
+            {scene.npcFloatingLabel.text}
           </div>
         )}
       </div>
@@ -841,6 +892,7 @@ const SingleScene: React.FC<{
         timeBadge={activeTimeBadge}
         hud={resolvedHud}
         hudMode={hudMode}
+        inflationHud={resolvedInflationHud}
         isTimeFrozen={worldFrozen}
         enabled={options.showHud && !scene.hideHud}
         beatProgress={beatProgress}
@@ -854,17 +906,17 @@ const SingleScene: React.FC<{
       />
 
       {/* FLOATING BADGE FOR ZERO-CHARACTER SCENES (Part 4 Scenes 5-8) */}
-      {scene.floatingLabel && !resolvedActor && (
+      {activeFloatingLabel && !resolvedActor && (
         <div
           style={{
             position: 'absolute',
-            left: scene.floatingLabel.x ?? 42,
-            top: scene.floatingLabel.y ?? 116,
-            transform: `scale(${badgePop})`,
+            left: activeFloatingLabel.x ?? 42,
+            top: activeFloatingLabel.y ?? 116,
+            transform: `scale(${badgeBeatPop})`,
             transformOrigin: 'top left',
-            backgroundColor: badgeStyleMap[scene.floatingLabel.color].bg,
-            border: `3px solid ${badgeStyleMap[scene.floatingLabel.color].border}`,
-            color: badgeStyleMap[scene.floatingLabel.color].text,
+            backgroundColor: badgeStyleMap[activeFloatingLabel.color].bg,
+            border: `3px solid ${badgeStyleMap[activeFloatingLabel.color].border}`,
+            color: badgeStyleMap[activeFloatingLabel.color].text,
             padding: '8px 22px',
             borderRadius: 999,
             fontSize: 22,
@@ -872,11 +924,11 @@ const SingleScene: React.FC<{
             letterSpacing: 0.9,
             whiteSpace: 'nowrap',
             fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, sans-serif',
-            boxShadow: badgeStyleMap[scene.floatingLabel.color].glow,
+            boxShadow: badgeStyleMap[activeFloatingLabel.color].glow,
             pointerEvents: 'none',
           }}
         >
-          {scene.floatingLabel.text}
+          {activeFloatingLabel.text}
         </div>
       )}
 
@@ -1042,24 +1094,54 @@ const SingleScene: React.FC<{
         )
       )}
 
-      {/* AUDIO: SCENE BGM */}
-      {scene.bgm && (
-        <Audio
-          src={staticFile(`generated/sfx/${scene.bgm}.wav`)}
-          volume={
-            scene.bgmFadeOut
-              ? (f) =>
-                  interpolate(
-                    f,
-                    [Math.max(0, scene.durationInFrames - 72), Math.max(1, scene.durationInFrames - 4)],
-                    [0.26, 0],
-                    { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
-                  )
-              : 0.26
-          }
-          loop
-        />
-      )}
+      {/* AUDIO: SCENE BGM (supports optional hard-cut to bgmBeat2 on Beat 2!) */}
+      {scene.bgm &&
+        (scene.bgmBeat2 && scene.dialogues.length > 1 ? (
+          <>
+            <Sequence from={0} durationInFrames={Math.max(1, scene.dialogues[1].startFrame)}>
+              <Audio src={staticFile(`generated/sfx/${scene.bgm}.wav`)} volume={0.26} loop />
+            </Sequence>
+            <Sequence
+              from={scene.dialogues[1].startFrame}
+              durationInFrames={Math.max(1, scene.durationInFrames - scene.dialogues[1].startFrame)}
+            >
+              <Audio
+                src={staticFile(`generated/sfx/${scene.bgmBeat2}.wav`)}
+                volume={
+                  scene.bgmFadeOut
+                    ? (f) =>
+                        interpolate(
+                          f,
+                          [
+                            Math.max(0, scene.durationInFrames - scene.dialogues[1].startFrame - 72),
+                            Math.max(1, scene.durationInFrames - scene.dialogues[1].startFrame - 4),
+                          ],
+                          [0.26, 0],
+                          { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
+                        )
+                    : 0.26
+                }
+                loop
+              />
+            </Sequence>
+          </>
+        ) : (
+          <Audio
+            src={staticFile(`generated/sfx/${scene.bgm}.wav`)}
+            volume={
+              scene.bgmFadeOut
+                ? (f) =>
+                    interpolate(
+                      f,
+                      [Math.max(0, scene.durationInFrames - 72), Math.max(1, scene.durationInFrames - 4)],
+                      [0.26, 0],
+                      { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
+                    )
+                : 0.26
+            }
+            loop
+          />
+        ))}
 
       {/* AUDIO: VOICEOVER + PRIMARY SFX + MULTI-BEAT SFX EVENTS */}
       {scene.dialogues.map((dlg, idx) => (
@@ -1116,7 +1198,7 @@ interface TimelineEntry {
   uidPrefix: string;
   scene: SceneItem;
   defaultTFrames: number;
-  hudMode?: 'survival' | 'timestop';
+  hudMode?: 'survival' | 'timestop' | 'inflation';
 }
 
 const buildSingleTimelineEntries = (tl: TimelineData, partIdx: number): TimelineEntry[] =>

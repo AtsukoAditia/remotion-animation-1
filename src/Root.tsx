@@ -7,6 +7,7 @@ import timelinePart2Raw from './generated/timeline_part2.json';
 import timelinePart3Raw from './generated/timeline_part3.json';
 import timelinePart4Raw from './generated/timeline_part4.json';
 import timelineOneshotTimestopRaw from './generated/timeline_oneshot_timestop.json';
+import timelineOneshot10MiliarRaw from './generated/timeline_oneshot_10miliar.json';
 import { TimelineData } from './types';
 import {
   CharacterShowcase,
@@ -26,9 +27,11 @@ const timelinePart2 = timelinePart2Raw as unknown as TimelineData;
 const timelinePart3 = timelinePart3Raw as unknown as TimelineData;
 const timelinePart4 = timelinePart4Raw as unknown as TimelineData;
 const timelineOneshotTimestop = timelineOneshotTimestopRaw as unknown as TimelineData;
+const timelineOneshot10Miliar = timelineOneshot10MiliarRaw as unknown as TimelineData;
 
 const ONESHOTS: { idPrefix: string; timeline: TimelineData }[] = [
   { idPrefix: 'OneshotTimestop', timeline: timelineOneshotTimestop },
+  { idPrefix: 'Oneshot10Miliar', timeline: timelineOneshot10Miliar },
 ];
 
 const CHAPTERS: { partNum: number; timeline: TimelineData }[] = [

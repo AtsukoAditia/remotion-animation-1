@@ -33,6 +33,8 @@ export const ParticleSystem: React.FC<{
         : 22
       : preset === 'sparks'
       ? 30
+      : preset === 'money_bills'
+      ? 32
       : 28;
 
   return (
@@ -215,6 +217,52 @@ export const ParticleSystem: React.FC<{
                   opacity="0.72"
                 />
               )}
+            </g>
+          );
+        }
+
+        if (preset === 'money_bills') {
+          const speedX = 5.2 + r2 * 4.5;
+          const driftY = 1.6 + r3 * 2.2;
+          const x = ((r1 * 2120 + frame * speedX) % 2120) - 100;
+          const y = ((r2 * 1240 + frame * driftY + Math.sin(frame * 0.055 + i * 1.4) * 55) % 1200) - 60;
+          const rot = (frame * (2.2 + r3 * 2.8) + i * 37) % 360;
+          const tumbleY = 0.45 + 0.55 * Math.abs(Math.cos(frame * 0.08 + i * 1.3));
+          const billScale = 0.72 + r3 * 0.48;
+          const isRedBill = i % 2 === 0;
+          const billBg = isRedBill ? '#FCA5A5' : '#93C5FD';
+          const billBorder = isRedBill ? '#991B1B' : '#1E40AF';
+          const billAccent = isRedBill ? '#DC2626' : '#2563EB';
+          return (
+            <g
+              key={i}
+              transform={`translate(${x}, ${y}) rotate(${rot}) scale(${billScale}, ${billScale * tumbleY})`}
+              opacity={0.78}
+            >
+              <rect
+                x="-28"
+                y="-13"
+                width="56"
+                height="26"
+                rx="3"
+                fill={billBg}
+                stroke={billBorder}
+                strokeWidth="2"
+              />
+              <rect
+                x="-22"
+                y="-8"
+                width="44"
+                height="16"
+                rx="2"
+                fill="none"
+                stroke={billAccent}
+                strokeWidth="1.2"
+                opacity="0.7"
+              />
+              <ellipse cx="-8" cy="0" rx="6" ry="6.5" fill={billAccent} opacity="0.55" />
+              <line x1="4" y1="-4" x2="18" y2="-4" stroke={billBorder} strokeWidth="2" opacity="0.65" />
+              <line x1="4" y1="3" x2="15" y2="3" stroke={billBorder} strokeWidth="2" opacity="0.5" />
             </g>
           );
         }

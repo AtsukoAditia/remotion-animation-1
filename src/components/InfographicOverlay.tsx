@@ -5,6 +5,65 @@ import { InfographicSpec } from '../types';
 const renderSurvivalIcon = (kind: 'good' | 'bad', index: number, text = '') => {
   const lower = text.toLowerCase();
 
+  // Hyperinflation Economic Infographic Icons
+  if (lower.includes('beras') || lower.includes('pangan')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <rect x="8" y="8" width="24" height="26" rx="5" fill="#FEF3C7" stroke="#D97706" strokeWidth="2.5" />
+        <text x="20" y="24" fill="#92400E" fontSize="6.5" fontWeight="900" textAnchor="middle">
+          BERAS
+        </text>
+      </svg>
+    );
+  }
+  if (lower.includes('pabrik') || lower.includes('berhenti')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <path d="M 6 33 L 6 18 L 15 23 L 15 17 L 25 23 L 25 14 L 34 14 L 34 33 Z" fill="#64748B" stroke="#E2E8F0" strokeWidth="2" />
+        <rect x="27" y="7" width="5" height="7" fill="#94A3B8" />
+        <line x1="9" y1="31" x2="31" y2="9" stroke="#FACC15" strokeWidth="3.5" strokeLinecap="round" />
+      </svg>
+    );
+  }
+  if (lower.includes('pasokan') || lower.includes('langka')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <rect x="8" y="12" width="24" height="20" rx="4" fill="#1E293B" stroke="#FBBF24" strokeWidth="2.5" strokeDasharray="4 3" />
+        <path d="M 20 17 L 20 27 M 15 23 L 20 28 L 25 23" stroke="#F87171" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    );
+  }
+  if (lower.includes('10 miliar') || lower.includes('pegang')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <rect x="6" y="15" width="24" height="14" rx="3" fill="#FCA5A5" stroke="#991B1B" strokeWidth="2" />
+        <rect x="10" y="10" width="24" height="14" rx="3" fill="#EF4444" stroke="#FEF08A" strokeWidth="2" />
+        <text x="22" y="20" fill="#FEF08A" fontSize="8" fontWeight="900" textAnchor="middle">
+          10M
+        </text>
+      </svg>
+    );
+  }
+  if (lower.includes('1000x') || lower.includes('naikkan harga')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <polyline points="7,30 16,22 22,25 32,9" stroke="#EF4444" strokeWidth="4" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        <polyline points="24,9 32,9 32,17" stroke="#EF4444" strokeWidth="4" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    );
+  }
+  if (lower.includes('rupiah') || lower.includes('= nol')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <rect x="6" y="12" width="28" height="16" rx="3" fill="#94A3B8" stroke="#E2E8F0" strokeWidth="2" />
+        <text x="20" y="23" fill="#1E293B" fontSize="9.5" fontWeight="900" textAnchor="middle">
+          Rp0
+        </text>
+        <line x1="9" y1="30" x2="31" y2="10" stroke="#EF4444" strokeWidth="3.5" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
   // Time-Stop Physics vs Anime Icons
   if (lower.includes('melihat') || lower.includes('cahaya') || lower.includes('buta')) {
     const isBlocked = lower.includes('buta') || lower.includes('berhenti');

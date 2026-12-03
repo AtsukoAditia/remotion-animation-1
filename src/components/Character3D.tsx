@@ -398,6 +398,34 @@ const computePoseKinematics = (
     leftForearmRot = -12;
     rightArmRot = -66 + Math.sin(frame * 0.16) * 4;
     rightForearmRot = -44;
+  } else if (p === 'phone_rich') {
+    leftArmRot = 18;
+    leftForearmRot = -24;
+    rightArmRot = -62 + Math.sin(frame * 0.1) * 2.5;
+    rightForearmRot = -70;
+  } else if (p === 'throw_lanyard') {
+    const toss = Math.sin(frame * 0.24) * 10;
+    leftArmRot = 132 + toss;
+    leftForearmRot = 22;
+    rightArmRot = -146 - toss;
+    rightForearmRot = -18;
+  } else if (p === 'shock_price') {
+    const tremble = Math.sin(frame * 0.48) * 3.5;
+    leftArmRot = 114 + tremble;
+    leftForearmRot = 88;
+    rightArmRot = -114 - tremble;
+    rightForearmRot = -88;
+  } else if (p === 'hold_worthless_cash') {
+    leftArmRot = 30;
+    leftForearmRot = -72;
+    rightArmRot = -30;
+    rightForearmRot = 72;
+  } else if (p === 'hold_passbook') {
+    const shiver = Math.sin(frame * 0.56) * 2.5;
+    leftArmRot = 28 + shiver;
+    leftForearmRot = -76;
+    rightArmRot = -28 - shiver;
+    rightForearmRot = 76;
   }
 
   const bedTilt = p === 'wake_shock_bed' ? interpolate(wakeSpring, [0, 1], [-72, 2]) : 0;
@@ -412,6 +440,12 @@ const computePoseKinematics = (
       ? -10
       : p === 'peaceful_chair'
       ? -13
+      : p === 'shock_price'
+      ? -10.5
+      : p === 'throw_lanyard'
+      ? -4.5
+      : p === 'hold_worthless_cash' || p === 'hold_passbook'
+      ? 5.5
       : p === 'write_journal'
       ? 8.5
       : p === 'seal_steel_box'
@@ -587,12 +621,41 @@ export const Character3D: React.FC<Character3DProps> = ({
     const jumpPeak = Math.sin(Math.min(1, wakeSpring) * Math.PI);
     squashY = 1 + jumpPeak * 0.11;
     squashX = 1 - jumpPeak * 0.07;
-  } else if (pose === 'confused_shrug' || pose === 'celebrate' || pose === 'thumbs_up' || pose === 'flex_healthy' || pose === 'wave') {
+  } else if (pose === 'shock_price') {
+    const recoilPop = spring({
+      frame: Math.max(0, effectiveTalkFrame),
+      fps,
+      config: { damping: 9, stiffness: 215 },
+    });
+    const recoilArc = Math.sin(Math.min(1, recoilPop) * Math.PI);
+    squashY = 1 - recoilArc * 0.065;
+    squashX = 1 + recoilArc * 0.055;
+  } else if (
+    pose === 'confused_shrug' ||
+    pose === 'celebrate' ||
+    pose === 'throw_lanyard' ||
+    pose === 'thumbs_up' ||
+    pose === 'flex_healthy' ||
+    pose === 'wave'
+  ) {
     const popProg = spring({ frame: Math.max(0, effectiveTalkFrame), fps, config: { damping: 12, stiffness: 165 } });
     const arc = Math.sin(Math.min(1, popProg) * Math.PI);
     squashY = 1 + arc * 0.055;
     squashX = 1 - arc * 0.04;
   }
+
+  const shockRecoilX =
+    pose === 'shock_price'
+      ? interpolate(
+          spring({
+            frame: Math.max(0, effectiveTalkFrame),
+            fps,
+            config: { damping: 9, stiffness: 195 },
+          }),
+          [0, 1],
+          [0, -18 * actor.facing]
+        )
+      : 0;
 
   const isHurtSeated = pose === 'cut_metal_hurt' && actor.mood === 'panic';
   const isPeacefulClosed =
@@ -624,7 +687,7 @@ export const Character3D: React.FC<Character3DProps> = ({
 
   const totalY =
     baseY + entranceY + walkBob + talkBounce + breathe * 2.2 + panicTremorY + bedOffsetY + relaxOffsetY + crouchOffsetY;
-  const totalX = baseX + entranceX + panicTremorX + bedOffsetX;
+  const totalX = baseX + entranceX + panicTremorX + bedOffsetX + shockRecoilX;
   const scale = (actor.scale ?? 1) * entranceScale;
 
   // Secondary motion: head tilt, hair bounce, drawstring sway, look sweep
@@ -946,6 +1009,63 @@ export const Character3D: React.FC<Character3DProps> = ({
       </g>
     );
   };
+
+  const renderPhoneRichProp = () => (
+    <g transform={`translate(-4, 72) rotate(${-rightArmRot - rightForearmRot + 10})`}>
+      <polygon
+        points="-10,-26 10,-26 52,-128 -36,-116"
+        fill={actor.mood === 'worried' ? '#EF4444' : '#FACC15'}
+        opacity={actor.mood === 'worried' ? 0.24 : 0.34 + 0.08 * Math.sin(frame * 0.16)}
+      />
+      <circle
+        cx="0"
+        cy="-12"
+        r="34"
+        fill={actor.mood === 'worried' ? '#EF4444' : '#FACC15'}
+        opacity={actor.mood === 'worried' ? 0.22 : 0.32}
+      />
+      <rect x="-15" y="-36" width="30" height="52" rx="5" fill="#0F172A" stroke="#FACC15" strokeWidth="2.5" />
+      <rect
+        x="-12"
+        y="-31"
+        width="24"
+        height="42"
+        rx="3"
+        fill={actor.mood === 'worried' ? '#EF4444' : '#FDE047'}
+      />
+      <g transform={`scale(${actor.facing}, 1)`}>
+        <text x="0" y="-7" fill="#0F172A" fontSize="9.5" fontWeight="900" textAnchor="middle">
+          10M
+        </text>
+      </g>
+    </g>
+  );
+
+  const renderThrowLanyardProp = () => (
+    <g transform={`translate(0, 76) rotate(${-rightArmRot - rightForearmRot})`}>
+      <g
+        transform={`translate(${6 + Math.sin(frame * 0.14) * 14}, ${
+          -42 - Math.abs(Math.sin(frame * 0.085)) * 78
+        }) rotate(${Math.sin(frame * 0.2) * 24})`}
+      >
+        <path
+          d="M -6 0 Q -20 -36 4 -62 Q 22 -38 8 0"
+          stroke="#EF4444"
+          strokeWidth="5"
+          fill="none"
+          strokeLinecap="round"
+        />
+        <rect x="-16" y="0" width="32" height="44" rx="4" fill="#FFFFFF" stroke="#1E293B" strokeWidth="2.5" />
+        <rect x="-16" y="0" width="32" height="11" rx="3" fill="#0284C7" />
+        <circle cx="0" cy="23" r="6" fill="#64748B" />
+        <g transform={`scale(${actor.facing}, 1)`}>
+          <text x="0" y="38" fill="#0F172A" fontSize="8" fontWeight="900" textAnchor="middle">
+            ID
+          </text>
+        </g>
+      </g>
+    </g>
+  );
 
   const renderPhonePropFront = () => {
     const mode = actor.phoneScreen ?? 'default';
@@ -1442,6 +1562,17 @@ export const Character3D: React.FC<Character3DProps> = ({
             strokeLinecap="round"
           />
 
+          {pose === 'phone_rich' && (
+            <ellipse
+              cx="4"
+              cy="18"
+              rx="50"
+              ry="46"
+              fill={actor.mood === 'worried' ? '#EF4444' : '#FACC15'}
+              opacity={actor.mood === 'worried' ? 0.16 : 0.24 + 0.06 * Math.sin(frame * 0.15)}
+            />
+          )}
+
           {renderFrontFace()}
 
           <g transform={`translate(0, ${hairBounce})`}>
@@ -1530,6 +1661,51 @@ export const Character3D: React.FC<Character3DProps> = ({
             {/* Red Cross Medical Diagram on Right Page */}
             <rect x="24" y="4" width="12" height="22" rx="2" fill="#EF4444" />
             <rect x="19" y="9" width="22" height="12" rx="2" fill="#EF4444" />
+          </g>
+        )}
+
+        {/* Thick Stack of Worthless Banknotes (10 Miliar Inflation Scene 7) */}
+        {pose === 'hold_worthless_cash' && (
+          <g transform="translate(0, 82)" filter={`url(#${gShadow})`}>
+            {/* Drooping Stack of Dull Red & Blue Bills */}
+            <g transform="rotate(-6)">
+              <rect x="-52" y="-12" width="104" height="44" rx="5" fill="#93C5FD" stroke="#1E40AF" strokeWidth="2.5" />
+              <rect x="-50" y="-20" width="100" height="42" rx="5" fill="#FCA5A5" stroke="#991B1B" strokeWidth="2.5" />
+              <rect x="-48" y="-27" width="96" height="40" rx="5" fill="#EF4444" stroke="#7F1D1D" strokeWidth="2.5" />
+              <rect x="-12" y="-28" width="24" height="54" rx="2" fill="#F8FAFC" opacity="0.92" stroke="#94A3B8" strokeWidth="1.5" />
+              <rect x="-32" y="-17" width="64" height="18" rx="4" fill="#7F1D1D" stroke="#FEF08A" strokeWidth="1.5" />
+              <g transform={`scale(${actor.facing}, 1)`}>
+                <text x="0" y="-4" fill="#FEF08A" fontSize="11.5" fontWeight="900" textAnchor="middle">
+                  Rp100RB
+                </text>
+              </g>
+            </g>
+            {/* Loose drooping bill slipping off the stack */}
+            <g transform={`translate(${26 + Math.sin(frame * 0.14) * 5}, ${22 + Math.cos(frame * 0.14) * 4}) rotate(22)`}>
+              <rect x="-22" y="-10" width="44" height="20" rx="3" fill="#FCA5A5" stroke="#991B1B" strokeWidth="2" />
+            </g>
+          </g>
+        )}
+
+        {/* Open Bank Savings Passbook Showing Plunging Savings Value (Scene 6) */}
+        {pose === 'hold_passbook' && (
+          <g transform="translate(0, 72)" filter={`url(#${gShadow})`}>
+            <polygon points="-58,-14 0,-6 0,44 -54,36" fill="#1E3A8A" stroke="#0F172A" strokeWidth="3" />
+            <polygon points="0,-6 58,-14 54,36 0,44" fill="#2563EB" stroke="#0F172A" strokeWidth="3" />
+            <polygon points="-50,-10 -3,-4 -3,38 -48,31" fill="#F8FAFC" />
+            <polygon points="3,-4 50,-10 48,31 3,38" fill="#FFFFFF" />
+            {/* Left Page Passbook Lines */}
+            <line x1="-42" y1="3" x2="-12" y2="6" stroke="#64748B" strokeWidth="2.5" />
+            <line x1="-42" y1="13" x2="-12" y2="16" stroke="#64748B" strokeWidth="2.5" />
+            <line x1="-42" y1="23" x2="-16" y2="25" stroke="#94A3B8" strokeWidth="2.5" />
+            {/* Right Page Steep Red Crash Line */}
+            <polyline points="10,4 22,6 30,24 44,30" stroke="#DC2626" strokeWidth="3.8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <g transform={`scale(${actor.facing}, 1)`}>
+              <rect x="-42" y="-32" width="84" height="16" rx="4" fill="#0F172A" stroke="#38BDF8" strokeWidth="1.5" />
+              <text x="0" y="-20" fill="#E0F2FE" fontSize="10" fontWeight="900" textAnchor="middle">
+                TABUNGAN
+              </text>
+            </g>
           </g>
         )}
 
@@ -1667,6 +1843,8 @@ export const Character3D: React.FC<Character3DProps> = ({
               <g transform={`translate(0, 82) rotate(${rightForearmRot})`}>
                 <rect x="-16" y="-6" width="32" height="72" rx="16" fill={`url(#${gSkin})`} />
                 <ellipse cx="0" cy="76" rx="15" ry="17" fill={`url(#${gSkin})`} />
+                {pose === 'phone_rich' && renderPhoneRichProp()}
+                {pose === 'throw_lanyard' && renderThrowLanyardProp()}
                 {pose === 'workout_dumbbell' && renderDumbbellProp()}
                 {pose === 'brush_teeth' && renderToothbrushProp()}
                 {pose === 'thumbs_up' && (
@@ -1687,6 +1865,10 @@ export const Character3D: React.FC<Character3DProps> = ({
                 <ellipse cx="0" cy="82" rx="16" ry="18" fill={`url(#${gSkin})`} />
 
                 {pose === 'phone_check' && renderPhonePropFront()}
+
+                {pose === 'phone_rich' && renderPhoneRichProp()}
+
+                {pose === 'throw_lanyard' && renderThrowLanyardProp()}
 
                 {pose === 'thumbs_up' && (
                   <g transform={`translate(6, 78) rotate(${-rightArmRot - rightForearmRot})`}>

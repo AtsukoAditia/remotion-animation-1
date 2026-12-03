@@ -1,0 +1,679 @@
+{
+  "seriesTitle": "SEMUA ORANG DAPET Rp10 MILIAR GRATIS! KAYA ATAU MISKIN?",
+  "partLabel": "@ANDAIKANMISALNYA · ONE-SHOT",
+  "ctaText": "Barang pertama apa yang bakal lu borong duluan? Komen 👇",
+  "brandHandle": "@andaikanmisalnya",
+  "hudMode": "inflation",
+  "pacing": "fast",
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultVoice": "id-ID-ArdiNeural",
+  "defaultCharacter": "mc_adit",
+  "scenes": [
+    {
+      "id": "scene_01_hook_10miliar",
+      "background": "indo_bedroom_mbanking",
+      "timeBadge": "HARI KE-1 · 07.00",
+      "bgm": "bgm_chill",
+      "bgmBeat2": "bgm_tense",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(255, 228, 160, 0.08)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.34
+      },
+      "hud": {
+        "age": 22,
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "inflation"
+      },
+      "inflationHud": {
+        "saldo": "Rp10.000.000.000",
+        "noodlePrice": "Rp3.500",
+        "status": "normal"
+      },
+      "floatingLabel": {
+        "text": "SALDO +Rp10 MILIAR!",
+        "color": "gold"
+      },
+      "floatingLabelBeat2": {
+        "text": "AUTO MISKIN",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Kalau semua orang di negara ini besok dapet sepuluh miliar gratis, menurut lu semua jadi kaya?",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "cash_ding",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.15,
+            "panXFrom": 0,
+            "panXTo": -12,
+            "panYFrom": 10,
+            "panYTo": -14,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.4,
+            "midShot": {
+              "atProgress": 0.48,
+              "zoomTo": 1.32,
+              "panXTo": -20,
+              "panYTo": -26,
+              "tiltDeg": 0,
+              "dofBlurBg": 1.5
+            }
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 680,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "casual_tee",
+            "mood": "shock",
+            "pose": "phone_rich",
+            "lookX": 0.45,
+            "lookY": 0.28,
+            "beardLevel": 0,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.45,
+              "mood": "smirk",
+              "lookX": 0.25,
+              "lookY": 0.18
+            }
+          }
+        },
+        {
+          "text": "Justru kita semua langsung miskin.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "alarm_crisis",
+          "shot": {
+            "zoomFrom": 1.32,
+            "zoomTo": 1.48,
+            "panXFrom": -20,
+            "panXTo": -30,
+            "panYFrom": -26,
+            "panYTo": -42,
+            "tiltDeg": -2,
+            "shakeIntensity": 6,
+            "dofBlurBg": 2.2
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 700,
+            "y": 650,
+            "scale": 1.02,
+            "outfit": "casual_tee",
+            "mood": "worried",
+            "pose": "phone_rich",
+            "lookX": 0,
+            "lookY": -0.05,
+            "beardLevel": 0,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_02_resign_massal",
+      "background": "asia_city_resign_rush",
+      "timeBadge": "JAM KE-1 · EUFORIA",
+      "bgm": "bgm_chill",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(253, 224, 71, 0.07)",
+        "rimColor": "#FDE68A",
+        "vignette": 0.34
+      },
+      "hud": {
+        "age": 22,
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "inflation"
+      },
+      "inflationHud": {
+        "saldo": "Rp10.000.000.000",
+        "noodlePrice": "Rp25.000",
+        "status": "normal"
+      },
+      "floatingLabel": {
+        "text": "RESIGN MASSAL!",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Jam pertama, seluruh Asia langsung pesta. Karyawan resign massal, sopir truk berhenti kirim barang, dan jutaan orang serentak menyerbu toko buat borong segalanya.",
+          "rate": "+11%",
+          "pitch": "-1Hz",
+          "sfx": "pop",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.18,
+            "panXFrom": 110,
+            "panXTo": -95,
+            "panYFrom": 6,
+            "panYTo": -14,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.8
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 650,
+            "moveToX": 820,
+            "y": 655,
+            "scale": 1.0,
+            "outfit": "casual_tee",
+            "mood": "smirk",
+            "pose": "point_camera",
+            "lookX": 0.55,
+            "lookY": -0.05,
+            "beardLevel": 0,
+            "entrance": "slide_left"
+          },
+          "npc": {
+            "characterId": "npc_dodi",
+            "view": "front",
+            "facing": -1,
+            "x": 1245,
+            "y": 655,
+            "scale": 1.0,
+            "outfit": "smart_shirt",
+            "mood": "happy",
+            "pose": "throw_lanyard",
+            "lookX": -0.25,
+            "lookY": -0.35,
+            "beardLevel": 0,
+            "entrance": "pop_up"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_03_48jam_mie_jutaan",
+      "background": "martjaya_empty_noodle",
+      "timeBadge": "JAM KE-48 · RAK LUDES",
+      "bgm": "bgm_tense",
+      "transition": "wipe",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(239, 68, 68, 0.08)",
+        "rimColor": "#F87171",
+        "vignette": 0.44
+      },
+      "hud": {
+        "age": 22,
+        "phys": 95,
+        "mental": 75,
+        "power": true,
+        "mode": "inflation"
+      },
+      "inflationHud": {
+        "saldo": "Rp10.000.000.000",
+        "noodlePrice": "Rp5.000.000",
+        "status": "hyper"
+      },
+      "floatingLabel": {
+        "text": "1 MIE = Rp5.000.000!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Tapi dalam empat puluh delapan jam, semua barang ludes total! Karena nggak ada lagi yang mau kerja produksi dan distribusi, harga sebungkus mie instan langsung melonjak jadi jutaan rupiah.",
+          "rate": "+11%",
+          "pitch": "-1Hz",
+          "sfx": "price_spike",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.16,
+            "panXFrom": 130,
+            "panXTo": -90,
+            "panYFrom": 6,
+            "panYTo": -16,
+            "tiltDeg": 0.6,
+            "dofBlurBg": 1.2,
+            "midShot": {
+              "atProgress": 0.48,
+              "zoomTo": 1.32,
+              "panXTo": -145,
+              "panYTo": -26,
+              "tiltDeg": -1.4,
+              "shakeIntensity": 5,
+              "dofBlurBg": 3.5
+            }
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 690,
+            "y": 655,
+            "scale": 1.0,
+            "outfit": "casual_hoodie",
+            "mood": "shock",
+            "pose": "shock_price",
+            "lookX": 0.7,
+            "lookY": -0.22,
+            "beardLevel": 0,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_04_infografis_hiperinflasi",
+      "background": "inflation_blueprint_dark",
+      "timeBadge": "FAKTA EKONOMI",
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(239, 68, 68, 0.06)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.44
+      },
+      "hud": {
+        "age": 22,
+        "phys": 95,
+        "mental": 70,
+        "power": true,
+        "mode": "inflation"
+      },
+      "inflationHud": {
+        "saldo": "Rp10.000.000.000",
+        "noodlePrice": "Rp50.000.000",
+        "status": "hyper"
+      },
+      "infographic": {
+        "title": "EFEK HIPERINFLASI EKSTREM",
+        "goodTitle": "JUMLAH BARANG",
+        "goodItems": [
+          "Stok beras & pangan tetap",
+          "Pabrik berhenti beroperasi",
+          "Pasokan makin langka"
+        ],
+        "badTitle": "JUMLAH UANG",
+        "badItems": [
+          "Semua orang pegang 10 Miliar",
+          "Penjual bebas naikkan harga 1000x",
+          "Nilai kertas rupiah = NOL"
+        ]
+      },
+      "dialogues": [
+        {
+          "text": "Ini yang disebut hiperinflasi ekstrem. Kalau jumlah barang sedikit tapi semua orang pegang sepuluh miliar, uang kehilangan nilainya. Lu nggak jadi lebih kaya, cuma angka nolnya aja yang makin panjang.",
+          "rate": "+11%",
+          "pitch": "-1Hz",
+          "sfx": "ding",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.08,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": 0,
+            "panYTo": 0,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.8
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 195,
+            "y": 695,
+            "scale": 0.84,
+            "outfit": "smart_shirt",
+            "mood": "neutral",
+            "pose": "confused_shrug",
+            "lookX": 0.65,
+            "lookY": -0.1,
+            "beardLevel": 0,
+            "entrance": "slide_left"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_05_sejarah_jerman_zimbabwe",
+      "background": "history_split_1923_2008",
+      "timeBadge": "FAKTA LANGKA SEJARAH",
+      "bgm": "bgm_tense",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "embers",
+      "lighting": {
+        "ambientTint": "rgba(180, 83, 9, 0.10)",
+        "rimColor": "#FDBA74",
+        "vignette": 0.48
+      },
+      "hud": {
+        "age": 22,
+        "phys": 90,
+        "mental": 65,
+        "power": true,
+        "mode": "inflation"
+      },
+      "inflationHud": {
+        "saldo": "Rp10.000.000.000",
+        "noodlePrice": "Rp500.000.000",
+        "status": "hyper"
+      },
+      "floatingLabel": {
+        "text": "PERNAH KEJADIAN ASLI!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Fakta langka: ini pernah kejadian beneran! Di Jerman tahun sembilan belas dua puluh tiga, warga membakar tumpukan uang buat masak karena lebih murah daripada beli kayu.",
+          "rate": "+11%",
+          "pitch": "-1Hz",
+          "sfx": "whoosh",
+          "shot": {
+            "zoomFrom": 1.06,
+            "zoomTo": 1.15,
+            "panXFrom": 135,
+            "panXTo": 30,
+            "panYFrom": 8,
+            "panYTo": -8,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.8
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 715,
+            "scale": 0.86,
+            "outfit": "casual_hoodie",
+            "mood": "shock",
+            "pose": "look_around",
+            "lookX": -0.6,
+            "lookY": -0.15,
+            "beardLevel": 0,
+            "entrance": "none"
+          }
+        },
+        {
+          "text": "Di Zimbabwe, pemerintah sampai mencetak uang pecahan seratus triliun dolar yang cuma cukup buat beli tiga butir telur.",
+          "rate": "+11%",
+          "pitch": "-1Hz",
+          "sfx": "pop",
+          "shot": {
+            "zoomFrom": 1.15,
+            "zoomTo": 1.22,
+            "panXFrom": 30,
+            "panXTo": -145,
+            "panYFrom": -8,
+            "panYTo": -14,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.2
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 715,
+            "scale": 0.86,
+            "outfit": "casual_hoodie",
+            "mood": "shock",
+            "pose": "shock_price",
+            "lookX": 0.6,
+            "lookY": -0.15,
+            "beardLevel": 0,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_06_korban_penabung",
+      "background": "bank_vault_saver_cry",
+      "timeBadge": "MINGGU KE-2 · PLOT TWIST",
+      "bgm": "bgm_tense",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(239, 68, 68, 0.08)",
+        "rimColor": "#FACC15",
+        "vignette": 0.48
+      },
+      "hud": {
+        "age": 22,
+        "phys": 85,
+        "mental": 50,
+        "power": true,
+        "mode": "inflation"
+      },
+      "inflationHud": {
+        "saldo": "Rp10.000.000.000",
+        "noodlePrice": "TAK TERJANGKAU",
+        "status": "hyper"
+      },
+      "floatingLabel": {
+        "text": "PENABUNG = PALING SIAL",
+        "color": "danger"
+      },
+      "npcFloatingLabel": {
+        "text": "TABUNGAN 10 THN: HANCUR",
+        "color": "gray"
+      },
+      "dialogues": [
+        {
+          "text": "Dan plot twist paling kejam: orang paling sial justru yang dari awal rajin nabung. Kerja keras lu bertahun-tahun di bank langsung tak bernilai, sementara pemilik aset fisik kayak emas, tanah, dan pangan jadi penguasa baru.",
+          "rate": "+11%",
+          "pitch": "-1Hz",
+          "sfx": "alarm_crisis",
+          "shot": {
+            "zoomFrom": 1.14,
+            "zoomTo": 1.22,
+            "panXFrom": 120,
+            "panXTo": 45,
+            "panYFrom": 6,
+            "panYTo": -16,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.4,
+            "midShot": {
+              "atProgress": 0.52,
+              "zoomTo": 1.26,
+              "panXTo": -165,
+              "panYTo": -18,
+              "tiltDeg": 0.8,
+              "dofBlurBg": 0.4
+            }
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 450,
+            "y": 660,
+            "scale": 0.96,
+            "outfit": "casual_hoodie",
+            "mood": "worried",
+            "pose": "idle",
+            "lookX": 0.55,
+            "lookY": 0.12,
+            "beardLevel": 0,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.52,
+              "lookX": 0.8,
+              "lookY": -0.05
+            }
+          },
+          "npc": {
+            "characterId": "npc_dodi",
+            "view": "front",
+            "facing": -1,
+            "x": 925,
+            "y": 660,
+            "scale": 0.98,
+            "outfit": "smart_shirt",
+            "mood": "panic",
+            "pose": "hold_passbook",
+            "lookX": -0.2,
+            "lookY": 0.25,
+            "beardLevel": 0,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_07_kembali_barter",
+      "background": "asia_street_barter",
+      "timeBadge": "BULAN KE-1 · SISTEM BARTER",
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "exitSfx": "whoosh",
+      "particles": "money_bills",
+      "lighting": {
+        "ambientTint": "rgba(15, 23, 42, 0.14)",
+        "rimColor": "#94A3B8",
+        "vignette": 0.52
+      },
+      "hud": {
+        "age": 22,
+        "phys": 80,
+        "mental": 45,
+        "power": false,
+        "mode": "inflation"
+      },
+      "inflationHud": {
+        "saldo": "TIDAK LAKU",
+        "noodlePrice": "1 GRAM EMAS",
+        "status": "barter"
+      },
+      "floatingLabel": {
+        "text": "UANG JADI SAMPAH",
+        "color": "gray"
+      },
+      "dialogues": [
+        {
+          "text": "Akhirnya, miliaran rupiah di rekening lu nggak lebih berguna dari kertas bekas. Ekonomi lumpuh dan kita terpaksa mundur ke zaman purba pakai sistem barter.",
+          "rate": "+11%",
+          "pitch": "-1Hz",
+          "sfx": "paper_wind",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.24,
+            "panXFrom": 0,
+            "panXTo": -40,
+            "panYFrom": 12,
+            "panYTo": -18,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.4
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 780,
+            "y": 660,
+            "scale": 1.0,
+            "outfit": "casual_hoodie",
+            "mood": "worried",
+            "pose": "hold_worthless_cash",
+            "lookX": 0.35,
+            "lookY": 0.28,
+            "beardLevel": 0,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_08_outro_cta",
+      "background": "outro_sultan_stage",
+      "timeBadge": "@ANDAIKANMISALNYA",
+      "bgm": "bgm_chill",
+      "bgmFadeOut": true,
+      "transition": "fade",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(250, 204, 21, 0.06)",
+        "rimColor": "#FACC15",
+        "vignette": 0.36
+      },
+      "hud": {
+        "age": 22,
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "inflation"
+      },
+      "inflationHud": {
+        "saldo": "Rp10.000.000.000",
+        "noodlePrice": "SEBELUM NAIK!",
+        "status": "normal"
+      },
+      "floatingLabel": {
+        "text": "BORONG APA DULUAN?",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Kalau kejadian beneran, barang pertama yang bakal lu borong sebelum harga naik apa? Tulis jawaban lu di kolom komentar!",
+          "rate": "+11%",
+          "pitch": "-1Hz",
+          "sfx": "pop",
+          "shot": {
+            "zoomFrom": 1.15,
+            "zoomTo": 1.34,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": -8,
+            "panYTo": -34,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.8
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 650,
+            "scale": 1.16,
+            "outfit": "casual_tee",
+            "mood": "smirk",
+            "pose": "point_camera",
+            "lookX": 0,
+            "lookY": 0,
+            "beardLevel": 0,
+            "entrance": "pop_up"
+          }
+        }
+      ]
+    }
+  ]
+}

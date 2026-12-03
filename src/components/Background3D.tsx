@@ -9,6 +9,7 @@ import { renderPart3PrimeScene } from './backgrounds/Part3PrimeScenes';
 import { renderPart3ElderScene } from './backgrounds/Part3ElderScenes';
 import { renderPart4FinaleScene } from './backgrounds/Part4FinaleScenes';
 import { renderTimeStopOneShotScene } from './backgrounds/TimeStopOneShotScenes';
+import { renderInflationOneShotScene } from './backgrounds/InflationOneShotScenes';
 
 interface Background3DProps {
   type: string;
@@ -38,6 +39,9 @@ export const Background3D: React.FC<Background3DProps> = ({
 
   const oneShot = renderTimeStopOneShotScene(type, props);
   if (oneShot !== null) return <>{oneShot}</>;
+
+  const inflationOneShot = renderInflationOneShotScene(type, props);
+  if (inflationOneShot !== null) return <>{inflationOneShot}</>;
 
   const act1 = renderAct1Scene(type, props);
   if (act1 !== null) return <>{act1}</>;

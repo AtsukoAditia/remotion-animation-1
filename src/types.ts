@@ -67,7 +67,12 @@ export type CharacterPose =
   | 'peaceful_chair'
   | 'wave'
   | 'finger_snap'
-  | 'point_camera';
+  | 'point_camera'
+  | 'phone_rich'
+  | 'throw_lanyard'
+  | 'shock_price'
+  | 'hold_worthless_cash'
+  | 'hold_passbook';
 
 export type CharacterOutfit =
   | 'sleepwear'
@@ -222,6 +227,19 @@ export interface SfxEvent {
   volume?: number;
 }
 
+export interface InflationHudSpec {
+  saldo: string;
+  noodlePrice: string;
+  status: 'normal' | 'warning' | 'hyper' | 'barter';
+}
+
+export interface FloatingLabelSpec {
+  text: string;
+  color: 'gold' | 'danger' | 'neutral' | 'gray';
+  x?: number;
+  y?: number;
+}
+
 export interface DialogueItem {
   text: string;
   voice?: string;
@@ -239,6 +257,8 @@ export interface DialogueItem {
   npc?: ActorState;
   dog?: DogState;
   hud?: Partial<HudState>;
+  inflationHud?: Partial<InflationHudSpec>;
+  floatingLabel?: FloatingLabelSpec;
   infoCard?: InfoCardSpec;
 }
 
@@ -248,7 +268,7 @@ export interface HudState {
   phys: number;
   mental: number;
   power: boolean;
-  mode?: 'survival' | 'population_zero' | 'fade_to_zero' | 'timestop';
+  mode?: 'survival' | 'population_zero' | 'fade_to_zero' | 'timestop' | 'inflation';
   statusText?: 'NORMAL' | 'FROZEN';
   quotaText?: string;
   calmMode?: boolean;
@@ -315,7 +335,8 @@ export type ParticlePreset =
   | 'rain'
   | 'glass'
   | 'meteors'
-  | 'water_rush';
+  | 'water_rush'
+  | 'money_bills';
 
 export type SceneTransitionType = 'slide' | 'fade' | 'wipe' | 'blackout' | 'shock_cut';
 
@@ -337,6 +358,7 @@ export interface SceneItem {
   timelapseCounter?: TimelapseCounterSpec;
   hideHud?: boolean;
   bgm?: string;
+  bgmBeat2?: string;
   bgmFadeOut?: boolean;
   transition?: SceneTransitionType;
   transitionDirection?: TransitionDirection;
@@ -347,12 +369,10 @@ export interface SceneItem {
   particles?: ParticlePreset;
   lighting?: LightingSpec;
   hud: HudState;
-  floatingLabel?: {
-    text: string;
-    color: 'gold' | 'danger' | 'neutral';
-    x?: number;
-    y?: number;
-  };
+  inflationHud?: InflationHudSpec;
+  floatingLabel?: FloatingLabelSpec;
+  floatingLabelBeat2?: FloatingLabelSpec;
+  npcFloatingLabel?: FloatingLabelSpec;
   infographic?: InfographicSpec;
   opticalFocus?: OpticalFocusSpec;
   endCard?: EndCardSpec;
@@ -368,7 +388,7 @@ export interface TimelineData {
   partLabel: string;
   ctaText?: string;
   brandHandle?: string;
-  hudMode?: 'survival' | 'timestop';
+  hudMode?: 'survival' | 'timestop' | 'inflation';
   pacing?: string;
   fps: number;
   transitionFrames: number;
