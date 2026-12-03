@@ -5,6 +5,8 @@ import { HudState } from '../types';
 interface Props {
   timeBadge: string;
   hud: HudState;
+  hudMode?: 'survival' | 'timestop';
+  isTimeFrozen?: boolean;
   enabled?: boolean;
   beatProgress?: number;
 }
@@ -12,6 +14,8 @@ interface Props {
 export const HudStatus: React.FC<Props> = ({
   timeBadge,
   hud,
+  hudMode = 'survival',
+  isTimeFrozen = false,
   enabled = true,
   beatProgress = 0,
 }) => {
@@ -21,9 +25,19 @@ export const HudStatus: React.FC<Props> = ({
   if (!enabled) return null;
 
   const pop = spring({ frame, fps, config: { damping: 13, stiffness: 190 } });
+  const isTimeStopMode = hudMode === 'timestop' || hud.mode === 'timestop';
+  const resolvedTimeStatus =
+    hud.statusText ?? (isTimeFrozen ? 'FROZEN' : 'NORMAL');
+  const isFrozenStatus = resolvedTimeStatus === 'FROZEN';
+  const resolvedQuota = hud.quotaText ?? (isFrozenStatus ? '0/1' : '1/1');
+  const isQuotaReady = resolvedQuota.startsWith('1/');
+  const frozenPulse = isFrozenStatus
+    ? 0.62 + 0.38 * Math.abs(Math.sin(frame * 0.16))
+    : 1;
+
   const isZeroMode = hud.mode === 'population_zero';
   const isFadeToZero = hud.mode === 'fade_to_zero';
-  const suppressAlert = Boolean(hud.calmMode || isZeroMode || isFadeToZero);
+  const suppressAlert = Boolean(isTimeStopMode || hud.calmMode || isZeroMode || isFadeToZero);
 
   const isMentalCritical = !suppressAlert && hud.mental <= 50;
   const isPhysCritical = !suppressAlert && hud.phys <= 65;
@@ -31,7 +45,9 @@ export const HudStatus: React.FC<Props> = ({
     ? 0.35 + 0.65 * Math.abs(Math.sin(frame * 0.36))
     : 1;
   const pillBorder =
-    isMentalCritical || isPhysCritical
+    isTimeStopMode && isFrozenStatus
+      ? `2px solid rgba(56, 189, 248, ${0.55 + 0.35 * Math.abs(Math.sin(frame * 0.14))})`
+      : isMentalCritical || isPhysCritical
       ? `2px solid rgba(248, 113, 113, ${0.45 + 0.45 * Math.abs(Math.sin(frame * 0.3))})`
       : isZeroMode || isFadeToZero
       ? '2px solid rgba(251, 191, 36, 0.38)'
@@ -101,75 +117,116 @@ export const HudStatus: React.FC<Props> = ({
           fontSize: 21,
           fontWeight: 800,
           boxShadow:
-            isMentalCritical || isPhysCritical
+            isTimeStopMode && isFrozenStatus
+              ? '0 10px 30px rgba(56,189,248,0.35)'
+              : isMentalCritical || isPhysCritical
               ? '0 10px 28px rgba(220,38,38,0.42)'
               : '0 10px 28px rgba(0,0,0,0.45)',
         }}
       >
-        {survivalOpacity > 0.01 && (
+        {isTimeStopMode ? (
           <div
             style={{
               gridArea: '1 / 1',
               display: 'flex',
               alignItems: 'center',
-              gap: 16,
-              opacity: survivalOpacity,
+              gap: 14,
             }}
           >
             <span>
-              UMUR <b style={{ color: '#38BDF8' }}>{hud.ageText ?? `${hud.age}TH`}</b>
-            </span>
-            <span style={{ opacity: 0.3 }}>|</span>
-            <span>
-              FISIK{' '}
+              STATUS:{' '}
               <b
                 style={{
-                  color: hud.phys > 75 ? '#4ADE80' : hud.calmMode ? '#FACC15' : '#EF4444',
+                  color: isFrozenStatus ? '#38BDF8' : '#E2E8F0',
+                  opacity: frozenPulse,
                 }}
               >
-                {hud.phys}%
+                {resolvedTimeStatus}
               </b>
-            </span>
-            <span style={{ opacity: 0.3 }}>|</span>
-            <span style={{ opacity: mentalBlinkOpacity }}>
-              MENTAL{' '}
-              <b style={{ color: hud.mental > 75 ? '#FACC15' : '#EF4444' }}>{hud.mental}%</b>
             </span>
             <span style={{ opacity: 0.3 }}>|</span>
             <span>
-              LISTRIK{' '}
-              <b style={{ color: hud.power ? '#4ADE80' : '#EF4444' }}>
-                {hud.power ? 'ON' : 'OFF'}
+              JATAH:{' '}
+              <b style={{ color: isQuotaReady ? '#4ADE80' : '#EF4444' }}>
+                {resolvedQuota}
+              </b>
+            </span>
+            <span style={{ opacity: 0.3 }}>|</span>
+            <span>
+              UMUR BIOLOGIS:{' '}
+              <b style={{ color: hud.age >= 28 ? '#FACC15' : '#38BDF8' }}>
+                {hud.ageText ?? `${hud.age} TH`}
               </b>
             </span>
           </div>
-        )}
+        ) : (
+          <>
+            {survivalOpacity > 0.01 && (
+              <div
+                style={{
+                  gridArea: '1 / 1',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 16,
+                  opacity: survivalOpacity,
+                }}
+              >
+                <span>
+                  UMUR <b style={{ color: '#38BDF8' }}>{hud.ageText ?? `${hud.age}TH`}</b>
+                </span>
+                <span style={{ opacity: 0.3 }}>|</span>
+                <span>
+                  FISIK{' '}
+                  <b
+                    style={{
+                      color: hud.phys > 75 ? '#4ADE80' : hud.calmMode ? '#FACC15' : '#EF4444',
+                    }}
+                  >
+                    {hud.phys}%
+                  </b>
+                </span>
+                <span style={{ opacity: 0.3 }}>|</span>
+                <span style={{ opacity: mentalBlinkOpacity }}>
+                  MENTAL{' '}
+                  <b style={{ color: hud.mental > 75 ? '#FACC15' : '#EF4444' }}>{hud.mental}%</b>
+                </span>
+                <span style={{ opacity: 0.3 }}>|</span>
+                <span>
+                  LISTRIK{' '}
+                  <b style={{ color: hud.power ? '#4ADE80' : '#EF4444' }}>
+                    {hud.power ? 'ON' : 'OFF'}
+                  </b>
+                </span>
+              </div>
+            )}
 
-        {zeroPopOpacity > 0.01 && (
-          <div
-            style={{
-              gridArea: '1 / 1',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: 12,
-              opacity: zeroPopOpacity,
-              letterSpacing: 1.2,
-            }}
-          >
-            <span
-              style={{
-                width: 11,
-                height: 11,
-                borderRadius: 999,
-                backgroundColor: '#F59E0B',
-                boxShadow: '0 0 12px rgba(245, 158, 11, 0.8)',
-              }}
-            />
-            <span>
-              POPULASI: <b style={{ color: '#FACC15' }}>0 ORANG</b>
-            </span>
-          </div>
+            {zeroPopOpacity > 0.01 && (
+              <div
+                style={{
+                  gridArea: '1 / 1',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: 12,
+                  opacity: zeroPopOpacity,
+                  letterSpacing: 1.2,
+                }}
+              >
+                <span
+                  style={{
+                    width: 11,
+                    height: 11,
+                    borderRadius: 999,
+                    backgroundColor: '#F59E0B',
+                    boxShadow: '0 0 12px rgba(245, 158, 11, 0.8)',
+                  }}
+                />
+                <span>
+                  POPULASI: <b style={{ color: '#FACC15' }}>0 ORANG</b>
+                </span>
+              </div>
+            )}
+          </>
         )}
       </div>
     </div>

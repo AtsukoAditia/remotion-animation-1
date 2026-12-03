@@ -15,6 +15,8 @@ interface Character3DProps {
   beatProgress?: number;
   rimColor?: string;
   uid?: string;
+  frozen?: boolean;
+  freezeFrame?: number;
 }
 
 const parseHexRgb = (hex: string): [number, number, number] => {
@@ -379,6 +381,23 @@ const computePoseKinematics = (
     leftForearmRot = -38;
     rightArmRot = -20;
     rightForearmRot = 38;
+  } else if (p === 'wave') {
+    const waveSwing = Math.sin(frame * 0.24) * 14;
+    leftArmRot = 14 + breathe * 2;
+    leftForearmRot = 6;
+    rightArmRot = -138 + waveSwing;
+    rightForearmRot = -24 + Math.cos(frame * 0.24) * 12;
+  } else if (p === 'finger_snap') {
+    const snapFlick = Math.sin(frame * 0.22) * 4;
+    leftArmRot = 18;
+    leftForearmRot = -18;
+    rightArmRot = -94 + snapFlick;
+    rightForearmRot = -46;
+  } else if (p === 'point_camera') {
+    leftArmRot = 16;
+    leftForearmRot = -12;
+    rightArmRot = -66 + Math.sin(frame * 0.16) * 4;
+    rightForearmRot = -44;
   }
 
   const bedTilt = p === 'wake_shock_bed' ? interpolate(wakeSpring, [0, 1], [-72, 2]) : 0;
@@ -446,9 +465,14 @@ export const Character3D: React.FC<Character3DProps> = ({
   beatProgress = 0,
   rimColor = '#FFFFFF',
   uid = 'mc',
+  frozen = false,
+  freezeFrame = 0,
 }) => {
-  const frame = useCurrentFrame();
+  const rawFrame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const frame = frozen ? freezeFrame : rawFrame;
+  const effectiveTalkFrame = frozen ? freezeFrame : talkFrame;
+  const effectiveIsTalking = frozen ? false : isTalking;
 
   const ageStage = actor.ageStage ?? 'part1';
   const targetMetrics = getAgeStageMetrics(ageStage);
@@ -491,7 +515,7 @@ export const Character3D: React.FC<Character3DProps> = ({
   let entranceScale = 1;
   if (actor.entrance && actor.entrance !== 'none') {
     const prog = spring({
-      frame: Math.max(0, talkFrame),
+      frame: Math.max(0, effectiveTalkFrame),
       fps,
       config: { damping: 16, stiffness: 120, mass: 0.9 },
     });
@@ -517,12 +541,12 @@ export const Character3D: React.FC<Character3DProps> = ({
   const wakeTriggerFrame = 7;
   const wakeSpring = isBedWake
     ? spring({
-        frame: Math.max(0, talkFrame - wakeTriggerFrame),
+        frame: Math.max(0, effectiveTalkFrame - wakeTriggerFrame),
         fps,
         config: { damping: 11, stiffness: 195, mass: 0.78 },
       })
     : 1;
-  const isAsleepInBed = isBedWake && talkFrame < wakeTriggerFrame;
+  const isAsleepInBed = isBedWake && effectiveTalkFrame < wakeTriggerFrame;
 
   // Smooth animation primitives
   const isMoving =
@@ -552,7 +576,7 @@ export const Character3D: React.FC<Character3DProps> = ({
     ? (0.5 - 0.5 * Math.cos(frame * strideSpeed * 2)) *
       (pose === 'rush_dress' ? -14 : pose === 'hold_handrail' || pose === 'walk_cane' ? -3.5 : -10)
     : bikeBob;
-  const talkBounce = isTalking && !isAsleepInBed ? (0.5 - 0.5 * Math.cos(talkFrame * 0.42)) * -3.0 : 0;
+  const talkBounce = effectiveIsTalking && !isAsleepInBed ? (0.5 - 0.5 * Math.cos(effectiveTalkFrame * 0.42)) * -3.0 : 0;
   const panicTremorX = isPanicking ? Math.sin(frame * 0.85) * 1.4 : 0;
   const panicTremorY = isPanicking ? Math.cos(frame * 1.05) * 1.0 : 0;
 
@@ -563,8 +587,8 @@ export const Character3D: React.FC<Character3DProps> = ({
     const jumpPeak = Math.sin(Math.min(1, wakeSpring) * Math.PI);
     squashY = 1 + jumpPeak * 0.11;
     squashX = 1 - jumpPeak * 0.07;
-  } else if (pose === 'confused_shrug' || pose === 'celebrate' || pose === 'thumbs_up' || pose === 'flex_healthy') {
-    const popProg = spring({ frame: Math.max(0, talkFrame), fps, config: { damping: 12, stiffness: 165 } });
+  } else if (pose === 'confused_shrug' || pose === 'celebrate' || pose === 'thumbs_up' || pose === 'flex_healthy' || pose === 'wave') {
+    const popProg = spring({ frame: Math.max(0, effectiveTalkFrame), fps, config: { damping: 12, stiffness: 165 } });
     const arc = Math.sin(Math.min(1, popProg) * Math.PI);
     squashY = 1 + arc * 0.055;
     squashX = 1 - arc * 0.04;
@@ -604,12 +628,12 @@ export const Character3D: React.FC<Character3DProps> = ({
   const scale = (actor.scale ?? 1) * entranceScale;
 
   // Secondary motion: head tilt, hair bounce, drawstring sway, look sweep
-  const lookAroundSweep = pose === 'look_around' ? Math.sin(talkFrame * 0.14) : 0;
+  const lookAroundSweep = pose === 'look_around' ? Math.sin(effectiveTalkFrame * 0.14) : 0;
   const effectiveLookX = pose === 'look_around' ? lookAroundSweep * 0.85 : actor.lookX ?? 0;
   const effectiveLookY = actor.lookY ?? 0;
 
   const headTilt =
-    (isTalking && !isAsleepInBed ? Math.sin(talkFrame * 0.22) * 3.0 : Math.sin(frame * 0.05) * 1.3) +
+    (effectiveIsTalking && !isAsleepInBed ? Math.sin(effectiveTalkFrame * 0.22) * 3.0 : Math.sin(frame * 0.05) * 1.3) +
     (actor.mood === 'shock' ? -3.5 : 0) +
     (actor.mood === 'worried' ? 3.5 : 0) +
     (pose === 'confused_shrug' ? 7 : 0) +
@@ -626,17 +650,18 @@ export const Character3D: React.FC<Character3DProps> = ({
   // Natural blinking
   const blinkCycle = frame % 112;
   const isBlinking =
-    isAsleepInBed ||
-    isPeacefulClosed ||
-    (actor.mood !== 'shock' &&
-      actor.mood !== 'panic' &&
-      ((blinkCycle >= 104 && blinkCycle <= 108) ||
-        (blinkCycle >= 100 && blinkCycle <= 102 && frame % 336 > 220)));
+    !frozen &&
+    (isAsleepInBed ||
+      isPeacefulClosed ||
+      (actor.mood !== 'shock' &&
+        actor.mood !== 'panic' &&
+        ((blinkCycle >= 104 && blinkCycle <= 108) ||
+          (blinkCycle >= 100 && blinkCycle <= 102 && frame % 336 > 220))));
 
   // Continuous smooth mouth kinematics (STRICTLY gated by isTalking!)
-  const voiceActive = isTalking && !isAsleepInBed;
-  const mouthOpen = voiceActive ? 0.24 + 0.76 * Math.abs(Math.sin(talkFrame * 0.66)) : 0;
-  const mouthRx = voiceActive ? 10.5 + 5.0 * (0.5 + 0.5 * Math.cos(talkFrame * 0.42)) : 0;
+  const voiceActive = effectiveIsTalking && !isAsleepInBed;
+  const mouthOpen = voiceActive ? 0.24 + 0.76 * Math.abs(Math.sin(effectiveTalkFrame * 0.66)) : 0;
+  const mouthRx = voiceActive ? 10.5 + 5.0 * (0.5 + 0.5 * Math.cos(effectiveTalkFrame * 0.42)) : 0;
   const mouthRy = voiceActive ? 2.2 + mouthOpen * 9.5 : 0;
 
   // Gaze tracking
@@ -693,6 +718,8 @@ export const Character3D: React.FC<Character3DProps> = ({
   const gHoodie = `${uid}_hoodie`;
   const gHoodiePocket = `${uid}_pocket`;
   const gSleep = `${uid}_sleepwear`;
+  const gCasualTee = `${uid}_casual_tee`;
+  const gSmartShirt = `${uid}_smart_shirt`;
   const gTee = `${uid}_survival_tee`;
   const gJacket = `${uid}_survival_jacket`;
   const gVest = `${uid}_outdoor_vest`;
@@ -1015,7 +1042,11 @@ export const Character3D: React.FC<Character3DProps> = ({
     </g>
   );
 
-  const isShortSleeve = outfit === 'sleepwear' || outfit === 'survival_tee' || outfit === 'outdoor_vest';
+  const isShortSleeve =
+    outfit === 'sleepwear' ||
+    outfit === 'casual_tee' ||
+    outfit === 'survival_tee' ||
+    outfit === 'outdoor_vest';
   const isSurvivalGear =
     outfit === 'survival_tee' ||
     outfit === 'survival_jacket' ||
@@ -1024,6 +1055,10 @@ export const Character3D: React.FC<Character3DProps> = ({
   const torsoFill =
     outfit === 'sleepwear'
       ? `url(#${gSleep})`
+      : outfit === 'casual_tee'
+      ? `url(#${gCasualTee})`
+      : outfit === 'smart_shirt'
+      ? `url(#${gSmartShirt})`
       : outfit === 'survival_tee'
       ? `url(#${gTee})`
       : outfit === 'survival_jacket'
@@ -1037,6 +1072,10 @@ export const Character3D: React.FC<Character3DProps> = ({
   const cuffShadowColor =
     outfit === 'survival_jacket'
       ? '#4D331E'
+      : outfit === 'casual_tee'
+      ? '#0F766E'
+      : outfit === 'smart_shirt'
+      ? '#94A3B8'
       : outfit === 'survival_tee'
       ? '#274209'
       : outfit === 'outdoor_vest'
@@ -1047,14 +1086,25 @@ export const Character3D: React.FC<Character3DProps> = ({
   const pantsFill =
     outfit === 'sleepwear'
       ? '#334155'
+      : outfit === 'casual_tee'
+      ? '#334155'
+      : outfit === 'smart_shirt'
+      ? '#1E293B'
       : outfit === 'elder_cardigan'
       ? '#44403C'
       : isSurvivalGear
       ? '#3F3B36'
       : `url(#${gPants})`;
   const bootColor =
-    outfit === 'elder_cardigan' ? '#57534E' : isSurvivalGear ? '#6B4226' : appearance.shoeColor;
-  const bootSoleColor = isSurvivalGear ? '#292524' : appearance.soleColor;
+    outfit === 'smart_shirt'
+      ? '#1E293B'
+      : outfit === 'elder_cardigan'
+      ? '#57534E'
+      : isSurvivalGear
+      ? '#6B4226'
+      : appearance.shoeColor;
+  const bootSoleColor =
+    outfit === 'smart_shirt' ? '#0F172A' : isSurvivalGear ? '#292524' : appearance.soleColor;
 
   // ==============================================================
   // FRONT VIEW FULL BODY
@@ -1243,6 +1293,29 @@ export const Character3D: React.FC<Character3DProps> = ({
 
         {outfit === 'sleepwear' ? (
           <path d="M -32 -20 Q 0 6 32 -20" stroke="#94A3B8" strokeWidth="7" fill="none" strokeLinecap="round" />
+        ) : outfit === 'casual_tee' ? (
+          <g>
+            {/* Clean Crew-Neck Collar + Chest Pocket + White Tee Trim */}
+            <path d="M -32 -20 Q 0 8 32 -20" stroke="#F8FAFC" strokeWidth="7" fill="none" strokeLinecap="round" />
+            <rect x="18" y="22" width="28" height="30" rx="5" fill="#0F766E" stroke="#CCFBF1" strokeWidth="2" />
+            <rect x="-64" y="138" width="128" height="14" rx="5" fill="#0F766E" opacity="0.45" />
+          </g>
+        ) : outfit === 'smart_shirt' ? (
+          <g>
+            {/* Crisp Collared Dress Shirt + Navy Tie + Button Placket + Belt */}
+            <polygon points="-28,-22 0,14 28,-22" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="2.5" />
+            <polygon points="-28,-22 -6,-2 -24,8" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.5" />
+            <polygon points="28,-22 6,-2 24,8" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.5" />
+            {/* Navy Necktie */}
+            <polygon points="-7,-4 7,-4 10,64 0,80 -10,64" fill="#1E3A8A" stroke="#0F172A" strokeWidth="2" />
+            <polygon points="-8,-8 8,-8 5,4 -5,4" fill="#1D4ED8" />
+            {/* Shirt Pocket & Pen */}
+            <rect x="20" y="26" width="28" height="32" rx="4" fill="#F1F5F9" stroke="#CBD5E1" strokeWidth="2" />
+            <line x1="28" y1="16" x2="28" y2="28" stroke="#0284C7" strokeWidth="4" strokeLinecap="round" />
+            {/* Leather Belt + Silver Buckle */}
+            <line x1="-64" y1="140" x2="64" y2="140" stroke="#0F172A" strokeWidth="13" />
+            <rect x="-12" y="133" width="24" height="14" rx="3" fill="#CBD5E1" stroke="#475569" strokeWidth="2" />
+          </g>
         ) : outfit === 'survival_tee' ? (
           <g>
             <path d="M -32 -20 Q 0 10 32 -20" stroke="#1E293B" strokeWidth="7" fill="none" strokeLinecap="round" />
@@ -1388,6 +1461,23 @@ export const Character3D: React.FC<Character3DProps> = ({
             )}
             <path d="M -24 -76 Q 0 -92 26 -72" stroke={resolvedHairHighlight} strokeWidth="5" fill="none" strokeLinecap="round" opacity="0.65" />
             <path d="M -44 -58 Q -22 -72 -4 -58" stroke={resolvedHairHighlight} strokeWidth="4" fill="none" strokeLinecap="round" opacity="0.5" />
+            {actor.whiteStreak && (
+              <g>
+                <path
+                  d="M -14 -72 Q -2 -58 6 -36 Q -6 -44 -18 -56 Z"
+                  fill="#F8FAFC"
+                  stroke="#CBD5E1"
+                  strokeWidth="1.5"
+                />
+                <path
+                  d="M -8 -68 Q 2 -54 10 -40"
+                  stroke="#FFFFFF"
+                  strokeWidth="3"
+                  fill="none"
+                  strokeLinecap="round"
+                />
+              </g>
+            )}
           </g>
         </g>
 
@@ -1602,6 +1692,32 @@ export const Character3D: React.FC<Character3DProps> = ({
                   <g transform={`translate(6, 78) rotate(${-rightArmRot - rightForearmRot})`}>
                     <rect x="-15" y="-12" width="30" height="24" rx="9" fill={`url(#${gSkin})`} stroke={resolvedSkinShadow} strokeWidth="2" />
                     <path d="M -8 -10 Q -8 -36 4 -36 Q 13 -36 12 -10 Z" fill={`url(#${gSkin})`} stroke={resolvedSkinShadow} strokeWidth="2" />
+                  </g>
+                )}
+
+                {pose === 'finger_snap' && (
+                  <g transform={`translate(6, 78) rotate(${-rightArmRot - rightForearmRot})`}>
+                    <circle cx="0" cy="-6" r="14" fill="#38BDF8" opacity={Math.max(0, 0.55 - Math.abs(frame - 18) * 0.08)} />
+                    {[0, 45, 90, 135, 180, 225, 270, 315].map((ang) => (
+                      <line
+                        key={ang}
+                        x1={Math.cos((ang * Math.PI) / 180) * 12}
+                        y1={-6 + Math.sin((ang * Math.PI) / 180) * 12}
+                        x2={Math.cos((ang * Math.PI) / 180) * 28}
+                        y2={-6 + Math.sin((ang * Math.PI) / 180) * 28}
+                        stroke="#7DD3FC"
+                        strokeWidth="3.2"
+                        strokeLinecap="round"
+                        opacity={Math.max(0, 1 - Math.abs(frame - 18) * 0.14)}
+                      />
+                    ))}
+                  </g>
+                )}
+
+                {pose === 'point_camera' && (
+                  <g transform={`translate(-4, 78) rotate(${-rightArmRot - rightForearmRot})`}>
+                    <circle cx="0" cy="0" r="16" fill={`url(#${gSkin})`} stroke={resolvedSkinShadow} strokeWidth="2.5" />
+                    <circle cx="0" cy="0" r="7" fill={resolvedSkinLight} />
                   </g>
                 )}
 
@@ -2379,6 +2495,18 @@ export const Character3D: React.FC<Character3DProps> = ({
           <stop offset="0%" stopColor="#60A5FA" />
           <stop offset="55%" stopColor="#3B82F6" />
           <stop offset="100%" stopColor="#1D4ED8" />
+        </linearGradient>
+
+        <linearGradient id={gCasualTee} x1="15%" y1="0%" x2="85%" y2="100%">
+          <stop offset="0%" stopColor="#2DD4BF" />
+          <stop offset="55%" stopColor="#0D9488" />
+          <stop offset="100%" stopColor="#0F766E" />
+        </linearGradient>
+
+        <linearGradient id={gSmartShirt} x1="15%" y1="0%" x2="85%" y2="100%">
+          <stop offset="0%" stopColor="#FFFFFF" />
+          <stop offset="55%" stopColor="#F1F5F9" />
+          <stop offset="100%" stopColor="#CBD5E1" />
         </linearGradient>
 
         <linearGradient id={gTee} x1="15%" y1="0%" x2="85%" y2="100%">

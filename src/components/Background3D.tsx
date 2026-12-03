@@ -8,27 +8,36 @@ import { renderPart2CrisisScene } from './backgrounds/Part2CrisisScenes';
 import { renderPart3PrimeScene } from './backgrounds/Part3PrimeScenes';
 import { renderPart3ElderScene } from './backgrounds/Part3ElderScenes';
 import { renderPart4FinaleScene } from './backgrounds/Part4FinaleScenes';
+import { renderTimeStopOneShotScene } from './backgrounds/TimeStopOneShotScenes';
 
 interface Background3DProps {
   type: string;
   layer: 'far' | 'mid' | 'fore';
   beatIdx?: number;
   beatProgress?: number;
+  frozen?: boolean;
+  freezeFrame?: number;
 }
 
 /**
  * 3-Layer Depth Parallax Environment System (Far 0.32x | Mid 1.0x | Foreground 1.55x)
- * Dispatches across Part 1 (14 scenes), Part 2 (12 scenes), Part 3 (11 scenes), and Part 4 Finale (10 scenes)
- * Indonesian-localized 3D-wannabe cinematic environments with ambient motion & beat-reactive states.
+ * Dispatches across Part 1 (14 scenes), Part 2 (12 scenes), Part 3 (11 scenes), Part 4 Finale (10 scenes),
+ * and One-Shot specials (e.g. Time-Stop).
  */
 export const Background3D: React.FC<Background3DProps> = ({
   type,
   layer,
   beatIdx = 0,
   beatProgress = 0,
+  frozen = false,
+  freezeFrame = 0,
 }) => {
-  const frame = useCurrentFrame();
-  const props = { layer, frame, beatIdx, beatProgress };
+  const rawFrame = useCurrentFrame();
+  const frame = frozen ? freezeFrame : rawFrame;
+  const props = { layer, frame, beatIdx, beatProgress, frozen, liveFrame: rawFrame };
+
+  const oneShot = renderTimeStopOneShotScene(type, props);
+  if (oneShot !== null) return <>{oneShot}</>;
 
   const act1 = renderAct1Scene(type, props);
   if (act1 !== null) return <>{act1}</>;

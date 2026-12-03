@@ -3,11 +3,19 @@ import { useCurrentFrame } from 'remotion';
 import { ParticlePreset } from '../types';
 import { seededRandom } from '../utils/prng';
 
-export const ParticleSystem: React.FC<{ preset?: ParticlePreset; beatIdx?: number }> = ({
+export const ParticleSystem: React.FC<{
+  preset?: ParticlePreset;
+  beatIdx?: number;
+  frozen?: boolean;
+  freezeFrame?: number;
+}> = ({
   preset = 'none',
   beatIdx = 0,
+  frozen = false,
+  freezeFrame = 0,
 }) => {
-  const frame = useCurrentFrame();
+  const rawFrame = useCurrentFrame();
+  const frame = frozen ? freezeFrame : rawFrame;
   if (!preset || preset === 'none') return null;
 
   const count =

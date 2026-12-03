@@ -1,0 +1,819 @@
+{
+  "seriesTitle": "STOP WAKTU UNLIMITED, TAPI CUMA 1X SEHARI!",
+  "partLabel": "@ANDAIKANMISALNYA · ONE-SHOT",
+  "ctaText": "1x jatah hari ini bakal lu pake buat apa? Jujur di komen 👇",
+  "brandHandle": "@andaikanmisalnya",
+  "hudMode": "timestop",
+  "pacing": "fast",
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultVoice": "id-ID-ArdiNeural",
+  "defaultCharacter": "mc_adit",
+  "scenes": [
+    {
+      "id": "scene_01_hook_kamar",
+      "background": "bedroom_morning_indo",
+      "timeStop": { "mode": "none" },
+      "timeBadge": "SENIN · 07.55",
+      "bgm": "bgm_chill",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(255, 228, 160, 0.10)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.34
+      },
+      "hud": {
+        "age": 22,
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "NORMAL",
+        "quotaText": "1/1"
+      },
+      "floatingLabel": {
+        "text": "TIME STOP: READY (1/1)",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Andaikan misalnya lu punya kekuatan berhentiin waktu unlimited, tapi cuma sekali sehari. Apa yang bakal lu lakuin?",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "pop",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.12,
+            "panXFrom": 24,
+            "panXTo": -12,
+            "panYFrom": 8,
+            "panYTo": -12,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.5,
+            "midShot": {
+              "atProgress": 0.44,
+              "zoomTo": 1.28,
+              "panXTo": -24,
+              "panYTo": -24,
+              "tiltDeg": -1.2,
+              "dofBlurBg": 1.8
+            }
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 680,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "sleepwear",
+            "mood": "shock",
+            "pose": "wake_shock_bed",
+            "lookX": 0.4,
+            "lookY": -0.3,
+            "beardLevel": 0,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.42,
+              "pose": "point_camera",
+              "mood": "smirk",
+              "outfit": "casual_tee",
+              "lookX": 0,
+              "lookY": 0
+            }
+          }
+        },
+        {
+          "text": "Eits, otak lu dikondisikan dulu ya bro, jangan kepikiran adegan film Jepang dulu!",
+          "rate": "+10%",
+          "pitch": "-1Hz",
+          "sfx": "ding",
+          "shot": {
+            "zoomFrom": 1.24,
+            "zoomTo": 1.38,
+            "panXFrom": -24,
+            "panXTo": -38,
+            "panYFrom": -20,
+            "panYTo": -34,
+            "tiltDeg": -1.6,
+            "dofBlurBg": 2.4
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 740,
+            "y": 650,
+            "scale": 1.04,
+            "outfit": "casual_tee",
+            "mood": "smirk",
+            "pose": "smirk",
+            "lookX": 0.08,
+            "lookY": -0.05,
+            "beardLevel": 0,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_02_snap_freeze",
+      "background": "street_cafe_morning",
+      "timeStop": { "mode": "activate", "triggerFrame": 18 },
+      "freezeNpc": true,
+      "snapFrame": 18,
+      "timeBadge": "08.01 · WAKTU BERHENTI",
+      "bgm": "bgm_tense",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.08)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.42
+      },
+      "hud": {
+        "age": 22,
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
+      },
+      "floatingLabel": {
+        "text": "DUNIA BEKU: UNLIMITED",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Begitu lu jentikkan jari, dunia langsung membeku total. Mobil berhenti di tengah jalan, kopi si Dodi melayang di udara, dan cuma lu yang bisa gerak bebas.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "time_stop",
+          "sfxEvents": [
+            {
+              "file": "finger_snap",
+              "delayFrames": 18,
+              "volume": 0.88
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.02,
+            "zoomTo": 1.15,
+            "panXFrom": 20,
+            "panXTo": -70,
+            "panYFrom": 4,
+            "panYTo": -12,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.8,
+            "midShot": {
+              "atProgress": 0.48,
+              "zoomTo": 1.28,
+              "panXTo": -115,
+              "panYTo": -22,
+              "tiltDeg": 1.1,
+              "dofBlurBg": 1.9
+            }
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 680,
+            "moveToX": 960,
+            "y": 660,
+            "scale": 1.0,
+            "outfit": "casual_tee",
+            "mood": "smirk",
+            "pose": "finger_snap",
+            "lookX": 0.5,
+            "lookY": -0.1,
+            "beardLevel": 0,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.36,
+              "pose": "walk",
+              "mood": "happy",
+              "lookX": 0.75,
+              "lookY": -0.12
+            }
+          },
+          "npc": {
+            "characterId": "npc_dodi",
+            "view": "front",
+            "facing": -1,
+            "x": 1310,
+            "y": 665,
+            "scale": 1.0,
+            "outfit": "casual_hoodie",
+            "mood": "shock",
+            "pose": "panic",
+            "lookX": -0.6,
+            "lookY": 0.25,
+            "beardLevel": 0,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_03_tidur_tambahan",
+      "background": "bedroom_morning_indo",
+      "timeStop": { "mode": "frozen" },
+      "timeBadge": "08.01 · +5 JAM BONUS",
+      "bgm": "bgm_chill",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.06)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.36
+      },
+      "hud": {
+        "age": 22,
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
+      },
+      "floatingLabel": {
+        "text": "TIDUR +5 JAM · ANTI TELAT",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Hari pertama, lu pasti pakai buat hal paling nikmat di dunia: bangun kesiangan, stop waktu, terus lanjut tidur lima jam tanpa pernah telat kerja.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "pop",
+          "shot": {
+            "zoomFrom": 1.06,
+            "zoomTo": 1.24,
+            "panXFrom": 115,
+            "panXTo": 145,
+            "panYFrom": -6,
+            "panYTo": -24,
+            "tiltDeg": -1.0,
+            "dofBlurBg": 1.5
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 605,
+            "y": 650,
+            "scale": 1.02,
+            "outfit": "sleepwear",
+            "mood": "happy",
+            "pose": "relax_luxury",
+            "lookX": 0.1,
+            "lookY": -0.15,
+            "beardLevel": 0,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_04_minimarket",
+      "background": "minimarket_indo",
+      "timeStop": { "mode": "frozen" },
+      "timeBadge": "HARI KE-2 · MINIMARKET",
+      "bgm": "bgm_chill",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.08)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.38
+      },
+      "hud": {
+        "age": 22,
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
+      },
+      "floatingLabel": {
+        "text": "SEMUA GRATIS?",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Besoknya, nafsu mulai naik. Lu masuk minimarket, ambil semua snack favorit, bahkan kepikiran nyomot duit kasir. Kelihatannya sempurna, sampai lu sadar tiga jebakan fatal.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "whoosh",
+          "shot": {
+            "zoomFrom": 1.02,
+            "zoomTo": 1.18,
+            "panXFrom": 75,
+            "panXTo": -85,
+            "panYFrom": 4,
+            "panYTo": -14,
+            "tiltDeg": 0.8,
+            "dofBlurBg": 1.2,
+            "midShot": {
+              "atProgress": 0.62,
+              "zoomTo": 1.28,
+              "panXTo": -125,
+              "panYTo": -24,
+              "tiltDeg": -1.2,
+              "dofBlurBg": 2.0
+            }
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 630,
+            "moveToX": 980,
+            "y": 650,
+            "scale": 1.0,
+            "outfit": "casual_tee",
+            "mood": "smirk",
+            "pose": "carry_shopping",
+            "lookX": 0.78,
+            "lookY": 0.06,
+            "beardLevel": 0,
+            "entrance": "slide_left"
+          },
+          "npc": {
+            "characterId": "npc_kasir",
+            "view": "front",
+            "facing": -1,
+            "x": 1460,
+            "y": 540,
+            "scale": 0.92,
+            "outfit": "casual_hoodie",
+            "mood": "neutral",
+            "pose": "idle",
+            "lookX": -0.4,
+            "lookY": 0.1,
+            "beardLevel": 0,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_05_jebakan_cctv",
+      "background": "cctv_evidence_split",
+      "timeStop": { "mode": "frozen" },
+      "timeBadge": "JEBAKAN #1 · CCTV",
+      "bgm": "bgm_tense",
+      "transition": "wipe",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "spark",
+      "particles": "sparks",
+      "lighting": {
+        "ambientTint": "rgba(239, 68, 68, 0.08)",
+        "rimColor": "#F87171",
+        "vignette": 0.48
+      },
+      "hud": {
+        "age": 22,
+        "phys": 100,
+        "mental": 92,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
+      },
+      "floatingLabel": {
+        "text": "BARANG LENYAP 0,0 DETIK!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Jebakan pertama: kamera CCTV emang ikut membeku. Tapi pas waktu jalan lagi, barang di rak tiba-tiba lenyap dalam nol koma nol detik dan langsung pindah ke tas lu. Auto viral!",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "pop",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.14,
+            "panXFrom": 10,
+            "panXTo": -35,
+            "panYFrom": 0,
+            "panYTo": -12,
+            "tiltDeg": -0.8,
+            "dofBlurBg": 0.6,
+            "midShot": {
+              "atProgress": 0.5,
+              "zoomTo": 1.28,
+              "panXTo": -110,
+              "panYTo": -18,
+              "tiltDeg": 1.2,
+              "shakeIntensity": 4,
+              "dofBlurBg": 1.4
+            }
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 330,
+            "y": 690,
+            "scale": 0.92,
+            "outfit": "casual_hoodie",
+            "mood": "shock",
+            "pose": "panic",
+            "lookX": 0.72,
+            "lookY": -0.25,
+            "beardLevel": 0,
+            "entrance": "pop_up"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_06_jebakan_fisika",
+      "background": "physics_infographic_dark",
+      "timeStop": { "mode": "frozen" },
+      "timeBadge": "JEBAKAN #2 · FISIKA",
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(14, 165, 233, 0.10)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.44
+      },
+      "hud": {
+        "age": 22,
+        "phys": 95,
+        "mental": 90,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
+      },
+      "infographic": {
+        "title": "REALITA STOP WAKTU VS ANIME",
+        "goodTitle": "MODE ANIME",
+        "goodItems": [
+          "Bisa melihat normal",
+          "Udara tetap bisa dihirup",
+          "Benda ringan bisa digeser"
+        ],
+        "badTitle": "FISIKA ASLI",
+        "badItems": [
+          "Cahaya berhenti = BUTA TOTAL",
+          "Molekul udara beku = SESAK",
+          "Suhu turun mendekati nol"
+        ]
+      },
+      "dialogues": [
+        {
+          "text": "Jebakan kedua soal fisika: kalau cahaya dan udara ikut berhenti, lu bakal langsung buta total dan nggak bisa napas. Jadi kekuatan ini wajib punya zona pengecualian.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "ding",
+          "shot": {
+            "zoomFrom": 1.0,
+            "zoomTo": 1.04,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": 0,
+            "panYTo": 0,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.6
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 195,
+            "y": 695,
+            "scale": 0.85,
+            "outfit": "smart_shirt",
+            "mood": "worried",
+            "pose": "confused_shrug",
+            "lookX": 0.72,
+            "lookY": -0.1,
+            "beardLevel": 0,
+            "entrance": "slide_left"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_07_jebakan_menua",
+      "background": "bathroom_mirror_aging",
+      "timeStop": { "mode": "frozen" },
+      "timeBadge": "JEBAKAN #3 · PENUAAN",
+      "bgm": "bgm_tense",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "clock_tick",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.08)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.50
+      },
+      "hud": {
+        "age": 34,
+        "phys": 88,
+        "mental": 78,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
+      },
+      "floatingLabel": {
+        "text": "UMUR LU TETAP JALAN!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Jebakan ketiga yang paling ngeri: selama waktu berhenti, tubuh lu tetap menua! Kalau tiap hari lu stop waktu delapan jam, di umur tiga puluh wajah lu udah kayak empat puluh.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "clock_tick",
+          "sfxEvents": [
+            {
+              "file": "clock_tick",
+              "atProgress": 0.42,
+              "volume": 0.78
+            },
+            {
+              "file": "clock_tick",
+              "atProgress": 0.74,
+              "volume": 0.78
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.02,
+            "zoomTo": 1.28,
+            "panXFrom": 45,
+            "panXTo": -55,
+            "panYFrom": 6,
+            "panYTo": -38,
+            "tiltDeg": -1.2,
+            "dofBlurBg": 1.5
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 470,
+            "y": 660,
+            "scale": 1.0,
+            "outfit": "casual_tee",
+            "mood": "worried",
+            "pose": "look_around",
+            "lookX": 0.8,
+            "lookY": -0.25,
+            "beardLevel": 1,
+            "whiteStreak": true,
+            "entrance": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_08_mode_jenius",
+      "background": "library_genius_mode",
+      "timeStop": { "mode": "frozen" },
+      "timeBadge": "STOP WAKTU · 1 BULAN",
+      "bgm": "bgm_chill",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.08)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.42
+      },
+      "hud": {
+        "age": 23,
+        "phys": 96,
+        "mental": 95,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
+      },
+      "floatingLabel": {
+        "text": "SPEEDRUN SKILL 100%",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Akhirnya lu mutusin pakai satu kali jatah itu buat hal paling cerdas: stop waktu sebulan penuh di perpustakaan demi menguasai semua skill dan bahasa.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "whoosh",
+          "shot": {
+            "zoomFrom": 1.04,
+            "zoomTo": 1.26,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": 12,
+            "panYTo": -28,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.4
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 655,
+            "scale": 1.02,
+            "outfit": "smart_shirt",
+            "glasses": true,
+            "mood": "smirk",
+            "pose": "read_book",
+            "lookX": 0,
+            "lookY": 0.35,
+            "beardLevel": 0,
+            "whiteStreak": true,
+            "entrance": "pop_up"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_09_resume_waktu",
+      "background": "street_cafe_morning",
+      "timeStop": { "mode": "resume", "triggerFrame": 12 },
+      "freezeNpc": true,
+      "timeBadge": "08.02 · WAKTU JALAN LAGI",
+      "bgm": "bgm_chill",
+      "transition": "fade",
+      "exitSfx": "ding",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(253, 224, 71, 0.08)",
+        "rimColor": "#FDE68A",
+        "godRays": true,
+        "vignette": 0.32
+      },
+      "hud": {
+        "age": 23,
+        "phys": 96,
+        "mental": 98,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "NORMAL",
+        "quotaText": "0/1"
+      },
+      "floatingLabel": {
+        "text": "CUMA 1 DETIK BERLALU",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Pas waktu lu nyalain lagi, cuma satu detik berlalu buat Dodi. Dia bengong lu mendadak jadi jenius, tapi heran kenapa rambut lu tiba-tiba beruban.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "time_resume",
+          "shot": {
+            "zoomFrom": 1.06,
+            "zoomTo": 1.22,
+            "panXFrom": -20,
+            "panXTo": -70,
+            "panYFrom": 4,
+            "panYTo": -16,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.0,
+            "midShot": {
+              "atProgress": 0.45,
+              "zoomTo": 1.30,
+              "panXTo": -95,
+              "panYTo": -24,
+              "tiltDeg": -1.2,
+              "dofBlurBg": 2.0
+            }
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 740,
+            "y": 660,
+            "scale": 1.0,
+            "outfit": "casual_tee",
+            "mood": "smirk",
+            "pose": "thumbs_up",
+            "lookX": 0.7,
+            "lookY": -0.08,
+            "beardLevel": 0,
+            "whiteStreak": true,
+            "entrance": "none"
+          },
+          "npc": {
+            "characterId": "npc_dodi",
+            "view": "front",
+            "facing": -1,
+            "x": 1300,
+            "y": 665,
+            "scale": 1.0,
+            "outfit": "casual_hoodie",
+            "mood": "neutral",
+            "pose": "idle",
+            "lookX": -0.6,
+            "lookY": 0.1,
+            "beardLevel": 0,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.14,
+              "pose": "confused_shrug",
+              "mood": "shock",
+              "lookX": -0.82,
+              "lookY": -0.15
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_10_outro_cta",
+      "background": "outro_brand_stage",
+      "timeStop": { "mode": "none" },
+      "timeBadge": "@ANDAIKANMISALNYA",
+      "bgm": "bgm_chill",
+      "bgmFadeOut": true,
+      "transition": "fade",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.08)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.36
+      },
+      "hud": {
+        "age": 23,
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "NORMAL",
+        "quotaText": "1/1"
+      },
+      "floatingLabel": {
+        "text": "TULIS JUJUR DI KOMEN!",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Nah, kalau kekuatan stop waktu sekali sehari ini beneran ada di tangan lu sekarang, hal pertama apa yang bakal lu lakuin? Jujur di kolom komentar!",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "pop",
+          "shot": {
+            "zoomFrom": 1.15,
+            "zoomTo": 1.32,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": -8,
+            "panYTo": -34,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.8
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 650,
+            "scale": 1.18,
+            "outfit": "smart_shirt",
+            "mood": "happy",
+            "pose": "wave",
+            "lookX": 0,
+            "lookY": 0,
+            "beardLevel": 0,
+            "whiteStreak": true,
+            "entrance": "pop_up"
+          }
+        }
+      ]
+    }
+  ]
+}

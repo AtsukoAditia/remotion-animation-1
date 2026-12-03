@@ -1,10 +1,12 @@
 import React from 'react';
 import { Composition } from 'remotion';
 import { z } from 'zod';
+import timelineActiveRaw from './generated/timeline.json';
 import timelinePart1Raw from './generated/timeline_part1.json';
 import timelinePart2Raw from './generated/timeline_part2.json';
 import timelinePart3Raw from './generated/timeline_part3.json';
 import timelinePart4Raw from './generated/timeline_part4.json';
+import timelineOneshotTimestopRaw from './generated/timeline_oneshot_timestop.json';
 import { TimelineData } from './types';
 import {
   CharacterShowcase,
@@ -18,10 +20,16 @@ import {
   computeCombinedDuration,
 } from './MainVideo';
 
+const timelineActive = timelineActiveRaw as unknown as TimelineData;
 const timelinePart1 = timelinePart1Raw as unknown as TimelineData;
 const timelinePart2 = timelinePart2Raw as unknown as TimelineData;
 const timelinePart3 = timelinePart3Raw as unknown as TimelineData;
 const timelinePart4 = timelinePart4Raw as unknown as TimelineData;
+const timelineOneshotTimestop = timelineOneshotTimestopRaw as unknown as TimelineData;
+
+const ONESHOTS: { idPrefix: string; timeline: TimelineData }[] = [
+  { idPrefix: 'OneshotTimestop', timeline: timelineOneshotTimestop },
+];
 
 const CHAPTERS: { partNum: number; timeline: TimelineData }[] = [
   { partNum: 1, timeline: timelinePart1 },
@@ -103,6 +111,45 @@ export const RemotionRoot: React.FC = () => {
         }
       )}
 
+      {/* Oneshot Stories */}
+      {ONESHOTS.filter(({ timeline }) => timeline.scenes.length > 0).map(
+        ({ idPrefix, timeline }) => {
+          const defaultPreset =
+            timeline.defaultCharacter === 'mc_elder' || timeline.defaultCharacter === 'npc_dodi'
+              ? timeline.defaultCharacter
+              : 'mc_adit';
+          const oneshotDefaultProps: z.infer<typeof studioSchema> = {
+            ...defaultStudioProps,
+            characterPreset: defaultPreset,
+          };
+
+          return (
+            <React.Fragment key={idPrefix}>
+              <Composition
+                id={`${idPrefix}-TikTok9x16`}
+                component={makeTikTokComponent(timeline)}
+                schema={studioSchema}
+                defaultProps={oneshotDefaultProps}
+                durationInFrames={timeline.totalDurationInFrames}
+                fps={timeline.fps}
+                width={1080}
+                height={1920}
+              />
+              <Composition
+                id={`${idPrefix}-Master16x9`}
+                component={makeMasterComponent(timeline)}
+                schema={studioSchema}
+                defaultProps={oneshotDefaultProps}
+                durationInFrames={timeline.totalDurationInFrames}
+                fps={timeline.fps}
+                width={1920}
+                height={1080}
+              />
+            </React.Fragment>
+          );
+        }
+      )}
+
       {/* Full Series Combined 16:9 for YouTube (Part 1-4 active chapters) */}
       <Composition
         id="FullSeries-YouTube16x9"
@@ -115,24 +162,38 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
       />
 
-      {/* Backward-Compatible Part 1 Aliases */}
+      {/* Active Story Compositions (reads src/generated/timeline.json) */}
       <Composition
         id="TikTok9x16"
-        component={makeTikTokComponent(timelinePart1)}
+        component={makeTikTokComponent(timelineActive)}
         schema={studioSchema}
-        defaultProps={defaultStudioProps}
-        durationInFrames={timelinePart1.totalDurationInFrames}
-        fps={timelinePart1.fps}
+        defaultProps={{
+          ...defaultStudioProps,
+          characterPreset:
+            timelineActive.defaultCharacter === 'mc_elder' ||
+            timelineActive.defaultCharacter === 'npc_dodi'
+              ? timelineActive.defaultCharacter
+              : 'mc_adit',
+        }}
+        durationInFrames={timelineActive.totalDurationInFrames}
+        fps={timelineActive.fps}
         width={1080}
         height={1920}
       />
       <Composition
         id="Master16x9"
-        component={makeMasterComponent(timelinePart1)}
+        component={makeMasterComponent(timelineActive)}
         schema={studioSchema}
-        defaultProps={defaultStudioProps}
-        durationInFrames={timelinePart1.totalDurationInFrames}
-        fps={timelinePart1.fps}
+        defaultProps={{
+          ...defaultStudioProps,
+          characterPreset:
+            timelineActive.defaultCharacter === 'mc_elder' ||
+            timelineActive.defaultCharacter === 'npc_dodi'
+              ? timelineActive.defaultCharacter
+              : 'mc_adit',
+        }}
+        durationInFrames={timelineActive.totalDurationInFrames}
+        fps={timelineActive.fps}
         width={1920}
         height={1080}
       />

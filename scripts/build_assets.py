@@ -14,12 +14,14 @@ import json
 import math
 import os
 import random
+import re
 import shutil
 import struct
 import subprocess
 import sys
 import wave
 from pathlib import Path
+from typing import Optional
 
 ROOT = Path(__file__).resolve().parent.parent
 STORY_DIR = ROOT / "story"
@@ -924,7 +926,101 @@ def generate_all_sfx():
         piano[i] = max(-0.92, min(0.92, (piano[i] + 0.032 * (pad_sum + bass_val) * pad_env) * fade_loop))
     write_wav(SFX_OUT / "bgm_emotional_piano.wav", piano)
 
-    print(f"      -> 42 file SFX & BGM selesai di {SFX_OUT}")
+    # 43. finger_snap.wav (0.12s: sharp transient band-pass noise + 2.2kHz click)
+    dur = 0.12
+    n = int(SAMPLE_RATE * dur)
+    snap, lp_hi, lp_lo = [], 0.0, 0.0
+    rng = random.Random(5101)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        noise = rng.uniform(-1.0, 1.0)
+        lp_hi += 0.58 * (noise - lp_hi)
+        lp_lo += 0.22 * (noise - lp_lo)
+        bp = lp_hi - lp_lo
+        env_n = min(1.0, t / 0.0015) * math.exp(-t * 68.0)
+        env_c = min(1.0, t / 0.001) * math.exp(-t * 95.0)
+        click = (
+            0.65 * math.sin(2 * math.pi * 2200.0 * t)
+            + 0.28 * math.sin(2 * math.pi * 1450.0 * t)
+            + 0.22 * math.sin(2 * math.pi * 3350.0 * t)
+        ) * env_c
+        snap.append(max(-0.95, min(0.95, 0.72 * (click + 1.45 * bp * env_n))))
+    write_wav(SFX_OUT / "finger_snap.wav", snap)
+
+    # 44. time_stop.wav (0.95s: sub-bass pitch drop 180Hz -> 32Hz + reverse-like metallic shimmer)
+    dur = 0.95
+    n = int(SAMPLE_RATE * dur)
+    tstop, ph_sub = [], 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        f_sub = 32.0 + 148.0 * math.exp(-t * 5.2)
+        ph_sub += 2 * math.pi * f_sub / SAMPLE_RATE
+        sub_env = min(1.0, t / 0.012) * math.exp(-t * 2.15)
+        sub = math.tanh(1.35 * (0.82 * math.sin(ph_sub) + 0.28 * math.sin(2.0 * ph_sub))) * sub_env
+
+        # Reverse-like shimmer peaking around 0.28s then cutting sharply into vacuum
+        if t < 0.30:
+            shim_env = ((t / 0.30) ** 2.4)
+        else:
+            shim_env = math.exp(-(t - 0.30) * 6.5)
+        shimmer = (
+            0.35 * math.sin(2 * math.pi * (880.0 - 240.0 * p) * t)
+            + 0.28 * math.sin(2 * math.pi * (1318.5 - 320.0 * p) * t)
+            + 0.20 * math.sin(2 * math.pi * (2110.0 - 480.0 * p) * t)
+            + 0.14 * math.sin(2 * math.pi * 3140.0 * t)
+        ) * shim_env
+        fade = min(1.0, t / 0.006) * min(1.0, (dur - t) / 0.05)
+        tstop.append(max(-0.95, min(0.95, (0.68 * sub + 0.34 * shimmer) * fade)))
+    write_wav(SFX_OUT / "time_stop.wav", tstop)
+
+    # 45. time_resume.wav (0.75s: pitch sweep up 45Hz -> 320Hz + light glass chime)
+    dur = 0.75
+    n = int(SAMPLE_RATE * dur)
+    tres, ph_up = [], 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        f_up = 45.0 + 275.0 * (p ** 1.35)
+        ph_up += 2 * math.pi * f_up / SAMPLE_RATE
+        up_env = min(1.0, t / 0.04) * math.exp(-max(0.0, t - 0.18) * 3.8)
+        sweep = (0.75 * math.sin(ph_up) + 0.25 * math.sin(2.0 * ph_up)) * up_env
+
+        dt_chime = max(0.0, t - 0.14)
+        chime_env = (min(1.0, dt_chime / 0.008) * math.exp(-dt_chime * 5.6)) if t >= 0.14 else 0.0
+        chime = (
+            0.46 * math.sin(2 * math.pi * 1567.98 * dt_chime)
+            + 0.32 * math.sin(2 * math.pi * 2093.00 * dt_chime)
+            + 0.22 * math.sin(2 * math.pi * 2637.02 * dt_chime)
+            + 0.14 * math.sin(2 * math.pi * 3135.96 * dt_chime)
+        ) * chime_env
+        fade = min(1.0, t / 0.008) * min(1.0, (dur - t) / 0.04)
+        tres.append(max(-0.95, min(0.95, (0.48 * sweep + 0.42 * chime) * fade)))
+    write_wav(SFX_OUT / "time_resume.wav", tres)
+
+    # 46. clock_tick.wav (0.20s: sharp dry mechanical clock tick)
+    dur = 0.20
+    n = int(SAMPLE_RATE * dur)
+    ctick = []
+    rng = random.Random(6202)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env1 = min(1.0, t / 0.0008) * math.exp(-t * 175.0)
+        tick1 = (
+            0.55 * math.sin(2 * math.pi * 2650.0 * t)
+            + 0.35 * math.sin(2 * math.pi * 4180.0 * t)
+            + 0.25 * rng.uniform(-1.0, 1.0)
+        ) * env1
+        dt2 = max(0.0, t - 0.022)
+        env2 = (min(1.0, dt2 / 0.0008) * math.exp(-dt2 * 210.0)) if t >= 0.022 else 0.0
+        tick2 = (
+            0.42 * math.sin(2 * math.pi * 3100.0 * dt2)
+            + 0.20 * rng.uniform(-1.0, 1.0)
+        ) * env2
+        ctick.append(max(-0.95, min(0.95, 0.78 * (tick1 + 0.52 * tick2))))
+    write_wav(SFX_OUT / "clock_tick.wav", ctick)
+
+    print(f"      -> 46 file SFX & BGM selesai di {SFX_OUT}")
 
 
 def _pure_python_mp3_duration(path: Path) -> float:
@@ -1070,7 +1166,12 @@ async def synthesize_line(text: str, voice: str, rate: str, pitch: str, out_file
     return duration_sec, words
 
 
-async def build_all_audio(story: dict, part_num: int):
+async def build_all_audio(
+    story: dict,
+    part_num: int = 1,
+    story_key: Optional[str] = None,
+    write_active_timeline: bool = False,
+):
     try:
         import edge_tts  # noqa: F401
     except ImportError:
@@ -1078,19 +1179,22 @@ async def build_all_audio(story: dict, part_num: int):
         print("Jalankan: pip3 install --break-system-packages edge-tts")
         sys.exit(1)
 
-    audio_out = AUDIO_ROOT / f"part{part_num}"
+    is_custom_story = bool(story_key) and part_num == 0
+    key = story_key or f"part{part_num}"
+    audio_out = AUDIO_ROOT / key
     audio_out.mkdir(parents=True, exist_ok=True)
-    timeline_out = GENERATED_SRC_DIR / f"timeline_part{part_num}.json"
+    timeline_out = GENERATED_SRC_DIR / f"timeline_{key}.json"
 
-    print(f"[2/3] Men-generate Voiceover Bahasa Indonesia Part {part_num} (edge-tts)...")
+    print(f"[2/3] Men-generate Voiceover Bahasa Indonesia ({key}) (edge-tts)...")
     fps = story.get("fps", 30)
     transition_frames = story.get("transitionFrames", 10)
     default_voice = story.get("defaultVoice", "id-ID-ArdiNeural")
+    is_fast_pacing = story.get("pacing") == "fast"
 
     # Padding designed for snappy <= 2 min pacing while TransitionSeries overlaps NEVER clip dialogue
-    scene_lead_pad = int(0.14 * fps)     # 4 frames lead-in
-    gap_between_lines = int(0.14 * fps)  # 4 frames natural breath
-    default_tail_pad = int(0.24 * fps)   # 7 frames (+ 4 gap = 11 frames > 10f transition)
+    scene_lead_pad = int(0.14 * fps)
+    gap_between_lines = int(0.22 * fps) if is_fast_pacing else int(0.14 * fps)
+    default_tail_pad = int(0.32 * fps) if is_fast_pacing else int(0.24 * fps)
 
     sem = asyncio.Semaphore(6)
     tasks = []
@@ -1099,7 +1203,11 @@ async def build_all_audio(story: dict, part_num: int):
     for scene in story["scenes"]:
         scene_id = scene["id"]
         for d_idx, dlg in enumerate(scene["dialogues"]):
-            fname = f"{scene_id}_line_{d_idx + 1:02d}.mp3"
+            fname = (
+                f"{key}_{scene_id}_line_{d_idx + 1:02d}.mp3"
+                if is_custom_story
+                else f"{scene_id}_line_{d_idx + 1:02d}.mp3"
+            )
             out_mp3 = audio_out / fname
             voice = dlg.get("voice", default_voice)
             rate = dlg.get("rate", "+30%")
@@ -1108,7 +1216,7 @@ async def build_all_audio(story: dict, part_num: int):
             async def _run(text=dlg["text"], v=voice, r=rate, p=pitch, path=out_mp3, name=fname):
                 async with sem:
                     dur_sec, words = await synthesize_line(text, v, r, p, path)
-                    print(f"   -> part{part_num}/{name}: {dur_sec:.2f}s ({len(words)} kata)", flush=True)
+                    print(f"   -> {key}/{name}: {dur_sec:.2f}s ({len(words)} kata)", flush=True)
                     return dur_sec, words
 
             tasks.append(_run())
@@ -1127,7 +1235,11 @@ async def build_all_audio(story: dict, part_num: int):
         built_dialogues = []
 
         for d_idx, dlg in enumerate(scene["dialogues"]):
-            fname = f"{scene_id}_line_{d_idx + 1:02d}.mp3"
+            fname = (
+                f"{key}_{scene_id}_line_{d_idx + 1:02d}.mp3"
+                if is_custom_story
+                else f"{scene_id}_line_{d_idx + 1:02d}.mp3"
+            )
             generated_files.add(fname)
             dur_sec, words = res_map[(scene_id, d_idx)]
             # Add +2 frames safety margin so trailing syllables NEVER clip
@@ -1135,7 +1247,7 @@ async def build_all_audio(story: dict, part_num: int):
 
             built_dialogues.append({
                 **dlg,
-                "audioFile": f"generated/audio/part{part_num}/{fname}",
+                "audioFile": f"generated/audio/{key}/{fname}",
                 "startFrame": cur_frame,
                 "durationInFrames": dur_frames,
                 "durationSec": round(dur_sec, 3),
@@ -1152,7 +1264,7 @@ async def build_all_audio(story: dict, part_num: int):
         })
         sum_scene_durations += scene_dur
 
-    # Remove stale audio files inside this part's folder only (never touch Part 1 legacy files)
+    # Remove stale audio files inside this story's folder only (never touch Part 1 files)
     for stale_mp3 in audio_out.glob("*.mp3"):
         if stale_mp3.name not in generated_files:
             stale_mp3.unlink()
@@ -1167,6 +1279,9 @@ async def build_all_audio(story: dict, part_num: int):
         "seriesTitle": story["seriesTitle"],
         "partLabel": story["partLabel"],
         "ctaText": story.get("ctaText"),
+        "brandHandle": story.get("brandHandle"),
+        "hudMode": story.get("hudMode"),
+        "pacing": story.get("pacing"),
         "fps": fps,
         "transitionFrames": transition_frames,
         "defaultCharacter": story.get("defaultCharacter", "mc_adit"),
@@ -1178,13 +1293,13 @@ async def build_all_audio(story: dict, part_num: int):
     with open(timeline_out, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, ensure_ascii=False)
 
-    # Keep Part 1 legacy timeline.json synced for full backward compatibility
-    if part_num == 1:
+    # Keep active timeline.json synced for Part 1 or explicit --story builds
+    if part_num == 1 or write_active_timeline:
         with open(LEGACY_TIMELINE_OUT, "w", encoding="utf-8") as f:
             json.dump(payload, f, indent=2, ensure_ascii=False)
 
     print(
-        f"[3/3] SUKSES Part {part_num}! Total durasi bersih (termasuk transisi): "
+        f"[3/3] SUKSES ({key})! Total durasi bersih (termasuk transisi): "
         f"{payload['totalDurationSec']} detik ({total_frames} frames) -> {timeline_out.name}"
     )
 
@@ -1200,17 +1315,58 @@ def build_part(part_num: int, ignore_missing: bool = False):
 
     with open(story_path, "r", encoding="utf-8") as f:
         story = json.load(f)
-    asyncio.run(build_all_audio(story, part_num))
+    asyncio.run(build_all_audio(story, part_num, write_active_timeline=(part_num == 1)))
+
+
+def build_story(story_arg: str, ignore_missing: bool = False):
+    candidate = Path(story_arg)
+    if candidate.is_file():
+        story_path = candidate
+    elif (ROOT / story_arg).is_file():
+        story_path = ROOT / story_arg
+    else:
+        clean_name = story_arg.removesuffix(".json")
+        story_path = STORY_DIR / f"{clean_name}.json"
+
+    if not story_path.exists():
+        if ignore_missing:
+            print(f"[SKIP] {story_arg}: {story_path.name} belum tersedia.")
+            return
+        print(f"ERROR: Story file tidak ditemukan: {story_path}")
+        sys.exit(1)
+
+    part_match = re.fullmatch(r"part(\d+)_story", story_path.stem)
+    with open(story_path, "r", encoding="utf-8") as f:
+        story = json.load(f)
+
+    if part_match:
+        p_num = int(part_match.group(1))
+        asyncio.run(build_all_audio(story, part_num=p_num, write_active_timeline=True))
+    else:
+        asyncio.run(
+            build_all_audio(
+                story,
+                part_num=0,
+                story_key=story_path.stem,
+                write_active_timeline=True,
+            )
+        )
 
 
 def main():
-    parser = argparse.ArgumentParser(description="3D-Wannabe Multi-Chapter Asset Builder")
+    parser = argparse.ArgumentParser(description="3D-Wannabe Multi-Story Asset Builder")
     parser.add_argument("--sfx-only", action="store_true", help="Hanya generate SFX & BGM WAV")
+    parser.add_argument(
+        "--story",
+        type=str,
+        default="story/part1_story.json",
+        help="Path atau slug story JSON di folder story/ (default: story/part1_story.json)",
+    )
     parser.add_argument(
         "--part",
         choices=["1", "2", "3", "4", "all"],
-        default="1",
-        help="Pilih chapter part yang akan di-build (1|2|3|4|all, default: 1)",
+        default=None,
+        help="Pilih chapter part serial yang akan di-build (1|2|3|4|all)",
     )
     args = parser.parse_args()
 
@@ -1218,11 +1374,14 @@ def main():
     if args.sfx_only:
         return
 
-    if args.part == "all":
-        for part_num in (1, 2, 3, 4):
-            build_part(part_num, ignore_missing=True)
+    if args.part is not None:
+        if args.part == "all":
+            for part_num in (1, 2, 3, 4):
+                build_part(part_num, ignore_missing=True)
+        else:
+            build_part(int(args.part), ignore_missing=False)
     else:
-        build_part(int(args.part), ignore_missing=False)
+        build_story(args.story, ignore_missing=False)
 
 
 if __name__ == "__main__":

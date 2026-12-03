@@ -78,7 +78,8 @@ const SingleScene: React.FC<{
   options: StudioOptions;
   transitionFrames: number;
   uidPrefix?: string;
-}> = ({ scene, options, transitionFrames, uidPrefix = '' }) => {
+  hudMode?: 'survival' | 'timestop';
+}> = ({ scene, options, transitionFrames, uidPrefix = '', hudMode = 'survival' }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -323,6 +324,92 @@ const SingleScene: React.FC<{
   const appearance =
     characters[resolvedActor?.characterId ?? options.characterPreset] ?? characters.mc_adit;
 
+  // Optional NPC actor (rendered in World Layer so Time-Stop freezes & grayscales them!)
+  const baseNpc: ActorState | undefined = activeBeat.npc;
+  let resolvedNpc: ActorState | undefined = baseNpc;
+  let npcMidBlend = 1;
+  if (baseNpc?.midChange && beatProgress >= baseNpc.midChange.atProgress) {
+    const nmc = baseNpc.midChange;
+    const changeStart = Math.floor(nmc.atProgress * activeBeat.durationInFrames);
+    npcMidBlend = spring({
+      frame: Math.max(0, beatLocalFrame - changeStart),
+      fps,
+      config: { damping: 15, stiffness: 145 },
+    });
+    resolvedNpc = {
+      ...baseNpc,
+      pose: nmc.pose ?? baseNpc.pose,
+      mood: nmc.mood ?? baseNpc.mood,
+      outfit: nmc.outfit ?? baseNpc.outfit,
+      facing: nmc.facing ?? baseNpc.facing,
+      lookX: nmc.lookX ?? baseNpc.lookX,
+      lookY: nmc.lookY ?? baseNpc.lookY,
+    };
+  }
+  const npcAppearance = resolvedNpc
+    ? characters[resolvedNpc.characterId ?? 'npc_dodi'] ?? characters.npc_dodi
+    : characters.npc_dodi;
+
+  // Time-Stop Selective Color & Shockwave state
+  const tsMode = scene.timeStop?.mode ?? 'none';
+  const tsTrigger =
+    scene.timeStop?.triggerFrame ?? (tsMode === 'activate' ? 18 : tsMode === 'resume' ? 12 : 0);
+
+  let frozenAmount = 0;
+  let worldFrozen = false;
+  let worldFreezeFrame = 0;
+  let shockwaveProg = 0;
+  let resumeRippleProg = 0;
+
+  if (tsMode === 'frozen') {
+    frozenAmount = 1;
+    worldFrozen = true;
+    worldFreezeFrame = 0;
+  } else if (tsMode === 'activate') {
+    worldFrozen = frame >= tsTrigger;
+    worldFreezeFrame = tsTrigger;
+    frozenAmount =
+      frame >= tsTrigger
+        ? interpolate(frame, [tsTrigger, tsTrigger + 14], [0, 1], {
+            extrapolateLeft: 'clamp',
+            extrapolateRight: 'clamp',
+          })
+        : 0;
+    if (frame >= tsTrigger) {
+      shockwaveProg = spring({
+        frame: frame - tsTrigger,
+        fps,
+        config: { damping: 16, stiffness: 120 },
+      });
+    }
+  } else if (tsMode === 'resume') {
+    worldFrozen = frame < tsTrigger;
+    worldFreezeFrame = 0;
+    frozenAmount =
+      frame < tsTrigger
+        ? 1
+        : interpolate(frame, [tsTrigger, tsTrigger + 14], [1, 0], {
+            extrapolateLeft: 'clamp',
+            extrapolateRight: 'clamp',
+          });
+    if (frame >= tsTrigger) {
+      resumeRippleProg = spring({
+        frame: frame - tsTrigger,
+        fps,
+        config: { damping: 16, stiffness: 125 },
+      });
+    }
+  }
+
+  const worldFilter =
+    frozenAmount > 0.001
+      ? `grayscale(${(frozenAmount * 100).toFixed(1)}%) contrast(${(1 + frozenAmount * 0.18).toFixed(3)}) brightness(${(1 - frozenAmount * 0.15).toFixed(3)}) sepia(${(frozenAmount * 18).toFixed(1)}%) hue-rotate(${(frozenAmount * 175).toFixed(1)}deg)`
+      : '';
+  const heroCyanRim =
+    frozenAmount > 0.15
+      ? `drop-shadow(0 0 10px rgba(56, 189, 248, ${(0.45 * frozenAmount).toFixed(2)}))`
+      : undefined;
+
   // Compute current animated actor X/Y so world-anchored floating badge stays locked to MC
   const moveEase = interpolate(beatProgress, [0.04, 0.88], [0, 1], {
     extrapolateLeft: 'clamp',
@@ -438,6 +525,7 @@ const SingleScene: React.FC<{
         filter: whipBlurPx > 0.2 ? `blur(${whipBlurPx}px)` : undefined,
       }}
     >
+      {/* ==================== WORLD LAYER (Monochrome + Frozen during Time-Stop) ==================== */}
       {/* LAYER 1: FAR PARALLAX (0.32x camera shift + Rack Focus Blur) */}
       <div
         style={{
@@ -445,7 +533,10 @@ const SingleScene: React.FC<{
           inset: 0,
           transform: `translate(${camX * 0.32}px, ${camY * 0.32}px) scale(${1 + (zoom - 1) * 0.55}) rotate(${tiltDeg * 0.5}deg)`,
           transformOrigin: 'center center',
-          filter: dofBlurBg > 0.2 ? `blur(${dofBlurBg}px)` : undefined,
+          filter:
+            [dofBlurBg > 0.2 ? `blur(${dofBlurBg}px)` : '', worldFilter]
+              .filter(Boolean)
+              .join(' ') || undefined,
         }}
       >
         <svg width="1920" height="1080" viewBox="0 0 1920 1080">
@@ -454,17 +545,20 @@ const SingleScene: React.FC<{
             layer="far"
             beatIdx={beatIdx}
             beatProgress={beatProgress}
+            frozen={worldFrozen}
+            freezeFrame={worldFreezeFrame}
           />
         </svg>
       </div>
 
-      {/* LAYER 2: MIDGROUND + 3D-WANNABE CHARACTER + WORLD-ANCHORED LABEL (1.0x camera) */}
+      {/* LAYER 2A: MIDGROUND WORLD + FROZEN NPCs (1.0x camera) */}
       <div
         style={{
           position: 'absolute',
           inset: 0,
           transform: `translate(${camX}px, ${camY}px) scale(${zoom}) rotate(${tiltDeg}deg)`,
           transformOrigin: 'center center',
+          filter: worldFilter || undefined,
         }}
       >
         <svg width="1920" height="1080" viewBox="0 0 1920 1080">
@@ -474,10 +568,152 @@ const SingleScene: React.FC<{
               layer="mid"
               beatIdx={beatIdx}
               beatProgress={beatProgress}
+              frozen={worldFrozen}
+              freezeFrame={worldFreezeFrame}
             />
           </g>
           {resolvedDog?.zOrder === 'behind' && dogElement}
-          {resolvedActor && (
+          {resolvedNpc && (
+            <Character3D
+              appearance={npcAppearance}
+              actor={resolvedNpc}
+              prevPose={
+                baseNpc?.midChange && beatProgress >= baseNpc.midChange.atProgress
+                  ? baseNpc.pose
+                  : undefined
+              }
+              poseBlend={npcMidBlend}
+              isTalking={false}
+              talkFrame={beatLocalFrame}
+              beatIdx={beatIdx}
+              beatProgress={beatProgress}
+              rimColor={scene.lighting?.rimColor ?? '#FFFFFF'}
+              uid={`${uidPrefix}${scene.id}_npc`}
+              frozen={worldFrozen && (scene.freezeNpc ?? true)}
+              freezeFrame={worldFreezeFrame}
+            />
+          )}
+          {resolvedDog?.zOrder !== 'behind' && dogElement}
+        </svg>
+      </div>
+
+      {/* LAYER 3: FOREGROUND PARALLAX (1.55x speed + shallow depth-of-field blur) */}
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          transform: `translate(${camX * 1.55}px, ${camY * 1.35}px) scale(${1 + (zoom - 1) * 1.25})`,
+          transformOrigin: 'center center',
+          filter: ['blur(3px)', worldFilter].filter(Boolean).join(' '),
+          pointerEvents: 'none',
+        }}
+      >
+        <svg width="1920" height="1080" viewBox="0 0 1920 1080">
+          <Background3D
+            type={scene.background}
+            layer="fore"
+            beatIdx={beatIdx}
+            beatProgress={beatProgress}
+            frozen={worldFrozen}
+            freezeFrame={worldFreezeFrame}
+          />
+        </svg>
+      </div>
+
+      {/* PROCEDURAL PARTICLE LAYER */}
+      <div style={{ position: 'absolute', inset: 0, filter: worldFilter || undefined, pointerEvents: 'none' }}>
+        <ParticleSystem
+          preset={scene.particles}
+          beatIdx={beatIdx}
+          frozen={worldFrozen}
+          freezeFrame={worldFreezeFrame}
+        />
+      </div>
+
+      {/* TIME-STOP SCANLINES + COOL-BLUE VIGNETTE + SHOCKWAVE / RESUME RIPPLE */}
+      {frozenAmount > 0.01 && (
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            opacity: 0.22 * frozenAmount,
+            backgroundImage:
+              'repeating-linear-gradient(0deg, rgba(56,189,248,0.26) 0px, rgba(56,189,248,0.26) 2px, transparent 2px, transparent 6px)',
+            boxShadow: 'inset 0 0 160px rgba(14, 165, 233, 0.85)',
+            pointerEvents: 'none',
+          }}
+        />
+      )}
+      {tsMode === 'activate' && frame >= tsTrigger && shockwaveProg < 0.99 && (
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            transform: `translate(${camX}px, ${camY}px) scale(${zoom}) rotate(${tiltDeg}deg)`,
+            transformOrigin: 'center center',
+            pointerEvents: 'none',
+          }}
+        >
+          <div
+            style={{
+              position: 'absolute',
+              left: currentActorX,
+              top: currentActorY - 40,
+              width: 80 + shockwaveProg * 2800,
+              height: 80 + shockwaveProg * 2800,
+              borderRadius: '50%',
+              transform: 'translate(-50%, -50%)',
+              border: '14px solid rgba(56, 189, 248, 0.92)',
+              boxShadow: '0 0 60px rgba(56, 189, 248, 0.8), inset 0 0 40px rgba(125, 211, 252, 0.65)',
+              opacity: Math.max(0, 1 - shockwaveProg),
+            }}
+          />
+        </div>
+      )}
+      {tsMode === 'resume' && frame >= tsTrigger && resumeRippleProg < 0.99 && (
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            transform: `translate(${camX}px, ${camY}px) scale(${zoom}) rotate(${tiltDeg}deg)`,
+            transformOrigin: 'center center',
+            pointerEvents: 'none',
+          }}
+        >
+          <div
+            style={{
+              position: 'absolute',
+              left: currentActorX,
+              top: currentActorY - 40,
+              width: 90 + resumeRippleProg * 2600,
+              height: 90 + resumeRippleProg * 2600,
+              borderRadius: '50%',
+              transform: 'translate(-50%, -50%)',
+              border: '12px solid rgba(250, 204, 21, 0.88)',
+              boxShadow: '0 0 55px rgba(251, 191, 36, 0.7)',
+              opacity: Math.max(0, 1 - resumeRippleProg),
+            }}
+          />
+        </div>
+      )}
+
+      {/* ==================== HERO LAYER (MC Adit + Floating Pill — 100% FULL COLOR!) ==================== */}
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          transform: `translate(${camX}px, ${camY}px) scale(${zoom}) rotate(${tiltDeg}deg)`,
+          transformOrigin: 'center center',
+          pointerEvents: 'none',
+        }}
+      >
+        {resolvedActor && (
+          <svg
+            width="1920"
+            height="1080"
+            viewBox="0 0 1920 1080"
+            style={{ filter: heroCyanRim }}
+          >
             <Character3D
               appearance={appearance}
               actor={resolvedActor}
@@ -493,12 +729,11 @@ const SingleScene: React.FC<{
               talkFrame={beatLocalFrame}
               beatIdx={beatIdx}
               beatProgress={beatProgress}
-              rimColor={scene.lighting?.rimColor ?? '#FFFFFF'}
+              rimColor={frozenAmount > 0.2 ? '#38BDF8' : scene.lighting?.rimColor ?? '#FFFFFF'}
               uid={`${uidPrefix}${scene.id}_mc`}
             />
-          )}
-          {resolvedDog?.zOrder !== 'behind' && dogElement}
-        </svg>
+          </svg>
+        )}
 
         {/* World-Anchored Floating Badge (Stays locked above head during camera zoom & movement!) */}
         {scene.floatingLabel && resolvedActor && (
@@ -525,30 +760,6 @@ const SingleScene: React.FC<{
           </div>
         )}
       </div>
-
-      {/* LAYER 3: FOREGROUND PARALLAX (1.55x speed + shallow depth-of-field blur) */}
-      <div
-        style={{
-          position: 'absolute',
-          inset: 0,
-          transform: `translate(${camX * 1.55}px, ${camY * 1.35}px) scale(${1 + (zoom - 1) * 1.25})`,
-          transformOrigin: 'center center',
-          filter: 'blur(3px)',
-          pointerEvents: 'none',
-        }}
-      >
-        <svg width="1920" height="1080" viewBox="0 0 1920 1080">
-          <Background3D
-            type={scene.background}
-            layer="fore"
-            beatIdx={beatIdx}
-            beatProgress={beatProgress}
-          />
-        </svg>
-      </div>
-
-      {/* PROCEDURAL PARTICLE LAYER */}
-      <ParticleSystem preset={scene.particles} beatIdx={beatIdx} />
 
       {/* INFOGRAPHIC OVERLAY (Part 1 Scene 10, Part 2 Scene 8 & Part 3 Scene 1) */}
       {scene.infographic &&
@@ -629,6 +840,8 @@ const SingleScene: React.FC<{
       <HudStatus
         timeBadge={activeTimeBadge}
         hud={resolvedHud}
+        hudMode={hudMode}
+        isTimeFrozen={worldFrozen}
         enabled={options.showHud && !scene.hideHud}
         beatProgress={beatProgress}
       />
@@ -903,6 +1116,7 @@ interface TimelineEntry {
   uidPrefix: string;
   scene: SceneItem;
   defaultTFrames: number;
+  hudMode?: 'survival' | 'timestop';
 }
 
 const buildSingleTimelineEntries = (tl: TimelineData, partIdx: number): TimelineEntry[] =>
@@ -911,6 +1125,7 @@ const buildSingleTimelineEntries = (tl: TimelineData, partIdx: number): Timeline
     uidPrefix: `p${partIdx + 1}_`,
     scene,
     defaultTFrames: tl.transitionFrames ?? 12,
+    hudMode: tl.hudMode ?? 'survival',
   }));
 
 const buildTimelineEntries = (timelines: TimelineData[]): TimelineEntry[] =>
@@ -1078,6 +1293,7 @@ const SceneTimelineSeries: React.FC<{ entries: TimelineEntry[]; options: StudioO
                   options={options}
                   transitionFrames={tFrames}
                   uidPrefix={uidPrefix}
+                  hudMode={entry.hudMode}
                 />
               </TransitionSeries.Sequence>
               {idx < entries.length - 1 &&
@@ -1219,6 +1435,22 @@ export const TikTok9x16: React.FC<ChapterVideoProps> = ({
           }}
         >
           <Master16x9 {...options} timeline={tl} />
+        </div>
+        {/* Subtle Brand Watermark inside 16:9 bottom-right */}
+        <div
+          style={{
+            position: 'absolute',
+            bottom: 10,
+            right: 16,
+            color: 'rgba(248, 250, 252, 0.56)',
+            fontSize: 17,
+            fontWeight: 800,
+            letterSpacing: 0.6,
+            textShadow: '0 2px 6px rgba(0,0,0,0.85)',
+            pointerEvents: 'none',
+          }}
+        >
+          {tl.brandHandle ?? '@andaikanmisalnya'}
         </div>
       </div>
 

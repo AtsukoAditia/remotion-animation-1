@@ -1,613 +1,32 @@
 {
-  "seriesTitle": "GIMANA KALO LU HIDUP SENDIRIAN DI DUNIA?",
-  "partLabel": "PART 1 · HARI KE-1 — TAHUN KE-1",
+  "seriesTitle": "STOP WAKTU UNLIMITED, TAPI CUMA 1X SEHARI!",
+  "partLabel": "@ANDAIKANMISALNYA · ONE-SHOT",
+  "ctaText": "1x jatah hari ini bakal lu pake buat apa? Jujur di komen 👇",
+  "brandHandle": "@andaikanmisalnya",
+  "hudMode": "timestop",
+  "pacing": "fast",
   "fps": 30,
   "transitionFrames": 10,
   "defaultCharacter": "mc_adit",
-  "totalDurationInFrames": 3385,
-  "totalDurationSec": 112.83,
+  "totalDurationInFrames": 3051,
+  "totalDurationSec": 101.7,
   "scenes": [
     {
-      "id": "scene_01_bangun_telat",
-      "background": "bedroom_morning",
-      "timeBadge": "HARI KE-1 · 08.15",
+      "id": "scene_01_hook_kamar",
+      "background": "bedroom_morning_indo",
+      "timeStop": {
+        "mode": "none"
+      },
+      "timeBadge": "SENIN · 07.55",
       "bgm": "bgm_chill",
       "transition": "slide",
       "transitionDirection": "from-right",
       "whipPanBlur": true,
-      "exitSfx": "door_open",
+      "exitSfx": "whoosh",
       "particles": "dust",
       "lighting": {
         "ambientTint": "rgba(255, 228, 160, 0.10)",
         "rimColor": "#FDE68A",
-        "godRays": true,
-        "vignette": 0.36
-      },
-      "hud": {
-        "age": 22,
-        "phys": 100,
-        "mental": 100,
-        "power": true
-      },
-      "dialogues": [
-        {
-          "text": "Jam delapan lima belas! Lu telat masuk kantor.",
-          "rate": "+32%",
-          "pitch": "-1Hz",
-          "sfx": "alarm_ring",
-          "sfxEvents": [
-            {
-              "file": "bed_jump",
-              "delayFrames": 18,
-              "volume": 0.72
-            }
-          ],
-          "shot": {
-            "zoomFrom": 1.0,
-            "zoomTo": 1.08,
-            "panXFrom": 24,
-            "panXTo": -10,
-            "panYFrom": 6,
-            "panYTo": -4,
-            "tiltDeg": 0,
-            "dofBlurBg": 0.4,
-            "midShot": {
-              "atProgress": 0.34,
-              "zoomTo": 1.42,
-              "panXTo": -48,
-              "panYTo": -44,
-              "tiltDeg": -1.4,
-              "shakeIntensity": 5,
-              "dofBlurBg": 2.8
-            }
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 680,
-            "y": 650,
-            "scale": 1.0,
-            "outfit": "sleepwear",
-            "mood": "shock",
-            "pose": "wake_shock_bed",
-            "lookX": 0.8,
-            "lookY": -0.6,
-            "beardLevel": 0,
-            "entrance": "none"
-          },
-          "audioFile": "generated/audio/scene_01_bangun_telat_line_01.mp3",
-          "startFrame": 4,
-          "durationInFrames": 105,
-          "durationSec": 3.432,
-          "words": [
-            {
-              "text": "Jam",
-              "startSec": 0.097,
-              "endSec": 0.343
-            },
-            {
-              "text": "delapan",
-              "startSec": 0.343,
-              "endSec": 0.599
-            },
-            {
-              "text": "lima",
-              "startSec": 0.599,
-              "endSec": 0.741
-            },
-            {
-              "text": "belas",
-              "startSec": 0.741,
-              "endSec": 1.139
-            },
-            {
-              "text": "Lu",
-              "startSec": 1.764,
-              "endSec": 1.944
-            },
-            {
-              "text": "telat",
-              "startSec": 1.944,
-              "endSec": 2.171
-            },
-            {
-              "text": "masuk",
-              "startSec": 2.171,
-              "endSec": 2.37
-            },
-            {
-              "text": "kantor",
-              "startSec": 2.37,
-              "endSec": 2.787
-            }
-          ]
-        },
-        {
-          "text": "Lu lompat dari kasur, sambar tas, langsung lari keluar.",
-          "rate": "+32%",
-          "pitch": "-1Hz",
-          "sfx": "whoosh",
-          "shot": {
-            "zoomFrom": 1.14,
-            "zoomTo": 1.24,
-            "panXFrom": 45,
-            "panXTo": -110,
-            "panYFrom": -12,
-            "panYTo": -24,
-            "tiltDeg": 1.4,
-            "dofBlurBg": 1.6
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 790,
-            "moveToX": 1220,
-            "y": 655,
-            "scale": 1.0,
-            "outfit": "work_rush",
-            "mood": "panic",
-            "pose": "rush_dress",
-            "lookX": 0.7,
-            "lookY": -0.05,
-            "beardLevel": 0,
-            "entrance": "pop_up"
-          },
-          "audioFile": "generated/audio/scene_01_bangun_telat_line_02.mp3",
-          "startFrame": 113,
-          "durationInFrames": 104,
-          "durationSec": 3.384,
-          "words": [
-            {
-              "text": "Lu",
-              "startSec": 0.094,
-              "endSec": 0.217
-            },
-            {
-              "text": "lompat",
-              "startSec": 0.217,
-              "endSec": 0.444
-            },
-            {
-              "text": "dari",
-              "startSec": 0.444,
-              "endSec": 0.558
-            },
-            {
-              "text": "kasur",
-              "startSec": 0.558,
-              "endSec": 0.965
-            },
-            {
-              "text": "sambar",
-              "startSec": 1.136,
-              "endSec": 1.391
-            },
-            {
-              "text": "tas",
-              "startSec": 1.391,
-              "endSec": 1.713
-            },
-            {
-              "text": "langsung",
-              "startSec": 1.884,
-              "endSec": 2.177
-            },
-            {
-              "text": "lari",
-              "startSec": 2.177,
-              "endSec": 2.319
-            },
-            {
-              "text": "keluar",
-              "startSec": 2.319,
-              "endSec": 2.736
-            }
-          ]
-        }
-      ],
-      "durationInFrames": 228
-    },
-    {
-      "id": "scene_02_keluar_gang",
-      "background": "empty_alley",
-      "timeBadge": "HARI KE-1 · 08.22",
-      "bgm": "bgm_tense",
-      "transition": "slide",
-      "transitionDirection": "from-right",
-      "whipPanBlur": true,
-      "exitSfx": "whoosh",
-      "particles": "dust",
-      "lighting": {
-        "ambientTint": "rgba(186, 230, 253, 0.06)",
-        "rimColor": "#E0F2FE",
-        "godRays": true,
-        "vignette": 0.42
-      },
-      "hud": {
-        "age": 22,
-        "phys": 100,
-        "mental": 96,
-        "power": true
-      },
-      "dialogues": [
-        {
-          "text": "Keluar gang, langkah membeku. Sunyi total tanpa suara manusia.",
-          "rate": "+30%",
-          "pitch": "-2Hz",
-          "sfx": "wind_eerie",
-          "shot": {
-            "zoomFrom": 0.98,
-            "zoomTo": 1.08,
-            "panXFrom": -28,
-            "panXTo": 18,
-            "panYFrom": 0,
-            "panYTo": -6,
-            "tiltDeg": 0,
-            "dofBlurBg": 0
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 450,
-            "moveToX": 820,
-            "y": 658,
-            "scale": 0.98,
-            "outfit": "casual_hoodie",
-            "mood": "worried",
-            "pose": "walk",
-            "lookX": -0.7,
-            "lookY": 0.0,
-            "beardLevel": 0,
-            "entrance": "slide_left",
-            "midChange": {
-              "atProgress": 0.3,
-              "pose": "look_around",
-              "mood": "worried",
-              "lookX": 0.7,
-              "lookY": -0.05
-            }
-          },
-          "audioFile": "generated/audio/scene_02_keluar_gang_line_01.mp3",
-          "startFrame": 4,
-          "durationInFrames": 134,
-          "durationSec": 4.392,
-          "words": [
-            {
-              "text": "Keluar",
-              "startSec": 0.094,
-              "endSec": 0.354
-            },
-            {
-              "text": "gang",
-              "startSec": 0.354,
-              "endSec": 0.671
-            },
-            {
-              "text": "langkah",
-              "startSec": 0.883,
-              "endSec": 1.171
-            },
-            {
-              "text": "membeku",
-              "startSec": 1.171,
-              "endSec": 1.623
-            },
-            {
-              "text": "Sunyi",
-              "startSec": 2.256,
-              "endSec": 2.506
-            },
-            {
-              "text": "total",
-              "startSec": 2.506,
-              "endSec": 2.794
-            },
-            {
-              "text": "tanpa",
-              "startSec": 2.794,
-              "endSec": 3.025
-            },
-            {
-              "text": "suara",
-              "startSec": 3.025,
-              "endSec": 3.227
-            },
-            {
-              "text": "manusia",
-              "startSec": 3.227,
-              "endSec": 3.746
-            }
-          ]
-        },
-        {
-          "text": "Gerobak bubur masih ngebul, semua orang lenyap tanpa jejak.",
-          "rate": "+30%",
-          "pitch": "-3Hz",
-          "sfx": "heartbeat",
-          "shot": {
-            "zoomFrom": 1.24,
-            "zoomTo": 1.44,
-            "panXFrom": 24,
-            "panXTo": 48,
-            "panYFrom": -45,
-            "panYTo": -72,
-            "tiltDeg": -1.0,
-            "dofBlurBg": 3.6
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 820,
-            "y": 658,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "shock",
-            "pose": "confused_shrug",
-            "lookX": 0.75,
-            "lookY": 0.1,
-            "beardLevel": 0,
-            "entrance": "none"
-          },
-          "audioFile": "generated/audio/scene_02_keluar_gang_line_02.mp3",
-          "startFrame": 142,
-          "durationInFrames": 100,
-          "durationSec": 3.24,
-          "words": [
-            {
-              "text": "Gerobak",
-              "startSec": 0.094,
-              "endSec": 0.392
-            },
-            {
-              "text": "bubur",
-              "startSec": 0.392,
-              "endSec": 0.613
-            },
-            {
-              "text": "masih",
-              "startSec": 0.613,
-              "endSec": 0.806
-            },
-            {
-              "text": "ngebul",
-              "startSec": 0.806,
-              "endSec": 1.171
-            },
-            {
-              "text": "semua",
-              "startSec": 1.354,
-              "endSec": 1.594
-            },
-            {
-              "text": "orang",
-              "startSec": 1.594,
-              "endSec": 1.748
-            },
-            {
-              "text": "lenyap",
-              "startSec": 1.748,
-              "endSec": 1.979
-            },
-            {
-              "text": "tanpa",
-              "startSec": 1.979,
-              "endSec": 2.181
-            },
-            {
-              "text": "jejak",
-              "startSec": 2.181,
-              "endSec": 2.585
-            }
-          ]
-        }
-      ],
-      "durationInFrames": 253
-    },
-    {
-      "id": "scene_03_tol_kosong",
-      "background": "empty_highway",
-      "timeBadge": "HARI KE-1 · 09.10",
-      "bgm": "bgm_tense",
-      "transition": "fade",
-      "exitSfx": "ding",
-      "particles": "dust",
-      "lighting": {
-        "ambientTint": "rgba(255, 226, 173, 0.08)",
-        "rimColor": "#FDE68A",
-        "godRays": true,
-        "vignette": 0.42
-      },
-      "hud": {
-        "age": 22,
-        "phys": 100,
-        "mental": 90,
-        "power": true
-      },
-      "floatingLabel": {
-        "text": "POPULASI: 1 ORANG",
-        "color": "gold"
-      },
-      "dialogues": [
-        {
-          "text": "Lampu hazard masih kedip di tengah tol kosong melompong.",
-          "rate": "+30%",
-          "pitch": "-2Hz",
-          "sfx": "pop",
-          "shot": {
-            "zoomFrom": 1.0,
-            "zoomTo": 1.12,
-            "panXFrom": 42,
-            "panXTo": -24,
-            "panYFrom": 0,
-            "panYTo": -10,
-            "tiltDeg": 0,
-            "dofBlurBg": 0.4
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 880,
-            "moveToX": 960,
-            "y": 645,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "shock",
-            "pose": "walk",
-            "lookX": -0.6,
-            "lookY": -0.1,
-            "beardLevel": 0,
-            "entrance": "slide_left"
-          },
-          "audioFile": "generated/audio/scene_03_tol_kosong_line_01.mp3",
-          "startFrame": 4,
-          "durationInFrames": 88,
-          "durationSec": 2.856,
-          "words": [
-            {
-              "text": "Lampu",
-              "startSec": 0.094,
-              "endSec": 0.335
-            },
-            {
-              "text": "hazard",
-              "startSec": 0.335,
-              "endSec": 0.671
-            },
-            {
-              "text": "masih",
-              "startSec": 0.671,
-              "endSec": 0.873
-            },
-            {
-              "text": "kedip",
-              "startSec": 0.873,
-              "endSec": 1.085
-            },
-            {
-              "text": "di",
-              "startSec": 1.085,
-              "endSec": 1.152
-            },
-            {
-              "text": "tengah",
-              "startSec": 1.152,
-              "endSec": 1.344
-            },
-            {
-              "text": "tol",
-              "startSec": 1.344,
-              "endSec": 1.508
-            },
-            {
-              "text": "kosong",
-              "startSec": 1.508,
-              "endSec": 1.719
-            },
-            {
-              "text": "melompong",
-              "startSec": 1.719,
-              "endSec": 2.2
-            }
-          ]
-        },
-        {
-          "text": "Sinyal penuh, chat centang satu. Cuma lu yang tersisa.",
-          "rate": "+30%",
-          "pitch": "-3Hz",
-          "sfx": "heartbeat",
-          "shot": {
-            "zoomFrom": 1.34,
-            "zoomTo": 1.48,
-            "panXFrom": -10,
-            "panXTo": 12,
-            "panYFrom": -68,
-            "panYTo": -82,
-            "tiltDeg": -1.5,
-            "dofBlurBg": 4.0
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 960,
-            "y": 645,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "worried",
-            "pose": "phone_check",
-            "phoneScreen": "centang_satu",
-            "lookX": 0.6,
-            "lookY": 0.3,
-            "beardLevel": 0,
-            "entrance": "none"
-          },
-          "audioFile": "generated/audio/scene_03_tol_kosong_line_02.mp3",
-          "startFrame": 96,
-          "durationInFrames": 124,
-          "durationSec": 4.056,
-          "words": [
-            {
-              "text": "Sinyal",
-              "startSec": 0.094,
-              "endSec": 0.363
-            },
-            {
-              "text": "penuh",
-              "startSec": 0.363,
-              "endSec": 0.748
-            },
-            {
-              "text": "chat",
-              "startSec": 0.94,
-              "endSec": 1.104
-            },
-            {
-              "text": "centang",
-              "startSec": 1.104,
-              "endSec": 1.354
-            },
-            {
-              "text": "satu",
-              "startSec": 1.354,
-              "endSec": 1.767
-            },
-            {
-              "text": "Cuma",
-              "startSec": 2.403,
-              "endSec": 2.634
-            },
-            {
-              "text": "lu",
-              "startSec": 2.634,
-              "endSec": 2.749
-            },
-            {
-              "text": "yang",
-              "startSec": 2.749,
-              "endSec": 2.864
-            },
-            {
-              "text": "tersisa",
-              "startSec": 2.864,
-              "endSec": 3.403
-            }
-          ]
-        }
-      ],
-      "durationInFrames": 231
-    },
-    {
-      "id": "scene_04_euforia_mal",
-      "background": "luxury_mall",
-      "timeBadge": "HARI KE-3 · 14.00",
-      "bgm": "bgm_chill",
-      "transition": "slide",
-      "transitionDirection": "from-bottom",
-      "whipPanBlur": true,
-      "exitSfx": "whoosh",
-      "particles": "sparkles",
-      "lighting": {
-        "ambientTint": "rgba(253, 224, 71, 0.09)",
-        "rimColor": "#FACC15",
         "godRays": true,
         "vignette": 0.34
       },
@@ -615,593 +34,269 @@
         "age": 22,
         "phys": 100,
         "mental": 100,
-        "power": true
+        "power": true,
+        "mode": "timestop",
+        "statusText": "NORMAL",
+        "quotaText": "1/1"
       },
       "floatingLabel": {
-        "text": "SEMUA GRATIS · Rp0",
+        "text": "TIME STOP: READY (1/1)",
         "color": "gold"
       },
       "dialogues": [
         {
-          "text": "Minggu pertama bak surga. Ambil hape flagship, bawa mobil sport.",
-          "rate": "+32%",
-          "pitch": "+1Hz",
-          "sfx": "ding",
-          "shot": {
-            "zoomFrom": 1.02,
-            "zoomTo": 1.16,
-            "panXFrom": -45,
-            "panXTo": 28,
-            "panYFrom": 4,
-            "panYTo": -14,
-            "tiltDeg": 1.5,
-            "dofBlurBg": 1.0
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 760,
-            "moveToX": 960,
-            "y": 648,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "happy",
-            "pose": "carry_shopping",
-            "lookX": 0.2,
-            "lookY": -0.1,
-            "beardLevel": 0,
-            "entrance": "pop_up"
-          },
-          "audioFile": "generated/audio/scene_04_euforia_mal_line_01.mp3",
-          "startFrame": 4,
-          "durationInFrames": 134,
-          "durationSec": 4.368,
-          "words": [
-            {
-              "text": "Minggu",
-              "startSec": 0.1,
-              "endSec": 0.384
-            },
-            {
-              "text": "pertama",
-              "startSec": 0.384,
-              "endSec": 0.697
-            },
-            {
-              "text": "bak",
-              "startSec": 0.697,
-              "endSec": 0.81
-            },
-            {
-              "text": "surga",
-              "startSec": 0.81,
-              "endSec": 1.255
-            },
-            {
-              "text": "Ambil",
-              "startSec": 1.872,
-              "endSec": 2.127
-            },
-            {
-              "text": "hape",
-              "startSec": 2.127,
-              "endSec": 2.288
-            },
-            {
-              "text": "flagship",
-              "startSec": 2.288,
-              "endSec": 2.733
-            },
-            {
-              "text": "bawa",
-              "startSec": 2.894,
-              "endSec": 3.112
-            },
-            {
-              "text": "mobil",
-              "startSec": 3.112,
-              "endSec": 3.311
-            },
-            {
-              "text": "sport",
-              "startSec": 3.311,
-              "endSec": 3.709
-            }
-          ]
-        },
-        {
-          "text": "Nggak ada bos, nggak ada cicilan. Semua resmi gratis!",
-          "rate": "+32%",
-          "pitch": "+0Hz",
+          "text": "Andaikan misalnya lu punya kekuatan berhentiin waktu unlimited, tapi cuma sekali sehari. Apa yang bakal lu lakuin?",
+          "rate": "+9%",
+          "pitch": "-1Hz",
           "sfx": "pop",
           "shot": {
-            "zoomFrom": 1.26,
-            "zoomTo": 1.42,
-            "panXFrom": 0,
-            "panXTo": 0,
-            "panYFrom": -56,
-            "panYTo": -72,
-            "tiltDeg": 1.2,
-            "dofBlurBg": 3.2
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 960,
-            "y": 648,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "happy",
-            "pose": "celebrate",
-            "lookX": 0.0,
-            "lookY": 0.0,
-            "beardLevel": 0,
-            "entrance": "none"
-          },
-          "audioFile": "generated/audio/scene_04_euforia_mal_line_02.mp3",
-          "startFrame": 142,
-          "durationInFrames": 118,
-          "durationSec": 3.864,
-          "words": [
-            {
-              "text": "Nggak",
-              "startSec": 0.094,
-              "endSec": 0.255
-            },
-            {
-              "text": "ada",
-              "startSec": 0.255,
-              "endSec": 0.397
-            },
-            {
-              "text": "bos",
-              "startSec": 0.397,
-              "endSec": 0.709
-            },
-            {
-              "text": "nggak",
-              "startSec": 0.899,
-              "endSec": 1.031
-            },
-            {
-              "text": "ada",
-              "startSec": 1.031,
-              "endSec": 1.136
-            },
-            {
-              "text": "cicilan",
-              "startSec": 1.136,
-              "endSec": 1.6
-            },
-            {
-              "text": "Semua",
-              "startSec": 2.225,
-              "endSec": 2.509
-            },
-            {
-              "text": "resmi",
-              "startSec": 2.509,
-              "endSec": 2.708
-            },
-            {
-              "text": "gratis",
-              "startSec": 2.708,
-              "endSec": 3.21
-            }
-          ]
-        }
-      ],
-      "durationInFrames": 271
-    },
-    {
-      "id": "scene_05_hotel_bintang_lima",
-      "background": "hotel_suite",
-      "timeBadge": "HARI KE-7 · 17.45",
-      "bgm": "bgm_chill",
-      "transition": "blackout",
-      "transitionFrames": 6,
-      "exitSfx": "power_down",
-      "particles": "dust",
-      "lighting": {
-        "ambientTint": "rgba(249, 115, 22, 0.10)",
-        "rimColor": "#FDBA74",
-        "godRays": true,
-        "singleFlickerAtBeat": 1,
-        "vignette": 0.44
-      },
-      "hud": {
-        "age": 22,
-        "phys": 100,
-        "mental": 94,
-        "power": true
-      },
-      "dialogues": [
-        {
-          "text": "Malamnya lu santai di presidential suite hotel bintang lima.",
-          "rate": "+30%",
-          "pitch": "-1Hz",
-          "sfx": "ding",
-          "shot": {
-            "zoomFrom": 1.18,
-            "zoomTo": 1.0,
-            "panXFrom": -18,
-            "panXTo": 14,
-            "panYFrom": -14,
-            "panYTo": 0,
-            "tiltDeg": 0,
-            "dofBlurBg": 0.5
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 860,
-            "y": 655,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "smirk",
-            "pose": "relax_luxury",
-            "lookX": 0.55,
-            "lookY": -0.15,
-            "beardLevel": 0,
-            "entrance": "none"
-          },
-          "audioFile": "generated/audio/scene_05_hotel_bintang_lima_line_01.mp3",
-          "startFrame": 4,
-          "durationInFrames": 92,
-          "durationSec": 2.976,
-          "words": [
-            {
-              "text": "Malamnya",
-              "startSec": 0.097,
-              "endSec": 0.453
-            },
-            {
-              "text": "lu",
-              "startSec": 0.453,
-              "endSec": 0.539
-            },
-            {
-              "text": "santai",
-              "startSec": 0.539,
-              "endSec": 0.818
-            },
-            {
-              "text": "di",
-              "startSec": 0.818,
-              "endSec": 0.886
-            },
-            {
-              "text": "presidential",
-              "startSec": 0.886,
-              "endSec": 1.337
-            },
-            {
-              "text": "suite",
-              "startSec": 1.337,
-              "endSec": 1.511
-            },
-            {
-              "text": "hotel",
-              "startSec": 1.511,
-              "endSec": 1.751
-            },
-            {
-              "text": "bintang",
-              "startSec": 1.751,
-              "endSec": 1.991
-            },
-            {
-              "text": "lima",
-              "startSec": 1.991,
-              "endSec": 2.337
-            }
-          ]
-        },
-        {
-          "text": "Tapi tanpa operator, peradaban modern cuma bertahan dua minggu.",
-          "rate": "+30%",
-          "pitch": "-4Hz",
-          "sfx": "heartbeat",
-          "sfxEvents": [
-            {
-              "file": "spark",
-              "atProgress": 0.4,
-              "volume": 0.42
-            }
-          ],
-          "shot": {
-            "zoomFrom": 1.32,
-            "zoomTo": 1.54,
+            "zoomFrom": 1,
+            "zoomTo": 1.12,
             "panXFrom": 24,
-            "panXTo": 42,
-            "panYFrom": -68,
-            "panYTo": -92,
-            "tiltDeg": -1.4,
-            "dofBlurBg": 4.5
+            "panXTo": -12,
+            "panYFrom": 8,
+            "panYTo": -12,
+            "tiltDeg": 0,
+            "dofBlurBg": 0.5,
+            "midShot": {
+              "atProgress": 0.44,
+              "zoomTo": 1.28,
+              "panXTo": -24,
+              "panYTo": -24,
+              "tiltDeg": -1.2,
+              "dofBlurBg": 1.8
+            }
           },
           "actor": {
+            "characterId": "mc_adit",
             "view": "front",
             "facing": 1,
-            "x": 860,
-            "y": 655,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "smirk",
-            "pose": "relax_luxury",
-            "lookX": 0.1,
-            "lookY": 0.0,
+            "x": 680,
+            "y": 650,
+            "scale": 1,
+            "outfit": "sleepwear",
+            "mood": "shock",
+            "pose": "wake_shock_bed",
+            "lookX": 0.4,
+            "lookY": -0.3,
             "beardLevel": 0,
             "entrance": "none",
             "midChange": {
               "atProgress": 0.42,
-              "mood": "worried",
-              "lookX": 0.15,
-              "lookY": -0.85
+              "pose": "point_camera",
+              "mood": "smirk",
+              "outfit": "casual_tee",
+              "lookX": 0,
+              "lookY": 0
             }
           },
-          "audioFile": "generated/audio/scene_05_hotel_bintang_lima_line_02.mp3",
-          "startFrame": 100,
-          "durationInFrames": 105,
-          "durationSec": 3.432,
+          "audioFile": "generated/audio/oneshot_timestop/oneshot_timestop_scene_01_hook_kamar_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 213,
+          "durationSec": 7.008,
           "words": [
             {
-              "text": "Tapi",
+              "text": "Andaikan",
               "startSec": 0.098,
-              "endSec": 0.29
+              "endSec": 0.522
             },
             {
-              "text": "tanpa",
-              "startSec": 0.29,
-              "endSec": 0.483
+              "text": "misalnya",
+              "startSec": 0.522,
+              "endSec": 0.935
             },
             {
-              "text": "operator",
-              "startSec": 0.483,
-              "endSec": 0.963
+              "text": "lu",
+              "startSec": 0.935,
+              "endSec": 1.038
             },
             {
-              "text": "peradaban",
-              "startSec": 1.194,
-              "endSec": 1.502
+              "text": "punya",
+              "startSec": 1.038,
+              "endSec": 1.245
             },
             {
-              "text": "modern",
-              "startSec": 1.502,
-              "endSec": 1.762
+              "text": "kekuatan",
+              "startSec": 1.245,
+              "endSec": 1.6
+            },
+            {
+              "text": "berhentiin",
+              "startSec": 1.6,
+              "endSec": 2.013
+            },
+            {
+              "text": "waktu",
+              "startSec": 2.013,
+              "endSec": 2.254
+            },
+            {
+              "text": "unlimited",
+              "startSec": 2.254,
+              "endSec": 2.85
+            },
+            {
+              "text": "tapi",
+              "startSec": 3.103,
+              "endSec": 3.343
             },
             {
               "text": "cuma",
-              "startSec": 1.762,
-              "endSec": 1.925
+              "startSec": 3.343,
+              "endSec": 3.538
             },
             {
-              "text": "bertahan",
-              "startSec": 1.925,
-              "endSec": 2.252
+              "text": "sekali",
+              "startSec": 3.538,
+              "endSec": 3.779
             },
             {
-              "text": "dua",
-              "startSec": 2.252,
-              "endSec": 2.367
+              "text": "sehari",
+              "startSec": 3.779,
+              "endSec": 4.307
             },
             {
-              "text": "minggu",
-              "startSec": 2.367,
-              "endSec": 2.771
-            }
-          ]
-        }
-      ],
-      "durationInFrames": 216
-    },
-    {
-      "id": "scene_06_blackout_total",
-      "background": "blackout_city",
-      "timeBadge": "HARI KE-10 · 21.15",
-      "bgm": "bgm_tense",
-      "transition": "fade",
-      "exitSfx": "spark",
-      "particles": "sparks",
-      "lighting": {
-        "ambientTint": "rgba(15, 23, 42, 0.34)",
-        "rimColor": "#38BDF8",
-        "flickerBlackout": true,
-        "vignette": 0.72
-      },
-      "hud": {
-        "age": 22,
-        "phys": 95,
-        "mental": 84,
-        "power": false
-      },
-      "floatingLabel": {
-        "text": "LISTRIK: MATI TOTAL",
-        "color": "danger"
-      },
-      "dialogues": [
-        {
-          "text": "Hari kesepuluh, batu bara habis, listrik kota otomatis mati.",
-          "rate": "+30%",
-          "pitch": "-4Hz",
-          "sfx": "power_down",
-          "sfxEvents": [
-            {
-              "file": "spark",
-              "delayFrames": 18,
-              "volume": 0.65
-            }
-          ],
-          "shot": {
-            "zoomFrom": 1.0,
-            "zoomTo": 1.16,
-            "panXFrom": 0,
-            "panXTo": -18,
-            "panYFrom": 6,
-            "panYTo": -14,
-            "tiltDeg": 1.0,
-            "shakeIntensity": 6,
-            "dofBlurBg": 1.0
-          },
-          "actor": {
-            "view": "back",
-            "facing": 1,
-            "x": 920,
-            "y": 655,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "shock",
-            "pose": "idle",
-            "lookX": 0.0,
-            "lookY": -0.4,
-            "beardLevel": 0,
-            "entrance": "none",
-            "midChange": {
-              "atProgress": 0.45,
-              "pose": "panic"
-            }
-          },
-          "audioFile": "generated/audio/scene_06_blackout_total_line_01.mp3",
-          "startFrame": 4,
-          "durationInFrames": 116,
-          "durationSec": 3.792,
-          "words": [
-            {
-              "text": "Hari",
-              "startSec": 0.094,
-              "endSec": 0.296
+              "text": "Apa",
+              "startSec": 5.073,
+              "endSec": 5.337
             },
             {
-              "text": "kesepuluh",
-              "startSec": 0.296,
-              "endSec": 0.835
+              "text": "yang",
+              "startSec": 5.337,
+              "endSec": 5.463
             },
             {
-              "text": "batu",
-              "startSec": 1.008,
-              "endSec": 1.219
+              "text": "bakal",
+              "startSec": 5.463,
+              "endSec": 5.669
             },
             {
-              "text": "bara",
-              "startSec": 1.219,
-              "endSec": 1.354
+              "text": "lu",
+              "startSec": 5.669,
+              "endSec": 5.738
             },
             {
-              "text": "habis",
-              "startSec": 1.354,
-              "endSec": 1.748
-            },
-            {
-              "text": "listrik",
-              "startSec": 1.95,
-              "endSec": 2.229
-            },
-            {
-              "text": "kota",
-              "startSec": 2.229,
-              "endSec": 2.402
-            },
-            {
-              "text": "otomatis",
-              "startSec": 2.402,
-              "endSec": 2.758
-            },
-            {
-              "text": "mati",
-              "startSec": 2.758,
-              "endSec": 3.142
+              "text": "lakuin",
+              "startSec": 5.738,
+              "endSec": 6.231
             }
           ]
         },
         {
-          "text": "Satu per satu gedung padam, bumi tenggelam gelap gulita.",
-          "rate": "+30%",
-          "pitch": "-5Hz",
-          "sfx": "spark",
+          "text": "Eits, otak lu dikondisikan dulu ya bro, jangan kepikiran adegan film Jepang dulu!",
+          "rate": "+10%",
+          "pitch": "-1Hz",
+          "sfx": "ding",
           "shot": {
-            "zoomFrom": 1.38,
-            "zoomTo": 1.54,
-            "panXFrom": 8,
-            "panXTo": 16,
-            "panYFrom": -78,
-            "panYTo": -92,
-            "tiltDeg": -2.2,
-            "shakeIntensity": 2.5,
-            "dofBlurBg": 4.2
+            "zoomFrom": 1.24,
+            "zoomTo": 1.38,
+            "panXFrom": -24,
+            "panXTo": -38,
+            "panYFrom": -20,
+            "panYTo": -34,
+            "tiltDeg": -1.6,
+            "dofBlurBg": 2.4
           },
           "actor": {
+            "characterId": "mc_adit",
             "view": "front",
             "facing": 1,
-            "x": 920,
-            "y": 655,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "shock",
-            "pose": "phone_check",
-            "phoneScreen": "flashlight_dim",
-            "lookX": 0.25,
-            "lookY": 0.35,
+            "x": 740,
+            "y": 650,
+            "scale": 1.04,
+            "outfit": "casual_tee",
+            "mood": "smirk",
+            "pose": "smirk",
+            "lookX": 0.08,
+            "lookY": -0.05,
             "beardLevel": 0,
             "entrance": "none"
           },
-          "audioFile": "generated/audio/scene_06_blackout_total_line_02.mp3",
-          "startFrame": 124,
-          "durationInFrames": 100,
-          "durationSec": 3.24,
+          "audioFile": "generated/audio/oneshot_timestop/oneshot_timestop_scene_01_hook_kamar_line_02.mp3",
+          "startFrame": 223,
+          "durationInFrames": 152,
+          "durationSec": 4.992,
           "words": [
             {
-              "text": "Satu",
-              "startSec": 0.094,
-              "endSec": 0.363
+              "text": "Eits",
+              "startSec": 0.107,
+              "endSec": 0.584
             },
             {
-              "text": "per",
-              "startSec": 0.363,
-              "endSec": 0.45
+              "text": "otak",
+              "startSec": 0.789,
+              "endSec": 1.016
             },
             {
-              "text": "satu",
-              "startSec": 0.45,
-              "endSec": 0.652
+              "text": "lu",
+              "startSec": 1.016,
+              "endSec": 1.107
             },
             {
-              "text": "gedung",
-              "startSec": 0.652,
-              "endSec": 0.844
+              "text": "dikondisikan",
+              "startSec": 1.107,
+              "endSec": 1.595
             },
             {
-              "text": "padam",
-              "startSec": 0.844,
-              "endSec": 1.248
+              "text": "dulu",
+              "startSec": 1.595,
+              "endSec": 1.766
             },
             {
-              "text": "bumi",
-              "startSec": 1.46,
-              "endSec": 1.69
+              "text": "ya",
+              "startSec": 1.766,
+              "endSec": 1.857
             },
             {
-              "text": "tenggelam",
-              "startSec": 1.69,
-              "endSec": 1.969
+              "text": "bro",
+              "startSec": 1.857,
+              "endSec": 2.209
             },
             {
-              "text": "gelap",
-              "startSec": 1.969,
-              "endSec": 2.142
+              "text": "jangan",
+              "startSec": 2.448,
+              "endSec": 2.755
             },
             {
-              "text": "gulita",
-              "startSec": 2.142,
-              "endSec": 2.604
+              "text": "kepikiran",
+              "startSec": 2.755,
+              "endSec": 3.107
+            },
+            {
+              "text": "adegan",
+              "startSec": 3.107,
+              "endSec": 3.38
+            },
+            {
+              "text": "film",
+              "startSec": 3.38,
+              "endSec": 3.584
+            },
+            {
+              "text": "Jepang",
+              "startSec": 3.584,
+              "endSec": 3.834
+            },
+            {
+              "text": "dulu",
+              "startSec": 3.834,
+              "endSec": 4.22
             }
           ]
         }
       ],
-      "durationInFrames": 235
+      "durationInFrames": 390
     },
     {
-      "id": "scene_07_keran_kering",
-      "background": "bathroom_dry",
-      "timeBadge": "HARI KE-12 · 07.30",
+      "id": "scene_02_snap_freeze",
+      "background": "street_cafe_morning",
+      "timeStop": {
+        "mode": "activate",
+        "triggerFrame": 18
+      },
+      "freezeNpc": true,
+      "snapFrame": 18,
+      "timeBadge": "08.01 · WAKTU BERHENTI",
       "bgm": "bgm_tense",
       "transition": "slide",
       "transitionDirection": "from-right",
@@ -1209,588 +304,431 @@
       "exitSfx": "whoosh",
       "particles": "dust",
       "lighting": {
-        "ambientTint": "rgba(15, 23, 42, 0.30)",
-        "rimColor": "#94A3B8",
-        "vignette": 0.66
+        "ambientTint": "rgba(56, 189, 248, 0.08)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.42
       },
       "hud": {
         "age": 22,
-        "phys": 92,
-        "mental": 78,
-        "power": false
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
       },
       "floatingLabel": {
-        "text": "AIR & SINYAL: 0%",
-        "color": "danger"
+        "text": "DUNIA BEKU: UNLIMITED",
+        "color": "gold"
       },
       "dialogues": [
         {
-          "text": "Tanpa listrik, pompa mati. Keran hotel mewah resmi kering.",
-          "rate": "+30%",
-          "pitch": "-4Hz",
-          "sfx": "faucet_dry",
+          "text": "Begitu lu jentikkan jari, dunia langsung membeku total. Mobil berhenti di tengah jalan, kopi si Dodi melayang di udara, dan cuma lu yang bisa gerak bebas.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "time_stop",
+          "sfxEvents": [
+            {
+              "file": "finger_snap",
+              "delayFrames": 18,
+              "volume": 0.88
+            }
+          ],
           "shot": {
-            "zoomFrom": 1.14,
-            "zoomTo": 1.28,
-            "panXFrom": -20,
-            "panXTo": -58,
-            "panYFrom": -24,
-            "panYTo": -34,
+            "zoomFrom": 1.02,
+            "zoomTo": 1.15,
+            "panXFrom": 20,
+            "panXTo": -70,
+            "panYFrom": 4,
+            "panYTo": -12,
             "tiltDeg": 0,
-            "dofBlurBg": 1.8
+            "dofBlurBg": 0.8,
+            "midShot": {
+              "atProgress": 0.48,
+              "zoomTo": 1.28,
+              "panXTo": -115,
+              "panYTo": -22,
+              "tiltDeg": 1.1,
+              "dofBlurBg": 1.9
+            }
           },
           "actor": {
-            "view": "side",
+            "characterId": "mc_adit",
+            "view": "front",
             "facing": 1,
-            "x": 830,
-            "y": 650,
-            "scale": 1.02,
+            "x": 680,
+            "moveToX": 960,
+            "y": 660,
+            "scale": 1,
+            "outfit": "casual_tee",
+            "mood": "smirk",
+            "pose": "finger_snap",
+            "lookX": 0.5,
+            "lookY": -0.1,
+            "beardLevel": 0,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.36,
+              "pose": "walk",
+              "mood": "happy",
+              "lookX": 0.75,
+              "lookY": -0.12
+            }
+          },
+          "npc": {
+            "characterId": "npc_dodi",
+            "view": "front",
+            "facing": -1,
+            "x": 1310,
+            "y": 665,
+            "scale": 1,
             "outfit": "casual_hoodie",
-            "mood": "worried",
-            "pose": "turn_faucet",
-            "lookX": 0.7,
+            "mood": "shock",
+            "pose": "panic",
+            "lookX": -0.6,
             "lookY": 0.25,
             "beardLevel": 0,
             "entrance": "none"
           },
-          "audioFile": "generated/audio/scene_07_keran_kering_line_01.mp3",
+          "audioFile": "generated/audio/oneshot_timestop/oneshot_timestop_scene_02_snap_freeze_line_01.mp3",
           "startFrame": 4,
-          "durationInFrames": 125,
-          "durationSec": 4.08,
+          "durationInFrames": 281,
+          "durationSec": 9.288,
           "words": [
             {
-              "text": "Tanpa",
-              "startSec": 0.094,
-              "endSec": 0.325
-            },
-            {
-              "text": "listrik",
-              "startSec": 0.325,
-              "endSec": 0.758
-            },
-            {
-              "text": "pompa",
-              "startSec": 0.912,
-              "endSec": 1.142
-            },
-            {
-              "text": "mati",
-              "startSec": 1.142,
-              "endSec": 1.527
-            },
-            {
-              "text": "Keran",
-              "startSec": 2.163,
-              "endSec": 2.364
-            },
-            {
-              "text": "hotel",
-              "startSec": 2.364,
-              "endSec": 2.586
-            },
-            {
-              "text": "mewah",
-              "startSec": 2.586,
-              "endSec": 2.836
-            },
-            {
-              "text": "resmi",
-              "startSec": 2.836,
-              "endSec": 3.057
-            },
-            {
-              "text": "kering",
-              "startSec": 3.057,
-              "endSec": 3.432
-            }
-          ]
-        },
-        {
-          "text": "Menara seluler padam, internet lenyap. Liburan lu sudah berakhir.",
-          "rate": "+30%",
-          "pitch": "-5Hz",
-          "sfx": "heartbeat",
-          "shot": {
-            "zoomFrom": 1.38,
-            "zoomTo": 1.54,
-            "panXFrom": 10,
-            "panXTo": 24,
-            "panYFrom": -76,
-            "panYTo": -92,
-            "tiltDeg": -1.6,
-            "dofBlurBg": 4.2
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 920,
-            "y": 650,
-            "scale": 1.02,
-            "outfit": "casual_hoodie",
-            "mood": "panic",
-            "pose": "phone_check",
-            "phoneScreen": "no_service",
-            "lookX": 0.55,
-            "lookY": 0.32,
-            "beardLevel": 0,
-            "entrance": "none"
-          },
-          "audioFile": "generated/audio/scene_07_keran_kering_line_02.mp3",
-          "startFrame": 133,
-          "durationInFrames": 137,
-          "durationSec": 4.488,
-          "words": [
-            {
-              "text": "Menara",
-              "startSec": 0.094,
-              "endSec": 0.363
-            },
-            {
-              "text": "seluler",
-              "startSec": 0.363,
-              "endSec": 0.652
-            },
-            {
-              "text": "padam",
-              "startSec": 0.652,
-              "endSec": 1.075
-            },
-            {
-              "text": "internet",
-              "startSec": 1.287,
-              "endSec": 1.623
-            },
-            {
-              "text": "lenyap",
-              "startSec": 1.623,
-              "endSec": 2.027
-            },
-            {
-              "text": "Liburan",
-              "startSec": 2.665,
-              "endSec": 3.06
+              "text": "Begitu",
+              "startSec": 0.107,
+              "endSec": 0.417
             },
             {
               "text": "lu",
-              "startSec": 3.06,
-              "endSec": 3.165
+              "startSec": 0.417,
+              "endSec": 0.52
             },
             {
-              "text": "sudah",
-              "startSec": 3.165,
-              "endSec": 3.358
+              "text": "jentikkan",
+              "startSec": 0.52,
+              "endSec": 0.922
             },
             {
-              "text": "berakhir",
-              "startSec": 3.358,
-              "endSec": 3.829
+              "text": "jari",
+              "startSec": 0.922,
+              "endSec": 1.403
+            },
+            {
+              "text": "dunia",
+              "startSec": 1.667,
+              "endSec": 1.965
+            },
+            {
+              "text": "langsung",
+              "startSec": 1.965,
+              "endSec": 2.263
+            },
+            {
+              "text": "membeku",
+              "startSec": 2.263,
+              "endSec": 2.493
+            },
+            {
+              "text": "total",
+              "startSec": 2.493,
+              "endSec": 3.009
+            },
+            {
+              "text": "Mobil",
+              "startSec": 3.784,
+              "endSec": 4.048
+            },
+            {
+              "text": "berhenti",
+              "startSec": 4.048,
+              "endSec": 4.358
+            },
+            {
+              "text": "di",
+              "startSec": 4.358,
+              "endSec": 4.415
+            },
+            {
+              "text": "tengah",
+              "startSec": 4.415,
+              "endSec": 4.61
+            },
+            {
+              "text": "jalan",
+              "startSec": 4.61,
+              "endSec": 5.115
+            },
+            {
+              "text": "kopi",
+              "startSec": 5.356,
+              "endSec": 5.573
+            },
+            {
+              "text": "si",
+              "startSec": 5.573,
+              "endSec": 5.688
+            },
+            {
+              "text": "Dodi",
+              "startSec": 5.688,
+              "endSec": 5.894
+            },
+            {
+              "text": "melayang",
+              "startSec": 5.894,
+              "endSec": 6.193
+            },
+            {
+              "text": "di",
+              "startSec": 6.193,
+              "endSec": 6.25
+            },
+            {
+              "text": "udara",
+              "startSec": 6.25,
+              "endSec": 6.766
+            },
+            {
+              "text": "dan",
+              "startSec": 6.995,
+              "endSec": 7.179
+            },
+            {
+              "text": "cuma",
+              "startSec": 7.179,
+              "endSec": 7.362
+            },
+            {
+              "text": "lu",
+              "startSec": 7.362,
+              "endSec": 7.477
+            },
+            {
+              "text": "yang",
+              "startSec": 7.477,
+              "endSec": 7.603
+            },
+            {
+              "text": "bisa",
+              "startSec": 7.603,
+              "endSec": 7.798
+            },
+            {
+              "text": "gerak",
+              "startSec": 7.798,
+              "endSec": 7.982
+            },
+            {
+              "text": "bebas",
+              "startSec": 7.982,
+              "endSec": 8.498
             }
           ]
         }
       ],
-      "durationInFrames": 281
+      "durationInFrames": 300
     },
     {
-      "id": "scene_08_kota_membusuk",
-      "background": "supermarket_rotting",
-      "timeBadge": "BULAN KE-1 · 10.30",
-      "bgm": "bgm_tense",
+      "id": "scene_03_tidur_tambahan",
+      "background": "bedroom_morning_indo",
+      "timeStop": {
+        "mode": "frozen"
+      },
+      "timeBadge": "08.01 · +5 JAM BONUS",
+      "bgm": "bgm_chill",
       "transition": "slide",
       "transitionDirection": "from-right",
       "whipPanBlur": true,
       "exitSfx": "whoosh",
-      "particles": "spores",
+      "particles": "sparkles",
       "lighting": {
-        "ambientTint": "rgba(101, 163, 13, 0.16)",
-        "rimColor": "#A3E635",
-        "vignette": 0.6
+        "ambientTint": "rgba(56, 189, 248, 0.06)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.36
       },
       "hud": {
         "age": 22,
-        "phys": 88,
-        "mental": 74,
-        "power": false
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
       },
       "floatingLabel": {
-        "text": "ZONA BAHAYA: WABAH & BAU",
-        "color": "danger"
+        "text": "TIDUR +5 JAM · ANTI TELAT",
+        "color": "gold"
       },
       "dialogues": [
         {
-          "text": "Sebulan kemudian, jutaan kulkas membusuk, memicu bau dan tikus.",
-          "rate": "+30%",
-          "pitch": "-3Hz",
-          "sfx": "whoosh",
+          "text": "Hari pertama, lu pasti pakai buat hal paling nikmat di dunia: bangun kesiangan, stop waktu, terus lanjut tidur lima jam tanpa pernah telat kerja.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "pop",
           "shot": {
-            "zoomFrom": 1.04,
-            "zoomTo": 1.2,
-            "panXFrom": 36,
-            "panXTo": -24,
-            "panYFrom": 0,
-            "panYTo": -16,
-            "tiltDeg": -1.8,
+            "zoomFrom": 1.06,
+            "zoomTo": 1.24,
+            "panXFrom": 115,
+            "panXTo": 145,
+            "panYFrom": -6,
+            "panYTo": -24,
+            "tiltDeg": -1,
             "dofBlurBg": 1.5
           },
           "actor": {
+            "characterId": "mc_adit",
             "view": "front",
             "facing": 1,
-            "x": 760,
-            "moveToX": 840,
-            "y": 652,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "disgusted",
-            "pose": "cover_nose",
-            "lookX": 0.65,
-            "lookY": 0.1,
-            "beardLevel": 1,
-            "entrance": "slide_left"
-          },
-          "audioFile": "generated/audio/scene_08_kota_membusuk_line_01.mp3",
-          "startFrame": 4,
-          "durationInFrames": 125,
-          "durationSec": 4.08,
-          "words": [
-            {
-              "text": "Sebulan",
-              "startSec": 0.094,
-              "endSec": 0.412
-            },
-            {
-              "text": "kemudian",
-              "startSec": 0.412,
-              "endSec": 0.902
-            },
-            {
-              "text": "jutaan",
-              "startSec": 1.123,
-              "endSec": 1.469
-            },
-            {
-              "text": "kulkas",
-              "startSec": 1.469,
-              "endSec": 1.729
-            },
-            {
-              "text": "membusuk",
-              "startSec": 1.729,
-              "endSec": 2.123
-            },
-            {
-              "text": "memicu",
-              "startSec": 2.306,
-              "endSec": 2.613
-            },
-            {
-              "text": "bau",
-              "startSec": 2.613,
-              "endSec": 2.854
-            },
-            {
-              "text": "dan",
-              "startSec": 2.854,
-              "endSec": 3.008
-            },
-            {
-              "text": "tikus",
-              "startSec": 3.008,
-              "endSec": 3.44
-            }
-          ]
-        },
-        {
-          "text": "Air tercemar bakteri. Bertahan di kota sama saja bunuh diri.",
-          "rate": "+30%",
-          "pitch": "-4Hz",
-          "sfx": "heartbeat",
-          "shot": {
-            "zoomFrom": 1.32,
-            "zoomTo": 1.46,
-            "panXFrom": 95,
-            "panXTo": 135,
-            "panYFrom": -68,
-            "panYTo": -80,
-            "tiltDeg": -1.2,
-            "dofBlurBg": 3.8
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 840,
-            "moveToX": 730,
-            "y": 652,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "worried",
-            "pose": "cover_nose",
-            "lookX": 0.85,
-            "lookY": 0.05,
-            "beardLevel": 1,
+            "x": 605,
+            "y": 650,
+            "scale": 1.02,
+            "outfit": "sleepwear",
+            "mood": "happy",
+            "pose": "relax_luxury",
+            "lookX": 0.1,
+            "lookY": -0.15,
+            "beardLevel": 0,
             "entrance": "none"
           },
-          "audioFile": "generated/audio/scene_08_kota_membusuk_line_02.mp3",
-          "startFrame": 133,
-          "durationInFrames": 128,
-          "durationSec": 4.176,
+          "audioFile": "generated/audio/oneshot_timestop/oneshot_timestop_scene_03_tidur_tambahan_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 261,
+          "durationSec": 8.616,
           "words": [
             {
-              "text": "Air",
-              "startSec": 0.097,
-              "endSec": 0.376
+              "text": "Hari",
+              "startSec": 0.107,
+              "endSec": 0.279
             },
             {
-              "text": "tercemar",
-              "startSec": 0.376,
-              "endSec": 0.722
+              "text": "pertama",
+              "startSec": 0.279,
+              "endSec": 0.876
             },
             {
-              "text": "bakteri",
-              "startSec": 0.722,
-              "endSec": 1.261
+              "text": "lu",
+              "startSec": 1.117,
+              "endSec": 1.254
             },
             {
-              "text": "Bertahan",
-              "startSec": 1.89,
-              "endSec": 2.265
+              "text": "pasti",
+              "startSec": 1.254,
+              "endSec": 1.529
+            },
+            {
+              "text": "pakai",
+              "startSec": 1.529,
+              "endSec": 1.759
+            },
+            {
+              "text": "buat",
+              "startSec": 1.759,
+              "endSec": 1.942
+            },
+            {
+              "text": "hal",
+              "startSec": 1.942,
+              "endSec": 2.114
+            },
+            {
+              "text": "paling",
+              "startSec": 2.114,
+              "endSec": 2.309
+            },
+            {
+              "text": "nikmat",
+              "startSec": 2.309,
+              "endSec": 2.584
             },
             {
               "text": "di",
-              "startSec": 2.265,
-              "endSec": 2.323
+              "startSec": 2.584,
+              "endSec": 2.665
             },
             {
-              "text": "kota",
-              "startSec": 2.323,
-              "endSec": 2.525
+              "text": "dunia",
+              "startSec": 2.665,
+              "endSec": 3.158
             },
             {
-              "text": "sama",
-              "startSec": 2.525,
-              "endSec": 2.708
+              "text": "bangun",
+              "startSec": 3.399,
+              "endSec": 3.674
             },
             {
-              "text": "saja",
-              "startSec": 2.708,
-              "endSec": 2.967
+              "text": "kesiangan",
+              "startSec": 3.674,
+              "endSec": 4.293
             },
             {
-              "text": "bunuh",
-              "startSec": 2.967,
-              "endSec": 3.169
+              "text": "stop",
+              "startSec": 4.522,
+              "endSec": 4.798
             },
             {
-              "text": "diri",
-              "startSec": 3.169,
-              "endSec": 3.515
+              "text": "waktu",
+              "startSec": 4.798,
+              "endSec": 5.279
+            },
+            {
+              "text": "terus",
+              "startSec": 5.509,
+              "endSec": 5.738
+            },
+            {
+              "text": "lanjut",
+              "startSec": 5.738,
+              "endSec": 6.002
+            },
+            {
+              "text": "tidur",
+              "startSec": 6.002,
+              "endSec": 6.22
+            },
+            {
+              "text": "lima",
+              "startSec": 6.22,
+              "endSec": 6.415
+            },
+            {
+              "text": "jam",
+              "startSec": 6.415,
+              "endSec": 6.667
+            },
+            {
+              "text": "tanpa",
+              "startSec": 6.667,
+              "endSec": 6.919
+            },
+            {
+              "text": "pernah",
+              "startSec": 6.919,
+              "endSec": 7.149
+            },
+            {
+              "text": "telat",
+              "startSec": 7.149,
+              "endSec": 7.367
+            },
+            {
+              "text": "kerja",
+              "startSec": 7.367,
+              "endSec": 7.837
             }
           ]
         }
       ],
-      "durationInFrames": 272
+      "durationInFrames": 280
     },
     {
-      "id": "scene_09_hewan_liar_jalan",
-      "background": "wild_animals_street",
-      "timeBadge": "BULAN KE-2 · 17.50",
-      "bgm": "bgm_tense",
-      "transition": "fade",
-      "exitSfx": "ding",
-      "particles": "dust",
-      "lighting": {
-        "ambientTint": "rgba(71, 85, 105, 0.22)",
-        "rimColor": "#94A3B8",
-        "vignette": 0.64
+      "id": "scene_04_minimarket",
+      "background": "minimarket_indo",
+      "timeStop": {
+        "mode": "frozen"
       },
-      "hud": {
-        "age": 22,
-        "phys": 86,
-        "mental": 70,
-        "power": false
-      },
-      "floatingLabel": {
-        "text": "ANCAMAN: KAWANAN LIAR",
-        "color": "danger"
-      },
-      "dialogues": [
-        {
-          "text": "Anjing dan hewan kebun binatang kabur membentuk kawanan pemburu.",
-          "rate": "+30%",
-          "pitch": "-4Hz",
-          "sfx": "dog_growl",
-          "sfxEvents": [
-            {
-              "file": "heartbeat",
-              "delayFrames": 18,
-              "volume": 0.65
-            }
-          ],
-          "shot": {
-            "zoomFrom": 1.04,
-            "zoomTo": 1.18,
-            "panXFrom": -24,
-            "panXTo": 12,
-            "panYFrom": 18,
-            "panYTo": 6,
-            "tiltDeg": 1.6,
-            "shakeIntensity": 2.5,
-            "dofBlurBg": 1.2
-          },
-          "actor": {
-            "view": "side",
-            "facing": 1,
-            "x": 740,
-            "y": 655,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "worried",
-            "pose": "cautious_retreat",
-            "lookX": 0.8,
-            "lookY": 0.0,
-            "beardLevel": 1,
-            "entrance": "none"
-          },
-          "audioFile": "generated/audio/scene_09_hewan_liar_jalan_line_01.mp3",
-          "startFrame": 4,
-          "durationInFrames": 98,
-          "durationSec": 3.192,
-          "words": [
-            {
-              "text": "Anjing",
-              "startSec": 0.094,
-              "endSec": 0.421
-            },
-            {
-              "text": "dan",
-              "startSec": 0.421,
-              "endSec": 0.537
-            },
-            {
-              "text": "hewan",
-              "startSec": 0.537,
-              "endSec": 0.738
-            },
-            {
-              "text": "kebun",
-              "startSec": 0.738,
-              "endSec": 0.94
-            },
-            {
-              "text": "binatang",
-              "startSec": 0.94,
-              "endSec": 1.21
-            },
-            {
-              "text": "kabur",
-              "startSec": 1.21,
-              "endSec": 1.488
-            },
-            {
-              "text": "membentuk",
-              "startSec": 1.488,
-              "endSec": 1.806
-            },
-            {
-              "text": "kawanan",
-              "startSec": 1.806,
-              "endSec": 2.085
-            },
-            {
-              "text": "pemburu",
-              "startSec": 2.085,
-              "endSec": 2.537
-            }
-          ]
-        },
-        {
-          "text": "Buat hidup seratus tahun, ikuti strategi ketat ini sekarang.",
-          "rate": "+30%",
-          "pitch": "-3Hz",
-          "sfx": "heartbeat",
-          "shot": {
-            "zoomFrom": 1.32,
-            "zoomTo": 1.5,
-            "panXFrom": 75,
-            "panXTo": 105,
-            "panYFrom": -68,
-            "panYTo": -84,
-            "tiltDeg": -1.5,
-            "shakeIntensity": 2.5,
-            "dofBlurBg": 3.8
-          },
-          "actor": {
-            "view": "side",
-            "facing": 1,
-            "x": 740,
-            "moveToX": 600,
-            "y": 655,
-            "scale": 1.02,
-            "outfit": "casual_hoodie",
-            "mood": "panic",
-            "pose": "cautious_retreat",
-            "lookX": 0.85,
-            "lookY": 0.0,
-            "beardLevel": 1,
-            "entrance": "none"
-          },
-          "audioFile": "generated/audio/scene_09_hewan_liar_jalan_line_02.mp3",
-          "startFrame": 106,
-          "durationInFrames": 104,
-          "durationSec": 3.384,
-          "words": [
-            {
-              "text": "Buat",
-              "startSec": 0.098,
-              "endSec": 0.262
-            },
-            {
-              "text": "hidup",
-              "startSec": 0.262,
-              "endSec": 0.435
-            },
-            {
-              "text": "seratus",
-              "startSec": 0.435,
-              "endSec": 0.685
-            },
-            {
-              "text": "tahun",
-              "startSec": 0.685,
-              "endSec": 1.088
-            },
-            {
-              "text": "ikuti",
-              "startSec": 1.3,
-              "endSec": 1.56
-            },
-            {
-              "text": "strategi",
-              "startSec": 1.56,
-              "endSec": 1.935
-            },
-            {
-              "text": "ketat",
-              "startSec": 1.935,
-              "endSec": 2.127
-            },
-            {
-              "text": "ini",
-              "startSec": 2.127,
-              "endSec": 2.262
-            },
-            {
-              "text": "sekarang",
-              "startSec": 2.262,
-              "endSec": 2.733
-            }
-          ]
-        }
-      ],
-      "durationInFrames": 221
-    },
-    {
-      "id": "scene_10_infografis_logistik",
-      "background": "infographic_board",
-      "timeBadge": "STRATEGI SURVIVAL · THN 1",
+      "timeBadge": "HARI KE-2 · MINIMARKET",
       "bgm": "bgm_chill",
       "transition": "slide",
       "transitionDirection": "from-right",
@@ -1800,1034 +738,1496 @@
       "lighting": {
         "ambientTint": "rgba(56, 189, 248, 0.08)",
         "rimColor": "#38BDF8",
-        "vignette": 0.45
+        "vignette": 0.38
       },
       "hud": {
         "age": 22,
-        "phys": 90,
-        "mental": 82,
-        "power": false
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
+      },
+      "floatingLabel": {
+        "text": "SEMUA GRATIS?",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Besoknya, nafsu mulai naik. Lu masuk minimarket, ambil semua snack favorit, bahkan kepikiran nyomot duit kasir. Kelihatannya sempurna, sampai lu sadar tiga jebakan fatal.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "whoosh",
+          "shot": {
+            "zoomFrom": 1.02,
+            "zoomTo": 1.18,
+            "panXFrom": 75,
+            "panXTo": -85,
+            "panYFrom": 4,
+            "panYTo": -14,
+            "tiltDeg": 0.8,
+            "dofBlurBg": 1.2,
+            "midShot": {
+              "atProgress": 0.62,
+              "zoomTo": 1.28,
+              "panXTo": -125,
+              "panYTo": -24,
+              "tiltDeg": -1.2,
+              "dofBlurBg": 2
+            }
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 630,
+            "moveToX": 980,
+            "y": 650,
+            "scale": 1,
+            "outfit": "casual_tee",
+            "mood": "smirk",
+            "pose": "carry_shopping",
+            "lookX": 0.78,
+            "lookY": 0.06,
+            "beardLevel": 0,
+            "entrance": "slide_left"
+          },
+          "audioFile": "generated/audio/oneshot_timestop/oneshot_timestop_scene_04_minimarket_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 359,
+          "durationSec": 11.88,
+          "words": [
+            {
+              "text": "Besoknya",
+              "startSec": 0.099,
+              "endSec": 0.81
+            },
+            {
+              "text": "nafsu",
+              "startSec": 1.062,
+              "endSec": 1.383
+            },
+            {
+              "text": "mulai",
+              "startSec": 1.383,
+              "endSec": 1.601
+            },
+            {
+              "text": "naik",
+              "startSec": 1.601,
+              "endSec": 2.049
+            },
+            {
+              "text": "Lu",
+              "startSec": 2.821,
+              "endSec": 2.947
+            },
+            {
+              "text": "masuk",
+              "startSec": 2.947,
+              "endSec": 3.2
+            },
+            {
+              "text": "minimarket",
+              "startSec": 3.2,
+              "endSec": 3.83
+            },
+            {
+              "text": "ambil",
+              "startSec": 4.083,
+              "endSec": 4.346
+            },
+            {
+              "text": "semua",
+              "startSec": 4.346,
+              "endSec": 4.587
+            },
+            {
+              "text": "snack",
+              "startSec": 4.587,
+              "endSec": 4.782
+            },
+            {
+              "text": "favorit",
+              "startSec": 4.782,
+              "endSec": 5.333
+            },
+            {
+              "text": "bahkan",
+              "startSec": 5.55,
+              "endSec": 5.872
+            },
+            {
+              "text": "kepikiran",
+              "startSec": 5.872,
+              "endSec": 6.238
+            },
+            {
+              "text": "nyomot",
+              "startSec": 6.239,
+              "endSec": 6.491
+            },
+            {
+              "text": "duit",
+              "startSec": 6.491,
+              "endSec": 6.663
+            },
+            {
+              "text": "kasir",
+              "startSec": 6.663,
+              "endSec": 7.144
+            },
+            {
+              "text": "Kelihatannya",
+              "startSec": 7.924,
+              "endSec": 8.372
+            },
+            {
+              "text": "sempurna",
+              "startSec": 8.372,
+              "endSec": 8.991
+            },
+            {
+              "text": "sampai",
+              "startSec": 9.243,
+              "endSec": 9.576
+            },
+            {
+              "text": "lu",
+              "startSec": 9.576,
+              "endSec": 9.69
+            },
+            {
+              "text": "sadar",
+              "startSec": 9.69,
+              "endSec": 9.954
+            },
+            {
+              "text": "tiga",
+              "startSec": 9.954,
+              "endSec": 10.218
+            },
+            {
+              "text": "jebakan",
+              "startSec": 10.218,
+              "endSec": 10.562
+            },
+            {
+              "text": "fatal",
+              "startSec": 10.562,
+              "endSec": 11.089
+            }
+          ],
+          "npc": {
+            "characterId": "npc_kasir",
+            "view": "front",
+            "facing": -1,
+            "x": 1460,
+            "y": 540,
+            "scale": 0.92,
+            "outfit": "casual_hoodie",
+            "mood": "neutral",
+            "pose": "idle",
+            "lookX": -0.4,
+            "lookY": 0.1,
+            "beardLevel": 0,
+            "entrance": "none"
+          }
+        }
+      ],
+      "durationInFrames": 378
+    },
+    {
+      "id": "scene_05_jebakan_cctv",
+      "background": "cctv_evidence_split",
+      "timeStop": {
+        "mode": "frozen"
+      },
+      "timeBadge": "JEBAKAN #1 · CCTV",
+      "bgm": "bgm_tense",
+      "transition": "wipe",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "spark",
+      "particles": "sparks",
+      "lighting": {
+        "ambientTint": "rgba(239, 68, 68, 0.08)",
+        "rimColor": "#F87171",
+        "vignette": 0.48
+      },
+      "hud": {
+        "age": 22,
+        "phys": 100,
+        "mental": 92,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
+      },
+      "floatingLabel": {
+        "text": "BARANG LENYAP 0,0 DETIK!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Jebakan pertama: kamera CCTV emang ikut membeku. Tapi pas waktu jalan lagi, barang di rak tiba-tiba lenyap dalam nol koma nol detik dan langsung pindah ke tas lu. Auto viral!",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "pop",
+          "shot": {
+            "zoomFrom": 1,
+            "zoomTo": 1.14,
+            "panXFrom": 10,
+            "panXTo": -35,
+            "panYFrom": 0,
+            "panYTo": -12,
+            "tiltDeg": -0.8,
+            "dofBlurBg": 0.6,
+            "midShot": {
+              "atProgress": 0.5,
+              "zoomTo": 1.28,
+              "panXTo": -110,
+              "panYTo": -18,
+              "tiltDeg": 1.2,
+              "shakeIntensity": 4,
+              "dofBlurBg": 1.4
+            }
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 330,
+            "y": 690,
+            "scale": 0.92,
+            "outfit": "casual_hoodie",
+            "mood": "shock",
+            "pose": "panic",
+            "lookX": 0.72,
+            "lookY": -0.25,
+            "beardLevel": 0,
+            "entrance": "pop_up"
+          },
+          "audioFile": "generated/audio/oneshot_timestop/oneshot_timestop_scene_05_jebakan_cctv_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 337,
+          "durationSec": 11.16,
+          "words": [
+            {
+              "text": "Jebakan",
+              "startSec": 0.098,
+              "endSec": 0.511
+            },
+            {
+              "text": "pertama",
+              "startSec": 0.511,
+              "endSec": 1.084
+            },
+            {
+              "text": "kamera",
+              "startSec": 1.336,
+              "endSec": 1.646
+            },
+            {
+              "text": "CCTV",
+              "startSec": 1.646,
+              "endSec": 2.139
+            },
+            {
+              "text": "emang",
+              "startSec": 2.139,
+              "endSec": 2.38
+            },
+            {
+              "text": "ikut",
+              "startSec": 2.38,
+              "endSec": 2.586
+            },
+            {
+              "text": "membeku",
+              "startSec": 2.586,
+              "endSec": 3.102
+            },
+            {
+              "text": "Tapi",
+              "startSec": 3.876,
+              "endSec": 4.14
+            },
+            {
+              "text": "pas",
+              "startSec": 4.14,
+              "endSec": 4.335
+            },
+            {
+              "text": "waktu",
+              "startSec": 4.335,
+              "endSec": 4.53
+            },
+            {
+              "text": "jalan",
+              "startSec": 4.53,
+              "endSec": 4.759
+            },
+            {
+              "text": "lagi",
+              "startSec": 4.759,
+              "endSec": 5.206
+            },
+            {
+              "text": "barang",
+              "startSec": 5.482,
+              "endSec": 5.734
+            },
+            {
+              "text": "di",
+              "startSec": 5.734,
+              "endSec": 5.803
+            },
+            {
+              "text": "rak",
+              "startSec": 5.803,
+              "endSec": 5.894
+            },
+            {
+              "text": "tiba-tiba",
+              "startSec": 5.894,
+              "endSec": 6.284
+            },
+            {
+              "text": "lenyap",
+              "startSec": 6.284,
+              "endSec": 6.56
+            },
+            {
+              "text": "dalam",
+              "startSec": 6.56,
+              "endSec": 6.777
+            },
+            {
+              "text": "nol",
+              "startSec": 6.778,
+              "endSec": 6.938
+            },
+            {
+              "text": "koma",
+              "startSec": 6.938,
+              "endSec": 7.11
+            },
+            {
+              "text": "nol",
+              "startSec": 7.11,
+              "endSec": 7.236
+            },
+            {
+              "text": "detik",
+              "startSec": 7.236,
+              "endSec": 7.557
+            },
+            {
+              "text": "dan",
+              "startSec": 7.557,
+              "endSec": 7.706
+            },
+            {
+              "text": "langsung",
+              "startSec": 7.706,
+              "endSec": 7.993
+            },
+            {
+              "text": "pindah",
+              "startSec": 7.993,
+              "endSec": 8.234
+            },
+            {
+              "text": "ke",
+              "startSec": 8.234,
+              "endSec": 8.291
+            },
+            {
+              "text": "tas",
+              "startSec": 8.291,
+              "endSec": 8.486
+            },
+            {
+              "text": "lu",
+              "startSec": 8.486,
+              "endSec": 8.761
+            },
+            {
+              "text": "Auto",
+              "startSec": 9.534,
+              "endSec": 9.878
+            },
+            {
+              "text": "viral",
+              "startSec": 9.878,
+              "endSec": 10.394
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 356
+    },
+    {
+      "id": "scene_06_jebakan_fisika",
+      "background": "physics_infographic_dark",
+      "timeStop": {
+        "mode": "frozen"
+      },
+      "timeBadge": "JEBAKAN #2 · FISIKA",
+      "bgm": "bgm_tense",
+      "transition": "fade",
+      "exitSfx": "whoosh",
+      "particles": "dust",
+      "lighting": {
+        "ambientTint": "rgba(14, 165, 233, 0.10)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.44
+      },
+      "hud": {
+        "age": 22,
+        "phys": 95,
+        "mental": 90,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
       },
       "infographic": {
-        "title": "ATURAN BERTAHAN HIDUP · 3 HARTA KARUN ABADI",
-        "ruleBanner": "ATURAN 1: TINGGALKAN PUSAT KOTA · PINDAH KE RUMAH BERPAGAR TINGGI + SUNGAI / SUMUR BOR",
-        "goodTitle": "TAHAN PULUHAN TAHUN",
+        "title": "REALITA STOP WAKTU VS ANIME",
+        "goodTitle": "MODE ANIME",
         "goodItems": [
-          "Madu Murni (Hampir Abadi)",
-          "Garam & Gula Kering",
-          "Beras Putih Kemasan Vakum",
-          "Makanan Kaleng & Sarden"
+          "Bisa melihat normal",
+          "Udara tetap bisa dihirup",
+          "Benda ringan bisa digeser"
         ],
-        "badTitle": "HINDARI / CEPAT BUSUK",
+        "badTitle": "FISIKA ASLI",
         "badItems": [
-          "Daging & Susu Kulkas",
-          "Buah & Sayur Segar",
-          "Roti Pabrikan Kemasan",
-          "Air Keran Tanpa Rebus"
+          "Cahaya berhenti = BUTA TOTAL",
+          "Molekul udara beku = SESAK",
+          "Suhu turun mendekati nol"
         ]
       },
       "dialogues": [
         {
-          "text": "Pertama: tinggalkan kota, cari rumah berpagar dekat sumur bor.",
-          "rate": "+30%",
-          "pitch": "-2Hz",
+          "text": "Jebakan kedua soal fisika: kalau cahaya dan udara ikut berhenti, lu bakal langsung buta total dan nggak bisa napas. Jadi kekuatan ini wajib punya zona pengecualian.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
           "sfx": "ding",
           "shot": {
-            "zoomFrom": 1.0,
-            "zoomTo": 1.03,
+            "zoomFrom": 1,
+            "zoomTo": 1.04,
             "panXFrom": 0,
             "panXTo": 0,
             "panYFrom": 0,
             "panYTo": 0,
             "tiltDeg": 0,
-            "dofBlurBg": 0
+            "dofBlurBg": 0.6
           },
           "actor": {
+            "characterId": "mc_adit",
             "view": "front",
             "facing": 1,
             "x": 195,
-            "y": 835,
-            "scale": 0.55,
-            "outfit": "casual_hoodie",
-            "mood": "smirk",
-            "pose": "idle",
-            "lookX": 0.45,
-            "lookY": -0.35,
-            "beardLevel": 1,
-            "entrance": "pop_up"
+            "y": 695,
+            "scale": 0.85,
+            "outfit": "smart_shirt",
+            "mood": "worried",
+            "pose": "confused_shrug",
+            "lookX": 0.72,
+            "lookY": -0.1,
+            "beardLevel": 0,
+            "entrance": "slide_left"
           },
-          "audioFile": "generated/audio/scene_10_infografis_logistik_line_01.mp3",
+          "audioFile": "generated/audio/oneshot_timestop/oneshot_timestop_scene_06_jebakan_fisika_line_01.mp3",
           "startFrame": 4,
-          "durationInFrames": 118,
-          "durationSec": 3.864,
+          "durationInFrames": 298,
+          "durationSec": 9.864,
           "words": [
             {
-              "text": "Pertama",
-              "startSec": 0.098,
-              "endSec": 0.598
+              "text": "Jebakan",
+              "startSec": 0.107,
+              "endSec": 0.486
             },
             {
-              "text": "tinggalkan",
-              "startSec": 0.81,
-              "endSec": 1.165
+              "text": "kedua",
+              "startSec": 0.486,
+              "endSec": 0.715
             },
             {
-              "text": "kota",
-              "startSec": 1.165,
-              "endSec": 1.569
+              "text": "soal",
+              "startSec": 0.715,
+              "endSec": 0.91
             },
             {
-              "text": "cari",
-              "startSec": 1.81,
-              "endSec": 1.992
+              "text": "fisika",
+              "startSec": 0.91,
+              "endSec": 1.483
             },
             {
-              "text": "rumah",
-              "startSec": 1.992,
-              "endSec": 2.156
+              "text": "kalau",
+              "startSec": 1.713,
+              "endSec": 1.908
             },
             {
-              "text": "berpagar",
-              "startSec": 2.156,
-              "endSec": 2.492
-            },
-            {
-              "text": "dekat",
-              "startSec": 2.492,
-              "endSec": 2.704
-            },
-            {
-              "text": "sumur",
-              "startSec": 2.704,
-              "endSec": 2.915
-            },
-            {
-              "text": "bor",
-              "startSec": 2.915,
-              "endSec": 3.223
-            }
-          ]
-        },
-        {
-          "text": "Kedua: kumpulkan madu, garam, beras vakum, dan makanan kaleng.",
-          "rate": "+30%",
-          "pitch": "-2Hz",
-          "sfx": "pop",
-          "sfxEvents": [
-            {
-              "file": "pop",
-              "atProgress": 0.25,
-              "volume": 0.55
-            },
-            {
-              "file": "pop",
-              "atProgress": 0.5,
-              "volume": 0.55
-            },
-            {
-              "file": "pop",
-              "atProgress": 0.75,
-              "volume": 0.55
-            }
-          ],
-          "shot": {
-            "zoomFrom": 1.03,
-            "zoomTo": 1.06,
-            "panXFrom": 0,
-            "panXTo": 0,
-            "panYFrom": 0,
-            "panYTo": -6,
-            "tiltDeg": 0,
-            "dofBlurBg": 0
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 195,
-            "y": 835,
-            "scale": 0.55,
-            "outfit": "casual_hoodie",
-            "mood": "smirk",
-            "pose": "idle",
-            "lookX": 0.35,
-            "lookY": -0.25,
-            "beardLevel": 1,
-            "entrance": "none"
-          },
-          "audioFile": "generated/audio/scene_10_infografis_logistik_line_02.mp3",
-          "startFrame": 126,
-          "durationInFrames": 145,
-          "durationSec": 4.752,
-          "words": [
-            {
-              "text": "Kedua",
-              "startSec": 0.098,
-              "endSec": 0.56
-            },
-            {
-              "text": "kumpulkan",
-              "startSec": 0.771,
-              "endSec": 1.137
-            },
-            {
-              "text": "madu",
-              "startSec": 1.137,
-              "endSec": 1.55
-            },
-            {
-              "text": "garam",
-              "startSec": 1.771,
-              "endSec": 2.213
-            },
-            {
-              "text": "beras",
-              "startSec": 2.406,
-              "endSec": 2.636
-            },
-            {
-              "text": "vakum",
-              "startSec": 2.637,
-              "endSec": 3.05
+              "text": "cahaya",
+              "startSec": 1.908,
+              "endSec": 2.275
             },
             {
               "text": "dan",
-              "startSec": 3.233,
-              "endSec": 3.425
+              "startSec": 2.275,
+              "endSec": 2.401
             },
             {
-              "text": "makanan",
-              "startSec": 3.425,
-              "endSec": 3.713
+              "text": "udara",
+              "startSec": 2.401,
+              "endSec": 2.63
             },
             {
-              "text": "kaleng",
-              "startSec": 3.713,
-              "endSec": 4.098
+              "text": "ikut",
+              "startSec": 2.63,
+              "endSec": 2.814
+            },
+            {
+              "text": "berhenti",
+              "startSec": 2.814,
+              "endSec": 3.387
+            },
+            {
+              "text": "lu",
+              "startSec": 3.662,
+              "endSec": 3.789
+            },
+            {
+              "text": "bakal",
+              "startSec": 3.789,
+              "endSec": 4.006
+            },
+            {
+              "text": "langsung",
+              "startSec": 4.006,
+              "endSec": 4.259
+            },
+            {
+              "text": "buta",
+              "startSec": 4.259,
+              "endSec": 4.419
+            },
+            {
+              "text": "total",
+              "startSec": 4.419,
+              "endSec": 4.798
+            },
+            {
+              "text": "dan",
+              "startSec": 4.798,
+              "endSec": 4.97
+            },
+            {
+              "text": "nggak",
+              "startSec": 4.97,
+              "endSec": 5.13
+            },
+            {
+              "text": "bisa",
+              "startSec": 5.13,
+              "endSec": 5.314
+            },
+            {
+              "text": "napas",
+              "startSec": 5.314,
+              "endSec": 5.807
+            },
+            {
+              "text": "Jadi",
+              "startSec": 6.573,
+              "endSec": 6.871
+            },
+            {
+              "text": "kekuatan",
+              "startSec": 6.871,
+              "endSec": 7.215
+            },
+            {
+              "text": "ini",
+              "startSec": 7.215,
+              "endSec": 7.502
+            },
+            {
+              "text": "wajib",
+              "startSec": 7.502,
+              "endSec": 7.858
+            },
+            {
+              "text": "punya",
+              "startSec": 7.858,
+              "endSec": 8.087
+            },
+            {
+              "text": "zona",
+              "startSec": 8.087,
+              "endSec": 8.339
+            },
+            {
+              "text": "pengecualian",
+              "startSec": 8.339,
+              "endSec": 9.096
             }
           ]
         }
       ],
-      "durationInFrames": 282
+      "durationInFrames": 317
     },
     {
-      "id": "scene_11_evakuasi_pinggiran",
-      "background": "suburban_fortress",
-      "timeBadge": "BULAN KE-4 · 11.15",
-      "bgm": "bgm_epic",
-      "transition": "fade",
-      "exitSfx": "whoosh",
+      "id": "scene_07_jebakan_menua",
+      "background": "bathroom_mirror_aging",
+      "timeStop": {
+        "mode": "frozen"
+      },
+      "timeBadge": "JEBAKAN #3 · PENUAAN",
+      "bgm": "bgm_tense",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "clock_tick",
       "particles": "dust",
       "lighting": {
-        "ambientTint": "rgba(254, 240, 138, 0.08)",
+        "ambientTint": "rgba(56, 189, 248, 0.08)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.5
+      },
+      "hud": {
+        "age": 34,
+        "phys": 88,
+        "mental": 78,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
+      },
+      "floatingLabel": {
+        "text": "UMUR LU TETAP JALAN!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Jebakan ketiga yang paling ngeri: selama waktu berhenti, tubuh lu tetap menua! Kalau tiap hari lu stop waktu delapan jam, di umur tiga puluh wajah lu udah kayak empat puluh.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "clock_tick",
+          "sfxEvents": [
+            {
+              "file": "clock_tick",
+              "atProgress": 0.42,
+              "volume": 0.78
+            },
+            {
+              "file": "clock_tick",
+              "atProgress": 0.74,
+              "volume": 0.78
+            }
+          ],
+          "shot": {
+            "zoomFrom": 1.02,
+            "zoomTo": 1.28,
+            "panXFrom": 45,
+            "panXTo": -55,
+            "panYFrom": 6,
+            "panYTo": -38,
+            "tiltDeg": -1.2,
+            "dofBlurBg": 1.5
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 470,
+            "y": 660,
+            "scale": 1,
+            "outfit": "casual_tee",
+            "mood": "worried",
+            "pose": "look_around",
+            "lookX": 0.8,
+            "lookY": -0.25,
+            "beardLevel": 1,
+            "whiteStreak": true,
+            "entrance": "none"
+          },
+          "audioFile": "generated/audio/oneshot_timestop/oneshot_timestop_scene_07_jebakan_menua_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 296,
+          "durationSec": 9.768,
+          "words": [
+            {
+              "text": "Jebakan",
+              "startSec": 0.098,
+              "endSec": 0.499
+            },
+            {
+              "text": "ketiga",
+              "startSec": 0.499,
+              "endSec": 0.786
+            },
+            {
+              "text": "yang",
+              "startSec": 0.786,
+              "endSec": 0.912
+            },
+            {
+              "text": "paling",
+              "startSec": 0.912,
+              "endSec": 1.096
+            },
+            {
+              "text": "ngeri",
+              "startSec": 1.096,
+              "endSec": 1.44
+            },
+            {
+              "text": "selama",
+              "startSec": 1.681,
+              "endSec": 1.99
+            },
+            {
+              "text": "waktu",
+              "startSec": 1.99,
+              "endSec": 2.208
+            },
+            {
+              "text": "berhenti",
+              "startSec": 2.208,
+              "endSec": 2.77
+            },
+            {
+              "text": "tubuh",
+              "startSec": 3.011,
+              "endSec": 3.297
+            },
+            {
+              "text": "lu",
+              "startSec": 3.297,
+              "endSec": 3.389
+            },
+            {
+              "text": "tetap",
+              "startSec": 3.389,
+              "endSec": 3.596
+            },
+            {
+              "text": "menua",
+              "startSec": 3.596,
+              "endSec": 4.043
+            },
+            {
+              "text": "Kalau",
+              "startSec": 4.816,
+              "endSec": 5
+            },
+            {
+              "text": "tiap",
+              "startSec": 5,
+              "endSec": 5.206
+            },
+            {
+              "text": "hari",
+              "startSec": 5.206,
+              "endSec": 5.413
+            },
+            {
+              "text": "lu",
+              "startSec": 5.413,
+              "endSec": 5.527
+            },
+            {
+              "text": "stop",
+              "startSec": 5.528,
+              "endSec": 5.768
+            },
+            {
+              "text": "waktu",
+              "startSec": 5.768,
+              "endSec": 5.998
+            },
+            {
+              "text": "delapan",
+              "startSec": 5.998,
+              "endSec": 6.296
+            },
+            {
+              "text": "jam",
+              "startSec": 6.296,
+              "endSec": 6.651
+            },
+            {
+              "text": "di",
+              "startSec": 6.915,
+              "endSec": 7.03
+            },
+            {
+              "text": "umur",
+              "startSec": 7.03,
+              "endSec": 7.236
+            },
+            {
+              "text": "tiga",
+              "startSec": 7.236,
+              "endSec": 7.431
+            },
+            {
+              "text": "puluh",
+              "startSec": 7.431,
+              "endSec": 7.592
+            },
+            {
+              "text": "wajah",
+              "startSec": 7.592,
+              "endSec": 7.913
+            },
+            {
+              "text": "lu",
+              "startSec": 7.913,
+              "endSec": 8.039
+            },
+            {
+              "text": "udah",
+              "startSec": 8.039,
+              "endSec": 8.211
+            },
+            {
+              "text": "kayak",
+              "startSec": 8.211,
+              "endSec": 8.395
+            },
+            {
+              "text": "empat",
+              "startSec": 8.395,
+              "endSec": 8.601
+            },
+            {
+              "text": "puluh",
+              "startSec": 8.601,
+              "endSec": 8.991
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 315
+    },
+    {
+      "id": "scene_08_mode_jenius",
+      "background": "library_genius_mode",
+      "timeStop": {
+        "mode": "frozen"
+      },
+      "timeBadge": "STOP WAKTU · 1 BULAN",
+      "bgm": "bgm_chill",
+      "transition": "slide",
+      "transitionDirection": "from-right",
+      "whipPanBlur": true,
+      "exitSfx": "whoosh",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(56, 189, 248, 0.08)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.42
+      },
+      "hud": {
+        "age": 23,
+        "phys": 96,
+        "mental": 95,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "FROZEN",
+        "quotaText": "0/1"
+      },
+      "floatingLabel": {
+        "text": "SPEEDRUN SKILL 100%",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Akhirnya lu mutusin pakai satu kali jatah itu buat hal paling cerdas: stop waktu sebulan penuh di perpustakaan demi menguasai semua skill dan bahasa.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "whoosh",
+          "shot": {
+            "zoomFrom": 1.04,
+            "zoomTo": 1.26,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": 12,
+            "panYTo": -28,
+            "tiltDeg": 0,
+            "dofBlurBg": 1.4
+          },
+          "actor": {
+            "characterId": "mc_adit",
+            "view": "front",
+            "facing": 1,
+            "x": 960,
+            "y": 655,
+            "scale": 1.02,
+            "outfit": "smart_shirt",
+            "glasses": true,
+            "mood": "smirk",
+            "pose": "read_book",
+            "lookX": 0,
+            "lookY": 0.35,
+            "beardLevel": 0,
+            "whiteStreak": true,
+            "entrance": "pop_up"
+          },
+          "audioFile": "generated/audio/oneshot_timestop/oneshot_timestop_scene_08_mode_jenius_line_01.mp3",
+          "startFrame": 4,
+          "durationInFrames": 234,
+          "durationSec": 7.704,
+          "words": [
+            {
+              "text": "Akhirnya",
+              "startSec": 0.107,
+              "endSec": 0.474
+            },
+            {
+              "text": "lu",
+              "startSec": 0.474,
+              "endSec": 0.543
+            },
+            {
+              "text": "mutusin",
+              "startSec": 0.543,
+              "endSec": 0.899
+            },
+            {
+              "text": "pakai",
+              "startSec": 0.899,
+              "endSec": 1.094
+            },
+            {
+              "text": "satu",
+              "startSec": 1.094,
+              "endSec": 1.311
+            },
+            {
+              "text": "kali",
+              "startSec": 1.311,
+              "endSec": 1.461
+            },
+            {
+              "text": "jatah",
+              "startSec": 1.461,
+              "endSec": 1.69
+            },
+            {
+              "text": "itu",
+              "startSec": 1.69,
+              "endSec": 1.931
+            },
+            {
+              "text": "buat",
+              "startSec": 1.931,
+              "endSec": 2.126
+            },
+            {
+              "text": "hal",
+              "startSec": 2.126,
+              "endSec": 2.298
+            },
+            {
+              "text": "paling",
+              "startSec": 2.298,
+              "endSec": 2.504
+            },
+            {
+              "text": "cerdas",
+              "startSec": 2.504,
+              "endSec": 3.055
+            },
+            {
+              "text": "stop",
+              "startSec": 3.284,
+              "endSec": 3.559
+            },
+            {
+              "text": "waktu",
+              "startSec": 3.559,
+              "endSec": 3.8
+            },
+            {
+              "text": "sebulan",
+              "startSec": 3.8,
+              "endSec": 4.098
+            },
+            {
+              "text": "penuh",
+              "startSec": 4.098,
+              "endSec": 4.305
+            },
+            {
+              "text": "di",
+              "startSec": 4.305,
+              "endSec": 4.362
+            },
+            {
+              "text": "perpustakaan",
+              "startSec": 4.362,
+              "endSec": 5.027
+            },
+            {
+              "text": "demi",
+              "startSec": 5.027,
+              "endSec": 5.199
+            },
+            {
+              "text": "menguasai",
+              "startSec": 5.199,
+              "endSec": 5.658
+            },
+            {
+              "text": "semua",
+              "startSec": 5.658,
+              "endSec": 5.922
+            },
+            {
+              "text": "skill",
+              "startSec": 5.922,
+              "endSec": 6.22
+            },
+            {
+              "text": "dan",
+              "startSec": 6.22,
+              "endSec": 6.38
+            },
+            {
+              "text": "bahasa",
+              "startSec": 6.38,
+              "endSec": 6.931
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 253
+    },
+    {
+      "id": "scene_09_resume_waktu",
+      "background": "street_cafe_morning",
+      "timeStop": {
+        "mode": "resume",
+        "triggerFrame": 12
+      },
+      "freezeNpc": true,
+      "timeBadge": "08.02 · WAKTU JALAN LAGI",
+      "bgm": "bgm_chill",
+      "transition": "fade",
+      "exitSfx": "ding",
+      "particles": "sparkles",
+      "lighting": {
+        "ambientTint": "rgba(253, 224, 71, 0.08)",
         "rimColor": "#FDE68A",
         "godRays": true,
         "vignette": 0.32
       },
       "hud": {
-        "age": 22,
-        "phys": 94,
-        "mental": 86,
-        "power": false
+        "age": 23,
+        "phys": 96,
+        "mental": 98,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "NORMAL",
+        "quotaText": "0/1"
       },
       "floatingLabel": {
-        "text": "BASECAMP BARU DITEMUKAN",
+        "text": "CUMA 1 DETIK BERLALU",
         "color": "gold"
       },
       "dialogues": [
         {
-          "text": "Empat bulan lu angkut logistik dan perkakas ke pinggiran.",
-          "rate": "+30%",
-          "pitch": "-2Hz",
-          "sfx": "pop",
+          "text": "Pas waktu lu nyalain lagi, cuma satu detik berlalu buat Dodi. Dia bengong lu mendadak jadi jenius, tapi heran kenapa rambut lu tiba-tiba beruban.",
+          "rate": "+9%",
+          "pitch": "-1Hz",
+          "sfx": "time_resume",
           "shot": {
             "zoomFrom": 1.06,
-            "zoomTo": 1.18,
-            "panXFrom": 40,
-            "panXTo": -35,
-            "panYFrom": 0,
-            "panYTo": -10,
+            "zoomTo": 1.22,
+            "panXFrom": -20,
+            "panXTo": -70,
+            "panYFrom": 4,
+            "panYTo": -16,
             "tiltDeg": 0,
-            "dofBlurBg": 0.8
+            "dofBlurBg": 1,
+            "midShot": {
+              "atProgress": 0.45,
+              "zoomTo": 1.3,
+              "panXTo": -95,
+              "panYTo": -24,
+              "tiltDeg": -1.2,
+              "dofBlurBg": 2
+            }
           },
           "actor": {
-            "view": "side",
+            "characterId": "mc_adit",
+            "view": "front",
             "facing": 1,
-            "x": 580,
-            "moveToX": 1020,
-            "y": 652,
-            "scale": 1.0,
+            "x": 740,
+            "y": 660,
+            "scale": 1,
+            "outfit": "casual_tee",
+            "mood": "smirk",
+            "pose": "thumbs_up",
+            "lookX": 0.7,
+            "lookY": -0.08,
+            "beardLevel": 0,
+            "whiteStreak": true,
+            "entrance": "none"
+          },
+          "npc": {
+            "characterId": "npc_dodi",
+            "view": "front",
+            "facing": -1,
+            "x": 1300,
+            "y": 665,
+            "scale": 1,
             "outfit": "casual_hoodie",
             "mood": "neutral",
-            "pose": "carry_box",
-            "lookX": 0.5,
-            "lookY": 0.0,
-            "beardLevel": 1,
-            "entrance": "slide_left"
+            "pose": "idle",
+            "lookX": -0.6,
+            "lookY": 0.1,
+            "beardLevel": 0,
+            "entrance": "none",
+            "midChange": {
+              "atProgress": 0.14,
+              "pose": "confused_shrug",
+              "mood": "shock",
+              "lookX": -0.82,
+              "lookY": -0.15
+            }
           },
-          "audioFile": "generated/audio/scene_11_evakuasi_pinggiran_line_01.mp3",
+          "audioFile": "generated/audio/oneshot_timestop/oneshot_timestop_scene_09_resume_waktu_line_01.mp3",
           "startFrame": 4,
-          "durationInFrames": 90,
-          "durationSec": 2.904,
+          "durationInFrames": 260,
+          "durationSec": 8.568,
           "words": [
             {
-              "text": "Empat",
-              "startSec": 0.094,
-              "endSec": 0.335
+              "text": "Pas",
+              "startSec": 0.107,
+              "endSec": 0.291
             },
             {
-              "text": "bulan",
-              "startSec": 0.335,
-              "endSec": 0.537
+              "text": "waktu",
+              "startSec": 0.291,
+              "endSec": 0.532
             },
             {
               "text": "lu",
-              "startSec": 0.537,
-              "endSec": 0.681
+              "startSec": 0.532,
+              "endSec": 0.623
             },
             {
-              "text": "angkut",
-              "startSec": 0.681,
-              "endSec": 0.883
+              "text": "nyalain",
+              "startSec": 0.623,
+              "endSec": 0.91
             },
             {
-              "text": "logistik",
-              "startSec": 0.883,
-              "endSec": 1.267
+              "text": "lagi",
+              "startSec": 0.91,
+              "endSec": 1.357
             },
             {
-              "text": "dan",
-              "startSec": 1.267,
-              "endSec": 1.392
+              "text": "cuma",
+              "startSec": 1.621,
+              "endSec": 1.827
             },
             {
-              "text": "perkakas",
-              "startSec": 1.392,
-              "endSec": 1.71
+              "text": "satu",
+              "startSec": 1.828,
+              "endSec": 2.045
             },
             {
-              "text": "ke",
-              "startSec": 1.71,
-              "endSec": 1.767
+              "text": "detik",
+              "startSec": 2.045,
+              "endSec": 2.275
             },
             {
-              "text": "pinggiran",
-              "startSec": 1.767,
-              "endSec": 2.248
-            }
-          ]
-        },
-        {
-          "text": "Pagar halau hewan liar, sumur manual jamin air bersih.",
-          "rate": "+30%",
-          "pitch": "-2Hz",
-          "sfx": "ding",
-          "shot": {
-            "zoomFrom": 1.24,
-            "zoomTo": 1.0,
-            "panXFrom": -25,
-            "panXTo": 0,
-            "panYFrom": -22,
-            "panYTo": 0,
-            "tiltDeg": 0,
-            "dofBlurBg": 0
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 1020,
-            "y": 652,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "happy",
-            "pose": "idle",
-            "lookX": 0.0,
-            "lookY": -0.05,
-            "beardLevel": 1,
-            "entrance": "none"
-          },
-          "audioFile": "generated/audio/scene_11_evakuasi_pinggiran_line_02.mp3",
-          "startFrame": 98,
-          "durationInFrames": 102,
-          "durationSec": 3.312,
-          "words": [
-            {
-              "text": "Pagar",
-              "startSec": 0.098,
-              "endSec": 0.338
+              "text": "berlalu",
+              "startSec": 2.275,
+              "endSec": 2.596
             },
             {
-              "text": "halau",
-              "startSec": 0.338,
-              "endSec": 0.531
+              "text": "buat",
+              "startSec": 2.596,
+              "endSec": 2.779
             },
             {
-              "text": "hewan",
-              "startSec": 0.531,
-              "endSec": 0.713
+              "text": "Dodi",
+              "startSec": 2.779,
+              "endSec": 3.215
             },
             {
-              "text": "liar",
-              "startSec": 0.713,
-              "endSec": 1.079
+              "text": "Dia",
+              "startSec": 3.991,
+              "endSec": 4.186
             },
             {
-              "text": "sumur",
-              "startSec": 1.271,
-              "endSec": 1.521
+              "text": "bengong",
+              "startSec": 4.186,
+              "endSec": 4.438
             },
             {
-              "text": "manual",
-              "startSec": 1.521,
-              "endSec": 1.79
+              "text": "lu",
+              "startSec": 4.438,
+              "endSec": 4.53
             },
             {
-              "text": "jamin",
-              "startSec": 1.79,
-              "endSec": 2.04
+              "text": "mendadak",
+              "startSec": 4.53,
+              "endSec": 4.828
             },
             {
-              "text": "air",
-              "startSec": 2.04,
-              "endSec": 2.213
+              "text": "jadi",
+              "startSec": 4.828,
+              "endSec": 5.023
             },
             {
-              "text": "bersih",
-              "startSec": 2.213,
-              "endSec": 2.656
+              "text": "jenius",
+              "startSec": 5.023,
+              "endSec": 5.55
+            },
+            {
+              "text": "tapi",
+              "startSec": 5.791,
+              "endSec": 6.021
+            },
+            {
+              "text": "heran",
+              "startSec": 6.021,
+              "endSec": 6.25
+            },
+            {
+              "text": "kenapa",
+              "startSec": 6.25,
+              "endSec": 6.479
+            },
+            {
+              "text": "rambut",
+              "startSec": 6.479,
+              "endSec": 6.755
+            },
+            {
+              "text": "lu",
+              "startSec": 6.755,
+              "endSec": 6.846
+            },
+            {
+              "text": "tiba-tiba",
+              "startSec": 6.846,
+              "endSec": 7.259
+            },
+            {
+              "text": "beruban",
+              "startSec": 7.259,
+              "endSec": 7.798
             }
           ]
         }
       ],
-      "durationInFrames": 211
+      "durationInFrames": 279
     },
     {
-      "id": "scene_12_pasang_panel_surya",
-      "background": "solar_installation",
-      "timeBadge": "BULAN KE-8 · 16.30",
-      "bgm": "bgm_epic",
+      "id": "scene_10_outro_cta",
+      "background": "outro_brand_stage",
+      "timeStop": {
+        "mode": "none"
+      },
+      "timeBadge": "@ANDAIKANMISALNYA",
+      "bgm": "bgm_chill",
+      "bgmFadeOut": true,
       "transition": "fade",
-      "particles": "fireflies",
+      "particles": "sparkles",
       "lighting": {
-        "ambientTint": "rgba(251, 146, 60, 0.13)",
-        "rimColor": "#FDBA74",
-        "godRays": true,
-        "vignette": 0.34
+        "ambientTint": "rgba(56, 189, 248, 0.08)",
+        "rimColor": "#38BDF8",
+        "vignette": 0.36
       },
       "hud": {
         "age": 23,
-        "phys": 96,
-        "mental": 90,
-        "power": true
+        "phys": 100,
+        "mental": 100,
+        "power": true,
+        "mode": "timestop",
+        "statusText": "NORMAL",
+        "quotaText": "1/1"
       },
       "floatingLabel": {
-        "text": "LISTRIK MANDIRI: AKTIF",
+        "text": "TULIS JUJUR DI KOMEN!",
         "color": "gold"
       },
       "dialogues": [
         {
-          "text": "Bulan kedelapan, bermodal buku panduan, lu rakit panel surya.",
-          "rate": "+30%",
-          "pitch": "-2Hz",
+          "text": "Nah, kalau kekuatan stop waktu sekali sehari ini beneran ada di tangan lu sekarang, hal pertama apa yang bakal lu lakuin? Jujur di kolom komentar!",
+          "rate": "+9%",
+          "pitch": "-1Hz",
           "sfx": "pop",
           "shot": {
-            "zoomFrom": 1.12,
-            "zoomTo": 1.26,
-            "panXFrom": -30,
-            "panXTo": 10,
-            "panYFrom": 4,
-            "panYTo": -12,
-            "tiltDeg": 0.6,
-            "dofBlurBg": 1.4
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 930,
-            "y": 650,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "smirk",
-            "pose": "hold_solar",
-            "lookX": 0.45,
-            "lookY": 0.2,
-            "beardLevel": 2,
-            "entrance": "slide_right"
-          },
-          "audioFile": "generated/audio/scene_12_pasang_panel_surya_line_01.mp3",
-          "startFrame": 4,
-          "durationInFrames": 118,
-          "durationSec": 3.84,
-          "words": [
-            {
-              "text": "Bulan",
-              "startSec": 0.094,
-              "endSec": 0.344
-            },
-            {
-              "text": "kedelapan",
-              "startSec": 0.344,
-              "endSec": 0.854
-            },
-            {
-              "text": "bermodal",
-              "startSec": 1.065,
-              "endSec": 1.402
-            },
-            {
-              "text": "buku",
-              "startSec": 1.402,
-              "endSec": 1.556
-            },
-            {
-              "text": "panduan",
-              "startSec": 1.556,
-              "endSec": 2.008
-            },
-            {
-              "text": "lu",
-              "startSec": 2.219,
-              "endSec": 2.344
-            },
-            {
-              "text": "rakit",
-              "startSec": 2.344,
-              "endSec": 2.575
-            },
-            {
-              "text": "panel",
-              "startSec": 2.575,
-              "endSec": 2.767
-            },
-            {
-              "text": "surya",
-              "startSec": 2.767,
-              "endSec": 3.2
-            }
-          ]
-        },
-        {
-          "text": "Saklar ditekan, lampu menyala! Cuma lu yang punya listrik.",
-          "rate": "+30%",
-          "pitch": "-1Hz",
-          "sfx": "switch_click",
-          "sfxEvents": [
-            {
-              "file": "ding",
-              "delayFrames": 8,
-              "volume": 0.72
-            }
-          ],
-          "shot": {
-            "zoomFrom": 1.32,
-            "zoomTo": 1.04,
-            "panXFrom": 15,
-            "panXTo": -10,
-            "panYFrom": -32,
-            "panYTo": 0,
+            "zoomFrom": 1.15,
+            "zoomTo": 1.32,
+            "panXFrom": 0,
+            "panXTo": 0,
+            "panYFrom": -8,
+            "panYTo": -34,
             "tiltDeg": 0,
-            "dofBlurBg": 0.5
+            "dofBlurBg": 1.8
           },
           "actor": {
+            "characterId": "mc_adit",
             "view": "front",
             "facing": 1,
             "x": 960,
             "y": 650,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "smirk",
-            "pose": "hold_solar",
-            "lookX": 0.0,
-            "lookY": 0.0,
-            "beardLevel": 2,
-            "entrance": "none",
-            "midChange": {
-              "atProgress": 0.25,
-              "pose": "celebrate",
-              "mood": "happy"
-            }
-          },
-          "audioFile": "generated/audio/scene_12_pasang_panel_surya_line_02.mp3",
-          "startFrame": 126,
-          "durationInFrames": 126,
-          "durationSec": 4.104,
-          "words": [
-            {
-              "text": "Saklar",
-              "startSec": 0.094,
-              "endSec": 0.383
-            },
-            {
-              "text": "ditekan",
-              "startSec": 0.383,
-              "endSec": 0.835
-            },
-            {
-              "text": "lampu",
-              "startSec": 1.046,
-              "endSec": 1.287
-            },
-            {
-              "text": "menyala",
-              "startSec": 1.287,
-              "endSec": 1.729
-            },
-            {
-              "text": "Cuma",
-              "startSec": 2.364,
-              "endSec": 2.595
-            },
-            {
-              "text": "lu",
-              "startSec": 2.595,
-              "endSec": 2.701
-            },
-            {
-              "text": "yang",
-              "startSec": 2.701,
-              "endSec": 2.816
-            },
-            {
-              "text": "punya",
-              "startSec": 2.816,
-              "endSec": 2.98
-            },
-            {
-              "text": "listrik",
-              "startSec": 2.98,
-              "endSec": 3.451
-            }
-          ]
-        }
-      ],
-      "durationInFrames": 263
-    },
-    {
-      "id": "scene_13_malam_tenang_jurnal",
-      "background": "cozy_living_room_night",
-      "timeBadge": "TAHUN KE-1 · 23.15",
-      "bgm": "bgm_chill",
-      "transition": "shock_cut",
-      "transitionFrames": 4,
-      "exitSfx": "boom",
-      "particles": "dust",
-      "lighting": {
-        "ambientTint": "rgba(251, 191, 36, 0.08)",
-        "rimColor": "#FDE68A",
-        "orangeWindowAtBeat": 1,
-        "vignette": 0.48
-      },
-      "hud": {
-        "age": 23,
-        "phys": 96,
-        "mental": 92,
-        "power": true
-      },
-      "dialogues": [
-        {
-          "text": "Kini ada kulkas mini, lampu hangat, dan jurnal harian.",
-          "rate": "+30%",
-          "pitch": "-2Hz",
-          "sfx": "pen_write",
-          "shot": {
-            "zoomFrom": 1.02,
-            "zoomTo": 1.08,
-            "panXFrom": -12,
-            "panXTo": 8,
-            "panYFrom": 0,
-            "panYTo": -6,
-            "tiltDeg": 0,
-            "dofBlurBg": 0.8
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 760,
-            "y": 655,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
+            "scale": 1.18,
+            "outfit": "smart_shirt",
             "mood": "happy",
-            "pose": "write_journal",
-            "lookX": 0.15,
-            "lookY": 0.45,
-            "beardLevel": 2,
-            "entrance": "none"
+            "pose": "wave",
+            "lookX": 0,
+            "lookY": 0,
+            "beardLevel": 0,
+            "whiteStreak": true,
+            "entrance": "pop_up"
           },
-          "audioFile": "generated/audio/scene_13_malam_tenang_jurnal_line_01.mp3",
+          "audioFile": "generated/audio/oneshot_timestop/oneshot_timestop_scene_10_outro_cta_line_01.mp3",
           "startFrame": 4,
-          "durationInFrames": 108,
-          "durationSec": 3.528,
+          "durationInFrames": 254,
+          "durationSec": 8.4,
           "words": [
             {
-              "text": "Kini",
+              "text": "Nah",
               "startSec": 0.098,
-              "endSec": 0.271
+              "endSec": 0.522
+            },
+            {
+              "text": "kalau",
+              "startSec": 0.752,
+              "endSec": 0.958
+            },
+            {
+              "text": "kekuatan",
+              "startSec": 0.958,
+              "endSec": 1.314
+            },
+            {
+              "text": "stop",
+              "startSec": 1.314,
+              "endSec": 1.543
+            },
+            {
+              "text": "waktu",
+              "startSec": 1.543,
+              "endSec": 1.749
+            },
+            {
+              "text": "sekali",
+              "startSec": 1.749,
+              "endSec": 2.002
+            },
+            {
+              "text": "sehari",
+              "startSec": 2.002,
+              "endSec": 2.254
+            },
+            {
+              "text": "ini",
+              "startSec": 2.254,
+              "endSec": 2.437
+            },
+            {
+              "text": "beneran",
+              "startSec": 2.437,
+              "endSec": 2.736
             },
             {
               "text": "ada",
-              "startSec": 0.271,
-              "endSec": 0.415
+              "startSec": 2.736,
+              "endSec": 2.93
             },
             {
-              "text": "kulkas",
-              "startSec": 0.415,
-              "endSec": 0.675
+              "text": "di",
+              "startSec": 2.93,
+              "endSec": 3.011
             },
             {
-              "text": "mini",
-              "startSec": 0.675,
-              "endSec": 1.05
+              "text": "tangan",
+              "startSec": 3.011,
+              "endSec": 3.229
             },
             {
-              "text": "lampu",
-              "startSec": 1.271,
-              "endSec": 1.492
+              "text": "lu",
+              "startSec": 3.229,
+              "endSec": 3.286
             },
             {
-              "text": "hangat",
-              "startSec": 1.492,
-              "endSec": 1.819
+              "text": "sekarang",
+              "startSec": 3.286,
+              "endSec": 3.814
             },
             {
-              "text": "dan",
-              "startSec": 1.973,
-              "endSec": 2.156
-            },
-            {
-              "text": "jurnal",
-              "startSec": 2.156,
-              "endSec": 2.415
-            },
-            {
-              "text": "harian",
-              "startSec": 2.415,
-              "endSec": 2.867
-            }
-          ]
-        },
-        {
-          "text": "Malam tahun pertama terasa aman... sampai jendela bergetar hebat!",
-          "rate": "+30%",
-          "pitch": "-3Hz",
-          "sfx": "pen_write",
-          "sfxEvents": [
-            {
-              "file": "heartbeat",
-              "atProgress": 0.56,
-              "volume": 0.72
-            },
-            {
-              "file": "boom",
-              "atProgress": 0.72,
-              "volume": 0.65
-            }
-          ],
-          "shot": {
-            "zoomFrom": 1.14,
-            "zoomTo": 1.44,
-            "panXFrom": 16,
-            "panXTo": 56,
-            "panYFrom": -24,
-            "panYTo": -74,
-            "tiltDeg": -1.5,
-            "dofBlurBg": 3.4,
-            "midShot": {
-              "atProgress": 0.68,
-              "zoomTo": 1.54,
-              "panXTo": 66,
-              "panYTo": -84,
-              "tiltDeg": -2.0,
-              "shakeIntensity": 8,
-              "dofBlurBg": 4.0
-            }
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 760,
-            "y": 655,
-            "scale": 1.0,
-            "outfit": "casual_hoodie",
-            "mood": "happy",
-            "pose": "write_journal",
-            "lookX": 0.15,
-            "lookY": 0.45,
-            "beardLevel": 2,
-            "entrance": "none",
-            "midChange": {
-              "atProgress": 0.66,
-              "pose": "idle",
-              "mood": "shock",
-              "lookX": 0.9,
-              "lookY": -0.2
-            }
-          },
-          "audioFile": "generated/audio/scene_13_malam_tenang_jurnal_line_02.mp3",
-          "startFrame": 116,
-          "durationInFrames": 100,
-          "durationSec": 3.24,
-          "words": [
-            {
-              "text": "Malam",
-              "startSec": 0.094,
-              "endSec": 0.296
-            },
-            {
-              "text": "tahun",
-              "startSec": 0.296,
-              "endSec": 0.479
+              "text": "hal",
+              "startSec": 4.077,
+              "endSec": 4.238
             },
             {
               "text": "pertama",
-              "startSec": 0.479,
-              "endSec": 0.729
+              "startSec": 4.238,
+              "endSec": 4.513
             },
             {
-              "text": "terasa",
-              "startSec": 0.729,
-              "endSec": 0.94
+              "text": "apa",
+              "startSec": 4.513,
+              "endSec": 4.685
             },
             {
-              "text": "aman",
-              "startSec": 0.94,
-              "endSec": 1.277
+              "text": "yang",
+              "startSec": 4.685,
+              "endSec": 4.788
             },
             {
-              "text": "sampai",
-              "startSec": 1.392,
-              "endSec": 1.633
+              "text": "bakal",
+              "startSec": 4.788,
+              "endSec": 4.995
             },
             {
-              "text": "jendela",
-              "startSec": 1.633,
-              "endSec": 1.902
+              "text": "lu",
+              "startSec": 4.995,
+              "endSec": 5.063
             },
             {
-              "text": "bergetar",
-              "startSec": 1.902,
-              "endSec": 2.152
+              "text": "lakuin",
+              "startSec": 5.064,
+              "endSec": 5.534
             },
             {
-              "text": "hebat",
-              "startSec": 2.152,
-              "endSec": 2.594
+              "text": "Jujur",
+              "startSec": 6.299,
+              "endSec": 6.723
+            },
+            {
+              "text": "di",
+              "startSec": 6.723,
+              "endSec": 6.815
+            },
+            {
+              "text": "kolom",
+              "startSec": 6.815,
+              "endSec": 7.021
+            },
+            {
+              "text": "komentar",
+              "startSec": 7.021,
+              "endSec": 7.629
             }
           ]
         }
       ],
-      "durationInFrames": 227
-    },
-    {
-      "id": "scene_14_ledakan_bensin_basi",
-      "background": "night_explosion",
-      "timeBadge": "TAHUN KE-1 · 23.40",
-      "timeBadgeBeat2": "BESOK PAGI",
-      "bgm": "bgm_tense",
-      "tailPadFrames": 26,
-      "particles": "embers",
-      "lighting": {
-        "ambientTint": "rgba(234, 88, 12, 0.24)",
-        "rimColor": "#FB923C",
-        "explosionFlash": true,
-        "vignette": 0.65
-      },
-      "hud": {
-        "age": 23,
-        "phys": 95,
-        "mental": 68,
-        "power": true
-      },
-      "floatingLabel": {
-        "text": "MASALAH BARU DIMULAI...",
-        "color": "danger"
-      },
-      "endCard": {
-        "title": "BERSAMBUNG KE PART 2",
-        "subtitle": "TAHUN KE-2 s/d KE-5"
-      },
-      "dialogues": [
-        {
-          "text": "Langit menyala oranye! Kilang minyak dan pabrik kimia meledak.",
-          "rate": "+32%",
-          "pitch": "-4Hz",
-          "sfx": "boom",
-          "shot": {
-            "zoomFrom": 1.0,
-            "zoomTo": 1.24,
-            "panXFrom": 12,
-            "panXTo": -36,
-            "panYFrom": 10,
-            "panYTo": -24,
-            "tiltDeg": -2.2,
-            "shakeIntensity": 12,
-            "dofBlurBg": 0.8
-          },
-          "actor": {
-            "view": "back",
-            "facing": 1,
-            "x": 760,
-            "y": 655,
-            "scale": 1.04,
-            "outfit": "casual_hoodie",
-            "mood": "shock",
-            "pose": "panic",
-            "lookX": 0.8,
-            "lookY": -0.4,
-            "beardLevel": 2,
-            "entrance": "slide_left"
-          },
-          "audioFile": "generated/audio/scene_14_ledakan_bensin_basi_line_01.mp3",
-          "startFrame": 4,
-          "durationInFrames": 116,
-          "durationSec": 3.768,
-          "words": [
-            {
-              "text": "Langit",
-              "startSec": 0.1,
-              "endSec": 0.394
-            },
-            {
-              "text": "menyala",
-              "startSec": 0.394,
-              "endSec": 0.592
-            },
-            {
-              "text": "oranye",
-              "startSec": 0.592,
-              "endSec": 1.037
-            },
-            {
-              "text": "Kilang",
-              "startSec": 1.654,
-              "endSec": 1.862
-            },
-            {
-              "text": "minyak",
-              "startSec": 1.862,
-              "endSec": 2.127
-            },
-            {
-              "text": "dan",
-              "startSec": 2.127,
-              "endSec": 2.269
-            },
-            {
-              "text": "pabrik",
-              "startSec": 2.269,
-              "endSec": 2.497
-            },
-            {
-              "text": "kimia",
-              "startSec": 2.497,
-              "endSec": 2.714
-            },
-            {
-              "text": "meledak",
-              "startSec": 2.714,
-              "endSec": 3.122
-            }
-          ]
-        },
-        {
-          "text": "Paginya mobil mogok parah. Bensin ternyata bisa basi! Lanjut Part 2.",
-          "rate": "+32%",
-          "pitch": "-3Hz",
-          "sfx": "car_sputter",
-          "sfxEvents": [
-            {
-              "file": "car_sputter",
-              "atProgress": 0.35,
-              "volume": 0.65
-            }
-          ],
-          "shot": {
-            "zoomFrom": 1.38,
-            "zoomTo": 1.56,
-            "panXFrom": 65,
-            "panXTo": 85,
-            "panYFrom": -75,
-            "panYTo": -90,
-            "tiltDeg": 2.5,
-            "shakeIntensity": 5,
-            "dofBlurBg": 4.2
-          },
-          "actor": {
-            "view": "front",
-            "facing": 1,
-            "x": 860,
-            "y": 655,
-            "scale": 1.04,
-            "outfit": "casual_hoodie",
-            "mood": "panic",
-            "pose": "car_panic",
-            "lookX": -0.6,
-            "lookY": 0.15,
-            "beardLevel": 2,
-            "entrance": "none"
-          },
-          "audioFile": "generated/audio/scene_14_ledakan_bensin_basi_line_02.mp3",
-          "startFrame": 124,
-          "durationInFrames": 160,
-          "durationSec": 5.256,
-          "words": [
-            {
-              "text": "Paginya",
-              "startSec": 0.097,
-              "endSec": 0.457
-            },
-            {
-              "text": "mobil",
-              "startSec": 0.457,
-              "endSec": 0.703
-            },
-            {
-              "text": "mogok",
-              "startSec": 0.703,
-              "endSec": 0.902
-            },
-            {
-              "text": "parah",
-              "startSec": 0.902,
-              "endSec": 1.271
-            },
-            {
-              "text": "Bensin",
-              "startSec": 1.894,
-              "endSec": 2.234
-            },
-            {
-              "text": "ternyata",
-              "startSec": 2.234,
-              "endSec": 2.528
-            },
-            {
-              "text": "bisa",
-              "startSec": 2.528,
-              "endSec": 2.689
-            },
-            {
-              "text": "basi",
-              "startSec": 2.689,
-              "endSec": 3.077
-            },
-            {
-              "text": "Lanjut",
-              "startSec": 3.715,
-              "endSec": 4.075
-            },
-            {
-              "text": "Part",
-              "startSec": 4.075,
-              "endSec": 4.245
-            },
-            {
-              "text": "2",
-              "startSec": 4.245,
-              "endSec": 4.614
-            }
-          ]
-        }
-      ],
-      "durationInFrames": 314
+      "durationInFrames": 273
     }
   ]
 }

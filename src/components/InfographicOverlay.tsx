@@ -5,6 +5,47 @@ import { InfographicSpec } from '../types';
 const renderSurvivalIcon = (kind: 'good' | 'bad', index: number, text = '') => {
   const lower = text.toLowerCase();
 
+  // Time-Stop Physics vs Anime Icons
+  if (lower.includes('melihat') || lower.includes('cahaya') || lower.includes('buta')) {
+    const isBlocked = lower.includes('buta') || lower.includes('berhenti');
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <path d="M 6 20 Q 20 8 34 20 Q 20 32 6 20 Z" fill="#E0F2FE" stroke={isBlocked ? '#FCA5A5' : '#4ADE80'} strokeWidth="2.5" />
+        <circle cx="20" cy="20" r="5.5" fill={isBlocked ? '#991B1B' : '#0284C7'} />
+        <circle cx="18" cy="18" r="2" fill="#FFFFFF" />
+        {isBlocked && <line x1="9" y1="31" x2="31" y2="9" stroke="#EF4444" strokeWidth="3.5" strokeLinecap="round" />}
+      </svg>
+    );
+  }
+  if (lower.includes('udara') || lower.includes('molekul') || lower.includes('sesak')) {
+    const isStuck = lower.includes('beku') || lower.includes('sesak');
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <circle cx="15" cy="21" r="7" fill={isStuck ? '#94A3B8' : '#38BDF8'} stroke="#FFFFFF" strokeWidth="2" />
+        <circle cx="26" cy="17" r="6" fill={isStuck ? '#64748B' : '#7DD3FC'} stroke="#FFFFFF" strokeWidth="2" />
+        <circle cx="24" cy="27" r="4.5" fill={isStuck ? '#475569' : '#BAE6FD'} stroke="#FFFFFF" strokeWidth="1.5" />
+        {isStuck && <line x1="9" y1="31" x2="31" y2="9" stroke="#EF4444" strokeWidth="3.5" strokeLinecap="round" />}
+      </svg>
+    );
+  }
+  if (lower.includes('benda') || lower.includes('digeser')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <rect x="8" y="12" width="16" height="16" rx="3" fill="#4ADE80" stroke="#BBF7D0" strokeWidth="2" />
+        <path d="M 26 20 L 34 20 M 30 15 L 35 20 L 30 25" stroke="#FEF08A" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    );
+  }
+  if (lower.includes('suhu') || lower.includes('nol')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <rect x="16" y="6" width="8" height="22" rx="4" fill="#1E293B" stroke="#93C5FD" strokeWidth="2" />
+        <circle cx="20" cy="29" r="7" fill="#38BDF8" stroke="#E0F2FE" strokeWidth="2" />
+        <line x1="20" y1="16" x2="20" y2="28" stroke="#E0F2FE" strokeWidth="3" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
   // Part 3 SLEP Medical Infographic Icons
   if (lower.includes('tablet') || lower.includes('kapsul') || lower.includes('antibiotik')) {
     return (

@@ -57,6 +57,7 @@ export const KineticSubtitle: React.FC<Props> = ({ dialogue, enabled = true }) =
         flexWrap: 'wrap',
         justifyContent: 'center',
         gap: 20,
+        width: '92%',
         maxWidth: 1580,
         padding: '10px 28px',
         fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, sans-serif',
@@ -64,7 +65,9 @@ export const KineticSubtitle: React.FC<Props> = ({ dialogue, enabled = true }) =
       }}
     >
       {activeChunk.map((w, idx) => {
-        const isCurrent = localSec >= w.startSec - 0.015 && localSec < w.endSec + 0.015;
+        const nextWord = activeChunk[idx + 1];
+        const wordEnd = nextWord ? Math.min(w.endSec + 0.015, nextWord.startSec) : w.endSec + 0.04;
+        const isCurrent = localSec >= w.startSec - 0.015 && localSec < wordEnd;
         return (
           <span
             key={idx}
@@ -75,7 +78,8 @@ export const KineticSubtitle: React.FC<Props> = ({ dialogue, enabled = true }) =
               transform: isCurrent ? 'scale(1.12) translateY(-4px)' : 'scale(1)',
               padding: '0 4px',
               transition: 'none',
-              WebkitTextStroke: '3px #090D16',
+              WebkitTextStroke: '6px #090D16',
+              paintOrder: 'stroke fill',
               textShadow: isCurrent
                 ? '0 8px 26px rgba(250, 204, 21, 0.55), 0 4px 10px rgba(0,0,0,0.95)'
                 : '0 6px 18px rgba(0,0,0,0.92)',

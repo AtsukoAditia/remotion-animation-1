@@ -5,6 +5,8 @@ export interface SceneBgProps {
   frame: number;
   beatIdx: number;
   beatProgress: number;
+  frozen?: boolean;
+  liveFrame?: number;
 }
 
 export const renderAct1Scene = (type: string, props: SceneBgProps): React.ReactNode | null => {

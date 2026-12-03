@@ -64,11 +64,16 @@ export type CharacterPose =
   | 'sit_journals'
   | 'walk_cane'
   | 'seal_steel_box'
-  | 'peaceful_chair';
+  | 'peaceful_chair'
+  | 'wave'
+  | 'finger_snap'
+  | 'point_camera';
 
 export type CharacterOutfit =
   | 'sleepwear'
   | 'casual_hoodie'
+  | 'casual_tee'
+  | 'smart_shirt'
   | 'work_rush'
   | 'survival_tee'
   | 'survival_jacket'
@@ -139,6 +144,7 @@ export interface ActorMidChange {
   facing?: 1 | -1;
   lookX?: number;
   lookY?: number;
+  whiteStreak?: boolean;
 }
 
 export interface ActorState {
@@ -146,6 +152,7 @@ export interface ActorState {
   ageStage?: CharacterAgeStage;
   propVariant?: 'logistics' | 'books' | 'thumbs_up';
   glasses?: boolean;
+  whiteStreak?: boolean;
   view: CharacterView;
   facing: 1 | -1;
   x: number;
@@ -229,6 +236,7 @@ export interface DialogueItem {
   words: WordStamp[];
   shot: ShotSpec;
   actor?: ActorState;
+  npc?: ActorState;
   dog?: DogState;
   hud?: Partial<HudState>;
   infoCard?: InfoCardSpec;
@@ -240,8 +248,15 @@ export interface HudState {
   phys: number;
   mental: number;
   power: boolean;
-  mode?: 'survival' | 'population_zero' | 'fade_to_zero';
+  mode?: 'survival' | 'population_zero' | 'fade_to_zero' | 'timestop';
+  statusText?: 'NORMAL' | 'FROZEN';
+  quotaText?: string;
   calmMode?: boolean;
+}
+
+export interface TimeStopSpec {
+  mode: 'none' | 'activate' | 'frozen' | 'resume';
+  triggerFrame?: number;
 }
 
 export interface TimeCounterSpec {
@@ -341,6 +356,9 @@ export interface SceneItem {
   infographic?: InfographicSpec;
   opticalFocus?: OpticalFocusSpec;
   endCard?: EndCardSpec;
+  timeStop?: TimeStopSpec;
+  freezeNpc?: boolean;
+  snapFrame?: number;
   durationInFrames: number;
   dialogues: DialogueItem[];
 }
@@ -349,6 +367,9 @@ export interface TimelineData {
   seriesTitle: string;
   partLabel: string;
   ctaText?: string;
+  brandHandle?: string;
+  hudMode?: 'survival' | 'timestop';
+  pacing?: string;
   fps: number;
   transitionFrames: number;
   defaultCharacter: string;

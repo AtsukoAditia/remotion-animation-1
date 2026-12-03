@@ -14,6 +14,8 @@ const candidates =
         { cmd: 'python3', prefix: [] },
       ]
     : [
+        { cmd: 'python3.9', prefix: [] },
+        { cmd: '/opt/homebrew/bin/python3.9', prefix: [] },
         { cmd: 'python3', prefix: [] },
         { cmd: 'python', prefix: [] },
       ];
