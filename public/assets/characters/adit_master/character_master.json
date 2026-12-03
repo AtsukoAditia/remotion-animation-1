@@ -1,0 +1,37 @@
+{
+  "schema": "adit-global-character-master-v1",
+  "id": "mc_adit",
+  "displayName": "Adit (Global Reusable Master Rig)",
+  "sourceOfTruth": {
+    "colors": "story/characters.json",
+    "articulatedRig": "src/components/Character3D.tsx",
+    "globalWrapper": "src/components/characters/AditReusableRig.tsx",
+    "showcaseComposition": "CharacterShowcase (src/MainVideo.tsx)"
+  },
+  "referenceAssets": [
+    "public/assets/reference/mc_front.png",
+    "public/assets/reference/mc_turnaround_sheet.jpg",
+    "public/assets/characters/adit_master/adit_ghibli_cel_turnaround.svg",
+    "public/assets/characters/adit_master/adit_neutral_master.svg"
+  ],
+  "silhouetteIdentity": {
+    "headAndFace": "Expressive 2.5D rounded face, thick expressive brows, dynamic eyes (#3B2314), voice-gated lip-sync or clean resting mouth.",
+    "hair": "Messy layered Asian black hair (messy_asian).",
+    "wardrobe": "Light grey pullover hoodie with ivory drawstrings and front kangaroo pocket, slim charcoal pants with folded light cuffs, grey-white laced sneakers."
+  },
+  "artStyles": {
+    "ghibli_cel": {
+      "description": "Flat cel-animation daylight colors, thin warm ink outline (#2B2118), crisp blue-violet cast shadow block (rgba(30,58,138,0.16)), warm sunlit rim (#FEF08A or #FED7AA on sunset).",
+      "defaultFor": ["Stickman-PulauNegara", "A8 Studio Ghibli productions"]
+    },
+    "3d_wannabe": {
+      "description": "Original 2.5D Pixar-inspired soft gradient shading from story/characters.json.",
+      "defaultFor": ["Part1-Part4", "Oneshot* regular mode"]
+    },
+    "neutral": {
+      "description": "Unbiased flat-neutral turnaround colors with crisp #334155 outline for reference inspection.",
+      "defaultFor": ["CharacterShowcase neutral inspection"]
+    }
+  },
+  "usageExample": "<AditReusableRig characterId=\"mc_adit\" artStyle=\"ghibli_cel\" lightingPreset=\"sunlit_right\" actor={{ view: 'front', facing: 1, x: 540, y: 920, scale: 1.1, mood: 'happy', pose: 'idle' }} uid=\"scene_01_adit\" />"
+}

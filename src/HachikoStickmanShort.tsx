@@ -8,7 +8,15 @@ interface WordTiming {
   end: number;
 }
 
-const WORDS = (wordsRaw as WordTiming[]) ?? [];
+const WORDS: WordTiming[] = (
+  (wordsRaw as unknown as Array<
+    Partial<WordTiming> & { w?: string; s?: number; e?: number }
+  >) ?? []
+).map((item) => ({
+  word: item.word ?? item.w ?? '',
+  start: item.start ?? item.s ?? 0,
+  end: item.end ?? item.e ?? 0,
+}));
 
 function drawStickman(ctx: CanvasRenderingContext2D, x: number, y: number, scale: number, lt: number, pose: 'wave' | 'walk') {
   ctx.save();

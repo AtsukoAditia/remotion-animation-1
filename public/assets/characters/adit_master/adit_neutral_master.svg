@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#F8FAFC"/>
+  <g stroke="#E2E8F0" stroke-width="2" stroke-dasharray="8 8">
+    <line x1="60" y1="150" x2="540" y2="150"/>
+    <line x1="60" y1="340" x2="540" y2="340"/>
+    <line x1="60" y1="530" x2="540" y2="530"/>
+    <line x1="60" y1="700" x2="540" y2="700"/>
+  </g>
+  <g transform="translate(300, 415) scale(1.32)" stroke="#334155" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="0" cy="248" rx="80" ry="15" fill="#0F172A" opacity="0.16" stroke="none"/>
+    <rect x="-46" y="102" width="38" height="122" rx="15" fill="#454348"/>
+    <rect x="8" y="102" width="38" height="122" rx="15" fill="#454348"/>
+    <rect x="-48" y="210" width="42" height="16" rx="6" fill="#DDD9D6"/>
+    <rect x="6" y="210" width="42" height="16" rx="6" fill="#DDD9D6"/>
+    <path d="M-50 226 Q-52 248 -32 252 L-4 252 Q-2 242 -6 226 Z" fill="#BCBABB"/>
+    <path d="M6 226 Q4 248 14 252 L44 252 Q54 244 48 226 Z" fill="#BCBABB"/>
+    <rect x="-50" y="244" width="46" height="8" rx="4" fill="#F5F5F5"/>
+    <rect x="6" y="244" width="46" height="8" rx="4" fill="#F5F5F5"/>
+    <path d="M-64 6 Q-70 -18 -34 -24 L34 -24 Q70 -18 64 6 L60 112 Q60 124 44 124 L-44 124 Q-60 124 -60 112 Z" fill="#BDB1B1"/>
+    <path d="M-38 56 L38 56 L44 106 L-44 106 Z" fill="#8E8282"/>
+    <path d="M-46 -26 Q-48 -46 -22 -42 L22 -42 Q48 -46 46 -26 Q38 -2 0 0 Q-38 -2 -46 -26 Z" fill="#8E8282"/>
+    <rect x="-82" y="-12" width="32" height="106" rx="16" fill="#BDB1B1"/>
+    <rect x="50" y="-12" width="32" height="106" rx="16" fill="#BDB1B1"/>
+    <ellipse cx="-66" cy="100" rx="13" ry="15" fill="#DFAA8B"/>
+    <ellipse cx="66" cy="100" rx="13" ry="15" fill="#DFAA8B"/>
+    <rect x="-15" y="-44" width="30" height="32" rx="12" fill="#B87E62"/>
+    <path d="M-50 -84 C-50 -132 50 -132 50 -84 C50 -28 28 -8 0 -8 C-28 -8 -50 -28 -50 -84 Z" fill="#F2C5A8"/>
+    <path d="M-56 -84 C-64 -128 -38 -154 0 -152 C38 -154 64 -128 56 -84 C50 -100 38 -110 24 -108 C18 -118 4 -120 -6 -110 C-16 -118 -34 -116 -40 -102 Z" fill="#1A1A1D"/>
+    <path d="M-40 -140 Q-28 -164 -10 -148 Q4 -170 24 -150 Q42 -160 48 -132 Z" fill="#1A1A1D"/>
+  </g>
+  <text x="300" y="758" fill="#1E293B" font-family="sans-serif" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="1.5">MC_ADIT · NEUTRAL MASTER REFERENCE</text>
+</svg>

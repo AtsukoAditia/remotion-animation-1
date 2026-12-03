@@ -1,0 +1,211 @@
+{
+  "schema": "stickman-director-a8-v1",
+  "id": "Stickman-PulauNegara",
+  "slug": "pulau-negara",
+  "title": "ANDAIIKAN LU BELI 1 PULAU KOSONG DI INDONESIA BUAT BIKIN NEGARA SENDIRI",
+  "shortTitle": ["BELI 1 PULAU KOSONG", "BIKIN NEGARA SENDIRI?"],
+  "brandHandle": "@andaikanmisalnya",
+  "style": {
+    "id": "A8",
+    "name": "Studio Ghibli",
+    "palette": {
+      "skyCobalt": "#1D6FA5",
+      "skyAzure": "#38BDF8",
+      "skyPale": "#E0F2FE",
+      "cloudWhite": "#FFFFFF",
+      "cloudShadow": "#BFDBFE",
+      "seaTurquoise": "#06B6D4",
+      "seaDeep": "#0369A1",
+      "sandWarm": "#FDE68A",
+      "leafLush": "#22C55E",
+      "plasterWarm": "#F5E6D3",
+      "sunsetOrange": "#FB923C",
+      "castShadowCool": "rgba(30, 58, 138, 0.22)",
+      "stampCrimson": "#DC2626"
+    }
+  },
+  "executionMode": "local_remotion_layered_engine",
+  "composition": {
+    "id": "Stickman-PulauNegara",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 83.5,
+    "durationInFrames": 2505
+  },
+  "audio": {
+    "voice": "id-ID-ArdiNeural",
+    "rate": "+16%",
+    "voPath": "audio/vo.wav",
+    "wordsPath": "audio/vo.words.json",
+    "voDurationSec": 82.232,
+    "wordCount": 242,
+    "bgmBed": "audio/ghibli_coastal_bgm.wav"
+  },
+  "cast": {
+    "primary": {
+      "characterId": "mc_adit",
+      "globalComponent": "src/components/characters/AditReusableRig.tsx",
+      "artStyle": "ghibli_cel",
+      "lightingPreset": "sunlit_right",
+      "masterAssets": "public/assets/characters/adit_master/character_master.json",
+      "referenceFiles": [
+        "public/assets/characters/adit_master/adit_ghibli_cel_turnaround.svg",
+        "public/assets/characters/adit_master/adit_neutral_master.svg",
+        "public/assets/reference/mc_front.png",
+        "public/assets/reference/mc_turnaround_sheet.jpg"
+      ]
+    },
+    "supporting": {
+      "characterId": "npc_dodi",
+      "globalComponent": "src/components/characters/AditReusableRig.tsx",
+      "artStyle": "ghibli_cel",
+      "role": "Patrol boat crew on bridge deck in Scene 7"
+    }
+  },
+  "scenes": [
+    {
+      "id": "01_hook_godaan_pulau",
+      "startSec": 0.0,
+      "endSec": 5.45,
+      "mood": "Sunlit Daydream vs Reality",
+      "voText": "Capek bayar pajak dan pengen beli pulau kosong buat bikin negara sendiri? Ternyata nggak segampang itu.",
+      "sfx": [
+        { "file": "public/generated/sfx/pop.wav", "atSec": 1.3, "volume": 0.42 },
+        { "file": "productions/stickman/pulau-negara/audio/sfx_paper_stamp.wav", "atSec": 3.68, "volume": 0.7 }
+      ]
+    },
+    {
+      "id": "02_surga_pulau_tropis",
+      "startSec": 5.45,
+      "endSec": 12.55,
+      "mood": "Whimsical Coastal Adventure",
+      "voText": "Di kepala kedengarannya simpel: beli pulau tak berpenghuni di Indonesia, bikin bendera sendiri, lalu deklarasi merdeka bebas pajak.",
+      "sfx": [
+        { "file": "productions/stickman/pulau-negara/audio/sfx_ocean_breeze.wav", "atSec": 5.5, "volume": 0.48 },
+        { "file": "productions/stickman/pulau-negara/audio/sfx_flag_plant.wav", "atSec": 8.95, "volume": 0.62 }
+      ]
+    },
+    {
+      "id": "03_peta_agraria_ri",
+      "startSec": 12.55,
+      "endSec": 28.75,
+      "mood": "Hand-Painted Map Breakdown",
+      "voText": "Tapi tembok pertama langsung datang dari aturan agraria Indonesia. Fakta yang jarang orang tahu: pulau kecil di sini nggak boleh dimiliki seratus persen secara pribadi. Maksimal lu cuma bisa pegang hak guna sebagian lahan, sementara garis pantai dan minimal tiga puluh persen wilayahnya tetap wajib dikuasai negara buat akses umum.",
+      "sfx": [
+        { "file": "productions/stickman/pulau-negara/audio/sfx_paper_stamp.wav", "atSec": 21.47, "volume": 0.64 },
+        { "file": "public/generated/sfx/switch_click.wav", "atSec": 24.0, "volume": 0.45 }
+      ]
+    },
+    {
+      "id": "04_aturan_montevideo",
+      "startSec": 28.75,
+      "endSec": 42.55,
+      "mood": "Charming Illustrated Chart",
+      "voText": "Anggap aja lu nekat cari pulau di luar negeri. Secara hukum internasional lewat Konvensi Montevideo sembilan belas tiga puluh tiga, bikin negara butuh empat syarat: penduduk, wilayah, pemerintahan, dan yang paling mustahil, pengakuan diplomatik dari negara lain.",
+      "sfx": [
+        { "file": "public/generated/sfx/ding.wav", "atSec": 36.8, "volume": 0.45 },
+        { "file": "public/generated/sfx/ding.wav", "atSec": 37.55, "volume": 0.45 },
+        { "file": "public/generated/sfx/ding.wav", "atSec": 38.35, "volume": 0.45 },
+        { "file": "productions/stickman/pulau-negara/audio/sfx_paper_flutter.wav", "atSec": 40.45, "volume": 0.64 }
+      ]
+    },
+    {
+      "id": "05_paspor_ditolak",
+      "startSec": 42.55,
+      "endSec": 50.85,
+      "mood": "Everyday Comedy & Whimsy",
+      "voText": "Tanpa pengakuan dunia, paspor lu bakal ditolak di semua bandara, mata uang lu nggak laku di mana pun, dan listrik serta internet lu tetap harus numpang negara tetangga.",
+      "sfx": [
+        { "file": "productions/stickman/pulau-negara/audio/sfx_paper_stamp.wav", "atSec": 44.5, "volume": 0.72 }
+      ]
+    },
+    {
+      "id": "06_kerajaan_sealand",
+      "startSec": 50.85,
+      "endSec": 62.2,
+      "mood": "Ghibli Coastal Painting (1967)",
+      "voText": "Ini pernah dicoba beneran tahun enam puluh tujuh lewat Kerajaan Sealand di atas benteng laut bekas perang di Inggris. Mereka punya raja, bendera, dan paspor sendiri, tapi nol negara PBB yang mau ngakuin mereka.",
+      "sfx": [
+        { "file": "productions/stickman/pulau-negara/audio/sfx_ocean_breeze.wav", "atSec": 50.85, "volume": 0.5 },
+        { "file": "public/generated/sfx/birds_forest.wav", "atSec": 52.2, "volume": 0.28 }
+      ]
+    },
+    {
+      "id": "07_klimaks_patroli_senja",
+      "startSec": 62.2,
+      "endSec": 73.15,
+      "mood": "Dramatic Golden-Orange Ghibli Sunset",
+      "voText": "Dan plot twist paling bahaya kalau lu nekat deklarasi merdeka di pulau Indonesia: bukan dapat kursi di PBB, besok paginya kapal patroli bakal merapat, dan lu malah terancam pasal makar karena mencoba memisahkan wilayah kedaulatan RI.",
+      "sfx": [
+        { "file": "productions/stickman/pulau-negara/audio/sfx_harbor_horn.wav", "atSec": 67.1, "volume": 0.58 }
+      ]
+    },
+    {
+      "id": "08_outro_cta_ghibli",
+      "startSec": 73.15,
+      "endSec": 83.5,
+      "mood": "Warm Uplifting Ending",
+      "voText": "Tapi tenang, berkhayal kan masih gratis. Kalau beneran punya negara sendiri yang sah, aturan pertama yang lu bikin apa? Tulis di kolom komentar.",
+      "sfx": [
+        { "file": "public/generated/sfx/wind_chime_peaceful.wav", "atSec": 73.4, "volume": 0.32 },
+        { "file": "public/generated/sfx/ding.wav", "atSec": 78.2, "volume": 0.28 }
+      ]
+    }
+  ],
+  "modelEnginePrompts": {
+    "styleReferenceNote": "A8 Studio Ghibli hand-painted gouache & cel-animation direction featuring the standardized global Adit (mc_adit) asset from public/assets/characters/adit_master/ and mc_front.png. Silent character acting for external Indonesian narration.",
+    "characterAnchor": "Adit (mc_adit) rendered in crisp 2D flat cel-animation matching adit_ghibli_cel_turnaround.svg and mc_front.png: young Indonesian man with messy layered black hair, expressive dark eyes and brows, thin warm ink outline (#2B2118), light cream-grey pullover hoodie with ivory drawstrings and front kangaroo pocket, slim charcoal-slate pants with folded light cuffs, and grey-white sneakers, shaded with crisp cel shadows and warm sunlit rim highlights.",
+    "artDirectionAnchor": "Full-bleed hand-inked 2D Studio Ghibli coastal adventure animation, textured hand-painted gouache backgrounds with subtle dry-brush paper grain, deep cobalt-to-azure summer skies (#1D6FA5 to #38BDF8), towering billowing white cumulus clouds with soft lavender-blue undersides (#BFDBFE), sparkling turquoise sea, cool blue-violet cast shadows (rgba(30,58,138,0.22)), continuous sea breeze moving hair, grass, flags, and leaves. No text or margins baked into frame.",
+    "shots": [
+      {
+        "sceneId": "01_hook_godaan_pulau",
+        "aspectRatio": "9:16",
+        "firstFramePrompt": "Vertical 9:16 Studio Ghibli 2D animation frame. Sun-warmed cream plaster bedroom/study with a warm wooden desk stacked with paper bills stamped PAJAK and a fluttering yellow sticky note. Beside an open timber-framed window with billowing white linen curtains revealing a deep cobalt blue summer sky, towering white cumulus clouds, sparkling turquoise sea, and a lush green tropical island, stands Adit (mc_adit in flat cel-animation, messy black hair, cream-grey drawstring hoodie with front pocket, charcoal cuffed pants, thin warm ink outline). Crisp diagonal sunlight streams across the desk with cool blue-violet shadows.",
+        "motionPrompt": "Breeze gently billows the white curtains and desk paper as Adit looks tiredly down at the PAJAK bills, then glances out the sunny window with bright hopeful eyes; camera executes a cheerful punch-in before Adit jolts in comical surprise. Silent non-speaking acting."
+      },
+      {
+        "sceneId": "02_surga_pulau_tropis",
+        "aspectRatio": "9:16",
+        "firstFramePrompt": "Vertical 9:16 Studio Ghibli coastal paradise wide shot. Towering white cumulus clouds rise across a deep cobalt-to-azure sky above sparkling turquoise ocean surf, golden sandy beach, swaying lush green coconut palms, and windswept grass mounds. Adit (mc_adit flat 2D cel style, messy black hair, cream-grey drawstring hoodie, charcoal cuffed pants, grey sneakers) stands on a sunlit sand dune holding a wooden flagpole with a hand-painted blue crown flag fluttering in sea wind beside a painted wooden beach sign.",
+        "motionPrompt": "Gentle sweeping upward camera pan following drifting cumulus clouds and fluttering wind leaves as Adit walks onto the golden dune and firmly plants the flagpole into the sand, grinning proudly while sea waves shimmer. Silent non-speaking acting."
+      },
+      {
+        "sceneId": "03_peta_agraria_ri",
+        "aspectRatio": "9:16",
+        "firstFramePrompt": "Vertical 9:16 Studio Ghibli sunlit wooden veranda table featuring a richly painted gouache top-down cartographic map of a lush tropical green island surrounded by animated turquoise watercolor sea ripples and a brass compass in the upper corner. Leaning above the top edge of the table is Adit (mc_adit flat cel-animation, messy black hair, cream-grey drawstring hoodie) spreading his hands wide in surprise. Warm sunlit afternoon glow and crisp cool blue-violet shadows.",
+        "motionPrompt": "Match-cut push-in over the painted island map as bright vermilion-orange boundary lines brush around the entire outer beach and 30 percent coastline perimeter, isolating a smaller inner green parcel while Adit stares down with shocked eyebrows. Silent non-speaking acting."
+      },
+      {
+        "sceneId": "04_aturan_montevideo",
+        "aspectRatio": "9:16",
+        "firstFramePrompt": "Vertical 9:16 Studio Ghibli adventure-notebook illustration on warm cream and sky-blue watercolor paper with soft white clouds and a tiny hand-drawn globe in the upper corner. In the lower-left foreground stands Adit (mc_adit flat cel-animation, messy black hair, cream-grey drawstring hoodie, charcoal cuffed pants) looking upward at four floating hand-painted illustrated cards showing a cottage, an island, a town hall, and a wax-sealed diplomatic envelope.",
+        "motionPrompt": "The first three illustrated cards pop neatly into place sequentially while a sudden gust of wind catches the fourth diplomatic envelope card, sending it fluttering rapidly out of frame as Adit reaches upward with worried eyes. Silent non-speaking acting."
+      },
+      {
+        "sceneId": "05_paspor_ditolak",
+        "aspectRatio": "9:16",
+        "firstFramePrompt": "Vertical 9:16 Studio Ghibli sunlit coastal stone-and-oak harbor immigration counter with a bright arched window overlooking turquoise water and cumulus clouds. On the warm plaster back wall hang neat painted noticeboards. Adit (mc_adit flat cel-animation, messy black hair, cream-grey drawstring hoodie) stands smiling behind the oak counter sliding forward a small handmade blue passport booklet.",
+        "motionPrompt": "A white-gloved immigration officer hand reaches cleanly from upper right holding a wooden stamp and slams it squarely onto the handmade passport; Adit's confident smile snaps into comical shock and slumped shoulders. Silent non-speaking acting."
+      },
+      {
+        "sceneId": "06_kerajaan_sealand",
+        "aspectRatio": "9:16",
+        "firstFramePrompt": "Vertical 9:16 Studio Ghibli open-sea painting of the breezy North Sea under cobalt sky and towering white cumulus clouds with white seagulls wheeling overhead. Rising from foamy turquoise-cobalt swells stands a quirky two-legged iron sea fortress (HM Fort Roughs / Sealand 1967) complete with a flapping red-black flag and swaying signal laundry pennants. In the lower-left sunlit stone jetty stands Adit in side profile (mc_adit flat cel-animation, messy black hair, cream-grey drawstring hoodie, charcoal cuffed pants) gazing across the sea.",
+        "motionPrompt": "Slow scenic drift across foamy waves as seagulls glide past, signal pennants sway in brisk wind, sea spray splashes the iron pillars, and Adit watches with amazed curiosity. Silent non-speaking acting."
+      },
+      {
+        "sceneId": "07_klimaks_patroli_senja",
+        "aspectRatio": "9:16",
+        "firstFramePrompt": "Vertical 9:16 Studio Ghibli luminous golden-orange and rose-cobalt sunset tropical beach (rich bright twilight colors, never dark black). On golden twilight sand next to a wind-tilted flagpole stands Adit (mc_adit flat cel-animation with warm orange sunset rim highlights, messy black hair, cream-grey drawstring hoodie, charcoal cuffed pants). Out on the sparkling sunset horizon, a crisp cel-illustrated blue-and-white maritime patrol boat cuts through foamy white bow waves with flashing red-blue beacons and a supporting crew member on deck.",
+        "motionPrompt": "As the patrol vessel surges closer through bright sunset surf, Adit spins toward the sea startled, anime sweat drops appear, and he raises both hands high in comical-tense surrender while wind whips the beach flag. Silent non-speaking acting."
+      },
+      {
+        "sceneId": "08_outro_cta_ghibli",
+        "aspectRatio": "9:16",
+        "firstFramePrompt": "Vertical 9:16 Studio Ghibli uplifting closing shot on a lush sunlit emerald coastal hillside dotted with tiny white wildflowers overlooking sparkling turquoise sea and towering white cumulus clouds in a deep azure sky. Centered in waist-up framing stands Adit (mc_adit flat cel-animation, messy black hair, cream-grey drawstring hoodie with white drawstrings) smiling warmly with a playful half-smirk, pointing directly toward the viewer while bright green leaves drift across the breeze.",
+        "motionPrompt": "Gentle coastal wind animates Adit's hair strands, hoodie drawstrings, wildflowers, and drifting leaves as he holds a cheerful, mischievous eye-contact smile and points warmly at camera. Silent non-speaking acting."
+      }
+    ]
+  }
+}

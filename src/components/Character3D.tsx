@@ -17,6 +17,7 @@ interface Character3DProps {
   uid?: string;
   frozen?: boolean;
   freezeFrame?: number;
+  hideGroundShadow?: boolean;
 }
 
 const parseHexRgb = (hex: string): [number, number, number] => {
@@ -501,6 +502,7 @@ export const Character3D: React.FC<Character3DProps> = ({
   uid = 'mc',
   frozen = false,
   freezeFrame = 0,
+  hideGroundShadow = false,
 }) => {
   const rawFrame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -2738,7 +2740,8 @@ export const Character3D: React.FC<Character3DProps> = ({
         </filter>
       </defs>
 
-      {!isBedWake &&
+      {!hideGroundShadow &&
+        !isBedWake &&
         pose !== 'relax_luxury' &&
         pose !== 'write_journal' &&
         pose !== 'peaceful_chair' &&

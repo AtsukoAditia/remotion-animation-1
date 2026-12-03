@@ -14,8 +14,10 @@
   - **Master 16:9 (YouTube / Viewport):** `1920x1080`, `30 fps`.
   - **TikTok / Shorts 9:16:** `1080x1920`, `30 fps` (header merah/putih di atas + viewport 16:9 skala `0.5625` di tengah + CTA interaktif di bawah).
 
-### Karakter Utama (MC): Adit (`mc_adit`)
-Mengacu persis pada [Character3D.tsx](file:///d:/Aditia/sendirian-di-dunia-3d-wannabe-v2/sendirian-di-dunia-3d-wannabe-v2/src/components/Character3D.tsx) dan [characters.json](file:///d:/Aditia/sendirian-di-dunia-3d-wannabe-v2/sendirian-di-dunia-3d-wannabe-v2/story/characters.json):
+### Karakter Utama (MC): Adit (`mc_adit`) — Global Reusable Master Asset
+Mengacu persis pada [AditReusableRig.tsx](file:///d:/Aditia/sendirian-di-dunia-3d-wannabe-v2/sendirian-di-dunia-3d-wannabe-v2/src/components/characters/AditReusableRig.tsx), [Character3D.tsx](file:///d:/Aditia/sendirian-di-dunia-3d-wannabe-v2/sendirian-di-dunia-3d-wannabe-v2/src/components/Character3D.tsx), [characters.json](file:///d:/Aditia/sendirian-di-dunia-3d-wannabe-v2/sendirian-di-dunia-3d-wannabe-v2/story/characters.json), dan aset master global di [character_master.json](file:///d:/Aditia/sendirian-di-dunia-3d-wannabe-v2/sendirian-di-dunia-3d-wannabe-v2/public/assets/characters/adit_master/character_master.json):
+- **Komponen Reusable Global (`AditReusableRig`):** WAJIB dipakai di semua produksi baru (`stickman`, `animation`, dan reguler) dengan prop `characterId`, `artStyle` (`"ghibli_cel"` | `"3d_wannabe"` | `"neutral"`), dan `lightingPreset` (`"sunlit_left"` | `"sunlit_right"` | `"top_warm"` | `"sunset_rim"` | `"neutral"`), serta dapat diuji interaktif di komposisi **`CharacterShowcase`**.
+- **Referensi Master Visual:** `public/assets/characters/adit_master/adit_ghibli_cel_turnaround.svg`, `public/assets/characters/adit_master/adit_neutral_master.svg`, `public/assets/reference/mc_front.png`, dan `public/assets/reference/mc_turnaround_sheet.jpg`.
 - **Identitas:** Pria Asia, mulai cerita usia **22 tahun** (`hud.age: 22`).
 - **Kulit:** `skinLight: #F2C5A8`, `skinMid: #DFAA8B`, `skinShadow: #B87E62`, `blush: #D97F6C`.
 - **Rambut & Mata:** Rambut hitam berlayer (`hairStyle: "messy_asian"`, `hairBase: #1A1A1D`, `hairHighlight: #3A3C44`), mata cokelat gelap (`eyeColor: #3B2314`).

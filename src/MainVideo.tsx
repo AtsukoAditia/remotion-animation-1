@@ -27,6 +27,11 @@ import {
 } from './types';
 import { Background3D } from './components/Background3D';
 import { Character3D } from './components/Character3D';
+import {
+  AditReusableRig,
+  CharacterArtStyle,
+  GlobalCharacterId,
+} from './components/characters/AditReusableRig';
 import { Dog3D } from './components/Dog3D';
 import { ParticleSystem } from './components/ParticleSystem';
 import { LightingOverlay } from './components/LightingOverlay';
@@ -41,6 +46,7 @@ const characters = charactersRaw as unknown as Record<string, CharacterAppearanc
 
 export type StudioOptions = {
   characterPreset: 'mc_adit' | 'npc_dodi' | 'mc_elder';
+  artStyle?: CharacterArtStyle;
   showHud: boolean;
   showSubtitles: boolean;
   enableLighting: boolean;
@@ -1555,51 +1561,89 @@ export const TikTok9x16: React.FC<ChapterVideoProps> = ({
 };
 
 /**
- * Bonus Composition: Interactive 3D-Wannabe MC & NPC Turnaround + Emotion Tester
+ * Bonus Composition: Global Reusable Character Turnaround + Art Style & Emotion Tester
+ * Supports `ghibli_cel`, `3d_wannabe`, and `neutral` presets via AditReusableRig.
  */
-export const CharacterShowcase: React.FC<StudioOptions> = ({ characterPreset }) => {
+export const CharacterShowcase: React.FC<StudioOptions> = ({
+  characterPreset,
+  artStyle = 'ghibli_cel',
+}) => {
   const frame = useCurrentFrame();
-  const appearance = characters[characterPreset] ?? characters.mc_adit;
+  const charId: GlobalCharacterId = characterPreset ?? 'mc_adit';
+  const appearance = characters[charId] ?? characters.mc_adit;
   const moods = ['neutral', 'happy', 'shock', 'worried', 'disgusted', 'smirk', 'panic'] as const;
   const mood = moods[Math.floor(frame / 25) % moods.length];
+
+  const bgGradient =
+    artStyle === 'ghibli_cel'
+      ? 'linear-gradient(180deg, #1D6FA5 0%, #38BDF8 58%, #E0F2FE 100%)'
+      : artStyle === 'neutral'
+      ? 'linear-gradient(180deg, #F8FAFC 0%, #E2E8F0 100%)'
+      : 'radial-gradient(circle at 50% 35%, #1E293B, #020617)';
+  const titleColor = artStyle === 'neutral' ? '#0F172A' : '#F8FAFC';
+  const accentColor =
+    artStyle === 'ghibli_cel' ? '#FEF08A' : artStyle === 'neutral' ? '#0284C7' : '#FACC15';
 
   return (
     <AbsoluteFill
       style={{
-        background: 'radial-gradient(circle at 50% 35%, #1E293B, #020617)',
+        background: bgGradient,
         fontFamily: 'Inter, sans-serif',
       }}
     >
       <div
         style={{
           position: 'absolute',
-          top: 48,
+          top: 44,
           width: '100%',
           textAlign: 'center',
-          color: '#F8FAFC',
-          fontSize: 42,
+          color: titleColor,
+          fontSize: 38,
           fontWeight: 900,
+          textShadow: artStyle === 'neutral' ? 'none' : '0 3px 10px rgba(15, 23, 42, 0.45)',
         }}
       >
-        {appearance.displayName} · EMOSI: <span style={{ color: '#FACC15' }}>{mood.toUpperCase()}</span>
+        {appearance.displayName} · STYLE:{' '}
+        <span style={{ color: accentColor }}>{artStyle.toUpperCase()}</span> · EMOSI:{' '}
+        <span style={{ color: accentColor }}>{mood.toUpperCase()}</span>
       </div>
       <svg width="1920" height="1080" viewBox="0 0 1920 1080">
-        <Character3D
-          appearance={appearance}
+        {artStyle === 'ghibli_cel' && (
+          <g>
+            <g fill="#FFFFFF" opacity="0.92">
+              <circle cx="320" cy="360" r="120" />
+              <circle cx="440" cy="320" r="145" />
+              <circle cx="570" cy="375" r="110" />
+              <circle cx="1360" cy="340" r="135" />
+              <circle cx="1500" cy="300" r="155" />
+              <circle cx="1630" cy="365" r="115" />
+            </g>
+            <rect x="0" y="845" width="1920" height="235" fill="#86EFAC" />
+            <path d="M 0 860 Q 480 820 960 855 T 1920 845 L 1920 1080 L 0 1080 Z" fill="#22C55E" />
+          </g>
+        )}
+        <AditReusableRig
+          characterId={charId}
+          artStyle={artStyle}
+          lightingPreset={artStyle === 'ghibli_cel' ? 'sunlit_right' : 'neutral'}
           actor={{ view: 'front', facing: 1, x: 460, y: 600, scale: 1.15, mood, pose: 'idle' }}
           isTalking={true}
           talkFrame={frame}
           uid="show_front"
         />
-        <Character3D
-          appearance={appearance}
+        <AditReusableRig
+          characterId={charId}
+          artStyle={artStyle}
+          lightingPreset={artStyle === 'ghibli_cel' ? 'sunlit_right' : 'neutral'}
           actor={{ view: 'side', facing: 1, x: 960, y: 600, scale: 1.15, mood, pose: 'walk' }}
           isTalking={true}
           talkFrame={frame}
           uid="show_side"
         />
-        <Character3D
-          appearance={appearance}
+        <AditReusableRig
+          characterId={charId}
+          artStyle={artStyle}
+          lightingPreset={artStyle === 'ghibli_cel' ? 'sunlit_right' : 'neutral'}
           actor={{ view: 'back', facing: 1, x: 1460, y: 600, scale: 1.15, mood, pose: 'celebrate' }}
           isTalking={false}
           talkFrame={frame}

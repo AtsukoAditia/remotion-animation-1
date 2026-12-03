@@ -47,16 +47,17 @@ This project (`sendirian-di-dunia-3d-wannabe-v2`) combines the **Remotion 3D-Wan
    - **`claude-animation-skills`** → `animation/<production-name>/` (e.g. `animation/hachiko/hachiko_9x16.mp4`)
    - **`directing-stickman-videos`** → `stickman-videos/<production-name>/` (e.g. `stickman-videos/<name>/<name>_9x16.mp4`)
 2. **Global vs. Per-Production Assets:**
-   - **Global (shared):** `story/characters.json`, `src/components/Character3D.tsx` (`CharacterShowcase`), `public/assets/reference/`, and `public/generated/sfx/`.
+   - **Global (shared):** `story/characters.json`, `src/components/Character3D.tsx`, **`src/components/characters/AditReusableRig.tsx`** (`CharacterShowcase`), **`public/assets/characters/adit_master/`**, `public/assets/reference/`, and `public/generated/sfx/`.
    - **Per-Production Sources:**
      - Regular: `story/*.json`, `public/generated/audio/<production-name>/`, `src/generated/timeline_<production-name>.json`.
      - Skill projects: `productions/animation/<production-name>/` and `productions/stickman/<production-name>/` (containing `script.json`, specs/`project.json`, `assets/` for custom characters, and `audio/`).
    - **Remotion Preview Staging:** `public/previews/<mode>/<production-name>/` (synced via `npm run preview:sync -- <animation|stickman> <production-name>`). Never dump raw `.mp4`/`.wav` files in the root of `public/`.
 
-## Character Consistency & Assets
-- **All characters** in any generated animation must either:
-  1. Match the project's **`CharacterShowcase`** presets (`mc_adit`, `mc_elder`, `npc_dodi`, `npc_kasir`, `npc_bima` in `story/characters.json` / `src/MainVideo.tsx`), OR
-  2. Have their own dedicated generated character assets stored cleanly inside `productions/<mode>/<production-name>/assets/`.
+## Character Consistency & Global Reusable Assets
+- **All characters** in any generated animation (`stickman`, `animation`, or reguler) MUST reuse the standardized global rig:
+  1. Import **`AditReusableRig`** from `src/components/characters/AditReusableRig.tsx` (single source of truth backed by `story/characters.json` & `src/components/Character3D.tsx` for presets `mc_adit`, `mc_elder`, `npc_dodi`, `npc_kasir`, `npc_bima`) and reference `public/assets/characters/adit_master/` (`character_master.json`, `adit_ghibli_cel_turnaround.svg`, `adit_neutral_master.svg`).
+  2. Set `artStyle` (`"ghibli_cel"` for A8/flat cel daylight, `"3d_wannabe"` for regular chapters, `"neutral"` for unbiased turnaround inspection) and `lightingPreset` (`"sunlit_left" | "sunlit_right" | "top_warm" | "sunset_rim" | "neutral"`) rather than hardcoding dark theme overrides inside the character rig.
+  3. Test new presets or poses in **`CharacterShowcase`** (`npm run dev`) before production; only extra non-cast characters belong inside `productions/<mode>/<production-name>/assets/`.
 
 ## Remotion Preview & Indonesian VO/Subtitles
 1. **Remotion Preview Before Render/Export:**

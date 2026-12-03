@@ -1,17 +1,21 @@
 import { SkillWordStamp, SubtitleCue } from '../components/SkillReelComposition';
+import pulauNegaraWords from '../../productions/stickman/pulau-negara/audio/vo.words.json';
 
 export type SkillMode = 'animation' | 'stickman';
+export type SkillRenderMode = 'video' | 'native';
 
 export interface SkillProductionEntry {
   id: string;
   slug: string;
   mode: SkillMode;
+  renderMode?: SkillRenderMode;
   width: number;
   height: number;
   fps: number;
   durationInFrames: number;
-  videoPath: string;
+  videoPath?: string;
   audioPath?: string;
+  wordsPath?: string;
   subtitles?: SubtitleCue[];
   words?: SkillWordStamp[];
 }
@@ -50,6 +54,7 @@ export const SKILL_PRODUCTIONS: SkillProductionEntry[] = [
     id: 'Animation-AditStation',
     slug: 'adit-station',
     mode: 'animation',
+    renderMode: 'video',
     width: 1080,
     height: 1920,
     fps: 30,
@@ -57,5 +62,18 @@ export const SKILL_PRODUCTIONS: SkillProductionEntry[] = [
     videoPath: 'previews/animation/adit-station/video.mp4',
     audioPath: 'previews/animation/adit-station/vo.wav',
     subtitles: STATION_SUBTITLES,
+  },
+  {
+    id: 'Stickman-PulauNegara',
+    slug: 'pulau-negara',
+    mode: 'stickman',
+    renderMode: 'native',
+    width: 1080,
+    height: 1920,
+    fps: 30,
+    durationInFrames: 2505,
+    audioPath: 'previews/stickman/pulau-negara/vo.wav',
+    wordsPath: 'previews/stickman/pulau-negara/vo.words.json',
+    words: pulauNegaraWords as SkillWordStamp[],
   },
 ];

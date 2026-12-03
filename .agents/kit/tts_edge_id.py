@@ -182,7 +182,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("script", help="Path to script.json or script.txt")
     p.add_argument("--voice", default="id-ID-ArdiNeural", help="edge-tts voice (default: id-ID-ArdiNeural)")
-    p.add_argument("--rate", default="+4%", help="Speaking rate (default: +4%)")
+    p.add_argument("--rate", default="+4%", help="Speaking rate (default: +4%%)")
     p.add_argument("--pitch", default="+0Hz", help="Pitch offset (default: +0Hz)")
     p.add_argument("--gap", type=float, default=0.18, help="Silence gap between sentences in seconds")
     p.add_argument("--stick", action="store_true", help="Also emit stick-figure words_new.json/warp.json/web/words.js")

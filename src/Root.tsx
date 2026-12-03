@@ -14,6 +14,10 @@ import {
   SkillReelComposition,
   skillReelSchema,
 } from './components/SkillReelComposition';
+import {
+  StickmanPulauNegara,
+  stickmanPulauNegaraSchema,
+} from './components/StickmanPulauNegara';
 import { SKILL_PRODUCTIONS, SkillProductionEntry } from './productions/registry';
 import {
   CharacterShowcase,
@@ -49,6 +53,7 @@ const CHAPTERS: { partNum: number; timeline: TimelineData }[] = [
 
 export const studioSchema = z.object({
   characterPreset: z.enum(['mc_adit', 'npc_dodi', 'mc_elder']),
+  artStyle: z.enum(['ghibli_cel', '3d_wannabe', 'neutral']),
   showHud: z.boolean(),
   showSubtitles: z.boolean(),
   enableLighting: z.boolean(),
@@ -56,6 +61,7 @@ export const studioSchema = z.object({
 
 const defaultStudioProps: z.infer<typeof studioSchema> = {
   characterPreset: 'mc_adit',
+  artStyle: '3d_wannabe',
   showHud: true,
   showSubtitles: true,
   enableLighting: true,
@@ -80,7 +86,7 @@ const makeSkillReelComponent =
   (prod: SkillProductionEntry): React.FC<{ showSubtitles: boolean }> =>
   ({ showSubtitles }) => (
     <SkillReelComposition
-      videoPath={prod.videoPath}
+      videoPath={prod.videoPath ?? ''}
       audioPath={prod.audioPath}
       subtitles={prod.subtitles}
       words={prod.words}
@@ -222,7 +228,7 @@ export const RemotionRoot: React.FC = () => {
         id="CharacterShowcase"
         component={CharacterShowcase}
         schema={studioSchema}
-        defaultProps={defaultStudioProps}
+        defaultProps={{ ...defaultStudioProps, artStyle: 'ghibli_cel' }}
         durationInFrames={175}
         fps={30}
         width={1920}
@@ -266,21 +272,39 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
-      {SKILL_PRODUCTIONS.map((prod) => (
-        <Composition
-          key={prod.id}
-          id={prod.id}
-          component={makeSkillReelComponent(prod)}
-          schema={skillReelSchema}
-          defaultProps={{
-            showSubtitles: true,
-          }}
-          durationInFrames={prod.durationInFrames}
-          fps={prod.fps}
-          width={prod.width}
-          height={prod.height}
-        />
-      ))}
+      {SKILL_PRODUCTIONS.map((prod) =>
+        prod.renderMode === 'native' && prod.id === 'Stickman-PulauNegara' ? (
+          <Composition
+            key={prod.id}
+            id={prod.id}
+            component={StickmanPulauNegara}
+            schema={stickmanPulauNegaraSchema}
+            defaultProps={{
+              showSubtitles: true,
+              showTitle: true,
+              enableLighting: true,
+            }}
+            durationInFrames={prod.durationInFrames}
+            fps={prod.fps}
+            width={prod.width}
+            height={prod.height}
+          />
+        ) : (
+          <Composition
+            key={prod.id}
+            id={prod.id}
+            component={makeSkillReelComponent(prod)}
+            schema={skillReelSchema}
+            defaultProps={{
+              showSubtitles: true,
+            }}
+            durationInFrames={prod.durationInFrames}
+            fps={prod.fps}
+            width={prod.width}
+            height={prod.height}
+          />
+        )
+      )}
     </>
   );
 };
