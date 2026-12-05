@@ -12,10 +12,15 @@ const characters = charactersRaw as unknown as Record<string, CharacterAppearanc
 
 export type GlobalCharacterId =
   | 'mc_adit'
+  | 'mc_raka'
   | 'npc_dodi'
   | 'mc_elder'
   | 'npc_kasir'
-  | 'npc_bima';
+  | 'npc_bima'
+  | 'npc_rekan_bisnis'
+  | 'npc_woman_casual'
+  | 'npc_woman_exec'
+  | 'npc_woman_village';
 
 export type CharacterArtStyle = 'ghibli_cel' | '3d_wannabe' | 'neutral';
 
@@ -76,6 +81,11 @@ export function toGhibliCelAppearance(
 ): CharacterAppearance {
   const warmSun = isSunset ? '#FDBA74' : '#FFFBEB';
   const coolCelShadow = isSunset ? '#7C2D12' : '#475569';
+  const preserveSuit =
+    base.defaultOutfit === 'business_suit' ||
+    base.id === 'npc_rekan_bisnis' ||
+    base.id === 'mc_raka' ||
+    base.gender === 'female';
   return {
     ...base,
     skinLight: mixHex(base.skinLight, '#FFF3E0', 0.22),
@@ -84,16 +94,22 @@ export function toGhibliCelAppearance(
     blush: mixHex(base.blush, '#FB7185', 0.18),
     hairBase: mixHex(base.hairBase, '#2B2118', 0.38),
     hairHighlight: mixHex(base.hairHighlight, '#574C45', 0.25),
-    hoodieLight: mixHex(base.hoodieLight, warmSun, 0.38),
-    hoodieMid: mixHex(base.hoodieMid, '#E2DDD5', 0.32),
-    hoodieShadow: mixHex(base.hoodieShadow, '#94A3B8', 0.28),
+    hoodieLight: preserveSuit
+      ? base.hoodieLight
+      : mixHex(base.hoodieLight, warmSun, 0.38),
+    hoodieMid: preserveSuit
+      ? base.hoodieMid
+      : mixHex(base.hoodieMid, '#E2DDD5', 0.32),
+    hoodieShadow: preserveSuit
+      ? base.hoodieShadow
+      : mixHex(base.hoodieShadow, '#94A3B8', 0.28),
     drawstringColor: '#FFFDF7',
-    pantsLight: mixHex(base.pantsLight, '#475569', 0.25),
-    pantsMid: mixHex(base.pantsMid, '#334155', 0.22),
-    pantsShadow: mixHex(base.pantsShadow, coolCelShadow, 0.28),
-    cuffColor: mixHex(base.cuffColor, '#F8FAFC', 0.45),
-    shoeColor: mixHex(base.shoeColor, '#D6D3CD', 0.35),
-    soleColor: '#FFFDF9',
+    pantsLight: preserveSuit ? base.pantsLight : mixHex(base.pantsLight, '#475569', 0.25),
+    pantsMid: preserveSuit ? base.pantsMid : mixHex(base.pantsMid, '#334155', 0.22),
+    pantsShadow: preserveSuit ? base.pantsShadow : mixHex(base.pantsShadow, coolCelShadow, 0.28),
+    cuffColor: preserveSuit ? base.cuffColor : mixHex(base.cuffColor, '#F8FAFC', 0.45),
+    shoeColor: preserveSuit ? base.shoeColor : mixHex(base.shoeColor, '#D6D3CD', 0.35),
+    soleColor: preserveSuit ? base.soleColor : '#FFFDF9',
   };
 }
 

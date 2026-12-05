@@ -1,0 +1,200 @@
+{
+  "seriesTitle": "ANDAIKAN MISALNYA LU JADI COWO SENDIRI DI DUNIA INI",
+  "partLabel": "CHAPTER 2 · MENEMBUS 50 WANITA",
+  "chapter": 2,
+  "visualStyle": "A8_ghibli",
+  "hudMode": "last_man",
+  "defaultCharacter": "mc_raka",
+  "targetWomenMilestone": 50,
+  "shadowbanSafe": true,
+  "fps": 30,
+  "defaultVoice": "id-ID-ArdiNeural",
+  "watermark": "@andaikanmisalnya",
+  "ctaFooter": "Kalau tiba-tiba dipuja kayak raja gini, lu kuat jaga jadwal nggak? 👇",
+  "characterBible": {
+    "presetId": "mc_raka",
+    "stage": "c2_sultan",
+    "artStyle": "ghibli_cel",
+    "anchors": "Same Raka face, neat styled dark hair, confident smirk, tailored navy blazer over grey tee, slim dark trousers, loafers"
+  },
+  "scenes": [
+    {
+      "id": "c2_s1_hook",
+      "background": "ghibli_penthouse_day",
+      "visualNotes": "Low-angle hero shot di depan penthouse cerah bergaya Ghibli; Raka tampil rapi pakai blazer navy dengan senyum percaya diri.",
+      "timeBadge": "BULAN KE-2 · 11.00",
+      "bgm": "bgm_chill",
+      "hud": { "age": 25, "phys": 94, "mental": 98, "power": true, "womenCount": 25, "confidence": 92, "stamina": 95, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.16, "panXFrom": -20, "panXTo": 20 },
+      "character": { "presetId": "mc_raka", "stage": "c2_sultan", "artStyle": "ghibli_cel", "mood": "smirk", "pose": "wave", "shirt": "#1E3A8A", "beard": false, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "DARI PENGANGGURAN → RAJA", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Andaikan misalnya dari cowok pengangguran yang dulu sering diremehin, dalam hitungan bulan lu berubah jadi manusia paling berharga di muka bumi.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "confident_smirk",
+          "gestureCues": [
+            { "atWord": "pengangguran", "mood": "smirk", "pose": "idle", "headTilt": 4 },
+            { "atWord": "berharga", "mood": "happy", "pose": "point_camera", "headTilt": -4, "eyeBlink": true }
+          ],
+          "sfx": "pop"
+        },
+        {
+          "text": "Hoodie pudar lu resmi pensiun, diganti setelan rapi dan senyum paling pede seumur hidup lu.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "confident_smirk",
+          "gestureCues": [
+            { "atWord": "pensiun", "mood": "smirk", "pose": "wave", "headTilt": -3 },
+            { "atWord": "pede", "mood": "happy", "pose": "idle", "headTilt": 3 }
+          ],
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "c2_s2_pembalikan_nasib",
+      "background": "ghibli_skyline_lounge",
+      "visualNotes": "Rooftop mewah langit senja Ghibli; beberapa eksekutif wanita tersenyum menyodorkan kunci vila dan mobil sport ke Raka.",
+      "timeBadge": "BULAN KE-4 · 19.30",
+      "bgm": "bgm_chill",
+      "hud": { "age": 25, "phys": 91, "mental": 96, "power": true, "womenCount": 38, "confidence": 98, "stamina": 88, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.04, "zoomTo": 1.15, "panXFrom": 20, "panXTo": -20 },
+      "character": { "presetId": "mc_raka", "stage": "c2_sultan", "artStyle": "ghibli_cel", "mood": "happy", "pose": "idle", "shirt": "#1E3A8A", "beard": false, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "VALIDASI PENUH · 38 WANITA", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Nggak ada lagi drama lamaran kerja ditolak atau chat lu cuma di-read doang.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "confident_smirk",
+          "gestureCues": [
+            { "atWord": "ditolak", "mood": "smirk", "pose": "lean_forward", "headTilt": 5 },
+            { "atWord": "doang", "mood": "happy", "pose": "idle", "headTilt": -2, "eyeBlink": true }
+          ],
+          "sfx": "ding"
+        },
+        {
+          "text": "Sekarang, cuma buat denger suara lu ngomong halo, para miliarder rela ngasih vila, mobil, sampai pulau pribadi gratis.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "excited_gamer",
+          "gestureCues": [
+            { "atWord": "halo", "mood": "smirk", "pose": "wave", "headTilt": -4 },
+            { "atWord": "gratis", "mood": "happy", "pose": "point_camera", "headTilt": 3 }
+          ],
+          "sfx": "cash_ding"
+        }
+      ]
+    },
+    {
+      "id": "c2_s3_milestone_50",
+      "background": "ghibli_candlelit_lounge",
+      "visualNotes": "Lounge hangat berlampu lilin gaya Ghibli; Raka duduk dikelilingi beberapa wanita bergaun rapi yang tertawa antusias (aman & sopan).",
+      "timeBadge": "BULAN KE-6 · 21.00",
+      "bgm": "bgm_chill",
+      "hud": { "age": 26, "phys": 86, "mental": 92, "power": true, "womenCount": 50, "confidence": 100, "stamina": 78, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.14, "panXFrom": -15, "panXTo": 15 },
+      "character": { "presetId": "mc_raka", "stage": "c2_sultan", "artStyle": "ghibli_cel", "mood": "smirk", "pose": "idle", "shirt": "#1E3A8A", "beard": true, "x": 920, "y": 760 },
+      "floatingLabel": { "text": "MILESTONE: 50 WANITA", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Begitu menembus lima puluh wanita dalam misi regenerasi, semua hasrat terpendam cowok kesepian akhirnya kebayar lunas berkali-kali lipat.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "intimate_warm",
+          "gestureCues": [
+            { "atWord": "puluh", "mood": "happy", "pose": "lean_forward", "headTilt": -3 },
+            { "atWord": "lunas", "mood": "smirk", "pose": "idle", "headTilt": 4, "eyeBlink": true }
+          ],
+          "sfx": "ding"
+        },
+        {
+          "text": "Candaan segaring apa pun langsung diketawain, obrolan intim hadir tiap malam, dan lu ngerasa jadi pusat gravitasi dunia.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "intimate_warm",
+          "gestureCues": [
+            { "atWord": "intim", "mood": "happy", "pose": "hold_cup", "headTilt": 3 },
+            { "atWord": "gravitasi", "mood": "smirk", "pose": "idle", "headTilt": -2 }
+          ],
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "c2_s4_jadwal_padat",
+      "background": "infographic_board",
+      "visualNotes": "Papan infografis hangat bergaya buku catatan Ghibli membandingkan ekspektasi surga vs jadwal padat 50 wanita.",
+      "timeBadge": "REALITAS · 50 WANITA",
+      "bgm": "bgm_tense",
+      "hud": { "age": 26, "phys": 80, "mental": 84, "power": true, "womenCount": 50, "confidence": 90, "stamina": 62, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.06, "panXFrom": 0, "panXTo": 0 },
+      "infographic": {
+        "title": "JADWAL HARIAN RAKA · 50 WANITA",
+        "goodTitle": "YANG DIBAYANGIN",
+        "goodItems": ["Santai Main Game Sepuasnya", "Bebas Pilih Tanpa Beban", "Tidur Nyenyak 8 Jam"],
+        "badTitle": "REALITA DI LAPANGAN",
+        "badItems": ["Jadwal Padat 06.00 – 02.00", "50 Ekspektasi Emosional", "Stamina Mulai Terkuras"]
+      },
+      "dialogues": [
+        {
+          "text": "Tapi pelan-pelan, fantasi indah itu mulai berubah jadi jadwal kerja rodi tanpa libur.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "delivery": "exhausted_sigh",
+          "gestureCues": [
+            { "atWord": "jadwal", "mood": "worried", "pose": "sigh_slouch", "headTilt": 5 }
+          ],
+          "sfx": "alarm_short"
+        },
+        {
+          "text": "Semua pengen ditemenin, semua pengen diperhatiin, sementara badan dan kepala lu cuma ada satu.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "delivery": "exhausted_sigh",
+          "gestureCues": [
+            { "atWord": "sementara", "mood": "worried", "pose": "sigh_slouch", "headTilt": 6, "eyeBlink": true }
+          ],
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "c2_s5_cliffhanger",
+      "background": "ghibli_city_chase",
+      "visualNotes": "Jalanan kota sore cerah; Raka mencoba menyamar pakai masker namun langsung dikenali dan dikejar kerumunan penggemar.",
+      "timeBadge": "AKHIR BULAN KE-6",
+      "bgm": "bgm_tense",
+      "hud": { "age": 26, "phys": 76, "mental": 78, "power": true, "womenCount": 50, "confidence": 82, "stamina": 55, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.05, "zoomTo": 1.24, "panXFrom": 0, "panXTo": 0, "shake": true },
+      "character": { "presetId": "mc_raka", "stage": "c2_sultan", "artStyle": "ghibli_cel", "mood": "worried", "pose": "panic", "shirt": "#1E3A8A", "beard": true, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "KEBEBASAN HILANG · LANJUT CH.3", "color": "danger" },
+      "dialogues": [
+        {
+          "text": "Waktu lu nyoba nyamar keluar buat nyari udara segar, langkah kaki lu aja langsung ketahuan.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "delivery": "panic_rush",
+          "gestureCues": [
+            { "atWord": "nyamar", "mood": "worried", "pose": "lean_forward", "headTilt": -4 },
+            { "atWord": "ketahuan", "mood": "shock", "pose": "panic", "headTilt": 4 }
+          ],
+          "sfx": "whoosh"
+        },
+        {
+          "text": "Lu baru sadar satu jebakan fatal: pas lu punya segalanya, hal pertama yang hilang adalah kebebasan lu sendiri. Lanjut Chapter 3.",
+          "rate": "+8%",
+          "pitch": "-4Hz",
+          "delivery": "panic_rush",
+          "gestureCues": [
+            { "atWord": "jebakan", "mood": "worried", "pose": "panic", "headTilt": 5, "eyeBlink": true },
+            { "atWord": "kebebasan", "mood": "worried", "pose": "sigh_slouch", "headTilt": 6 }
+          ],
+          "sfx": "sub_thud"
+        }
+      ]
+    }
+  ]
+}

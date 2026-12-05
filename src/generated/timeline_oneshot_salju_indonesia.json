@@ -1,0 +1,2992 @@
+{
+  "seriesTitle": "Indonesia Turun Salju Sebulan! Siap Bertahan?",
+  "partLabel": "@ANDAIKANMISALNYA",
+  "ctaText": null,
+  "brandHandle": "@ANDAIKANMISALNYA",
+  "hudMode": "snow_survival",
+  "pacing": null,
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultCharacter": "mc_adit",
+  "totalDurationInFrames": 3196,
+  "totalDurationSec": 106.53,
+  "scenes": [
+    {
+      "scene_id": "s01_hook_atap_ambruk",
+      "chapter": 1,
+      "duration_sec": 5.5,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "HARI KE-1 · @ANDAIKANMISALNYA",
+        "top_right": "SUHU: -2°C · WASPADA",
+        "status_level": "warning",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.0,
+          "label": "BEBAN ATAP: OVERLOAD!",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "snap_zoom_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.28,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          -18
+        ],
+        "handheld_shake": 0.45
+      },
+      "environment_layers": {
+        "background": "ghibli_jakarta_snow_sky_pale_overcast",
+        "midground": "indonesian_living_room_open_window_cracking_ceiling",
+        "foreground": "frosted_window_frame_blowing_snow_particles",
+        "lighting": "warm_indoor_lamp_vs_cold_blue_snow_glare"
+      },
+      "props": [
+        "cracking_gypsum_ceiling",
+        "falling_plaster_dust",
+        "open_wooden_window",
+        "curtains_blowing_inward"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "shock",
+        "gesture": "look_up_shield_head",
+        "position": {
+          "x": 540,
+          "y": 1180,
+          "scale": 1.08,
+          "facing": "front"
+        }
+      },
+      "elevenlabs": {
+        "text": "Tiga hari Indonesia turun salju, lu nggak bakal main lempar es — atap rumah kita justru ambruk duluan!",
+        "emotion_cue": "Cepat, tegas, kaget di akhir",
+        "stability": 0.42,
+        "similarity_boost": 0.78,
+        "style": 0.45,
+        "speed": 1.06
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.1,
+          "end_sec": 1.8,
+          "text": "TIGA HARI INDONESIA TURUN SALJU",
+          "highlight": [
+            "TURUN SALJU"
+          ]
+        },
+        {
+          "start_sec": 1.8,
+          "end_sec": 3.4,
+          "text": "NGGAK BAKAL MAIN LEMPAR ES",
+          "highlight": [
+            "LEMPAR ES"
+          ]
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 5.2,
+          "text": "ATAP RUMAH KITA AMBRUK DULUAN!",
+          "highlight": [
+            "AMBRUK DULUAN!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.0,
+          "cue": "whoosh_cold_in",
+          "volume": 0.6
+        },
+        {
+          "at_sec": 2.9,
+          "cue": "wood_creak_heavy",
+          "volume": 0.7
+        },
+        {
+          "at_sec": 3.8,
+          "cue": "bass_thud",
+          "volume": 0.85
+        }
+      ],
+      "id": "s01_hook_atap_ambruk",
+      "durationInFrames": 205,
+      "dialogues": [
+        {
+          "text": "Tiga hari Indonesia turun salju, lu nggak bakal main lempar es — atap rumah kita justru ambruk duluan!",
+          "tts_engine": "elevenlabs",
+          "rate": "+6%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.42,
+            "similarity_boost": 0.78,
+            "style": 0.45,
+            "speed": 1.06,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "whoosh_cold_in",
+              "delayFrames": 0,
+              "volume": 0.6
+            },
+            {
+              "file": "wood_creak_heavy",
+              "delayFrames": 83,
+              "volume": 0.7
+            },
+            {
+              "file": "bass_thud",
+              "delayFrames": 110,
+              "volume": 0.85
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_salju_indonesia/oneshot_salju_indonesia_s01_hook_atap_ambruk_line_01.mp3",
+          "audioVolume": 0.889,
+          "startFrame": 4,
+          "durationInFrames": 179,
+          "durationSec": 5.878,
+          "words": [
+            {
+              "text": "Tiga",
+              "startSec": 0.0,
+              "endSec": 0.267
+            },
+            {
+              "text": "hari",
+              "startSec": 0.302,
+              "endSec": 0.453
+            },
+            {
+              "text": "Indonesia",
+              "startSec": 0.476,
+              "endSec": 0.917
+            },
+            {
+              "text": "turun",
+              "startSec": 0.964,
+              "endSec": 1.219
+            },
+            {
+              "text": "salju,",
+              "startSec": 1.254,
+              "endSec": 1.695
+            },
+            {
+              "text": "lu",
+              "startSec": 1.753,
+              "endSec": 1.858
+            },
+            {
+              "text": "nggak",
+              "startSec": 1.881,
+              "endSec": 2.078
+            },
+            {
+              "text": "bakal",
+              "startSec": 2.125,
+              "endSec": 2.392
+            },
+            {
+              "text": "main",
+              "startSec": 2.438,
+              "endSec": 2.624
+            },
+            {
+              "text": "lempar",
+              "startSec": 2.682,
+              "endSec": 3.019
+            },
+            {
+              "text": "es",
+              "startSec": 3.111,
+              "endSec": 3.251
+            },
+            {
+              "text": "—",
+              "startSec": 3.309,
+              "endSec": 3.355
+            },
+            {
+              "text": "atap",
+              "startSec": 3.402,
+              "endSec": 3.692
+            },
+            {
+              "text": "rumah",
+              "startSec": 3.75,
+              "endSec": 3.959
+            },
+            {
+              "text": "kita",
+              "startSec": 3.994,
+              "endSec": 4.214
+            },
+            {
+              "text": "justru",
+              "startSec": 4.284,
+              "endSec": 4.644
+            },
+            {
+              "text": "ambruk",
+              "startSec": 4.725,
+              "endSec": 5.143
+            },
+            {
+              "text": "duluan!",
+              "startSec": 5.213,
+              "endSec": 5.805
+            }
+          ]
+        }
+      ],
+      "background": "indonesian_living_room_open_window_cracking_ceiling",
+      "bgm": "ghibli_cold_piano_tension",
+      "snowHud": {
+        "top_left": "HARI KE-1 · @ANDAIKANMISALNYA",
+        "top_right": "SUHU: -2°C · WASPADA",
+        "status_level": "warning",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.0,
+          "label": "BEBAN ATAP: OVERLOAD!",
+          "tone": "danger"
+        }
+      }
+    },
+    {
+      "scene_id": "s02_jakarta_putih",
+      "chapter": 1,
+      "duration_sec": 9.5,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "JAKARTA · @ANDAIKANMISALNYA",
+        "top_right": "HARI 1 · -2°C",
+        "status_level": "normal",
+        "floating_card": {
+          "enabled": false
+        }
+      },
+      "camera": {
+        "type": "wide_pan_and_push_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.14,
+        "pan_x": [
+          35,
+          -35
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.1
+      },
+      "environment_layers": {
+        "background": "ghibli_monas_skyline_snowstorm_clouds",
+        "midground": "indonesian_street_snow_covered_scooters_bakso_cart_thermometer",
+        "foreground": "overhead_power_lines_heavy_snowfall_bokeh",
+        "lighting": "overcast_winter_daylight_soft_blue_shadows"
+      },
+      "props": [
+        "parked_scooters_with_snow",
+        "gerobak_bakso_frosted",
+        "street_led_thermometer_minus_2c",
+        "snow_covered_clay_roofs"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Jam enam pagi, langit Jakarta mendadak putih pekat. Suhu anjlok ke minus dua derajat — dan butiran salju mulai nutupin aspal, motor, sampai genteng rumah.",
+        "emotion_cue": "Atmosferik, misterius, ritme stabil",
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.35,
+        "speed": 1.02
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.3,
+          "end_sec": 3.0,
+          "text": "JAM ENAM PAGI LANGIT PUTIH PEKAT",
+          "highlight": [
+            "LANGIT PUTIH PEKAT"
+          ]
+        },
+        {
+          "start_sec": 3.1,
+          "end_sec": 5.8,
+          "text": "SUHU ANJLOK KE MINUS 2 DERAJAT",
+          "highlight": [
+            "MINUS 2 DERAJAT"
+          ]
+        },
+        {
+          "start_sec": 5.9,
+          "end_sec": 9.1,
+          "text": "SALJU NUTUPIN ASPAL SAMPAI GENTENG",
+          "highlight": [
+            "SAMPAI GENTENG"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.0,
+          "cue": "whoosh_wind",
+          "volume": 0.55
+        },
+        {
+          "at_sec": 3.4,
+          "cue": "ice_chime",
+          "volume": 0.6
+        }
+      ],
+      "id": "s02_jakarta_putih",
+      "durationInFrames": 302,
+      "dialogues": [
+        {
+          "text": "Jam enam pagi, langit Jakarta mendadak putih pekat. Suhu anjlok ke minus dua derajat — dan butiran salju mulai nutupin aspal, motor, sampai genteng rumah.",
+          "tts_engine": "elevenlabs",
+          "rate": "+2%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.78,
+            "style": 0.35,
+            "speed": 1.02,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "whoosh_wind",
+              "delayFrames": 0,
+              "volume": 0.55
+            },
+            {
+              "file": "ice_chime",
+              "delayFrames": 98,
+              "volume": 0.6
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_salju_indonesia/oneshot_salju_indonesia_s02_jakarta_putih_line_01.mp3",
+          "audioVolume": 0.908,
+          "startFrame": 4,
+          "durationInFrames": 276,
+          "durationSec": 9.117,
+          "words": [
+            {
+              "text": "Jam",
+              "startSec": 0.0,
+              "endSec": 0.232
+            },
+            {
+              "text": "enam",
+              "startSec": 0.267,
+              "endSec": 0.418
+            },
+            {
+              "text": "pagi,",
+              "startSec": 0.464,
+              "endSec": 0.801
+            },
+            {
+              "text": "langit",
+              "startSec": 0.848,
+              "endSec": 1.115
+            },
+            {
+              "text": "Jakarta",
+              "startSec": 1.161,
+              "endSec": 1.567
+            },
+            {
+              "text": "mendadak",
+              "startSec": 1.625,
+              "endSec": 2.125
+            },
+            {
+              "text": "putih",
+              "startSec": 2.183,
+              "endSec": 2.519
+            },
+            {
+              "text": "pekat.",
+              "startSec": 2.566,
+              "endSec": 2.961
+            },
+            {
+              "text": "Suhu",
+              "startSec": 3.03,
+              "endSec": 3.309
+            },
+            {
+              "text": "anjlok",
+              "startSec": 3.379,
+              "endSec": 3.738
+            },
+            {
+              "text": "ke",
+              "startSec": 3.762,
+              "endSec": 3.82
+            },
+            {
+              "text": "minus",
+              "startSec": 3.866,
+              "endSec": 4.122
+            },
+            {
+              "text": "dua",
+              "startSec": 4.168,
+              "endSec": 4.342
+            },
+            {
+              "text": "derajat",
+              "startSec": 4.389,
+              "endSec": 4.807
+            },
+            {
+              "text": "—",
+              "startSec": 4.83,
+              "endSec": 4.876
+            },
+            {
+              "text": "dan",
+              "startSec": 4.923,
+              "endSec": 5.062
+            },
+            {
+              "text": "butiran",
+              "startSec": 5.108,
+              "endSec": 5.468
+            },
+            {
+              "text": "salju",
+              "startSec": 5.526,
+              "endSec": 5.828
+            },
+            {
+              "text": "mulai",
+              "startSec": 5.886,
+              "endSec": 6.13
+            },
+            {
+              "text": "nutupin",
+              "startSec": 6.165,
+              "endSec": 6.548
+            },
+            {
+              "text": "aspal,",
+              "startSec": 6.618,
+              "endSec": 7.07
+            },
+            {
+              "text": "motor,",
+              "startSec": 7.129,
+              "endSec": 7.593
+            },
+            {
+              "text": "sampai",
+              "startSec": 7.651,
+              "endSec": 8.092
+            },
+            {
+              "text": "genteng",
+              "startSec": 8.15,
+              "endSec": 8.522
+            },
+            {
+              "text": "rumah.",
+              "startSec": 8.58,
+              "endSec": 9.056
+            }
+          ]
+        }
+      ],
+      "background": "indonesian_street_snow_covered_scooters_bakso_cart_thermometer",
+      "bgm": "ghibli_cold_piano_tension",
+      "snowHud": {
+        "top_left": "JAKARTA · @ANDAIKANMISALNYA",
+        "top_right": "HARI 1 · -2°C",
+        "status_level": "normal",
+        "floating_card": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "scene_id": "s03_konten_hipotermia",
+      "chapter": 2,
+      "duration_sec": 10.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "EUFORIA AWAL · @ANDAIKANMISALNYA",
+        "top_right": "HARI 1 · -4°C",
+        "status_level": "warning",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 6.0,
+          "label": "RISIKO HIPOTERMIA",
+          "tone": "warning"
+        }
+      },
+      "camera": {
+        "type": "slow_zoom_in",
+        "zoom_from": 1.02,
+        "zoom_to": 1.18,
+        "pan_x": [
+          -15,
+          10
+        ],
+        "pan_y": [
+          0,
+          -10
+        ],
+        "handheld_shake": 0.2
+      },
+      "environment_layers": {
+        "background": "ghibli_pastel_alley_houses_neighbors_filming_snow",
+        "midground": "house_porch_frozen_laundry_wilted_tropical_pots",
+        "foreground": "frosted_mango_branch_visible_cold_breath_vapor",
+        "lighting": "crisp_cold_morning_pale_blue_and_cream"
+      },
+      "props": [
+        "frozen_hanging_laundry",
+        "smartphone_selfie_screen",
+        "cold_breath_vapor",
+        "frosted_porch_lamp"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk_to_worried",
+        "gesture": "hold_phone_selfie_then_shiver_hug",
+        "position": {
+          "x": 540,
+          "y": 1190,
+          "scale": 1.05,
+          "facing": "front"
+        }
+      },
+      "elevenlabs": {
+        "text": "Hari pertama, semua orang masih norak bikin konten estetik. Pakai hoodie tipis doang, keluar gang... padahal tubuh orang tropis belum siap lawan hipotermia.",
+        "emotion_cue": "Awalnya sarkas santai, melambat serius di akhir",
+        "stability": 0.45,
+        "similarity_boost": 0.78,
+        "style": 0.4,
+        "speed": 1.03
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.3,
+          "end_sec": 3.3,
+          "text": "HARI PERTAMA MASIH KONTEN ESTETIK",
+          "highlight": [
+            "KONTEN ESTETIK"
+          ]
+        },
+        {
+          "start_sec": 3.4,
+          "end_sec": 6.2,
+          "text": "PAKAI HOODIE TIPIS KELUAR GANG",
+          "highlight": [
+            "KELUAR GANG"
+          ]
+        },
+        {
+          "start_sec": 6.4,
+          "end_sec": 9.6,
+          "text": "TUBUH TROPIS RAWAN HIPOTERMIA",
+          "highlight": [
+            "HIPOTERMIA"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 1.8,
+          "cue": "camera_shutter",
+          "volume": 0.55
+        },
+        {
+          "at_sec": 5.8,
+          "cue": "shiver_wind_soft",
+          "volume": 0.6
+        }
+      ],
+      "id": "s03_konten_hipotermia",
+      "durationInFrames": 288,
+      "dialogues": [
+        {
+          "text": "Hari pertama, semua orang masih norak bikin konten estetik. Pakai hoodie tipis doang, keluar gang... padahal tubuh orang tropis belum siap lawan hipotermia.",
+          "tts_engine": "elevenlabs",
+          "rate": "+3%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.45,
+            "similarity_boost": 0.78,
+            "style": 0.4,
+            "speed": 1.03,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "camera_shutter",
+              "delayFrames": 50,
+              "volume": 0.55
+            },
+            {
+              "file": "shiver_wind_soft",
+              "delayFrames": 170,
+              "volume": 0.6
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_salju_indonesia/oneshot_salju_indonesia_s03_konten_hipotermia_line_01.mp3",
+          "audioVolume": 0.886,
+          "startFrame": 4,
+          "durationInFrames": 262,
+          "durationSec": 8.647,
+          "words": [
+            {
+              "text": "Hari",
+              "startSec": 0.0,
+              "endSec": 0.209
+            },
+            {
+              "text": "pertama,",
+              "startSec": 0.244,
+              "endSec": 0.72
+            },
+            {
+              "text": "semua",
+              "startSec": 0.766,
+              "endSec": 1.08
+            },
+            {
+              "text": "orang",
+              "startSec": 1.115,
+              "endSec": 1.358
+            },
+            {
+              "text": "masih",
+              "startSec": 1.405,
+              "endSec": 1.672
+            },
+            {
+              "text": "norak",
+              "startSec": 1.718,
+              "endSec": 1.997
+            },
+            {
+              "text": "bikin",
+              "startSec": 2.067,
+              "endSec": 2.31
+            },
+            {
+              "text": "konten",
+              "startSec": 2.368,
+              "endSec": 2.694
+            },
+            {
+              "text": "estetik.",
+              "startSec": 2.763,
+              "endSec": 3.216
+            },
+            {
+              "text": "Pakai",
+              "startSec": 3.239,
+              "endSec": 3.483
+            },
+            {
+              "text": "hoodie",
+              "startSec": 3.518,
+              "endSec": 3.773
+            },
+            {
+              "text": "tipis",
+              "startSec": 3.82,
+              "endSec": 4.145
+            },
+            {
+              "text": "doang,",
+              "startSec": 4.203,
+              "endSec": 4.69
+            },
+            {
+              "text": "keluar",
+              "startSec": 4.714,
+              "endSec": 5.062
+            },
+            {
+              "text": "gang...",
+              "startSec": 5.143,
+              "endSec": 5.468
+            },
+            {
+              "text": "padahal",
+              "startSec": 5.492,
+              "endSec": 5.944
+            },
+            {
+              "text": "tubuh",
+              "startSec": 6.002,
+              "endSec": 6.293
+            },
+            {
+              "text": "orang",
+              "startSec": 6.351,
+              "endSec": 6.571
+            },
+            {
+              "text": "tropis",
+              "startSec": 6.606,
+              "endSec": 6.92
+            },
+            {
+              "text": "belum",
+              "startSec": 6.989,
+              "endSec": 7.187
+            },
+            {
+              "text": "siap",
+              "startSec": 7.245,
+              "endSec": 7.488
+            },
+            {
+              "text": "lawan",
+              "startSec": 7.546,
+              "endSec": 7.767
+            },
+            {
+              "text": "hipotermia.",
+              "startSec": 7.814,
+              "endSec": 8.591
+            }
+          ]
+        }
+      ],
+      "background": "house_porch_frozen_laundry_wilted_tropical_pots",
+      "bgm": "ghibli_urgent_strings",
+      "snowHud": {
+        "top_left": "EUFORIA AWAL · @ANDAIKANMISALNYA",
+        "top_right": "HARI 1 · -4°C",
+        "status_level": "warning",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 6.0,
+          "label": "RISIKO HIPOTERMIA",
+          "tone": "warning"
+        }
+      }
+    },
+    {
+      "scene_id": "s04_atap_baja_ringan",
+      "chapter": 2,
+      "duration_sec": 10.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "KRISIS BANGUNAN · @ANDAIKANMISALNYA",
+        "top_right": "HARI 3 · -6°C",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.2,
+          "label": "ATAP TROPIS ≠ SALJU BASAH",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "low_angle_tilt_up_impact",
+        "zoom_from": 1.0,
+        "zoom_to": 1.2,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          30,
+          -35
+        ],
+        "handheld_shake": 0.5
+      },
+      "environment_layers": {
+        "background": "ghibli_heavy_storm_grey_blue_sky",
+        "midground": "indonesian_suburban_house_bending_light_steel_roof_40cm_wet_snow",
+        "foreground": "sharp_icicles_gutter_falling_snow_clumps",
+        "lighting": "cold_steel_grey_with_red_structural_stress_glow"
+      },
+      "props": [
+        "bending_light_steel_truss",
+        "heavy_wet_snow_pack_40cm",
+        "falling_clay_roof_tiles",
+        "icicle_gutter"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Masuk hari ketiga, realita menghantam. Rumah Indonesia nggak punya pemanas ruangan — dan atap baja ringan kita nggak didesain nahan beban salju basah ratusan kilo!",
+        "emotion_cue": "Tegas, urgensi naik",
+        "stability": 0.44,
+        "similarity_boost": 0.78,
+        "style": 0.42,
+        "speed": 1.04
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.3,
+          "end_sec": 2.8,
+          "text": "HARI KETIGA REALITA MENGHANTAM",
+          "highlight": [
+            "REALITA MENGHANTAM"
+          ]
+        },
+        {
+          "start_sec": 2.9,
+          "end_sec": 5.9,
+          "text": "RUMAH KITA TANPA PEMANAS RUANGAN",
+          "highlight": [
+            "PEMANAS RUANGAN"
+          ]
+        },
+        {
+          "start_sec": 6.0,
+          "end_sec": 9.6,
+          "text": "ATAP TAK KUAT RATUSAN KILO SALJU!",
+          "highlight": [
+            "RATUSAN KILO SALJU!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.0,
+          "cue": "whoosh_transition",
+          "volume": 0.5
+        },
+        {
+          "at_sec": 4.8,
+          "cue": "metal_groan",
+          "volume": 0.7
+        },
+        {
+          "at_sec": 7.6,
+          "cue": "roof_crash_muted",
+          "volume": 0.8
+        }
+      ],
+      "id": "s04_atap_baja_ringan",
+      "durationInFrames": 300,
+      "dialogues": [
+        {
+          "text": "Masuk hari ketiga, realita menghantam. Rumah Indonesia nggak punya pemanas ruangan — dan atap baja ringan kita nggak didesain nahan beban salju basah ratusan kilo!",
+          "tts_engine": "elevenlabs",
+          "rate": "+4%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.44,
+            "similarity_boost": 0.78,
+            "style": 0.42,
+            "speed": 1.04,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "whoosh_transition",
+              "delayFrames": 0,
+              "volume": 0.5
+            },
+            {
+              "file": "metal_groan",
+              "delayFrames": 140,
+              "volume": 0.7
+            },
+            {
+              "file": "roof_crash_muted",
+              "delayFrames": 224,
+              "volume": 0.8
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_salju_indonesia/oneshot_salju_indonesia_s04_atap_baja_ringan_line_01.mp3",
+          "audioVolume": 0.899,
+          "startFrame": 4,
+          "durationInFrames": 274,
+          "durationSec": 9.064,
+          "words": [
+            {
+              "text": "Masuk",
+              "startSec": 0.0,
+              "endSec": 0.395
+            },
+            {
+              "text": "hari",
+              "startSec": 0.441,
+              "endSec": 0.615
+            },
+            {
+              "text": "ketiga,",
+              "startSec": 0.662,
+              "endSec": 1.103
+            },
+            {
+              "text": "realita",
+              "startSec": 1.184,
+              "endSec": 1.614
+            },
+            {
+              "text": "menghantam.",
+              "startSec": 1.66,
+              "endSec": 2.218
+            },
+            {
+              "text": "Rumah",
+              "startSec": 2.264,
+              "endSec": 2.519
+            },
+            {
+              "text": "Indonesia",
+              "startSec": 2.566,
+              "endSec": 3.03
+            },
+            {
+              "text": "nggak",
+              "startSec": 3.065,
+              "endSec": 3.274
+            },
+            {
+              "text": "punya",
+              "startSec": 3.297,
+              "endSec": 3.518
+            },
+            {
+              "text": "pemanas",
+              "startSec": 3.553,
+              "endSec": 3.878
+            },
+            {
+              "text": "ruangan",
+              "startSec": 3.947,
+              "endSec": 4.377
+            },
+            {
+              "text": "—",
+              "startSec": 4.447,
+              "endSec": 4.493
+            },
+            {
+              "text": "dan",
+              "startSec": 4.54,
+              "endSec": 4.714
+            },
+            {
+              "text": "atap",
+              "startSec": 4.783,
+              "endSec": 5.016
+            },
+            {
+              "text": "baja",
+              "startSec": 5.062,
+              "endSec": 5.306
+            },
+            {
+              "text": "ringan",
+              "startSec": 5.329,
+              "endSec": 5.619
+            },
+            {
+              "text": "kita",
+              "startSec": 5.677,
+              "endSec": 5.909
+            },
+            {
+              "text": "nggak",
+              "startSec": 5.933,
+              "endSec": 6.095
+            },
+            {
+              "text": "didesain",
+              "startSec": 6.142,
+              "endSec": 6.606
+            },
+            {
+              "text": "nahan",
+              "startSec": 6.664,
+              "endSec": 6.908
+            },
+            {
+              "text": "beban",
+              "startSec": 6.966,
+              "endSec": 7.279
+            },
+            {
+              "text": "salju",
+              "startSec": 7.338,
+              "endSec": 7.709
+            },
+            {
+              "text": "basah",
+              "startSec": 7.767,
+              "endSec": 8.069
+            },
+            {
+              "text": "ratusan",
+              "startSec": 8.115,
+              "endSec": 8.51
+            },
+            {
+              "text": "kilo!",
+              "startSec": 8.568,
+              "endSec": 9.009
+            }
+          ]
+        }
+      ],
+      "background": "indonesian_suburban_house_bending_light_steel_roof_40cm_wet_snow",
+      "bgm": "ghibli_urgent_strings",
+      "snowHud": {
+        "top_left": "KRISIS BANGUNAN · @ANDAIKANMISALNYA",
+        "top_right": "HARI 3 · -6°C",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.2,
+          "label": "ATAP TROPIS ≠ SALJU BASAH",
+          "tone": "danger"
+        }
+      }
+    },
+    {
+      "scene_id": "s05_tol_lumpuh_black_ice",
+      "chapter": 2,
+      "duration_sec": 10.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "TRANSPORTASI LUMPUH · @ANDAIKANMISALNYA",
+        "top_right": "HARI 5 · -8°C",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": false
+        }
+      },
+      "camera": {
+        "type": "fast_tracking_pan_smash_stop",
+        "zoom_from": 1.04,
+        "zoom_to": 1.18,
+        "pan_x": [
+          -55,
+          40
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.35
+      },
+      "environment_layers": {
+        "background": "ghibli_elevated_jakarta_toll_foggy_towers",
+        "midground": "glossy_black_ice_highway_skidding_motorbikes_hazard_cars",
+        "foreground": "frosted_highway_sign_blinking_amber_glare",
+        "lighting": "icy_blue_asphalt_vs_bright_red_brakelights_amber_hazards"
+      },
+      "props": [
+        "bald_motorbike_tires",
+        "black_ice_road_reflection",
+        "blinking_hazard_lights",
+        "stranded_family_mpv"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Jalanan tol langsung lumpuh total. Jutaan motor pakai ban gundul, nggak ada ban salju, nggak ada truk garam — sekali ngerem, kendaraan langsung meluncur bebas!",
+        "emotion_cue": "Cepat, dramatis, penuh penekanan",
+        "stability": 0.42,
+        "similarity_boost": 0.78,
+        "style": 0.45,
+        "speed": 1.05
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.3,
+          "end_sec": 2.8,
+          "text": "JALANAN TOL LUMPUH TOTAL",
+          "highlight": [
+            "LUMPUH TOTAL"
+          ]
+        },
+        {
+          "start_sec": 2.9,
+          "end_sec": 6.4,
+          "text": "BAN GUNDUL TANPA TRUK GARAM",
+          "highlight": [
+            "TRUK GARAM"
+          ]
+        },
+        {
+          "start_sec": 6.5,
+          "end_sec": 9.6,
+          "text": "SEKALI NGEREM MELUNCUR BEBAS!",
+          "highlight": [
+            "MELUNCUR BEBAS!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.2,
+          "cue": "car_horn_distant",
+          "volume": 0.5
+        },
+        {
+          "at_sec": 6.3,
+          "cue": "tire_skid_ice",
+          "volume": 0.75
+        }
+      ],
+      "id": "s05_tol_lumpuh_black_ice",
+      "durationInFrames": 300,
+      "dialogues": [
+        {
+          "text": "Jalanan tol langsung lumpuh total. Jutaan motor pakai ban gundul, nggak ada ban salju, nggak ada truk garam — sekali ngerem, kendaraan langsung meluncur bebas!",
+          "tts_engine": "elevenlabs",
+          "rate": "+5%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.42,
+            "similarity_boost": 0.78,
+            "style": 0.45,
+            "speed": 1.05,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "car_horn_distant",
+              "delayFrames": 2,
+              "volume": 0.5
+            },
+            {
+              "file": "tire_skid_ice",
+              "delayFrames": 185,
+              "volume": 0.75
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_salju_indonesia/oneshot_salju_indonesia_s05_tol_lumpuh_black_ice_line_01.mp3",
+          "audioVolume": 0.892,
+          "startFrame": 4,
+          "durationInFrames": 274,
+          "durationSec": 9.038,
+          "words": [
+            {
+              "text": "Jalanan",
+              "startSec": 0.0,
+              "endSec": 0.476
+            },
+            {
+              "text": "tol",
+              "startSec": 0.546,
+              "endSec": 0.755
+            },
+            {
+              "text": "langsung",
+              "startSec": 0.813,
+              "endSec": 1.149
+            },
+            {
+              "text": "lumpuh",
+              "startSec": 1.184,
+              "endSec": 1.498
+            },
+            {
+              "text": "total.",
+              "startSec": 1.544,
+              "endSec": 1.95
+            },
+            {
+              "text": "Jutaan",
+              "startSec": 1.997,
+              "endSec": 2.38
+            },
+            {
+              "text": "motor",
+              "startSec": 2.426,
+              "endSec": 2.74
+            },
+            {
+              "text": "pakai",
+              "startSec": 2.81,
+              "endSec": 3.088
+            },
+            {
+              "text": "ban",
+              "startSec": 3.135,
+              "endSec": 3.309
+            },
+            {
+              "text": "gundul,",
+              "startSec": 3.367,
+              "endSec": 3.785
+            },
+            {
+              "text": "nggak",
+              "startSec": 3.82,
+              "endSec": 3.994
+            },
+            {
+              "text": "ada",
+              "startSec": 4.017,
+              "endSec": 4.156
+            },
+            {
+              "text": "ban",
+              "startSec": 4.214,
+              "endSec": 4.377
+            },
+            {
+              "text": "salju,",
+              "startSec": 4.435,
+              "endSec": 4.865
+            },
+            {
+              "text": "nggak",
+              "startSec": 4.888,
+              "endSec": 5.085
+            },
+            {
+              "text": "ada",
+              "startSec": 5.108,
+              "endSec": 5.271
+            },
+            {
+              "text": "truk",
+              "startSec": 5.317,
+              "endSec": 5.526
+            },
+            {
+              "text": "garam",
+              "startSec": 5.596,
+              "endSec": 5.898
+            },
+            {
+              "text": "—",
+              "startSec": 5.944,
+              "endSec": 6.026
+            },
+            {
+              "text": "sekali",
+              "startSec": 6.107,
+              "endSec": 6.444
+            },
+            {
+              "text": "ngerem,",
+              "startSec": 6.49,
+              "endSec": 6.827
+            },
+            {
+              "text": "kendaraan",
+              "startSec": 6.861,
+              "endSec": 7.338
+            },
+            {
+              "text": "langsung",
+              "startSec": 7.407,
+              "endSec": 7.837
+            },
+            {
+              "text": "meluncur",
+              "startSec": 7.883,
+              "endSec": 8.313
+            },
+            {
+              "text": "bebas!",
+              "startSec": 8.371,
+              "endSec": 8.963
+            }
+          ]
+        }
+      ],
+      "background": "glossy_black_ice_highway_skidding_motorbikes_hazard_cars",
+      "bgm": "ghibli_urgent_strings",
+      "snowHud": {
+        "top_left": "TRANSPORTASI LUMPUH · @ANDAIKANMISALNYA",
+        "top_right": "HARI 5 · -8°C",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "scene_id": "s06_blackout_pln",
+      "chapter": 2,
+      "duration_sec": 10.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "BLACKOUT MASSAL · @ANDAIKANMISALNYA",
+        "top_right": "HARI 7 · LISTRIK OFF",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 6.2,
+          "label": "GARDU PLN JEBOL",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "quick_zoom_in_on_blackout",
+        "zoom_from": 1.0,
+        "zoom_to": 1.22,
+        "pan_x": [
+          0,
+          -12
+        ],
+        "pan_y": [
+          0,
+          -10
+        ],
+        "handheld_shake": 0.3
+      },
+      "environment_layers": {
+        "background": "ghibli_snowy_night_neighborhood_sparking_pln_transformer",
+        "midground": "dark_living_room_flickering_candle_stacked_blankets_thermos",
+        "foreground": "frosted_window_reflecting_blue_electrical_arc",
+        "lighting": "sudden_blackout_deep_blue_night_with_warm_candlelight_rim"
+      },
+      "props": [
+        "sparking_pln_pole",
+        "dim_candle_table",
+        "low_battery_phone_no_signal",
+        "hot_water_thermos"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "panic_to_worried",
+        "gesture": "wrapped_in_blanket_check_dead_phone",
+        "position": {
+          "x": 540,
+          "y": 1190,
+          "scale": 1.06,
+          "facing": "front"
+        }
+      },
+      "elevenlabs": {
+        "text": "Hari ketujuh, listrik mulai padam bergilir. Kabel PLN putus ketiban es, sementara jutaan warga nyalain kompor dan pemanas darurat — beban gardu langsung jebol.",
+        "emotion_cue": "Tegang, tempo terjaga",
+        "stability": 0.46,
+        "similarity_boost": 0.78,
+        "style": 0.38,
+        "speed": 1.03
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.3,
+          "end_sec": 3.0,
+          "text": "HARI KETUJUH LISTRIK PADAM",
+          "highlight": [
+            "LISTRIK PADAM"
+          ]
+        },
+        {
+          "start_sec": 3.1,
+          "end_sec": 6.4,
+          "text": "KABEL PLN PUTUS KETIBAN ES",
+          "highlight": [
+            "KETIBAN ES"
+          ]
+        },
+        {
+          "start_sec": 6.5,
+          "end_sec": 9.6,
+          "text": "BEBAN GARDU LANGSUNG JEBOL",
+          "highlight": [
+            "LANGSUNG JEBOL"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 2.4,
+          "cue": "electric_spark",
+          "volume": 0.7
+        },
+        {
+          "at_sec": 6.6,
+          "cue": "power_down",
+          "volume": 0.85
+        }
+      ],
+      "id": "s06_blackout_pln",
+      "durationInFrames": 318,
+      "dialogues": [
+        {
+          "text": "Hari ketujuh, listrik mulai padam bergilir. Kabel PLN putus ketiban es, sementara jutaan warga nyalain kompor dan pemanas darurat — beban gardu langsung jebol.",
+          "tts_engine": "elevenlabs",
+          "rate": "+3%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.46,
+            "similarity_boost": 0.78,
+            "style": 0.38,
+            "speed": 1.03,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "electric_spark",
+              "delayFrames": 68,
+              "volume": 0.7
+            },
+            {
+              "file": "power_down",
+              "delayFrames": 194,
+              "volume": 0.85
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_salju_indonesia/oneshot_salju_indonesia_s06_blackout_pln_line_01.mp3",
+          "audioVolume": 1.182,
+          "startFrame": 4,
+          "durationInFrames": 292,
+          "durationSec": 9.665,
+          "words": [
+            {
+              "text": "Hari",
+              "startSec": 0.0,
+              "endSec": 0.279
+            },
+            {
+              "text": "ketujuh,",
+              "startSec": 0.313,
+              "endSec": 0.882
+            },
+            {
+              "text": "listrik",
+              "startSec": 0.94,
+              "endSec": 1.3
+            },
+            {
+              "text": "mulai",
+              "startSec": 1.347,
+              "endSec": 1.556
+            },
+            {
+              "text": "padam",
+              "startSec": 1.591,
+              "endSec": 1.858
+            },
+            {
+              "text": "bergilir.",
+              "startSec": 1.892,
+              "endSec": 2.357
+            },
+            {
+              "text": "Kabel",
+              "startSec": 2.426,
+              "endSec": 2.763
+            },
+            {
+              "text": "PLN",
+              "startSec": 2.821,
+              "endSec": 3.274
+            },
+            {
+              "text": "putus",
+              "startSec": 3.355,
+              "endSec": 3.692
+            },
+            {
+              "text": "ketiban",
+              "startSec": 3.762,
+              "endSec": 4.307
+            },
+            {
+              "text": "es,",
+              "startSec": 4.423,
+              "endSec": 4.644
+            },
+            {
+              "text": "sementara",
+              "startSec": 4.69,
+              "endSec": 5.074
+            },
+            {
+              "text": "jutaan",
+              "startSec": 5.132,
+              "endSec": 5.457
+            },
+            {
+              "text": "warga",
+              "startSec": 5.526,
+              "endSec": 5.793
+            },
+            {
+              "text": "nyalain",
+              "startSec": 5.84,
+              "endSec": 6.153
+            },
+            {
+              "text": "kompor",
+              "startSec": 6.223,
+              "endSec": 6.606
+            },
+            {
+              "text": "dan",
+              "startSec": 6.687,
+              "endSec": 6.815
+            },
+            {
+              "text": "pemanas",
+              "startSec": 6.885,
+              "endSec": 7.245
+            },
+            {
+              "text": "darurat",
+              "startSec": 7.314,
+              "endSec": 7.697
+            },
+            {
+              "text": "—",
+              "startSec": 7.732,
+              "endSec": 7.779
+            },
+            {
+              "text": "beban",
+              "startSec": 7.848,
+              "endSec": 8.162
+            },
+            {
+              "text": "gardu",
+              "startSec": 8.231,
+              "endSec": 8.557
+            },
+            {
+              "text": "langsung",
+              "startSec": 8.649,
+              "endSec": 9.044
+            },
+            {
+              "text": "jebol.",
+              "startSec": 9.102,
+              "endSec": 9.613
+            }
+          ]
+        }
+      ],
+      "background": "dark_living_room_flickering_candle_stacked_blankets_thermos",
+      "bgm": "ghibli_urgent_strings",
+      "snowHud": {
+        "top_left": "BLACKOUT MASSAL · @ANDAIKANMISALNYA",
+        "top_right": "HARI 7 · LISTRIK OFF",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 6.2,
+          "label": "GARDU PLN JEBOL",
+          "tone": "danger"
+        }
+      }
+    },
+    {
+      "scene_id": "s07_gagal_panen_pangan",
+      "chapter": 3,
+      "duration_sec": 11.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "KRISIS PANGAN · @ANDAIKANMISALNYA",
+        "top_right": "HARI 14 · STOK KRITIS",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.5,
+          "label": "PANEN TROPIS: 0%",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "slow_drift_and_push_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.16,
+        "pan_x": [
+          -30,
+          30
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.1
+      },
+      "environment_layers": {
+        "background": "ghibli_frozen_rice_terraces_white_volcano_mist",
+        "midground": "frozen_collapsed_rice_stalks_transition_empty_market_rice_bins",
+        "foreground": "frostbitten_chili_leaves_ice_crystals",
+        "lighting": "desaturated_cyan_white_melancholic_overcast"
+      },
+      "props": [
+        "frozen_paddy_stalks",
+        "empty_rice_sacks_market",
+        "spiking_price_tag_board",
+        "frostbitten_chili_plant"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Tapi mimpi buruk sesungguhnya datang di minggu kedua... Sawah padi, kebun cabai, dan sayur tropis mati serentak membeku. Stok pangan di pasar ludes dalam hitungan hari!",
+        "emotion_cue": "Pelan menekan, dramatis",
+        "stability": 0.48,
+        "similarity_boost": 0.8,
+        "style": 0.4,
+        "speed": 0.99
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.3,
+          "end_sec": 3.5,
+          "text": "MIMPI BURUK DATANG MINGGU KEDUA...",
+          "highlight": [
+            "MINGGU KEDUA..."
+          ]
+        },
+        {
+          "start_sec": 3.6,
+          "end_sec": 7.3,
+          "text": "SAWAH & SAYUR MATI MEMBEKU",
+          "highlight": [
+            "MATI MEMBEKU"
+          ]
+        },
+        {
+          "start_sec": 7.4,
+          "end_sec": 10.6,
+          "text": "STOK PANGAN PASAR LUDES TOTAL!",
+          "highlight": [
+            "LUDES TOTAL!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.0,
+          "cue": "wind_howl_low",
+          "volume": 0.55
+        },
+        {
+          "at_sec": 4.2,
+          "cue": "ice_crack_soft",
+          "volume": 0.65
+        }
+      ],
+      "id": "s07_gagal_panen_pangan",
+      "durationInFrames": 306,
+      "dialogues": [
+        {
+          "text": "Tapi mimpi buruk sesungguhnya datang di minggu kedua... Sawah padi, kebun cabai, dan sayur tropis mati serentak membeku. Stok pangan di pasar ludes dalam hitungan hari!",
+          "tts_engine": "elevenlabs",
+          "rate": "-1%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.48,
+            "similarity_boost": 0.8,
+            "style": 0.4,
+            "speed": 0.99,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "wind_howl_low",
+              "delayFrames": 0,
+              "volume": 0.55
+            },
+            {
+              "file": "ice_crack_soft",
+              "delayFrames": 122,
+              "volume": 0.65
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_salju_indonesia/oneshot_salju_indonesia_s07_gagal_panen_pangan_line_01.mp3",
+          "audioVolume": 0.957,
+          "startFrame": 4,
+          "durationInFrames": 280,
+          "durationSec": 9.247,
+          "words": [
+            {
+              "text": "Tapi",
+              "startSec": 0.0,
+              "endSec": 0.29
+            },
+            {
+              "text": "mimpi",
+              "startSec": 0.337,
+              "endSec": 0.604
+            },
+            {
+              "text": "buruk",
+              "startSec": 0.662,
+              "endSec": 0.894
+            },
+            {
+              "text": "sesungguhnya",
+              "startSec": 0.952,
+              "endSec": 1.474
+            },
+            {
+              "text": "datang",
+              "startSec": 1.521,
+              "endSec": 1.904
+            },
+            {
+              "text": "di",
+              "startSec": 1.95,
+              "endSec": 2.009
+            },
+            {
+              "text": "minggu",
+              "startSec": 2.067,
+              "endSec": 2.334
+            },
+            {
+              "text": "kedua...",
+              "startSec": 2.38,
+              "endSec": 2.868
+            },
+            {
+              "text": "Sawah",
+              "startSec": 2.961,
+              "endSec": 3.274
+            },
+            {
+              "text": "padi,",
+              "startSec": 3.309,
+              "endSec": 3.704
+            },
+            {
+              "text": "kebun",
+              "startSec": 3.738,
+              "endSec": 4.017
+            },
+            {
+              "text": "cabai,",
+              "startSec": 4.063,
+              "endSec": 4.435
+            },
+            {
+              "text": "dan",
+              "startSec": 4.505,
+              "endSec": 4.656
+            },
+            {
+              "text": "sayur",
+              "startSec": 4.714,
+              "endSec": 4.969
+            },
+            {
+              "text": "tropis",
+              "startSec": 5.016,
+              "endSec": 5.317
+            },
+            {
+              "text": "mati",
+              "startSec": 5.375,
+              "endSec": 5.596
+            },
+            {
+              "text": "serentak",
+              "startSec": 5.642,
+              "endSec": 6.014
+            },
+            {
+              "text": "membeku.",
+              "startSec": 6.072,
+              "endSec": 6.502
+            },
+            {
+              "text": "Stok",
+              "startSec": 6.56,
+              "endSec": 6.815
+            },
+            {
+              "text": "pangan",
+              "startSec": 6.873,
+              "endSec": 7.14
+            },
+            {
+              "text": "di",
+              "startSec": 7.187,
+              "endSec": 7.245
+            },
+            {
+              "text": "pasar",
+              "startSec": 7.303,
+              "endSec": 7.581
+            },
+            {
+              "text": "ludes",
+              "startSec": 7.616,
+              "endSec": 7.918
+            },
+            {
+              "text": "dalam",
+              "startSec": 7.988,
+              "endSec": 8.231
+            },
+            {
+              "text": "hitungan",
+              "startSec": 8.278,
+              "endSec": 8.684
+            },
+            {
+              "text": "hari!",
+              "startSec": 8.766,
+              "endSec": 9.195
+            }
+          ]
+        }
+      ],
+      "background": "frozen_collapsed_rice_stalks_transition_empty_market_rice_bins",
+      "bgm": "ghibli_dark_cello_drone",
+      "snowHud": {
+        "top_left": "KRISIS PANGAN · @ANDAIKANMISALNYA",
+        "top_right": "HARI 14 · STOK KRITIS",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.5,
+          "label": "PANEN TROPIS: 0%",
+          "tone": "danger"
+        }
+      }
+    },
+    {
+      "scene_id": "s08_pipa_air_pecah",
+      "chapter": 3,
+      "duration_sec": 11.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "AIR BERSIH MATI · @ANDAIKANMISALNYA",
+        "top_right": "HARI 16 · AIR: 0%",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": false
+        }
+      },
+      "camera": {
+        "type": "medium_to_tight_punch_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.24,
+        "pan_x": [
+          0,
+          22
+        ],
+        "pan_y": [
+          0,
+          12
+        ],
+        "handheld_shake": 0.25
+      },
+      "environment_layers": {
+        "background": "ghibli_frosted_indonesian_kitchen_tile_wall",
+        "midground": "kitchen_sink_frozen_faucet_cutaway_bursting_shallow_pvc_pipe",
+        "foreground": "empty_water_bucket_metal_pot_flashlight_beam",
+        "lighting": "cold_pale_blue_kitchen_with_warm_flashlight_spot"
+      },
+      "props": [
+        "frozen_water_faucet_single_icicle",
+        "cutaway_cracked_pvc_pipe_expanding_ice",
+        "empty_plastic_water_bucket",
+        "handheld_flashlight"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "shock",
+        "gesture": "twist_frozen_faucet_frustrated",
+        "position": {
+          "x": 460,
+          "y": 1200,
+          "scale": 1.04,
+          "facing": "right"
+        }
+      },
+      "elevenlabs": {
+        "text": "Lebih gila lagi: pipa air rumah Indonesia ditanam dangkal tanpa pelindung dingin. Begitu air di dalamnya membeku dan memuai, pipa pecah — keran air bersih mati total.",
+        "emotion_cue": "Kaget terukur, nada fakta mengejutkan",
+        "stability": 0.45,
+        "similarity_boost": 0.78,
+        "style": 0.42,
+        "speed": 1.02
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.3,
+          "end_sec": 4.2,
+          "text": "PIPA AIR INDONESIA DITANAM DANGKAL",
+          "highlight": [
+            "DITANAM DANGKAL"
+          ]
+        },
+        {
+          "start_sec": 4.3,
+          "end_sec": 7.6,
+          "text": "AIR MEMBEKU PIPA PECAH!",
+          "highlight": [
+            "PIPA PECAH!"
+          ]
+        },
+        {
+          "start_sec": 7.7,
+          "end_sec": 10.6,
+          "text": "KERAN AIR BERSIH MATI TOTAL",
+          "highlight": [
+            "MATI TOTAL"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 1.5,
+          "cue": "faucet_squeak",
+          "volume": 0.6
+        },
+        {
+          "at_sec": 6.4,
+          "cue": "pipe_burst_crack",
+          "volume": 0.85
+        }
+      ],
+      "id": "s08_pipa_air_pecah",
+      "durationInFrames": 340,
+      "dialogues": [
+        {
+          "text": "Lebih gila lagi: pipa air rumah Indonesia ditanam dangkal tanpa pelindung dingin. Begitu air di dalamnya membeku dan memuai, pipa pecah — keran air bersih mati total.",
+          "tts_engine": "elevenlabs",
+          "rate": "+2%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.45,
+            "similarity_boost": 0.78,
+            "style": 0.42,
+            "speed": 1.02,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "faucet_squeak",
+              "delayFrames": 41,
+              "volume": 0.6
+            },
+            {
+              "file": "pipe_burst_crack",
+              "delayFrames": 188,
+              "volume": 0.85
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_salju_indonesia/oneshot_salju_indonesia_s08_pipa_air_pecah_line_01.mp3",
+          "audioVolume": 0.96,
+          "startFrame": 4,
+          "durationInFrames": 314,
+          "durationSec": 10.371,
+          "words": [
+            {
+              "text": "Lebih",
+              "startSec": 0.0,
+              "endSec": 0.337
+            },
+            {
+              "text": "gila",
+              "startSec": 0.36,
+              "endSec": 0.546
+            },
+            {
+              "text": "lagi:",
+              "startSec": 0.615,
+              "endSec": 1.01
+            },
+            {
+              "text": "pipa",
+              "startSec": 1.045,
+              "endSec": 1.44
+            },
+            {
+              "text": "air",
+              "startSec": 1.474,
+              "endSec": 1.672
+            },
+            {
+              "text": "rumah",
+              "startSec": 1.707,
+              "endSec": 1.974
+            },
+            {
+              "text": "Indonesia",
+              "startSec": 2.032,
+              "endSec": 2.659
+            },
+            {
+              "text": "ditanam",
+              "startSec": 2.74,
+              "endSec": 3.204
+            },
+            {
+              "text": "dangkal",
+              "startSec": 3.274,
+              "endSec": 3.634
+            },
+            {
+              "text": "tanpa",
+              "startSec": 3.692,
+              "endSec": 4.005
+            },
+            {
+              "text": "pelindung",
+              "startSec": 4.052,
+              "endSec": 4.493
+            },
+            {
+              "text": "dingin.",
+              "startSec": 4.528,
+              "endSec": 4.841
+            },
+            {
+              "text": "Begitu",
+              "startSec": 4.876,
+              "endSec": 5.224
+            },
+            {
+              "text": "air",
+              "startSec": 5.283,
+              "endSec": 5.55
+            },
+            {
+              "text": "di",
+              "startSec": 5.608,
+              "endSec": 5.666
+            },
+            {
+              "text": "dalamnya",
+              "startSec": 5.724,
+              "endSec": 6.118
+            },
+            {
+              "text": "membeku",
+              "startSec": 6.188,
+              "endSec": 6.676
+            },
+            {
+              "text": "dan",
+              "startSec": 6.745,
+              "endSec": 6.908
+            },
+            {
+              "text": "memuai,",
+              "startSec": 6.989,
+              "endSec": 7.512
+            },
+            {
+              "text": "pipa",
+              "startSec": 7.535,
+              "endSec": 7.872
+            },
+            {
+              "text": "pecah",
+              "startSec": 7.918,
+              "endSec": 8.266
+            },
+            {
+              "text": "—",
+              "startSec": 8.301,
+              "endSec": 8.371
+            },
+            {
+              "text": "keran",
+              "startSec": 8.406,
+              "endSec": 8.626
+            },
+            {
+              "text": "air",
+              "startSec": 8.684,
+              "endSec": 8.87
+            },
+            {
+              "text": "bersih",
+              "startSec": 8.94,
+              "endSec": 9.288
+            },
+            {
+              "text": "mati",
+              "startSec": 9.346,
+              "endSec": 9.659
+            },
+            {
+              "text": "total.",
+              "startSec": 9.729,
+              "endSec": 10.31
+            }
+          ]
+        }
+      ],
+      "background": "kitchen_sink_frozen_faucet_cutaway_bursting_shallow_pvc_pipe",
+      "bgm": "ghibli_dark_cello_drone",
+      "snowHud": {
+        "top_left": "AIR BERSIH MATI · @ANDAIKANMISALNYA",
+        "top_right": "HARI 16 · AIR: 0%",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "scene_id": "s09_minus_12_asap",
+      "chapter": 3,
+      "duration_sec": 10.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "PUNCAK EKSTREM · @ANDAIKANMISALNYA",
+        "top_right": "HARI 20 · -12°C",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 6.0,
+          "label": "BAHAYA KARBON MONOKSIDA",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "slow_creeping_zoom_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.18,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          10,
+          -24
+        ],
+        "handheld_shake": 0.15
+      },
+      "environment_layers": {
+        "background": "ghibli_freezing_night_dense_houses_smoke_from_vents",
+        "midground": "dim_closed_room_makeshift_clay_fire_stove_melting_snow_pot_rising_smoke",
+        "foreground": "towel_stuffed_window_vent_thick_smoke_haze",
+        "lighting": "harsh_orange_ember_glow_vs_deep_freezing_blue_outside"
+      },
+      "props": [
+        "makeshift_wood_stove_anglo",
+        "pot_melting_snow",
+        "piled_blankets",
+        "sealed_window_ventilation_smoke"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Hari kedua puluh, suhu tembus minus dua belas derajat. Nggak ada pemanas sentral, obat habis, dan ribuan warga terpaksa bakar kayu di dalam rumah — rawan keracunan asap.",
+        "emotion_cue": "Bisik tegang, melambat berat",
+        "stability": 0.52,
+        "similarity_boost": 0.8,
+        "style": 0.35,
+        "speed": 0.98
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.3,
+          "end_sec": 3.4,
+          "text": "HARI KE-20 TEMBUS MINUS 12 DERAJAT",
+          "highlight": [
+            "MINUS 12 DERAJAT"
+          ]
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "text": "BAKAR KAYU DI DALAM RUMAH",
+          "highlight": [
+            "DALAM RUMAH"
+          ]
+        },
+        {
+          "start_sec": 7.1,
+          "end_sec": 9.6,
+          "text": "RAWAN BAHAYA KERACUNAN ASAP",
+          "highlight": [
+            "KERACUNAN ASAP"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.0,
+          "cue": "fire_crackle_low",
+          "volume": 0.55
+        },
+        {
+          "at_sec": 6.5,
+          "cue": "heartbeat_low_pulse",
+          "volume": 0.7
+        }
+      ],
+      "id": "s09_minus_12_asap",
+      "durationInFrames": 323,
+      "dialogues": [
+        {
+          "text": "Hari kedua puluh, suhu tembus minus dua belas derajat. Nggak ada pemanas sentral, obat habis, dan ribuan warga terpaksa bakar kayu di dalam rumah — rawan keracunan asap.",
+          "tts_engine": "elevenlabs",
+          "rate": "-2%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.52,
+            "similarity_boost": 0.8,
+            "style": 0.35,
+            "speed": 0.98,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "fire_crackle_low",
+              "delayFrames": 0,
+              "volume": 0.55
+            },
+            {
+              "file": "heartbeat_low_pulse",
+              "delayFrames": 191,
+              "volume": 0.7
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_salju_indonesia/oneshot_salju_indonesia_s09_minus_12_asap_line_01.mp3",
+          "audioVolume": 0.878,
+          "startFrame": 4,
+          "durationInFrames": 297,
+          "durationSec": 9.822,
+          "words": [
+            {
+              "text": "Hari",
+              "startSec": 0.0,
+              "endSec": 0.232
+            },
+            {
+              "text": "kedua",
+              "startSec": 0.267,
+              "endSec": 0.546
+            },
+            {
+              "text": "puluh,",
+              "startSec": 0.592,
+              "endSec": 0.964
+            },
+            {
+              "text": "suhu",
+              "startSec": 0.987,
+              "endSec": 1.265
+            },
+            {
+              "text": "tembus",
+              "startSec": 1.324,
+              "endSec": 1.625
+            },
+            {
+              "text": "minus",
+              "startSec": 1.695,
+              "endSec": 1.95
+            },
+            {
+              "text": "dua",
+              "startSec": 2.009,
+              "endSec": 2.218
+            },
+            {
+              "text": "belas",
+              "startSec": 2.276,
+              "endSec": 2.485
+            },
+            {
+              "text": "derajat.",
+              "startSec": 2.554,
+              "endSec": 2.995
+            },
+            {
+              "text": "Nggak",
+              "startSec": 3.03,
+              "endSec": 3.239
+            },
+            {
+              "text": "ada",
+              "startSec": 3.262,
+              "endSec": 3.413
+            },
+            {
+              "text": "pemanas",
+              "startSec": 3.46,
+              "endSec": 3.808
+            },
+            {
+              "text": "sentral,",
+              "startSec": 3.831,
+              "endSec": 4.319
+            },
+            {
+              "text": "obat",
+              "startSec": 4.377,
+              "endSec": 4.679
+            },
+            {
+              "text": "habis,",
+              "startSec": 4.737,
+              "endSec": 5.132
+            },
+            {
+              "text": "dan",
+              "startSec": 5.201,
+              "endSec": 5.364
+            },
+            {
+              "text": "ribuan",
+              "startSec": 5.433,
+              "endSec": 5.793
+            },
+            {
+              "text": "warga",
+              "startSec": 5.851,
+              "endSec": 6.13
+            },
+            {
+              "text": "terpaksa",
+              "startSec": 6.177,
+              "endSec": 6.618
+            },
+            {
+              "text": "bakar",
+              "startSec": 6.687,
+              "endSec": 7.001
+            },
+            {
+              "text": "kayu",
+              "startSec": 7.07,
+              "endSec": 7.338
+            },
+            {
+              "text": "di",
+              "startSec": 7.384,
+              "endSec": 7.442
+            },
+            {
+              "text": "dalam",
+              "startSec": 7.488,
+              "endSec": 7.744
+            },
+            {
+              "text": "rumah",
+              "startSec": 7.814,
+              "endSec": 8.115
+            },
+            {
+              "text": "—",
+              "startSec": 8.185,
+              "endSec": 8.231
+            },
+            {
+              "text": "rawan",
+              "startSec": 8.301,
+              "endSec": 8.591
+            },
+            {
+              "text": "keracunan",
+              "startSec": 8.649,
+              "endSec": 9.137
+            },
+            {
+              "text": "asap.",
+              "startSec": 9.218,
+              "endSec": 9.752
+            }
+          ]
+        }
+      ],
+      "background": "dim_closed_room_makeshift_clay_fire_stove_melting_snow_pot_rising_smoke",
+      "bgm": "ghibli_dark_cello_drone",
+      "snowHud": {
+        "top_left": "PUNCAK EKSTREM · @ANDAIKANMISALNYA",
+        "top_right": "HARI 20 · -12°C",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 6.0,
+          "label": "BAHAYA KARBON MONOKSIDA",
+          "tone": "danger"
+        }
+      }
+    },
+    {
+      "scene_id": "s10_plot_twist_banjir_bandang",
+      "chapter": 4,
+      "duration_sec": 9.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "PLOT TWIST AKHIR · @ANDAIKANMISALNYA",
+        "top_right": "HARI 30 · +32°C",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.2,
+          "label": "BANJIR BANDANG MASSAL!",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "dramatic_tilt_down_shake",
+        "zoom_from": 1.05,
+        "zoom_to": 1.24,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          -40,
+          45
+        ],
+        "handheld_shake": 0.55
+      },
+      "environment_layers": {
+        "background": "ghibli_breaking_clouds_blazing_equatorial_sun",
+        "midground": "rapid_snowmelt_rushing_brown_flash_flood_indonesian_city_bridge",
+        "foreground": "splashing_meltwater_floating_ice_chunks",
+        "lighting": "blinding_golden_equatorial_sunlight_high_contrast"
+      },
+      "props": [
+        "blazing_sun_god_rays",
+        "melting_roof_snow_torrents",
+        "overflowing_city_river_bridge",
+        "floating_ice_slush"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Dan plot twist terakhir pas hari ketiga puluh... salju mendadak cair kena matahari khatulistiwa! Jutaan ton es berubah jadi banjir bandang serentak se-Indonesia.",
+        "emotion_cue": "Naik nada, plot twist meledak",
+        "stability": 0.4,
+        "similarity_boost": 0.78,
+        "style": 0.48,
+        "speed": 1.05
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 2.6,
+          "text": "PLOT TWIST HARI KETIGA PULUH...",
+          "highlight": [
+            "KETIGA PULUH..."
+          ]
+        },
+        {
+          "start_sec": 2.7,
+          "end_sec": 5.5,
+          "text": "SALJU CAIR KENA MATAHARI KHATULISTIWA!",
+          "highlight": [
+            "MATAHARI KHATULISTIWA!"
+          ]
+        },
+        {
+          "start_sec": 5.6,
+          "end_sec": 8.7,
+          "text": "BERUBAH JADI BANJIR BANDANG!",
+          "highlight": [
+            "BANJIR BANDANG!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.8,
+          "cue": "sun_swell_cinematic",
+          "volume": 0.65
+        },
+        {
+          "at_sec": 3.5,
+          "cue": "water_rush_flood",
+          "volume": 0.85
+        }
+      ],
+      "id": "s10_plot_twist_banjir_bandang",
+      "durationInFrames": 304,
+      "dialogues": [
+        {
+          "text": "Dan plot twist terakhir pas hari ketiga puluh... salju mendadak cair kena matahari khatulistiwa! Jutaan ton es berubah jadi banjir bandang serentak se-Indonesia.",
+          "tts_engine": "elevenlabs",
+          "rate": "+5%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.4,
+            "similarity_boost": 0.78,
+            "style": 0.48,
+            "speed": 1.05,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "sun_swell_cinematic",
+              "delayFrames": 20,
+              "volume": 0.65
+            },
+            {
+              "file": "water_rush_flood",
+              "delayFrames": 101,
+              "volume": 0.85
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_salju_indonesia/oneshot_salju_indonesia_s10_plot_twist_banjir_bandang_line_01.mp3",
+          "audioVolume": 0.922,
+          "startFrame": 4,
+          "durationInFrames": 278,
+          "durationSec": 9.169,
+          "words": [
+            {
+              "text": "Dan",
+              "startSec": 0.0,
+              "endSec": 0.209
+            },
+            {
+              "text": "plot",
+              "startSec": 0.279,
+              "endSec": 0.488
+            },
+            {
+              "text": "twist",
+              "startSec": 0.511,
+              "endSec": 0.72
+            },
+            {
+              "text": "terakhir",
+              "startSec": 0.743,
+              "endSec": 1.149
+            },
+            {
+              "text": "pas",
+              "startSec": 1.219,
+              "endSec": 1.37
+            },
+            {
+              "text": "hari",
+              "startSec": 1.428,
+              "endSec": 1.591
+            },
+            {
+              "text": "ketiga",
+              "startSec": 1.625,
+              "endSec": 1.939
+            },
+            {
+              "text": "puluh...",
+              "startSec": 1.985,
+              "endSec": 2.334
+            },
+            {
+              "text": "salju",
+              "startSec": 2.415,
+              "endSec": 2.81
+            },
+            {
+              "text": "mendadak",
+              "startSec": 2.868,
+              "endSec": 3.332
+            },
+            {
+              "text": "cair",
+              "startSec": 3.402,
+              "endSec": 3.704
+            },
+            {
+              "text": "kena",
+              "startSec": 3.773,
+              "endSec": 4.005
+            },
+            {
+              "text": "matahari",
+              "startSec": 4.063,
+              "endSec": 4.563
+            },
+            {
+              "text": "khatulistiwa!",
+              "startSec": 4.586,
+              "endSec": 5.457
+            },
+            {
+              "text": "Jutaan",
+              "startSec": 5.492,
+              "endSec": 5.979
+            },
+            {
+              "text": "ton",
+              "startSec": 6.037,
+              "endSec": 6.188
+            },
+            {
+              "text": "es",
+              "startSec": 6.258,
+              "endSec": 6.351
+            },
+            {
+              "text": "berubah",
+              "startSec": 6.42,
+              "endSec": 6.757
+            },
+            {
+              "text": "jadi",
+              "startSec": 6.815,
+              "endSec": 7.024
+            },
+            {
+              "text": "banjir",
+              "startSec": 7.082,
+              "endSec": 7.372
+            },
+            {
+              "text": "bandang",
+              "startSec": 7.419,
+              "endSec": 7.732
+            },
+            {
+              "text": "serentak",
+              "startSec": 7.779,
+              "endSec": 8.173
+            },
+            {
+              "text": "se-Indonesia.",
+              "startSec": 8.231,
+              "endSec": 9.102
+            }
+          ]
+        }
+      ],
+      "background": "rapid_snowmelt_rushing_brown_flash_flood_indonesian_city_bridge",
+      "bgm": "ghibli_climax_to_warm_resolve",
+      "snowHud": {
+        "top_left": "PLOT TWIST AKHIR · @ANDAIKANMISALNYA",
+        "top_right": "HARI 30 · +32°C",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.2,
+          "label": "BANJIR BANDANG MASSAL!",
+          "tone": "danger"
+        }
+      }
+    },
+    {
+      "scene_id": "s11_outro_cta_survival",
+      "chapter": 4,
+      "duration_sec": 10.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "@ANDAIKANMISALNYA",
+        "top_right": "SURVIVAL CHECK",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.8,
+          "label": "BARANG PERTAMA LU?",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "steady_pull_out",
+        "zoom_from": 1.12,
+        "zoom_to": 1.0,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.08
+      },
+      "environment_layers": {
+        "background": "ghibli_warm_golden_hour_sky_towering_cumulus_clouds",
+        "midground": "second_floor_balcony_survival_backpack_water_gallon_canned_food_table",
+        "foreground": "wet_green_leaves_gentle_evening_breeze",
+        "lighting": "warm_golden_hour_ghibli_sunlit_rim"
+      },
+      "props": [
+        "survival_backpack",
+        "thick_winter_jacket",
+        "water_gallon_and_canned_food",
+        "wooden_balcony_railing"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk",
+        "gesture": "sling_backpack_point_camera",
+        "position": {
+          "x": 540,
+          "y": 1180,
+          "scale": 1.05,
+          "facing": "front"
+        }
+      },
+      "elevenlabs": {
+        "text": "Ternyata salju bukan cuma soal foto estetik, tapi ujian hidup mati. Kalau besok beneran turun salju sebulan, barang pertama yang lu amankan apa? Tulis di komentar!",
+        "emotion_cue": "Santai tajam, ngajak ngobrol langsung",
+        "stability": 0.48,
+        "similarity_boost": 0.8,
+        "style": 0.42,
+        "speed": 1.03
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.3,
+          "end_sec": 2.9,
+          "text": "SALJU BUKAN CUMA FOTO ESTETIK",
+          "highlight": [
+            "FOTO ESTETIK"
+          ]
+        },
+        {
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "text": "TAPI UJIAN HIDUP MATI",
+          "highlight": [
+            "HIDUP MATI"
+          ]
+        },
+        {
+          "start_sec": 5.1,
+          "end_sec": 9.6,
+          "text": "BARANG PERTAMA YANG LU AMANKAN APA?",
+          "highlight": [
+            "LU AMANKAN APA?"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 4.8,
+          "cue": "pop",
+          "volume": 0.65
+        },
+        {
+          "at_sec": 8.8,
+          "cue": "ding_soft",
+          "volume": 0.55
+        }
+      ],
+      "id": "s11_outro_cta_survival",
+      "durationInFrames": 310,
+      "dialogues": [
+        {
+          "text": "Ternyata salju bukan cuma soal foto estetik, tapi ujian hidup mati. Kalau besok beneran turun salju sebulan, barang pertama yang lu amankan apa? Tulis di komentar!",
+          "tts_engine": "elevenlabs",
+          "rate": "+3%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.48,
+            "similarity_boost": 0.8,
+            "style": 0.42,
+            "speed": 1.03,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "pop",
+              "delayFrames": 140,
+              "volume": 0.65
+            },
+            {
+              "file": "ding_soft",
+              "delayFrames": 260,
+              "volume": 0.55
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_salju_indonesia/oneshot_salju_indonesia_s11_outro_cta_survival_line_01.mp3",
+          "audioVolume": 0.925,
+          "startFrame": 4,
+          "durationInFrames": 292,
+          "durationSec": 9.665,
+          "words": [
+            {
+              "text": "Ternyata",
+              "startSec": 0.0,
+              "endSec": 0.511
+            },
+            {
+              "text": "salju",
+              "startSec": 0.58,
+              "endSec": 0.94
+            },
+            {
+              "text": "bukan",
+              "startSec": 0.987,
+              "endSec": 1.242
+            },
+            {
+              "text": "cuma",
+              "startSec": 1.289,
+              "endSec": 1.509
+            },
+            {
+              "text": "soal",
+              "startSec": 1.556,
+              "endSec": 1.811
+            },
+            {
+              "text": "foto",
+              "startSec": 1.869,
+              "endSec": 2.09
+            },
+            {
+              "text": "estetik,",
+              "startSec": 2.159,
+              "endSec": 2.647
+            },
+            {
+              "text": "tapi",
+              "startSec": 2.67,
+              "endSec": 2.961
+            },
+            {
+              "text": "ujian",
+              "startSec": 3.019,
+              "endSec": 3.448
+            },
+            {
+              "text": "hidup",
+              "startSec": 3.495,
+              "endSec": 3.762
+            },
+            {
+              "text": "mati.",
+              "startSec": 3.82,
+              "endSec": 4.203
+            },
+            {
+              "text": "Kalau",
+              "startSec": 4.249,
+              "endSec": 4.516
+            },
+            {
+              "text": "besok",
+              "startSec": 4.563,
+              "endSec": 4.876
+            },
+            {
+              "text": "beneran",
+              "startSec": 4.923,
+              "endSec": 5.248
+            },
+            {
+              "text": "turun",
+              "startSec": 5.294,
+              "endSec": 5.55
+            },
+            {
+              "text": "salju",
+              "startSec": 5.596,
+              "endSec": 5.909
+            },
+            {
+              "text": "sebulan,",
+              "startSec": 5.956,
+              "endSec": 6.409
+            },
+            {
+              "text": "barang",
+              "startSec": 6.455,
+              "endSec": 6.734
+            },
+            {
+              "text": "pertama",
+              "startSec": 6.769,
+              "endSec": 7.105
+            },
+            {
+              "text": "yang",
+              "startSec": 7.152,
+              "endSec": 7.303
+            },
+            {
+              "text": "lu",
+              "startSec": 7.349,
+              "endSec": 7.43
+            },
+            {
+              "text": "amankan",
+              "startSec": 7.488,
+              "endSec": 7.918
+            },
+            {
+              "text": "apa?",
+              "startSec": 7.999,
+              "endSec": 8.371
+            },
+            {
+              "text": "Tulis",
+              "startSec": 8.417,
+              "endSec": 8.835
+            },
+            {
+              "text": "di",
+              "startSec": 8.893,
+              "endSec": 8.963
+            },
+            {
+              "text": "komentar!",
+              "startSec": 9.009,
+              "endSec": 9.613
+            }
+          ]
+        }
+      ],
+      "background": "second_floor_balcony_survival_backpack_water_gallon_canned_food_table",
+      "bgm": "ghibli_climax_to_warm_resolve",
+      "snowHud": {
+        "top_left": "@ANDAIKANMISALNYA",
+        "top_right": "SURVIVAL CHECK",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.8,
+          "label": "BARANG PERTAMA LU?",
+          "tone": "gold"
+        }
+      }
+    }
+  ],
+  "story_id": "oneshot_salju_indonesia",
+  "title": "Indonesia Turun Salju Sebulan! Siap Bertahan?",
+  "brand_handle": "@ANDAIKANMISALNYA",
+  "format": "one-shot",
+  "visual_style": "A8_ghibli",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "total_duration_sec": 106.0,
+  "transition_gap_sec": 0.4,
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "title": "Hook & Kejadian Awal",
+      "start_sec": 0.0,
+      "end_sec": 15.0,
+      "bgm_mood": "ghibli_cold_piano_tension"
+    },
+    {
+      "chapter_id": 2,
+      "title": "Dampak Nyata & Eskalasi Lokal",
+      "start_sec": 15.0,
+      "end_sec": 55.0,
+      "bgm_mood": "ghibli_urgent_strings"
+    },
+    {
+      "chapter_id": 3,
+      "title": "Sisi Gelap Survival",
+      "start_sec": 55.0,
+      "end_sec": 87.0,
+      "bgm_mood": "ghibli_dark_cello_drone"
+    },
+    {
+      "chapter_id": 4,
+      "title": "Plot Twist Hari ke-30 & CTA",
+      "start_sec": 87.0,
+      "end_sec": 106.0,
+      "bgm_mood": "ghibli_climax_to_warm_resolve"
+    }
+  ]
+}

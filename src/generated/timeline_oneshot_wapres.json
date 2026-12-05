@@ -1,0 +1,1684 @@
+{
+  "seriesTitle": "PAK PRESIDEN NELPON LU JADI WAKIL PRESIDEN?",
+  "partLabel": "@ANDAIKANMISALNYA · 1 EPISODE TAMAT",
+  "ctaText": null,
+  "brandHandle": null,
+  "hudMode": "wapres_status",
+  "pacing": "fast",
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultCharacter": "mc_adit",
+  "totalDurationInFrames": 2510,
+  "totalDurationSec": 83.67,
+  "scenes": [
+    {
+      "id": "wp_s1_hook_call",
+      "background": "ghibli_kos_evening_call",
+      "timeBadge": "MALAM INI · 20.15",
+      "bgm": "bgm_chill",
+      "hud": {
+        "status": "WARGA BIASA",
+        "privacy": 100,
+        "privacyEnd": 100,
+        "level": "normal"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.32,
+        "panXFrom": 0,
+        "panXTo": -18,
+        "shake": true
+      },
+      "character": {
+        "presetId": "mc_adit",
+        "artStyle": "ghibli_cel",
+        "mood": "shock",
+        "pose": "phone_check",
+        "x": 960,
+        "y": 760
+      },
+      "floatingLabel": {
+        "text": "ISTANA NEGARA MEMANGGIL",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Andaikan misalnya malam ini Pak Presiden nelpon langsung dan nawarin lu jadi Wakil Presiden.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "nervous_hook",
+          "elevenlabs_settings": {
+            "stability": 0.36,
+            "similarity_boost": 0.85,
+            "style": 0.38,
+            "speed": 1.08,
+            "use_speaker_boost": true
+          },
+          "sfx": "phone_vibrate",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s1_hook_call_line_01.mp3",
+          "audioVolume": 1.007,
+          "startFrame": 4,
+          "durationInFrames": 154,
+          "durationSec": 5.042,
+          "words": [
+            {
+              "text": "Andaikan",
+              "startSec": 0.0,
+              "endSec": 0.58
+            },
+            {
+              "text": "misalnya",
+              "startSec": 0.627,
+              "endSec": 1.033
+            },
+            {
+              "text": "malam",
+              "startSec": 1.103,
+              "endSec": 1.347
+            },
+            {
+              "text": "ini",
+              "startSec": 1.416,
+              "endSec": 1.533
+            },
+            {
+              "text": "Pak",
+              "startSec": 1.579,
+              "endSec": 1.707
+            },
+            {
+              "text": "Presiden",
+              "startSec": 1.73,
+              "endSec": 2.101
+            },
+            {
+              "text": "nelpon",
+              "startSec": 2.159,
+              "endSec": 2.519
+            },
+            {
+              "text": "langsung",
+              "startSec": 2.577,
+              "endSec": 2.972
+            },
+            {
+              "text": "dan",
+              "startSec": 3.03,
+              "endSec": 3.193
+            },
+            {
+              "text": "nawarin",
+              "startSec": 3.228,
+              "endSec": 3.587
+            },
+            {
+              "text": "lu",
+              "startSec": 3.634,
+              "endSec": 3.704
+            },
+            {
+              "text": "jadi",
+              "startSec": 3.762,
+              "endSec": 3.936
+            },
+            {
+              "text": "Wakil",
+              "startSec": 3.982,
+              "endSec": 4.226
+            },
+            {
+              "text": "Presiden.",
+              "startSec": 4.296,
+              "endSec": 4.969
+            }
+          ]
+        },
+        {
+          "text": "Lu kira besok langsung dilantik? Secara hukum, lu langsung ditolak di menit pertama.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "confident_smirk",
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.42,
+            "speed": 1.08,
+            "use_speaker_boost": true
+          },
+          "sfx": "stamp_slam",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s1_hook_call_line_02.mp3",
+          "audioVolume": 0.942,
+          "startFrame": 163,
+          "durationInFrames": 133,
+          "durationSec": 4.336,
+          "words": [
+            {
+              "text": "Lu",
+              "startSec": 0.0,
+              "endSec": 0.163
+            },
+            {
+              "text": "kira",
+              "startSec": 0.186,
+              "endSec": 0.36
+            },
+            {
+              "text": "besok",
+              "startSec": 0.406,
+              "endSec": 0.662
+            },
+            {
+              "text": "langsung",
+              "startSec": 0.708,
+              "endSec": 1.022
+            },
+            {
+              "text": "dilantik?",
+              "startSec": 1.045,
+              "endSec": 1.544
+            },
+            {
+              "text": "Secara",
+              "startSec": 1.579,
+              "endSec": 1.892
+            },
+            {
+              "text": "hukum,",
+              "startSec": 1.939,
+              "endSec": 2.31
+            },
+            {
+              "text": "lu",
+              "startSec": 2.38,
+              "endSec": 2.461
+            },
+            {
+              "text": "langsung",
+              "startSec": 2.531,
+              "endSec": 2.868
+            },
+            {
+              "text": "ditolak",
+              "startSec": 2.902,
+              "endSec": 3.297
+            },
+            {
+              "text": "di",
+              "startSec": 3.355,
+              "endSec": 3.413
+            },
+            {
+              "text": "menit",
+              "startSec": 3.46,
+              "endSec": 3.657
+            },
+            {
+              "text": "pertama.",
+              "startSec": 3.715,
+              "endSec": 4.272
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 309
+    },
+    {
+      "id": "wp_s2_uud_pasal8",
+      "background": "ghibli_archive_uud_desk",
+      "timeBadge": "FAKTA KONSTITUSI",
+      "bgm": "bgm_tense",
+      "hud": {
+        "status": "CEK UUD 1945",
+        "privacy": 100,
+        "privacyEnd": 100,
+        "level": "warning"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.14,
+        "panXFrom": -15,
+        "panXTo": 15
+      },
+      "character": null,
+      "floatingLabel": {
+        "text": "PASAL 8 UUD 1945 · MAX 60 HARI",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Fakta yang jarang orang tahu: Presiden nggak punya kuasa angkat Wapres lewat telepon.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "calm_reflective",
+          "elevenlabs_settings": {
+            "stability": 0.44,
+            "similarity_boost": 0.85,
+            "style": 0.32,
+            "speed": 1.1,
+            "use_speaker_boost": true
+          },
+          "sfx": "page_flip",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s2_uud_pasal8_line_01.mp3",
+          "audioVolume": 0.839,
+          "startFrame": 4,
+          "durationInFrames": 124,
+          "durationSec": 4.049,
+          "words": [
+            {
+              "text": "Fakta",
+              "startSec": 0.0,
+              "endSec": 0.325
+            },
+            {
+              "text": "yang",
+              "startSec": 0.372,
+              "endSec": 0.488
+            },
+            {
+              "text": "jarang",
+              "startSec": 0.534,
+              "endSec": 0.778
+            },
+            {
+              "text": "orang",
+              "startSec": 0.836,
+              "endSec": 1.045
+            },
+            {
+              "text": "tahu:",
+              "startSec": 1.103,
+              "endSec": 1.37
+            },
+            {
+              "text": "Presiden",
+              "startSec": 1.405,
+              "endSec": 1.811
+            },
+            {
+              "text": "nggak",
+              "startSec": 1.834,
+              "endSec": 2.032
+            },
+            {
+              "text": "punya",
+              "startSec": 2.055,
+              "endSec": 2.264
+            },
+            {
+              "text": "kuasa",
+              "startSec": 2.31,
+              "endSec": 2.554
+            },
+            {
+              "text": "angkat",
+              "startSec": 2.589,
+              "endSec": 2.821
+            },
+            {
+              "text": "Wapres",
+              "startSec": 2.879,
+              "endSec": 3.17
+            },
+            {
+              "text": "lewat",
+              "startSec": 3.228,
+              "endSec": 3.437
+            },
+            {
+              "text": "telepon.",
+              "startSec": 3.46,
+              "endSec": 3.994
+            }
+          ]
+        },
+        {
+          "text": "Sesuai Pasal delapan UUD empat lima, kalau kursi Wapres kosong, Presiden cuma boleh ngusulin dua calon—dan MPR yang sidang maksimal enam puluh hari buat milih.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "calm_reflective",
+          "elevenlabs_settings": {
+            "stability": 0.45,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "speed": 1.12,
+            "use_speaker_boost": true
+          },
+          "sfx": "ding",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s2_uud_pasal8_line_02.mp3",
+          "audioVolume": 1.091,
+          "startFrame": 133,
+          "durationInFrames": 242,
+          "durationSec": 7.967,
+          "words": [
+            {
+              "text": "Sesuai",
+              "startSec": 0.0,
+              "endSec": 0.348
+            },
+            {
+              "text": "Pasal",
+              "startSec": 0.383,
+              "endSec": 0.592
+            },
+            {
+              "text": "delapan",
+              "startSec": 0.627,
+              "endSec": 0.952
+            },
+            {
+              "text": "UUD",
+              "startSec": 1.01,
+              "endSec": 1.196
+            },
+            {
+              "text": "empat",
+              "startSec": 1.254,
+              "endSec": 1.474
+            },
+            {
+              "text": "lima,",
+              "startSec": 1.533,
+              "endSec": 1.823
+            },
+            {
+              "text": "kalau",
+              "startSec": 1.846,
+              "endSec": 2.067
+            },
+            {
+              "text": "kursi",
+              "startSec": 2.101,
+              "endSec": 2.334
+            },
+            {
+              "text": "Wapres",
+              "startSec": 2.38,
+              "endSec": 2.647
+            },
+            {
+              "text": "kosong,",
+              "startSec": 2.705,
+              "endSec": 3.053
+            },
+            {
+              "text": "Presiden",
+              "startSec": 3.077,
+              "endSec": 3.437
+            },
+            {
+              "text": "cuma",
+              "startSec": 3.483,
+              "endSec": 3.669
+            },
+            {
+              "text": "boleh",
+              "startSec": 3.715,
+              "endSec": 3.924
+            },
+            {
+              "text": "ngusulin",
+              "startSec": 3.959,
+              "endSec": 4.319
+            },
+            {
+              "text": "dua",
+              "startSec": 4.354,
+              "endSec": 4.528
+            },
+            {
+              "text": "calon—dan",
+              "startSec": 4.574,
+              "endSec": 5.097
+            },
+            {
+              "text": "MPR",
+              "startSec": 5.132,
+              "endSec": 5.503
+            },
+            {
+              "text": "yang",
+              "startSec": 5.573,
+              "endSec": 5.689
+            },
+            {
+              "text": "sidang",
+              "startSec": 5.724,
+              "endSec": 5.968
+            },
+            {
+              "text": "maksimal",
+              "startSec": 6.002,
+              "endSec": 6.385
+            },
+            {
+              "text": "enam",
+              "startSec": 6.432,
+              "endSec": 6.722
+            },
+            {
+              "text": "puluh",
+              "startSec": 6.769,
+              "endSec": 7.012
+            },
+            {
+              "text": "hari",
+              "startSec": 7.047,
+              "endSec": 7.245
+            },
+            {
+              "text": "buat",
+              "startSec": 7.291,
+              "endSec": 7.488
+            },
+            {
+              "text": "milih.",
+              "startSec": 7.535,
+              "endSec": 7.895
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 388
+    },
+    {
+      "id": "wp_s3_syarat_umur",
+      "background": "ghibli_palace_age_gate",
+      "timeBadge": "SYARAT HUKUM RI",
+      "bgm": "bgm_tense",
+      "hud": {
+        "status": "USIA KURANG",
+        "privacy": 100,
+        "privacyEnd": 100,
+        "level": "danger"
+      },
+      "camera": {
+        "zoomFrom": 1.02,
+        "zoomTo": 1.18,
+        "panXFrom": 18,
+        "panXTo": -18
+      },
+      "character": {
+        "presetId": "mc_adit",
+        "artStyle": "ghibli_cel",
+        "mood": "worried",
+        "pose": "show_ktp",
+        "x": 860,
+        "y": 760
+      },
+      "floatingLabel": {
+        "text": "MINIMAL 40 TAHUN!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Belum lagi syarat umurnya. Di aturan Indonesia, calon Wapres wajib berusia minimal empat puluh tahun, kecuali lu pernah jadi kepala daerah.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "exhausted_sigh",
+          "elevenlabs_settings": {
+            "stability": 0.4,
+            "similarity_boost": 0.85,
+            "style": 0.36,
+            "speed": 1.1,
+            "use_speaker_boost": true
+          },
+          "sfx": "alarm_short",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s3_syarat_umur_line_01.mp3",
+          "audioVolume": 0.961,
+          "startFrame": 4,
+          "durationInFrames": 215,
+          "durationSec": 7.079,
+          "words": [
+            {
+              "text": "Belum",
+              "startSec": 0.0,
+              "endSec": 0.255
+            },
+            {
+              "text": "lagi",
+              "startSec": 0.313,
+              "endSec": 0.534
+            },
+            {
+              "text": "syarat",
+              "startSec": 0.592,
+              "endSec": 0.871
+            },
+            {
+              "text": "umurnya.",
+              "startSec": 0.94,
+              "endSec": 1.382
+            },
+            {
+              "text": "Di",
+              "startSec": 1.416,
+              "endSec": 1.509
+            },
+            {
+              "text": "aturan",
+              "startSec": 1.567,
+              "endSec": 1.869
+            },
+            {
+              "text": "Indonesia,",
+              "startSec": 1.927,
+              "endSec": 2.508
+            },
+            {
+              "text": "calon",
+              "startSec": 2.554,
+              "endSec": 2.81
+            },
+            {
+              "text": "Wapres",
+              "startSec": 2.868,
+              "endSec": 3.193
+            },
+            {
+              "text": "wajib",
+              "startSec": 3.251,
+              "endSec": 3.483
+            },
+            {
+              "text": "berusia",
+              "startSec": 3.506,
+              "endSec": 3.843
+            },
+            {
+              "text": "minimal",
+              "startSec": 3.901,
+              "endSec": 4.226
+            },
+            {
+              "text": "empat",
+              "startSec": 4.249,
+              "endSec": 4.505
+            },
+            {
+              "text": "puluh",
+              "startSec": 4.551,
+              "endSec": 4.772
+            },
+            {
+              "text": "tahun,",
+              "startSec": 4.807,
+              "endSec": 5.12
+            },
+            {
+              "text": "kecuali",
+              "startSec": 5.155,
+              "endSec": 5.526
+            },
+            {
+              "text": "lu",
+              "startSec": 5.573,
+              "endSec": 5.654
+            },
+            {
+              "text": "pernah",
+              "startSec": 5.7,
+              "endSec": 5.933
+            },
+            {
+              "text": "jadi",
+              "startSec": 5.991,
+              "endSec": 6.165
+            },
+            {
+              "text": "kepala",
+              "startSec": 6.2,
+              "endSec": 6.455
+            },
+            {
+              "text": "daerah.",
+              "startSec": 6.513,
+              "endSec": 7.012
+            }
+          ]
+        },
+        {
+          "text": "Jadi kalau lu masih umur dua puluhan dan anak kosan, lamaran lu otomatis gugur.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "confident_smirk",
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.4,
+            "speed": 1.08,
+            "use_speaker_boost": true
+          },
+          "sfx": "pop",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s3_syarat_umur_line_02.mp3",
+          "audioVolume": 0.986,
+          "startFrame": 224,
+          "durationInFrames": 138,
+          "durationSec": 4.519,
+          "words": [
+            {
+              "text": "Jadi",
+              "startSec": 0.0,
+              "endSec": 0.29
+            },
+            {
+              "text": "kalau",
+              "startSec": 0.348,
+              "endSec": 0.58
+            },
+            {
+              "text": "lu",
+              "startSec": 0.615,
+              "endSec": 0.72
+            },
+            {
+              "text": "masih",
+              "startSec": 0.766,
+              "endSec": 1.022
+            },
+            {
+              "text": "umur",
+              "startSec": 1.08,
+              "endSec": 1.254
+            },
+            {
+              "text": "dua",
+              "startSec": 1.312,
+              "endSec": 1.474
+            },
+            {
+              "text": "puluhan",
+              "startSec": 1.521,
+              "endSec": 1.892
+            },
+            {
+              "text": "dan",
+              "startSec": 1.939,
+              "endSec": 2.067
+            },
+            {
+              "text": "anak",
+              "startSec": 2.136,
+              "endSec": 2.334
+            },
+            {
+              "text": "kosan,",
+              "startSec": 2.38,
+              "endSec": 2.74
+            },
+            {
+              "text": "lamaran",
+              "startSec": 2.775,
+              "endSec": 3.17
+            },
+            {
+              "text": "lu",
+              "startSec": 3.228,
+              "endSec": 3.332
+            },
+            {
+              "text": "otomatis",
+              "startSec": 3.402,
+              "endSec": 3.936
+            },
+            {
+              "text": "gugur.",
+              "startSec": 4.005,
+              "endSec": 4.458
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 375
+    },
+    {
+      "id": "wp_s4_fasilitas_ri2",
+      "background": "ghibli_menteng_ri2_convoy",
+      "timeBadge": "HARI KE-1 · DILANTIK",
+      "bgm": "bgm_chill",
+      "hud": {
+        "status": "RESMI RI 2",
+        "privacy": 100,
+        "privacyEnd": 35,
+        "level": "gold"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.16,
+        "panXFrom": -30,
+        "panXTo": 30
+      },
+      "character": null,
+      "floatingLabel": {
+        "text": "PELAT RI 2 · PASPAMPRES GRUP B",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Tapi anggap aja lewat keajaiban lu resmi lolos dan dilantik. Dalam hitungan detik, hidup lu berubah total: mobil dinas pelat RI dua, rumah dinas di Menteng, gaji plus tunjangan puluhan juta, dan pengawalan ketat Paspampres Grup B dua puluh empat jam.",
+          "rate": "+9%",
+          "pitch": "0Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "excited_gamer",
+          "elevenlabs_settings": {
+            "stability": 0.34,
+            "similarity_boost": 0.85,
+            "style": 0.45,
+            "speed": 1.12,
+            "use_speaker_boost": true
+          },
+          "sfx": "cash_ding",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s4_fasilitas_ri2_line_01.mp3",
+          "audioVolume": 0.951,
+          "startFrame": 4,
+          "durationInFrames": 396,
+          "durationSec": 13.113,
+          "words": [
+            {
+              "text": "Tapi",
+              "startSec": 0.0,
+              "endSec": 0.267
+            },
+            {
+              "text": "anggap",
+              "startSec": 0.313,
+              "endSec": 0.569
+            },
+            {
+              "text": "aja",
+              "startSec": 0.639,
+              "endSec": 0.859
+            },
+            {
+              "text": "lewat",
+              "startSec": 0.906,
+              "endSec": 1.138
+            },
+            {
+              "text": "keajaiban",
+              "startSec": 1.184,
+              "endSec": 1.649
+            },
+            {
+              "text": "lu",
+              "startSec": 1.707,
+              "endSec": 1.811
+            },
+            {
+              "text": "resmi",
+              "startSec": 1.881,
+              "endSec": 2.113
+            },
+            {
+              "text": "lolos",
+              "startSec": 2.159,
+              "endSec": 2.438
+            },
+            {
+              "text": "dan",
+              "startSec": 2.508,
+              "endSec": 2.67
+            },
+            {
+              "text": "dilantik.",
+              "startSec": 2.717,
+              "endSec": 3.158
+            },
+            {
+              "text": "Dalam",
+              "startSec": 3.204,
+              "endSec": 3.448
+            },
+            {
+              "text": "hitungan",
+              "startSec": 3.495,
+              "endSec": 3.808
+            },
+            {
+              "text": "detik,",
+              "startSec": 3.855,
+              "endSec": 4.191
+            },
+            {
+              "text": "hidup",
+              "startSec": 4.238,
+              "endSec": 4.481
+            },
+            {
+              "text": "lu",
+              "startSec": 4.528,
+              "endSec": 4.609
+            },
+            {
+              "text": "berubah",
+              "startSec": 4.644,
+              "endSec": 4.934
+            },
+            {
+              "text": "total:",
+              "startSec": 4.969,
+              "endSec": 5.352
+            },
+            {
+              "text": "mobil",
+              "startSec": 5.399,
+              "endSec": 5.7
+            },
+            {
+              "text": "dinas",
+              "startSec": 5.747,
+              "endSec": 5.991
+            },
+            {
+              "text": "pelat",
+              "startSec": 6.049,
+              "endSec": 6.316
+            },
+            {
+              "text": "RI",
+              "startSec": 6.42,
+              "endSec": 6.629
+            },
+            {
+              "text": "dua,",
+              "startSec": 6.711,
+              "endSec": 7.047
+            },
+            {
+              "text": "rumah",
+              "startSec": 7.105,
+              "endSec": 7.326
+            },
+            {
+              "text": "dinas",
+              "startSec": 7.372,
+              "endSec": 7.605
+            },
+            {
+              "text": "di",
+              "startSec": 7.651,
+              "endSec": 7.721
+            },
+            {
+              "text": "Menteng,",
+              "startSec": 7.779,
+              "endSec": 8.197
+            },
+            {
+              "text": "gaji",
+              "startSec": 8.243,
+              "endSec": 8.522
+            },
+            {
+              "text": "plus",
+              "startSec": 8.568,
+              "endSec": 8.742
+            },
+            {
+              "text": "tunjangan",
+              "startSec": 8.789,
+              "endSec": 9.195
+            },
+            {
+              "text": "puluhan",
+              "startSec": 9.253,
+              "endSec": 9.625
+            },
+            {
+              "text": "juta,",
+              "startSec": 9.683,
+              "endSec": 10.019
+            },
+            {
+              "text": "dan",
+              "startSec": 10.066,
+              "endSec": 10.205
+            },
+            {
+              "text": "pengawalan",
+              "startSec": 10.252,
+              "endSec": 10.658
+            },
+            {
+              "text": "ketat",
+              "startSec": 10.704,
+              "endSec": 10.925
+            },
+            {
+              "text": "Paspampres",
+              "startSec": 10.971,
+              "endSec": 11.424
+            },
+            {
+              "text": "Grup",
+              "startSec": 11.482,
+              "endSec": 11.656
+            },
+            {
+              "text": "B",
+              "startSec": 11.703,
+              "endSec": 11.726
+            },
+            {
+              "text": "dua",
+              "startSec": 11.865,
+              "endSec": 12.063
+            },
+            {
+              "text": "puluh",
+              "startSec": 12.109,
+              "endSec": 12.341
+            },
+            {
+              "text": "empat",
+              "startSec": 12.376,
+              "endSec": 12.655
+            },
+            {
+              "text": "jam.",
+              "startSec": 12.736,
+              "endSec": 13.05
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 413
+    },
+    {
+      "id": "wp_s5_privasi_hilang",
+      "background": "ghibli_pecel_lele_security",
+      "timeBadge": "HARI KE-2 · PLOT TWIST",
+      "bgm": "bgm_tense",
+      "hud": {
+        "status": "PROTOKOL KETAT",
+        "privacy": 35,
+        "privacyEnd": 0,
+        "level": "danger"
+      },
+      "camera": {
+        "zoomFrom": 1.04,
+        "zoomTo": 1.24,
+        "panXFrom": 0,
+        "panXTo": -15
+      },
+      "character": {
+        "presetId": "mc_adit",
+        "artStyle": "ghibli_cel",
+        "mood": "panic",
+        "pose": "freeze_spoon",
+        "x": 920,
+        "y": 760
+      },
+      "floatingLabel": {
+        "text": "PRIVASI: 0% · JEJAK DIGITAL DIKULITI",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Kedengarannya enak, sampai hari kedua lu sadar: kebebasan lu resmi tamat.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "panic_rush",
+          "elevenlabs_settings": {
+            "stability": 0.3,
+            "similarity_boost": 0.85,
+            "style": 0.48,
+            "speed": 1.08,
+            "use_speaker_boost": true
+          },
+          "sfx": "power_down",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s5_privasi_hilang_line_01.mp3",
+          "audioVolume": 0.915,
+          "startFrame": 4,
+          "durationInFrames": 126,
+          "durationSec": 4.101,
+          "words": [
+            {
+              "text": "Kedengarannya",
+              "startSec": 0.0,
+              "endSec": 0.673
+            },
+            {
+              "text": "enak,",
+              "startSec": 0.731,
+              "endSec": 1.08
+            },
+            {
+              "text": "sampai",
+              "startSec": 1.149,
+              "endSec": 1.44
+            },
+            {
+              "text": "hari",
+              "startSec": 1.486,
+              "endSec": 1.66
+            },
+            {
+              "text": "kedua",
+              "startSec": 1.695,
+              "endSec": 2.02
+            },
+            {
+              "text": "lu",
+              "startSec": 2.067,
+              "endSec": 2.171
+            },
+            {
+              "text": "sadar:",
+              "startSec": 2.218,
+              "endSec": 2.566
+            },
+            {
+              "text": "kebebasan",
+              "startSec": 2.589,
+              "endSec": 3.088
+            },
+            {
+              "text": "lu",
+              "startSec": 3.135,
+              "endSec": 3.228
+            },
+            {
+              "text": "resmi",
+              "startSec": 3.274,
+              "endSec": 3.529
+            },
+            {
+              "text": "tamat.",
+              "startSec": 3.587,
+              "endSec": 4.04
+            }
+          ]
+        },
+        {
+          "text": "Lu dilarang nyetir sendiri, nggak bisa jajan pecel lele dadakan tanpa sterilisasi rute dan tes keamanan makanan—bahkan jejak digital lu dari zaman SMP langsung dikuliti satu negara.",
+          "rate": "+9%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "panic_rush",
+          "elevenlabs_settings": {
+            "stability": 0.32,
+            "similarity_boost": 0.85,
+            "style": 0.46,
+            "speed": 1.12,
+            "use_speaker_boost": true
+          },
+          "sfx": "camera_flash",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s5_privasi_hilang_line_02.mp3",
+          "audioVolume": 1.011,
+          "startFrame": 135,
+          "durationInFrames": 287,
+          "durationSec": 9.482,
+          "words": [
+            {
+              "text": "Lu",
+              "startSec": 0.0,
+              "endSec": 0.151
+            },
+            {
+              "text": "dilarang",
+              "startSec": 0.186,
+              "endSec": 0.534
+            },
+            {
+              "text": "nyetir",
+              "startSec": 0.569,
+              "endSec": 0.789
+            },
+            {
+              "text": "sendiri,",
+              "startSec": 0.836,
+              "endSec": 1.207
+            },
+            {
+              "text": "nggak",
+              "startSec": 1.231,
+              "endSec": 1.428
+            },
+            {
+              "text": "bisa",
+              "startSec": 1.474,
+              "endSec": 1.66
+            },
+            {
+              "text": "jajan",
+              "startSec": 1.707,
+              "endSec": 1.974
+            },
+            {
+              "text": "pecel",
+              "startSec": 2.02,
+              "endSec": 2.264
+            },
+            {
+              "text": "lele",
+              "startSec": 2.31,
+              "endSec": 2.485
+            },
+            {
+              "text": "dadakan",
+              "startSec": 2.531,
+              "endSec": 2.902
+            },
+            {
+              "text": "tanpa",
+              "startSec": 2.972,
+              "endSec": 3.262
+            },
+            {
+              "text": "sterilisasi",
+              "startSec": 3.297,
+              "endSec": 3.855
+            },
+            {
+              "text": "rute",
+              "startSec": 3.901,
+              "endSec": 4.18
+            },
+            {
+              "text": "dan",
+              "startSec": 4.261,
+              "endSec": 4.412
+            },
+            {
+              "text": "tes",
+              "startSec": 4.47,
+              "endSec": 4.598
+            },
+            {
+              "text": "keamanan",
+              "startSec": 4.644,
+              "endSec": 5.004
+            },
+            {
+              "text": "makanan—bahkan",
+              "startSec": 5.062,
+              "endSec": 5.863
+            },
+            {
+              "text": "jejak",
+              "startSec": 5.921,
+              "endSec": 6.142
+            },
+            {
+              "text": "digital",
+              "startSec": 6.188,
+              "endSec": 6.56
+            },
+            {
+              "text": "lu",
+              "startSec": 6.583,
+              "endSec": 6.676
+            },
+            {
+              "text": "dari",
+              "startSec": 6.722,
+              "endSec": 6.92
+            },
+            {
+              "text": "zaman",
+              "startSec": 6.943,
+              "endSec": 7.175
+            },
+            {
+              "text": "SMP",
+              "startSec": 7.256,
+              "endSec": 7.605
+            },
+            {
+              "text": "langsung",
+              "startSec": 7.755,
+              "endSec": 8.197
+            },
+            {
+              "text": "dikuliti",
+              "startSec": 8.22,
+              "endSec": 8.58
+            },
+            {
+              "text": "satu",
+              "startSec": 8.626,
+              "endSec": 8.87
+            },
+            {
+              "text": "negara.",
+              "startSec": 8.916,
+              "endSec": 9.427
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 435
+    },
+    {
+      "id": "wp_s6_siaga_panglima",
+      "background": "ghibli_situation_room_map",
+      "timeBadge": "TANGGUNG JAWAB ASLI",
+      "bgm": "bgm_tense",
+      "hud": {
+        "status": "SIAGA 1 DETIK",
+        "privacy": 0,
+        "privacyEnd": 0,
+        "level": "danger"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.18,
+        "panXFrom": 0,
+        "panXTo": 0
+      },
+      "character": null,
+      "floatingLabel": {
+        "text": "BUKAN CUMA GUNTING PITA",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Dan banyak yang kira Wapres cuma tukang gunting pita. Faktanya, lu adalah satu-satunya orang yang dalam satu detik wajib siap naik jadi Presiden sekaligus Panglima Tertinggi kalau terjadi krisis darurat.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "confident_smirk",
+          "elevenlabs_settings": {
+            "stability": 0.36,
+            "similarity_boost": 0.85,
+            "style": 0.42,
+            "speed": 1.12,
+            "use_speaker_boost": true
+          },
+          "sfx": "sub_thud",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s6_siaga_panglima_line_01.mp3",
+          "audioVolume": 0.862,
+          "startFrame": 4,
+          "durationInFrames": 301,
+          "durationSec": 9.953,
+          "words": [
+            {
+              "text": "Dan",
+              "startSec": 0.0,
+              "endSec": 0.186
+            },
+            {
+              "text": "banyak",
+              "startSec": 0.232,
+              "endSec": 0.453
+            },
+            {
+              "text": "yang",
+              "startSec": 0.499,
+              "endSec": 0.615
+            },
+            {
+              "text": "kira",
+              "startSec": 0.639,
+              "endSec": 0.813
+            },
+            {
+              "text": "Wapres",
+              "startSec": 0.859,
+              "endSec": 1.149
+            },
+            {
+              "text": "cuma",
+              "startSec": 1.207,
+              "endSec": 1.428
+            },
+            {
+              "text": "tukang",
+              "startSec": 1.463,
+              "endSec": 1.741
+            },
+            {
+              "text": "gunting",
+              "startSec": 1.776,
+              "endSec": 2.09
+            },
+            {
+              "text": "pita.",
+              "startSec": 2.136,
+              "endSec": 2.415
+            },
+            {
+              "text": "Faktanya,",
+              "startSec": 2.461,
+              "endSec": 2.949
+            },
+            {
+              "text": "lu",
+              "startSec": 3.007,
+              "endSec": 3.088
+            },
+            {
+              "text": "adalah",
+              "startSec": 3.135,
+              "endSec": 3.355
+            },
+            {
+              "text": "satu-satunya",
+              "startSec": 3.379,
+              "endSec": 3.901
+            },
+            {
+              "text": "orang",
+              "startSec": 3.947,
+              "endSec": 4.214
+            },
+            {
+              "text": "yang",
+              "startSec": 4.284,
+              "endSec": 4.47
+            },
+            {
+              "text": "dalam",
+              "startSec": 4.505,
+              "endSec": 4.702
+            },
+            {
+              "text": "satu",
+              "startSec": 4.748,
+              "endSec": 4.923
+            },
+            {
+              "text": "detik",
+              "startSec": 4.969,
+              "endSec": 5.166
+            },
+            {
+              "text": "wajib",
+              "startSec": 5.224,
+              "endSec": 5.538
+            },
+            {
+              "text": "siap",
+              "startSec": 5.584,
+              "endSec": 5.84
+            },
+            {
+              "text": "naik",
+              "startSec": 5.898,
+              "endSec": 6.084
+            },
+            {
+              "text": "jadi",
+              "startSec": 6.142,
+              "endSec": 6.339
+            },
+            {
+              "text": "Presiden",
+              "startSec": 6.385,
+              "endSec": 6.757
+            },
+            {
+              "text": "sekaligus",
+              "startSec": 6.827,
+              "endSec": 7.245
+            },
+            {
+              "text": "Panglima",
+              "startSec": 7.291,
+              "endSec": 7.639
+            },
+            {
+              "text": "Tertinggi",
+              "startSec": 7.686,
+              "endSec": 8.115
+            },
+            {
+              "text": "kalau",
+              "startSec": 8.162,
+              "endSec": 8.452
+            },
+            {
+              "text": "terjadi",
+              "startSec": 8.499,
+              "endSec": 8.905
+            },
+            {
+              "text": "krisis",
+              "startSec": 8.951,
+              "endSec": 9.253
+            },
+            {
+              "text": "darurat.",
+              "startSec": 9.334,
+              "endSec": 9.892
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 318
+    },
+    {
+      "id": "wp_s7_outro_cta",
+      "background": "ghibli_monas_sunset_balcony",
+      "timeBadge": "@ANDAIKANMISALNYA",
+      "bgm": "bgm_chill",
+      "hud": {
+        "status": "TERIMA / REJECT?",
+        "privacy": 0,
+        "privacyEnd": 0,
+        "level": "gold"
+      },
+      "camera": {
+        "zoomFrom": 1.04,
+        "zoomTo": 1.2,
+        "panXFrom": 0,
+        "panXTo": 0
+      },
+      "character": {
+        "presetId": "mc_adit",
+        "artStyle": "ghibli_cel",
+        "mood": "smirk",
+        "pose": "phone_choice",
+        "x": 960,
+        "y": 760
+      },
+      "floatingLabel": {
+        "text": "TERIMA ATAU REJECT?",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Dikasih fasilitas tertinggi di negeri ini, tapi seluruh privasi dan ketenangan lu disita negara.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "calm_reflective",
+          "elevenlabs_settings": {
+            "stability": 0.42,
+            "similarity_boost": 0.85,
+            "style": 0.32,
+            "speed": 1.08,
+            "use_speaker_boost": true
+          },
+          "sfx": "phone_vibrate",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s7_outro_cta_line_01.mp3",
+          "audioVolume": 0.924,
+          "startFrame": 4,
+          "durationInFrames": 163,
+          "durationSec": 5.355,
+          "words": [
+            {
+              "text": "Dikasih",
+              "startSec": 0.0,
+              "endSec": 0.395
+            },
+            {
+              "text": "fasilitas",
+              "startSec": 0.418,
+              "endSec": 0.882
+            },
+            {
+              "text": "tertinggi",
+              "startSec": 0.94,
+              "endSec": 1.37
+            },
+            {
+              "text": "di",
+              "startSec": 1.405,
+              "endSec": 1.463
+            },
+            {
+              "text": "negeri",
+              "startSec": 1.509,
+              "endSec": 1.788
+            },
+            {
+              "text": "ini,",
+              "startSec": 1.846,
+              "endSec": 2.113
+            },
+            {
+              "text": "tapi",
+              "startSec": 2.171,
+              "endSec": 2.438
+            },
+            {
+              "text": "seluruh",
+              "startSec": 2.485,
+              "endSec": 2.821
+            },
+            {
+              "text": "privasi",
+              "startSec": 2.856,
+              "endSec": 3.286
+            },
+            {
+              "text": "dan",
+              "startSec": 3.344,
+              "endSec": 3.471
+            },
+            {
+              "text": "ketenangan",
+              "startSec": 3.529,
+              "endSec": 4.029
+            },
+            {
+              "text": "lu",
+              "startSec": 4.075,
+              "endSec": 4.238
+            },
+            {
+              "text": "disita",
+              "startSec": 4.307,
+              "endSec": 4.714
+            },
+            {
+              "text": "negara.",
+              "startSec": 4.783,
+              "endSec": 5.294
+            }
+          ]
+        },
+        {
+          "text": "Kalau besok telepon itu beneran masuk, lu bakal terima atau langsung reject? Komen di bawah!",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "nervous_hook",
+          "elevenlabs_settings": {
+            "stability": 0.36,
+            "similarity_boost": 0.85,
+            "style": 0.42,
+            "speed": 1.08,
+            "use_speaker_boost": true
+          },
+          "sfx": "pop",
+          "audioFile": "generated/audio/oneshot_wapres/oneshot_wapres_wp_s7_outro_cta_line_02.mp3",
+          "audioVolume": 0.882,
+          "startFrame": 172,
+          "durationInFrames": 147,
+          "durationSec": 4.807,
+          "words": [
+            {
+              "text": "Kalau",
+              "startSec": 0.0,
+              "endSec": 0.244
+            },
+            {
+              "text": "besok",
+              "startSec": 0.279,
+              "endSec": 0.522
+            },
+            {
+              "text": "telepon",
+              "startSec": 0.557,
+              "endSec": 0.894
+            },
+            {
+              "text": "itu",
+              "startSec": 0.964,
+              "endSec": 1.126
+            },
+            {
+              "text": "beneran",
+              "startSec": 1.173,
+              "endSec": 1.498
+            },
+            {
+              "text": "masuk,",
+              "startSec": 1.544,
+              "endSec": 1.869
+            },
+            {
+              "text": "lu",
+              "startSec": 1.927,
+              "endSec": 2.032
+            },
+            {
+              "text": "bakal",
+              "startSec": 2.078,
+              "endSec": 2.334
+            },
+            {
+              "text": "terima",
+              "startSec": 2.368,
+              "endSec": 2.682
+            },
+            {
+              "text": "atau",
+              "startSec": 2.752,
+              "endSec": 3.019
+            },
+            {
+              "text": "langsung",
+              "startSec": 3.053,
+              "endSec": 3.379
+            },
+            {
+              "text": "reject?",
+              "startSec": 3.437,
+              "endSec": 3.808
+            },
+            {
+              "text": "Komen",
+              "startSec": 3.843,
+              "endSec": 4.145
+            },
+            {
+              "text": "di",
+              "startSec": 4.191,
+              "endSec": 4.261
+            },
+            {
+              "text": "bawah!",
+              "startSec": 4.307,
+              "endSec": 4.737
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 332
+    }
+  ],
+  "ctaFooter": "Kalau telepon itu beneran masuk, lu terima atau langsung reject? 👇",
+  "watermark": "@andaikanmisalnya",
+  "visualStyle": "A8_ghibli",
+  "defaultVoice": "id-ID-ArdiNeural"
+}

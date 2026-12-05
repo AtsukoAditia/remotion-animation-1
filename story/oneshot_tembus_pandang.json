@@ -1,0 +1,595 @@
+{
+  "storyId": "oneshot_tembus_pandang",
+  "seriesTitle": "ANDAIIKAN MATA LU BISA TEMBUS PANDANG?",
+  "partLabel": "ONE-SHOT · CARA KAYA DIAM-DIAM",
+  "ctaFooter": "Kalau besok mata lu tembus pandang, cari cuan di mana? Komen 👇",
+  "watermark": "@andaikanmisalnya",
+  "visualStyle": "ghibli_warm_xray",
+  "hudMode": "xray_cuan",
+  "fps": 30,
+  "defaultVoice": "id-ID-ArdiNeural",
+  "scenes": [
+    {
+      "id": "scene_01_hook_kondisikan",
+      "background": "ghibli_bedroom_morning",
+      "timeBadge": "HARI KE-1 · 07.00",
+      "bgm": "bgm_chill",
+      "hud": {
+        "cuan": "Rp0",
+        "suspicion": 0,
+        "status": "BARU SADAR"
+      },
+      "xrayEffect": {
+        "mode": "eye_pulse_shatter_18plus",
+        "activeFromFrame": 6,
+        "pulseColor": "#38BDF8",
+        "accentColor": "#FACC15",
+        "shatterTriggerFrame": 38
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.32,
+        "panXFrom": 0,
+        "panXTo": 0,
+        "shake": true
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "smirk",
+          "pose": "swipe_reject",
+          "x": 960,
+          "y": 760,
+          "facing": "front",
+          "xrayEyes": true
+        }
+      ],
+      "floatingLabel": {
+        "text": "OTAK DIKONDISIKAN! · MILIARDER DIAM-DIAM",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Andaikan mata lu tembus pandang... jangan dipake ngintip ya, bro!",
+          "tts_engine": "elevenlabs",
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "sfx": "glass_shatter",
+          "sfxVolume": 0.36
+        },
+        {
+          "text": "Otak kotor dikondisikan dulu! Bukan buat film biru... tapi buat kaya diam-diam, tanpa ketahuan.",
+          "tts_engine": "elevenlabs",
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "pauseBeforeSec": 0.28,
+          "sfx": "cash_ding",
+          "sfxVolume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "scene_02_cuan_receh",
+      "background": "ghibli_toy_durian_stall",
+      "timeBadge": "MINGGU KE-1 · CUAN RECEH",
+      "bgm": "bgm_chill",
+      "hud": {
+        "cuan": "JUTAAN",
+        "suspicion": 2,
+        "status": "HOKI PARAH"
+      },
+      "xrayEffect": {
+        "mode": "scan_blindbox_gold",
+        "activeFromFrame": 15,
+        "pulseColor": "#38BDF8",
+        "accentColor": "#FACC15",
+        "targetLabel": "SECRET RARE · Rp4,5 JT"
+      },
+      "camera": {
+        "zoomFrom": 1.02,
+        "zoomTo": 1.2,
+        "panXFrom": -28,
+        "panXTo": 24,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "smirk",
+          "pose": "hold_box",
+          "x": 760,
+          "y": 765,
+          "facing": "right",
+          "xrayEyes": true
+        },
+        {
+          "presetId": "npc_dodi",
+          "mood": "shock",
+          "pose": "idle",
+          "x": 1240,
+          "y": 770,
+          "facing": "left",
+          "xrayEyes": false
+        }
+      ],
+      "floatingLabel": {
+        "text": "HOKI PARAH · SECRET RARE!",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Minggu pertama, main receh dulu... Lu beli blind box, gacha kartu langka, sampai pilih duren.",
+          "tts_engine": "elevenlabs",
+          "sfx": "xray_scan",
+          "sfxVolume": 0.45,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          }
+        },
+        {
+          "text": "Selalu dapet item secret rare jutaan! Di mata orang... lu cuma dianggap hoki parah.",
+          "tts_engine": "elevenlabs",
+          "pauseBeforeSec": 0.24,
+          "sfx": "ding",
+          "sfxVolume": 0.4,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_03_mobil_bekas",
+      "background": "ghibli_used_car_showroom",
+      "timeBadge": "BULAN KE-1 · RAJA MOBIL BEKAS",
+      "bgm": "bgm_chill",
+      "hud": {
+        "cuan": "PULUHAN JUTA",
+        "suspicion": 6,
+        "status": "INSTING DEWA"
+      },
+      "xrayEffect": {
+        "mode": "scan_car_engines",
+        "activeFromFrame": 12,
+        "pulseColor": "#38BDF8",
+        "accentColor": "#EF4444",
+        "leftCarTag": "MESIN RETAK · ZONK!",
+        "rightCarTag": "MESIN SEHAT 100%"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.16,
+        "panXFrom": -35,
+        "panXTo": 35,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "smirk",
+          "pose": "arms_crossed",
+          "x": 960,
+          "y": 775,
+          "facing": "front",
+          "xrayEyes": true
+        }
+      ],
+      "floatingLabel": {
+        "text": "INSTING MONTIR DEWA",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Bulan pertama, naik kelas ke mobil bekas. Tanpa bongkar kap, mata lu langsung scan retakan mesin... dan kabel keropos.",
+          "tts_engine": "elevenlabs",
+          "sfx": "xray_scan",
+          "sfxVolume": 0.45,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          }
+        },
+        {
+          "text": "Lu borong mobil sehat harga miring, jual lagi untung puluhan juta. Reputasi lu? Insting montir dewa!",
+          "tts_engine": "elevenlabs",
+          "pauseBeforeSec": 0.25,
+          "sfx": "cash_ding",
+          "sfxVolume": 0.42,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_04_lelang_koper",
+      "background": "ghibli_auction_warehouse",
+      "timeBadge": "BULAN KE-3 · KOLAM SULTAN",
+      "bgm": "bgm_chill",
+      "hud": {
+        "cuan": "RATUSAN JUTA",
+        "suspicion": 14,
+        "status": "SULTAN BARU"
+      },
+      "xrayEffect": {
+        "mode": "scan_suitcase_gold_and_pipe",
+        "activeFromFrame": 14,
+        "pulseColor": "#38BDF8",
+        "accentColor": "#FACC15",
+        "targetLabel": "EMAS BATANGAN + JAM KLASIK"
+      },
+      "camera": {
+        "zoomFrom": 1.04,
+        "zoomTo": 1.22,
+        "panXFrom": 24,
+        "panXTo": -24,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "smirk",
+          "pose": "raise_paddle",
+          "x": 740,
+          "y": 765,
+          "facing": "right",
+          "xrayEyes": true
+        }
+      ],
+      "floatingLabel": {
+        "text": "JACKPOT KOPER TUA!",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Bulan ketiga, masuk kolam sultan... lelang gudang, dan koper tak bertuan.",
+          "tts_engine": "elevenlabs",
+          "sfx": "whoosh",
+          "sfxVolume": 0.42,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          }
+        },
+        {
+          "text": "Sekali lirik, lu langsung tahu mana rumah yang pipanya bocor... dan koper lusuh mana yang nyimpen emas di dalamnya!",
+          "tts_engine": "elevenlabs",
+          "pauseBeforeSec": 0.25,
+          "sfx": "ding",
+          "sfxVolume": 0.4,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_05_detektor_bohong",
+      "background": "ghibli_modern_cafe",
+      "timeBadge": "BULAN KE-6 · ANTI KETIPU",
+      "bgm": "bgm_tense",
+      "hud": {
+        "cuan": "MILIARAN",
+        "suspicion": 18,
+        "status": "DETEKTOR BOHONG"
+      },
+      "xrayEffect": {
+        "mode": "scan_heartbeat_lie",
+        "activeFromFrame": 18,
+        "pulseColor": "#EF4444",
+        "accentColor": "#FCA5A5",
+        "bpmValue": 138,
+        "targetLabel": "138 BPM · BOHONG!"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.24,
+        "panXFrom": 0,
+        "panXTo": 30,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "smirk",
+          "pose": "push_folder",
+          "x": 620,
+          "y": 770,
+          "facing": "right",
+          "xrayEyes": true
+        },
+        {
+          "presetId": "npc_rekan_bisnis",
+          "mood": "worried",
+          "pose": "offer_contract",
+          "shirt": "#1E293B",
+          "x": 1300,
+          "y": 770,
+          "facing": "left",
+          "xrayEyes": false
+        }
+      ],
+      "floatingLabel": {
+        "text": "138 BPM · TERDETEKSI BOHONG!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Tapi jurus paling sakti bukan soal harta... melainkan anti ketipu!",
+          "tts_engine": "elevenlabs",
+          "sfx": "heartbeat_fast",
+          "sfxVolume": 0.48,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          }
+        },
+        {
+          "text": "Dengan fokus ke detak jantung dan pembuluh darah lawan bicara, lu langsung tahu... siapa rekan bisnis yang lagi panik, dan bohongin lu pas negosiasi.",
+          "tts_engine": "elevenlabs",
+          "pauseBeforeSec": 0.28,
+          "sfx": "stamp_slam",
+          "sfxVolume": 0.4,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_06_aturan_emas",
+      "background": "infographic_board",
+      "timeBadge": "ATURAN EMAS ANTI DICIDUK",
+      "bgm": "bgm_tense",
+      "hud": {
+        "cuan": "AMAN",
+        "suspicion": 78,
+        "suspicionEnd": 0,
+        "status": "LOW PROFILE"
+      },
+      "xrayEffect": {
+        "mode": "cctv_alert_cooldown",
+        "activeFromFrame": 0,
+        "pulseColor": "#EF4444",
+        "accentColor": "#4ADE80"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "panXFrom": 0,
+        "panXTo": 0,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "worried",
+          "pose": "point_board",
+          "x": 220,
+          "y": 850,
+          "facing": "right",
+          "xrayEyes": false
+        }
+      ],
+      "infographic": {
+        "title": "ATURAN EMAS · BIAR RAHASIA AMAN SEUMUR HIDUP",
+        "goodTitle": "AMAN SEUMUR HIDUP",
+        "goodItems": [
+          "Menang cukup 70% aja",
+          "Sesekali pura-pura rugi",
+          "Main di aset fisik (mobil & lelang)",
+          "Hidup santai & low profile"
+        ],
+        "badTitle": "AUTO DICIDUK / DICURIGAI",
+        "badItems": [
+          "Menang 100% beruntun",
+          "Masuk kasino / meja poker",
+          "Pamer hoki ekstrem di sosmed",
+          "Buka jasa tebak-tebakan"
+        ]
+      },
+      "floatingLabel": {
+        "text": "JANGAN MENANG 100%!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Biar rahasia lu aman seumur hidup, pegang satu aturan emas... jangan pernah menang seratus persen!",
+          "tts_engine": "elevenlabs",
+          "sfx": "alarm_short",
+          "sfxVolume": 0.36,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          }
+        },
+        {
+          "text": "Sengaja rugi sesekali, dan haram masuk kasino... karena bandar langsung curiga, kalau hoki lu nggak masuk akal.",
+          "tts_engine": "elevenlabs",
+          "pauseBeforeSec": 0.25,
+          "sfx": "ding",
+          "sfxVolume": 0.4,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_07_dilema_moral",
+      "background": "ghibli_warm_dining_room",
+      "timeBadge": "PLOT TWIST · DILEMA MORAL",
+      "bgm": null,
+      "hud": {
+        "cuan": "MILIARAN",
+        "suspicion": 0,
+        "status": "DILEMA MORAL"
+      },
+      "xrayEffect": {
+        "mode": "accidental_lung_shadow",
+        "activeFromFrame": 22,
+        "pulseColor": "#94A3B8",
+        "accentColor": "#EF4444",
+        "targetLabel": "BAYANGAN ANEH TERDETEKSI"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.22,
+        "panXFrom": 0,
+        "panXTo": -18,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "shock",
+          "pose": "freeze_spoon",
+          "x": 700,
+          "y": 770,
+          "facing": "right",
+          "xrayEyes": true
+        },
+        {
+          "presetId": "npc_dodi",
+          "mood": "happy",
+          "pose": "eating",
+          "x": 1240,
+          "y": 770,
+          "facing": "left",
+          "xrayEyes": false
+        }
+      ],
+      "floatingLabel": {
+        "text": "HARUS BILANG GIMANA?",
+        "color": "neutral"
+      },
+      "dialogues": [
+        {
+          "text": "Sampai muncul plot twist yang bikin lu terdiam... Lu lihat bayangan aneh, di paru-paru orang yang lu sayang.",
+          "tts_engine": "elevenlabs",
+          "elevenlabs_settings": {
+            "stability": 0.28,
+            "similarity_boost": 0.85,
+            "style": 0.45,
+            "use_speaker_boost": true
+          },
+          "pauseBeforeSec": 0.25,
+          "sfx": "sub_thud",
+          "sfxVolume": 0.52
+        },
+        {
+          "text": "Lu tahu ada bahaya besar... tapi bingung ngomongnya, takut dikira dukun.",
+          "tts_engine": "elevenlabs",
+          "elevenlabs_settings": {
+            "stability": 0.28,
+            "similarity_boost": 0.85,
+            "style": 0.45,
+            "use_speaker_boost": true
+          },
+          "pauseBeforeSec": 0.35,
+          "sfx": null
+        }
+      ]
+    },
+    {
+      "id": "scene_08_ending_cta",
+      "background": "ghibli_sunset_hill",
+      "timeBadge": "ENDING · SULTAN DIAM-DIAM",
+      "bgm": "bgm_chill",
+      "hud": {
+        "cuan": "SULTAN AMAN",
+        "suspicion": 0,
+        "status": "TERSELAMATKAN"
+      },
+      "xrayEffect": {
+        "mode": "eye_fade_normal",
+        "activeFromFrame": 0,
+        "pulseColor": "#38BDF8",
+        "accentColor": "#FACC15"
+      },
+      "camera": {
+        "zoomFrom": 1.12,
+        "zoomTo": 1.0,
+        "panXFrom": 15,
+        "panXTo": 0,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "happy",
+          "pose": "point_camera",
+          "x": 960,
+          "y": 755,
+          "facing": "front",
+          "xrayEyes": false
+        }
+      ],
+      "floatingLabel": {
+        "text": "CARI CUAN DI MANA? KOMEN!",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Akhirnya lu sadar... kekuatan ini paling hebat buat kaya diam-diam, sambil nyelamatin orang sekitar.",
+          "tts_engine": "elevenlabs",
+          "sfx": "pop",
+          "sfxVolume": 0.4,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          }
+        },
+        {
+          "text": "Kalau besok mata lu bisa tembus pandang... tempat pertama yang lu datengin buat cuan di mana? Komen di bawah!",
+          "tts_engine": "elevenlabs",
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "pauseBeforeSec": 0.32,
+          "sfx": "ding",
+          "sfxVolume": 0.42
+        }
+      ]
+    }
+  ]
+}

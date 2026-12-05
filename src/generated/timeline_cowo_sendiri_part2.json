@@ -1,0 +1,1337 @@
+{
+  "seriesTitle": "ANDAIKAN MISALNYA LU JADI COWO SENDIRI DI DUNIA INI",
+  "partLabel": "CHAPTER 2 · MENEMBUS 50 WANITA",
+  "ctaText": null,
+  "brandHandle": null,
+  "hudMode": "last_man",
+  "pacing": null,
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultCharacter": "mc_raka",
+  "totalDurationInFrames": 1943,
+  "totalDurationSec": 64.77,
+  "scenes": [
+    {
+      "id": "c2_s1_hook",
+      "background": "ghibli_penthouse_day",
+      "visualNotes": "Low-angle hero shot di depan penthouse cerah bergaya Ghibli; Raka tampil rapi pakai blazer navy dengan senyum percaya diri.",
+      "timeBadge": "BULAN KE-2 · 11.00",
+      "bgm": "bgm_chill",
+      "hud": {
+        "age": 25,
+        "phys": 94,
+        "mental": 98,
+        "power": true,
+        "womenCount": 25,
+        "confidence": 92,
+        "stamina": 95,
+        "statusLabel": "POPULASI PRIA: 1"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.16,
+        "panXFrom": -20,
+        "panXTo": 20
+      },
+      "character": {
+        "presetId": "mc_raka",
+        "stage": "c2_sultan",
+        "artStyle": "ghibli_cel",
+        "mood": "smirk",
+        "pose": "wave",
+        "shirt": "#1E3A8A",
+        "beard": false,
+        "x": 960,
+        "y": 760
+      },
+      "floatingLabel": {
+        "text": "DARI PENGANGGURAN → RAJA",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Andaikan misalnya dari cowok pengangguran yang dulu sering diremehin, dalam hitungan bulan lu berubah jadi manusia paling berharga di muka bumi.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "confident_smirk",
+          "gestureCues": [
+            {
+              "atWord": "pengangguran",
+              "mood": "smirk",
+              "pose": "idle",
+              "headTilt": 4
+            },
+            {
+              "atWord": "berharga",
+              "mood": "happy",
+              "pose": "point_camera",
+              "headTilt": -4,
+              "eyeBlink": true
+            }
+          ],
+          "sfx": "pop",
+          "audioFile": "generated/audio/cowo_sendiri_part2/cowo_sendiri_part2_c2_s1_hook_line_01.mp3",
+          "audioVolume": 0.926,
+          "startFrame": 4,
+          "durationInFrames": 214,
+          "durationSec": 7.056,
+          "words": [
+            {
+              "text": "Andaikan",
+              "startSec": 0.108,
+              "endSec": 0.536
+            },
+            {
+              "text": "misalnya",
+              "startSec": 0.536,
+              "endSec": 0.918
+            },
+            {
+              "text": "dari",
+              "startSec": 0.918,
+              "endSec": 1.068
+            },
+            {
+              "text": "cowok",
+              "startSec": 1.069,
+              "endSec": 1.288
+            },
+            {
+              "text": "pengangguran",
+              "startSec": 1.288,
+              "endSec": 1.717
+            },
+            {
+              "text": "yang",
+              "startSec": 1.717,
+              "endSec": 1.856
+            },
+            {
+              "text": "dulu",
+              "startSec": 1.856,
+              "endSec": 2.029
+            },
+            {
+              "text": "sering",
+              "startSec": 2.029,
+              "endSec": 2.249
+            },
+            {
+              "text": "diremehin",
+              "startSec": 2.249,
+              "endSec": 2.839
+            },
+            {
+              "text": "dalam",
+              "startSec": 3.106,
+              "endSec": 3.325
+            },
+            {
+              "text": "hitungan",
+              "startSec": 3.325,
+              "endSec": 3.626
+            },
+            {
+              "text": "bulan",
+              "startSec": 3.626,
+              "endSec": 3.869
+            },
+            {
+              "text": "lu",
+              "startSec": 3.869,
+              "endSec": 3.985
+            },
+            {
+              "text": "berubah",
+              "startSec": 3.985,
+              "endSec": 4.321
+            },
+            {
+              "text": "jadi",
+              "startSec": 4.321,
+              "endSec": 4.518
+            },
+            {
+              "text": "manusia",
+              "startSec": 4.518,
+              "endSec": 4.934
+            },
+            {
+              "text": "paling",
+              "startSec": 4.934,
+              "endSec": 5.143
+            },
+            {
+              "text": "berharga",
+              "startSec": 5.143,
+              "endSec": 5.548
+            },
+            {
+              "text": "di",
+              "startSec": 5.548,
+              "endSec": 5.64
+            },
+            {
+              "text": "muka",
+              "startSec": 5.64,
+              "endSec": 5.86
+            },
+            {
+              "text": "bumi",
+              "startSec": 5.86,
+              "endSec": 6.277
+            }
+          ]
+        },
+        {
+          "text": "Hoodie pudar lu resmi pensiun, diganti setelan rapi dan senyum paling pede seumur hidup lu.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "confident_smirk",
+          "gestureCues": [
+            {
+              "atWord": "pensiun",
+              "mood": "smirk",
+              "pose": "wave",
+              "headTilt": -3
+            },
+            {
+              "atWord": "pede",
+              "mood": "happy",
+              "pose": "idle",
+              "headTilt": 3
+            }
+          ],
+          "sfx": "ding",
+          "audioFile": "generated/audio/cowo_sendiri_part2/cowo_sendiri_part2_c2_s1_hook_line_02.mp3",
+          "audioVolume": 0.935,
+          "startFrame": 222,
+          "durationInFrames": 165,
+          "durationSec": 5.4,
+          "words": [
+            {
+              "text": "Hoodie",
+              "startSec": 0.108,
+              "endSec": 0.339
+            },
+            {
+              "text": "pudar",
+              "startSec": 0.339,
+              "endSec": 0.582
+            },
+            {
+              "text": "lu",
+              "startSec": 0.582,
+              "endSec": 0.698
+            },
+            {
+              "text": "resmi",
+              "startSec": 0.698,
+              "endSec": 0.93
+            },
+            {
+              "text": "pensiun",
+              "startSec": 0.93,
+              "endSec": 1.508
+            },
+            {
+              "text": "diganti",
+              "startSec": 1.775,
+              "endSec": 2.168
+            },
+            {
+              "text": "setelan",
+              "startSec": 2.168,
+              "endSec": 2.481
+            },
+            {
+              "text": "rapi",
+              "startSec": 2.481,
+              "endSec": 2.805
+            },
+            {
+              "text": "dan",
+              "startSec": 2.805,
+              "endSec": 2.967
+            },
+            {
+              "text": "senyum",
+              "startSec": 2.967,
+              "endSec": 3.233
+            },
+            {
+              "text": "paling",
+              "startSec": 3.233,
+              "endSec": 3.43
+            },
+            {
+              "text": "pede",
+              "startSec": 3.43,
+              "endSec": 3.719
+            },
+            {
+              "text": "seumur",
+              "startSec": 3.719,
+              "endSec": 4.032
+            },
+            {
+              "text": "hidup",
+              "startSec": 4.032,
+              "endSec": 4.298
+            },
+            {
+              "text": "lu",
+              "startSec": 4.298,
+              "endSec": 4.61
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 398
+    },
+    {
+      "id": "c2_s2_pembalikan_nasib",
+      "background": "ghibli_skyline_lounge",
+      "visualNotes": "Rooftop mewah langit senja Ghibli; beberapa eksekutif wanita tersenyum menyodorkan kunci vila dan mobil sport ke Raka.",
+      "timeBadge": "BULAN KE-4 · 19.30",
+      "bgm": "bgm_chill",
+      "hud": {
+        "age": 25,
+        "phys": 91,
+        "mental": 96,
+        "power": true,
+        "womenCount": 38,
+        "confidence": 98,
+        "stamina": 88,
+        "statusLabel": "POPULASI PRIA: 1"
+      },
+      "camera": {
+        "zoomFrom": 1.04,
+        "zoomTo": 1.15,
+        "panXFrom": 20,
+        "panXTo": -20
+      },
+      "character": {
+        "presetId": "mc_raka",
+        "stage": "c2_sultan",
+        "artStyle": "ghibli_cel",
+        "mood": "happy",
+        "pose": "idle",
+        "shirt": "#1E3A8A",
+        "beard": false,
+        "x": 960,
+        "y": 760
+      },
+      "floatingLabel": {
+        "text": "VALIDASI PENUH · 38 WANITA",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Nggak ada lagi drama lamaran kerja ditolak atau chat lu cuma di-read doang.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "confident_smirk",
+          "gestureCues": [
+            {
+              "atWord": "ditolak",
+              "mood": "smirk",
+              "pose": "lean_forward",
+              "headTilt": 5
+            },
+            {
+              "atWord": "doang",
+              "mood": "happy",
+              "pose": "idle",
+              "headTilt": -2,
+              "eyeBlink": true
+            }
+          ],
+          "sfx": "ding",
+          "audioFile": "generated/audio/cowo_sendiri_part2/cowo_sendiri_part2_c2_s2_pembalikan_nasib_line_01.mp3",
+          "audioVolume": 0.966,
+          "startFrame": 4,
+          "durationInFrames": 123,
+          "durationSec": 4.008,
+          "words": [
+            {
+              "text": "Nggak",
+              "startSec": 0.098,
+              "endSec": 0.272
+            },
+            {
+              "text": "ada",
+              "startSec": 0.272,
+              "endSec": 0.411
+            },
+            {
+              "text": "lagi",
+              "startSec": 0.411,
+              "endSec": 0.654
+            },
+            {
+              "text": "drama",
+              "startSec": 0.654,
+              "endSec": 0.885
+            },
+            {
+              "text": "lamaran",
+              "startSec": 0.885,
+              "endSec": 1.163
+            },
+            {
+              "text": "kerja",
+              "startSec": 1.163,
+              "endSec": 1.441
+            },
+            {
+              "text": "ditolak",
+              "startSec": 1.441,
+              "endSec": 1.811
+            },
+            {
+              "text": "atau",
+              "startSec": 1.811,
+              "endSec": 2.008
+            },
+            {
+              "text": "chat",
+              "startSec": 2.008,
+              "endSec": 2.216
+            },
+            {
+              "text": "lu",
+              "startSec": 2.216,
+              "endSec": 2.332
+            },
+            {
+              "text": "cuma",
+              "startSec": 2.332,
+              "endSec": 2.552
+            },
+            {
+              "text": "di-read",
+              "startSec": 2.552,
+              "endSec": 2.795
+            },
+            {
+              "text": "doang",
+              "startSec": 2.795,
+              "endSec": 3.223
+            }
+          ]
+        },
+        {
+          "text": "Sekarang, cuma buat denger suara lu ngomong halo, para miliarder rela ngasih vila, mobil, sampai pulau pribadi gratis.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "excited_gamer",
+          "gestureCues": [
+            {
+              "atWord": "halo",
+              "mood": "smirk",
+              "pose": "wave",
+              "headTilt": -4
+            },
+            {
+              "atWord": "gratis",
+              "mood": "happy",
+              "pose": "point_camera",
+              "headTilt": 3
+            }
+          ],
+          "sfx": "cash_ding",
+          "audioFile": "generated/audio/cowo_sendiri_part2/cowo_sendiri_part2_c2_s2_pembalikan_nasib_line_02.mp3",
+          "audioVolume": 0.958,
+          "startFrame": 131,
+          "durationInFrames": 228,
+          "durationSec": 7.512,
+          "words": [
+            {
+              "text": "Sekarang",
+              "startSec": 0.098,
+              "endSec": 0.7
+            },
+            {
+              "text": "cuma",
+              "startSec": 0.955,
+              "endSec": 1.151
+            },
+            {
+              "text": "buat",
+              "startSec": 1.151,
+              "endSec": 1.337
+            },
+            {
+              "text": "denger",
+              "startSec": 1.337,
+              "endSec": 1.522
+            },
+            {
+              "text": "suara",
+              "startSec": 1.522,
+              "endSec": 1.776
+            },
+            {
+              "text": "lu",
+              "startSec": 1.776,
+              "endSec": 1.869
+            },
+            {
+              "text": "ngomong",
+              "startSec": 1.869,
+              "endSec": 2.089
+            },
+            {
+              "text": "halo",
+              "startSec": 2.089,
+              "endSec": 2.54
+            },
+            {
+              "text": "para",
+              "startSec": 2.807,
+              "endSec": 2.992
+            },
+            {
+              "text": "miliarder",
+              "startSec": 2.992,
+              "endSec": 3.431
+            },
+            {
+              "text": "rela",
+              "startSec": 3.432,
+              "endSec": 3.617
+            },
+            {
+              "text": "ngasih",
+              "startSec": 3.617,
+              "endSec": 3.848
+            },
+            {
+              "text": "vila",
+              "startSec": 3.848,
+              "endSec": 4.288
+            },
+            {
+              "text": "mobil",
+              "startSec": 4.519,
+              "endSec": 5.075
+            },
+            {
+              "text": "sampai",
+              "startSec": 5.295,
+              "endSec": 5.596
+            },
+            {
+              "text": "pulau",
+              "startSec": 5.596,
+              "endSec": 5.839
+            },
+            {
+              "text": "pribadi",
+              "startSec": 5.839,
+              "endSec": 6.151
+            },
+            {
+              "text": "gratis",
+              "startSec": 6.151,
+              "endSec": 6.73
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 370
+    },
+    {
+      "id": "c2_s3_milestone_50",
+      "background": "ghibli_candlelit_lounge",
+      "visualNotes": "Lounge hangat berlampu lilin gaya Ghibli; Raka duduk dikelilingi beberapa wanita bergaun rapi yang tertawa antusias (aman & sopan).",
+      "timeBadge": "BULAN KE-6 · 21.00",
+      "bgm": "bgm_chill",
+      "hud": {
+        "age": 26,
+        "phys": 86,
+        "mental": 92,
+        "power": true,
+        "womenCount": 50,
+        "confidence": 100,
+        "stamina": 78,
+        "statusLabel": "POPULASI PRIA: 1"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.14,
+        "panXFrom": -15,
+        "panXTo": 15
+      },
+      "character": {
+        "presetId": "mc_raka",
+        "stage": "c2_sultan",
+        "artStyle": "ghibli_cel",
+        "mood": "smirk",
+        "pose": "idle",
+        "shirt": "#1E3A8A",
+        "beard": true,
+        "x": 920,
+        "y": 760
+      },
+      "floatingLabel": {
+        "text": "MILESTONE: 50 WANITA",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Begitu menembus lima puluh wanita dalam misi regenerasi, semua hasrat terpendam cowok kesepian akhirnya kebayar lunas berkali-kali lipat.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "intimate_warm",
+          "gestureCues": [
+            {
+              "atWord": "puluh",
+              "mood": "happy",
+              "pose": "lean_forward",
+              "headTilt": -3
+            },
+            {
+              "atWord": "lunas",
+              "mood": "smirk",
+              "pose": "idle",
+              "headTilt": 4,
+              "eyeBlink": true
+            }
+          ],
+          "sfx": "ding",
+          "audioFile": "generated/audio/cowo_sendiri_part2/cowo_sendiri_part2_c2_s3_milestone_50_line_01.mp3",
+          "audioVolume": 0.955,
+          "startFrame": 4,
+          "durationInFrames": 213,
+          "durationSec": 7.032,
+          "words": [
+            {
+              "text": "Begitu",
+              "startSec": 0.108,
+              "endSec": 0.42
+            },
+            {
+              "text": "menembus",
+              "startSec": 0.42,
+              "endSec": 0.768
+            },
+            {
+              "text": "lima",
+              "startSec": 0.768,
+              "endSec": 0.918
+            },
+            {
+              "text": "puluh",
+              "startSec": 0.918,
+              "endSec": 1.08
+            },
+            {
+              "text": "wanita",
+              "startSec": 1.08,
+              "endSec": 1.393
+            },
+            {
+              "text": "dalam",
+              "startSec": 1.393,
+              "endSec": 1.601
+            },
+            {
+              "text": "misi",
+              "startSec": 1.601,
+              "endSec": 1.798
+            },
+            {
+              "text": "regenerasi",
+              "startSec": 1.798,
+              "endSec": 2.504
+            },
+            {
+              "text": "semua",
+              "startSec": 2.805,
+              "endSec": 3.094
+            },
+            {
+              "text": "hasrat",
+              "startSec": 3.094,
+              "endSec": 3.395
+            },
+            {
+              "text": "terpendam",
+              "startSec": 3.395,
+              "endSec": 3.719
+            },
+            {
+              "text": "cowok",
+              "startSec": 3.719,
+              "endSec": 3.939
+            },
+            {
+              "text": "kesepian",
+              "startSec": 3.939,
+              "endSec": 4.321
+            },
+            {
+              "text": "akhirnya",
+              "startSec": 4.321,
+              "endSec": 4.703
+            },
+            {
+              "text": "kebayar",
+              "startSec": 4.703,
+              "endSec": 5.05
+            },
+            {
+              "text": "lunas",
+              "startSec": 5.05,
+              "endSec": 5.374
+            },
+            {
+              "text": "berkali-kali",
+              "startSec": 5.374,
+              "endSec": 5.86
+            },
+            {
+              "text": "lipat",
+              "startSec": 5.86,
+              "endSec": 6.242
+            }
+          ]
+        },
+        {
+          "text": "Candaan segaring apa pun langsung diketawain, obrolan intim hadir tiap malam, dan lu ngerasa jadi pusat gravitasi dunia.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "intimate_warm",
+          "gestureCues": [
+            {
+              "atWord": "intim",
+              "mood": "happy",
+              "pose": "hold_cup",
+              "headTilt": 3
+            },
+            {
+              "atWord": "gravitasi",
+              "mood": "smirk",
+              "pose": "idle",
+              "headTilt": -2
+            }
+          ],
+          "sfx": "whoosh",
+          "audioFile": "generated/audio/cowo_sendiri_part2/cowo_sendiri_part2_c2_s3_milestone_50_line_02.mp3",
+          "audioVolume": 0.934,
+          "startFrame": 221,
+          "durationInFrames": 207,
+          "durationSec": 6.816,
+          "words": [
+            {
+              "text": "Candaan",
+              "startSec": 0.108,
+              "endSec": 0.444
+            },
+            {
+              "text": "segaring",
+              "startSec": 0.444,
+              "endSec": 0.733
+            },
+            {
+              "text": "apa",
+              "startSec": 0.733,
+              "endSec": 0.906
+            },
+            {
+              "text": "pun",
+              "startSec": 0.906,
+              "endSec": 1.092
+            },
+            {
+              "text": "langsung",
+              "startSec": 1.092,
+              "endSec": 1.358
+            },
+            {
+              "text": "diketawain",
+              "startSec": 1.358,
+              "endSec": 1.948
+            },
+            {
+              "text": "obrolan",
+              "startSec": 2.191,
+              "endSec": 2.562
+            },
+            {
+              "text": "intim",
+              "startSec": 2.562,
+              "endSec": 2.816
+            },
+            {
+              "text": "hadir",
+              "startSec": 2.816,
+              "endSec": 3.059
+            },
+            {
+              "text": "tiap",
+              "startSec": 3.059,
+              "endSec": 3.256
+            },
+            {
+              "text": "malam",
+              "startSec": 3.256,
+              "endSec": 3.719
+            },
+            {
+              "text": "dan",
+              "startSec": 3.974,
+              "endSec": 4.159
+            },
+            {
+              "text": "lu",
+              "startSec": 4.159,
+              "endSec": 4.251
+            },
+            {
+              "text": "ngerasa",
+              "startSec": 4.251,
+              "endSec": 4.599
+            },
+            {
+              "text": "jadi",
+              "startSec": 4.599,
+              "endSec": 4.772
+            },
+            {
+              "text": "pusat",
+              "startSec": 4.772,
+              "endSec": 5.05
+            },
+            {
+              "text": "gravitasi",
+              "startSec": 5.05,
+              "endSec": 5.536
+            },
+            {
+              "text": "dunia",
+              "startSec": 5.536,
+              "endSec": 6.034
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 439
+    },
+    {
+      "id": "c2_s4_jadwal_padat",
+      "background": "infographic_board",
+      "visualNotes": "Papan infografis hangat bergaya buku catatan Ghibli membandingkan ekspektasi surga vs jadwal padat 50 wanita.",
+      "timeBadge": "REALITAS · 50 WANITA",
+      "bgm": "bgm_tense",
+      "hud": {
+        "age": 26,
+        "phys": 80,
+        "mental": 84,
+        "power": true,
+        "womenCount": 50,
+        "confidence": 90,
+        "stamina": 62,
+        "statusLabel": "POPULASI PRIA: 1"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.06,
+        "panXFrom": 0,
+        "panXTo": 0
+      },
+      "infographic": {
+        "title": "JADWAL HARIAN RAKA · 50 WANITA",
+        "goodTitle": "YANG DIBAYANGIN",
+        "goodItems": [
+          "Santai Main Game Sepuasnya",
+          "Bebas Pilih Tanpa Beban",
+          "Tidur Nyenyak 8 Jam"
+        ],
+        "badTitle": "REALITA DI LAPANGAN",
+        "badItems": [
+          "Jadwal Padat 06.00 – 02.00",
+          "50 Ekspektasi Emosional",
+          "Stamina Mulai Terkuras"
+        ]
+      },
+      "dialogues": [
+        {
+          "text": "Tapi pelan-pelan, fantasi indah itu mulai berubah jadi jadwal kerja rodi tanpa libur.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "delivery": "exhausted_sigh",
+          "gestureCues": [
+            {
+              "atWord": "jadwal",
+              "mood": "worried",
+              "pose": "sigh_slouch",
+              "headTilt": 5
+            }
+          ],
+          "sfx": "alarm_short",
+          "audioFile": "generated/audio/cowo_sendiri_part2/cowo_sendiri_part2_c2_s4_jadwal_padat_line_01.mp3",
+          "audioVolume": 0.97,
+          "startFrame": 4,
+          "durationInFrames": 156,
+          "durationSec": 5.112,
+          "words": [
+            {
+              "text": "Tapi",
+              "startSec": 0.108,
+              "endSec": 0.316
+            },
+            {
+              "text": "pelan-pelan",
+              "startSec": 0.316,
+              "endSec": 0.918
+            },
+            {
+              "text": "fantasi",
+              "startSec": 1.231,
+              "endSec": 1.601
+            },
+            {
+              "text": "indah",
+              "startSec": 1.601,
+              "endSec": 1.775
+            },
+            {
+              "text": "itu",
+              "startSec": 1.775,
+              "endSec": 1.971
+            },
+            {
+              "text": "mulai",
+              "startSec": 1.971,
+              "endSec": 2.18
+            },
+            {
+              "text": "berubah",
+              "startSec": 2.18,
+              "endSec": 2.515
+            },
+            {
+              "text": "jadi",
+              "startSec": 2.515,
+              "endSec": 2.724
+            },
+            {
+              "text": "jadwal",
+              "startSec": 2.724,
+              "endSec": 3.059
+            },
+            {
+              "text": "kerja",
+              "startSec": 3.059,
+              "endSec": 3.349
+            },
+            {
+              "text": "rodi",
+              "startSec": 3.349,
+              "endSec": 3.603
+            },
+            {
+              "text": "tanpa",
+              "startSec": 3.603,
+              "endSec": 3.858
+            },
+            {
+              "text": "libur",
+              "startSec": 3.858,
+              "endSec": 4.321
+            }
+          ]
+        },
+        {
+          "text": "Semua pengen ditemenin, semua pengen diperhatiin, sementara badan dan kepala lu cuma ada satu.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "delivery": "exhausted_sigh",
+          "gestureCues": [
+            {
+              "atWord": "sementara",
+              "mood": "worried",
+              "pose": "sigh_slouch",
+              "headTilt": 6,
+              "eyeBlink": true
+            }
+          ],
+          "sfx": "pop",
+          "audioFile": "generated/audio/cowo_sendiri_part2/cowo_sendiri_part2_c2_s4_jadwal_padat_line_02.mp3",
+          "audioVolume": 0.912,
+          "startFrame": 164,
+          "durationInFrames": 175,
+          "durationSec": 5.76,
+          "words": [
+            {
+              "text": "Semua",
+              "startSec": 0.098,
+              "endSec": 0.434
+            },
+            {
+              "text": "pengen",
+              "startSec": 0.434,
+              "endSec": 0.665
+            },
+            {
+              "text": "ditemenin",
+              "startSec": 0.665,
+              "endSec": 1.232
+            },
+            {
+              "text": "semua",
+              "startSec": 1.464,
+              "endSec": 1.776
+            },
+            {
+              "text": "pengen",
+              "startSec": 1.776,
+              "endSec": 2.008
+            },
+            {
+              "text": "diperhatiin",
+              "startSec": 2.008,
+              "endSec": 2.668
+            },
+            {
+              "text": "sementara",
+              "startSec": 2.899,
+              "endSec": 3.281
+            },
+            {
+              "text": "badan",
+              "startSec": 3.281,
+              "endSec": 3.617
+            },
+            {
+              "text": "dan",
+              "startSec": 3.617,
+              "endSec": 3.744
+            },
+            {
+              "text": "kepala",
+              "startSec": 3.744,
+              "endSec": 4.033
+            },
+            {
+              "text": "lu",
+              "startSec": 4.033,
+              "endSec": 4.161
+            },
+            {
+              "text": "cuma",
+              "startSec": 4.161,
+              "endSec": 4.369
+            },
+            {
+              "text": "ada",
+              "startSec": 4.369,
+              "endSec": 4.519
+            },
+            {
+              "text": "satu",
+              "startSec": 4.519,
+              "endSec": 4.982
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 350
+    },
+    {
+      "id": "c2_s5_cliffhanger",
+      "background": "ghibli_city_chase",
+      "visualNotes": "Jalanan kota sore cerah; Raka mencoba menyamar pakai masker namun langsung dikenali dan dikejar kerumunan penggemar.",
+      "timeBadge": "AKHIR BULAN KE-6",
+      "bgm": "bgm_tense",
+      "hud": {
+        "age": 26,
+        "phys": 76,
+        "mental": 78,
+        "power": true,
+        "womenCount": 50,
+        "confidence": 82,
+        "stamina": 55,
+        "statusLabel": "POPULASI PRIA: 1"
+      },
+      "camera": {
+        "zoomFrom": 1.05,
+        "zoomTo": 1.24,
+        "panXFrom": 0,
+        "panXTo": 0,
+        "shake": true
+      },
+      "character": {
+        "presetId": "mc_raka",
+        "stage": "c2_sultan",
+        "artStyle": "ghibli_cel",
+        "mood": "worried",
+        "pose": "panic",
+        "shirt": "#1E3A8A",
+        "beard": true,
+        "x": 960,
+        "y": 760
+      },
+      "floatingLabel": {
+        "text": "KEBEBASAN HILANG · LANJUT CH.3",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Waktu lu nyoba nyamar keluar buat nyari udara segar, langkah kaki lu aja langsung ketahuan.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "delivery": "panic_rush",
+          "gestureCues": [
+            {
+              "atWord": "nyamar",
+              "mood": "worried",
+              "pose": "lean_forward",
+              "headTilt": -4
+            },
+            {
+              "atWord": "ketahuan",
+              "mood": "shock",
+              "pose": "panic",
+              "headTilt": 4
+            }
+          ],
+          "sfx": "whoosh",
+          "audioFile": "generated/audio/cowo_sendiri_part2/cowo_sendiri_part2_c2_s5_cliffhanger_line_01.mp3",
+          "audioVolume": 0.913,
+          "startFrame": 4,
+          "durationInFrames": 153,
+          "durationSec": 5.016,
+          "words": [
+            {
+              "text": "Waktu",
+              "startSec": 0.108,
+              "endSec": 0.386
+            },
+            {
+              "text": "lu",
+              "startSec": 0.386,
+              "endSec": 0.49
+            },
+            {
+              "text": "nyoba",
+              "startSec": 0.49,
+              "endSec": 0.733
+            },
+            {
+              "text": "nyamar",
+              "startSec": 0.733,
+              "endSec": 0.976
+            },
+            {
+              "text": "keluar",
+              "startSec": 0.976,
+              "endSec": 1.231
+            },
+            {
+              "text": "buat",
+              "startSec": 1.231,
+              "endSec": 1.439
+            },
+            {
+              "text": "nyari",
+              "startSec": 1.439,
+              "endSec": 1.589
+            },
+            {
+              "text": "udara",
+              "startSec": 1.589,
+              "endSec": 1.809
+            },
+            {
+              "text": "segar",
+              "startSec": 1.809,
+              "endSec": 2.295
+            },
+            {
+              "text": "langkah",
+              "startSec": 2.562,
+              "endSec": 2.851
+            },
+            {
+              "text": "kaki",
+              "startSec": 2.851,
+              "endSec": 3.059
+            },
+            {
+              "text": "lu",
+              "startSec": 3.059,
+              "endSec": 3.152
+            },
+            {
+              "text": "aja",
+              "startSec": 3.152,
+              "endSec": 3.406
+            },
+            {
+              "text": "langsung",
+              "startSec": 3.406,
+              "endSec": 3.661
+            },
+            {
+              "text": "ketahuan",
+              "startSec": 3.661,
+              "endSec": 4.24
+            }
+          ]
+        },
+        {
+          "text": "Lu baru sadar satu jebakan fatal: pas lu punya segalanya, hal pertama yang hilang adalah kebebasan lu sendiri. Lanjut Chapter 3.",
+          "rate": "+8%",
+          "pitch": "-4Hz",
+          "delivery": "panic_rush",
+          "gestureCues": [
+            {
+              "atWord": "jebakan",
+              "mood": "worried",
+              "pose": "panic",
+              "headTilt": 5,
+              "eyeBlink": true
+            },
+            {
+              "atWord": "kebebasan",
+              "mood": "worried",
+              "pose": "sigh_slouch",
+              "headTilt": 6
+            }
+          ],
+          "sfx": "sub_thud",
+          "audioFile": "generated/audio/cowo_sendiri_part2/cowo_sendiri_part2_c2_s5_cliffhanger_line_02.mp3",
+          "audioVolume": 0.923,
+          "startFrame": 161,
+          "durationInFrames": 254,
+          "durationSec": 8.4,
+          "words": [
+            {
+              "text": "Lu",
+              "startSec": 0.108,
+              "endSec": 0.247
+            },
+            {
+              "text": "baru",
+              "startSec": 0.247,
+              "endSec": 0.432
+            },
+            {
+              "text": "sadar",
+              "startSec": 0.432,
+              "endSec": 0.675
+            },
+            {
+              "text": "satu",
+              "startSec": 0.675,
+              "endSec": 0.906
+            },
+            {
+              "text": "jebakan",
+              "startSec": 0.906,
+              "endSec": 1.242
+            },
+            {
+              "text": "fatal",
+              "startSec": 1.242,
+              "endSec": 1.763
+            },
+            {
+              "text": "pas",
+              "startSec": 2.006,
+              "endSec": 2.237
+            },
+            {
+              "text": "lu",
+              "startSec": 2.237,
+              "endSec": 2.353
+            },
+            {
+              "text": "punya",
+              "startSec": 2.353,
+              "endSec": 2.55
+            },
+            {
+              "text": "segalanya",
+              "startSec": 2.55,
+              "endSec": 3.233
+            },
+            {
+              "text": "hal",
+              "startSec": 3.476,
+              "endSec": 3.638
+            },
+            {
+              "text": "pertama",
+              "startSec": 3.638,
+              "endSec": 3.95
+            },
+            {
+              "text": "yang",
+              "startSec": 3.95,
+              "endSec": 4.066
+            },
+            {
+              "text": "hilang",
+              "startSec": 4.066,
+              "endSec": 4.344
+            },
+            {
+              "text": "adalah",
+              "startSec": 4.344,
+              "endSec": 4.61
+            },
+            {
+              "text": "kebebasan",
+              "startSec": 4.61,
+              "endSec": 5.05
+            },
+            {
+              "text": "lu",
+              "startSec": 5.05,
+              "endSec": 5.131
+            },
+            {
+              "text": "sendiri",
+              "startSec": 5.131,
+              "endSec": 5.652
+            },
+            {
+              "text": "Lanjut",
+              "startSec": 6.427,
+              "endSec": 6.844
+            },
+            {
+              "text": "Chapter",
+              "startSec": 6.844,
+              "endSec": 7.122
+            },
+            {
+              "text": "3",
+              "startSec": 7.122,
+              "endSec": 7.619
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 426
+    }
+  ],
+  "ctaFooter": "Kalau tiba-tiba dipuja kayak raja gini, lu kuat jaga jadwal nggak? 👇",
+  "watermark": "@andaikanmisalnya",
+  "visualStyle": "A8_ghibli",
+  "defaultVoice": "id-ID-ArdiNeural",
+  "chapter": 2,
+  "targetWomenMilestone": 50,
+  "shadowbanSafe": true,
+  "characterBible": {
+    "presetId": "mc_raka",
+    "stage": "c2_sultan",
+    "artStyle": "ghibli_cel",
+    "anchors": "Same Raka face, neat styled dark hair, confident smirk, tailored navy blazer over grey tee, slim dark trousers, loafers"
+  }
+}

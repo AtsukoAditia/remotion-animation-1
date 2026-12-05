@@ -1,0 +1,1952 @@
+{
+  "seriesTitle": "ANDAIIKAN MATA LU BISA TEMBUS PANDANG?",
+  "partLabel": "ONE-SHOT · CARA KAYA DIAM-DIAM",
+  "ctaText": null,
+  "brandHandle": null,
+  "hudMode": "xray_cuan",
+  "pacing": null,
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultCharacter": "mc_adit",
+  "totalDurationInFrames": 2808,
+  "totalDurationSec": 93.6,
+  "scenes": [
+    {
+      "id": "scene_01_hook_kondisikan",
+      "background": "ghibli_bedroom_morning",
+      "timeBadge": "HARI KE-1 · 07.00",
+      "bgm": "bgm_chill",
+      "hud": {
+        "cuan": "Rp0",
+        "suspicion": 0,
+        "status": "BARU SADAR"
+      },
+      "xrayEffect": {
+        "mode": "eye_pulse_shatter_18plus",
+        "activeFromFrame": 6,
+        "pulseColor": "#38BDF8",
+        "accentColor": "#FACC15",
+        "shatterTriggerFrame": 38
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.32,
+        "panXFrom": 0,
+        "panXTo": 0,
+        "shake": true
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "smirk",
+          "pose": "swipe_reject",
+          "x": 960,
+          "y": 760,
+          "facing": "front",
+          "xrayEyes": true
+        }
+      ],
+      "floatingLabel": {
+        "text": "OTAK DIKONDISIKAN! · MILIARDER DIAM-DIAM",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Andaikan mata lu tembus pandang... jangan dipake ngintip ya, bro!",
+          "tts_engine": "elevenlabs",
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "sfx": "glass_shatter",
+          "sfxVolume": 0.36,
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_01_hook_kondisikan_line_01.mp3",
+          "audioVolume": 0.75,
+          "startFrame": 4,
+          "durationInFrames": 109,
+          "durationSec": 3.553,
+          "words": [
+            {
+              "text": "Andaikan",
+              "startSec": 0.0,
+              "endSec": 0.534
+            },
+            {
+              "text": "mata",
+              "startSec": 0.604,
+              "endSec": 0.824
+            },
+            {
+              "text": "lu",
+              "startSec": 0.894,
+              "endSec": 0.987
+            },
+            {
+              "text": "tembus",
+              "startSec": 1.033,
+              "endSec": 1.312
+            },
+            {
+              "text": "pandang...",
+              "startSec": 1.382,
+              "endSec": 1.858
+            },
+            {
+              "text": "jangan",
+              "startSec": 1.927,
+              "endSec": 2.171
+            },
+            {
+              "text": "dipake",
+              "startSec": 2.218,
+              "endSec": 2.554
+            },
+            {
+              "text": "ngintip",
+              "startSec": 2.577,
+              "endSec": 2.995
+            },
+            {
+              "text": "ya,",
+              "startSec": 3.053,
+              "endSec": 3.135
+            },
+            {
+              "text": "bro!",
+              "startSec": 3.158,
+              "endSec": 3.483
+            }
+          ]
+        },
+        {
+          "text": "Otak kotor dikondisikan dulu! Bukan buat film biru... tapi buat kaya diam-diam, tanpa ketahuan.",
+          "tts_engine": "elevenlabs",
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "pauseBeforeSec": 0.28,
+          "sfx": "cash_ding",
+          "sfxVolume": 0.42,
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_01_hook_kondisikan_line_02.mp3",
+          "audioVolume": 0.8,
+          "startFrame": 121,
+          "durationInFrames": 177,
+          "durationSec": 5.825,
+          "words": [
+            {
+              "text": "Otak",
+              "startSec": 0.0,
+              "endSec": 0.325
+            },
+            {
+              "text": "kotor",
+              "startSec": 0.372,
+              "endSec": 0.685
+            },
+            {
+              "text": "dikondisikan",
+              "startSec": 0.743,
+              "endSec": 1.358
+            },
+            {
+              "text": "dulu!",
+              "startSec": 1.405,
+              "endSec": 1.753
+            },
+            {
+              "text": "Bukan",
+              "startSec": 1.8,
+              "endSec": 2.09
+            },
+            {
+              "text": "buat",
+              "startSec": 2.136,
+              "endSec": 2.31
+            },
+            {
+              "text": "film",
+              "startSec": 2.357,
+              "endSec": 2.577
+            },
+            {
+              "text": "biru...",
+              "startSec": 2.624,
+              "endSec": 2.984
+            },
+            {
+              "text": "tapi",
+              "startSec": 3.03,
+              "endSec": 3.309
+            },
+            {
+              "text": "buat",
+              "startSec": 3.367,
+              "endSec": 3.576
+            },
+            {
+              "text": "kaya",
+              "startSec": 3.634,
+              "endSec": 3.901
+            },
+            {
+              "text": "diam-diam,",
+              "startSec": 3.971,
+              "endSec": 4.632
+            },
+            {
+              "text": "tanpa",
+              "startSec": 4.667,
+              "endSec": 5.016
+            },
+            {
+              "text": "ketahuan.",
+              "startSec": 5.062,
+              "endSec": 5.759
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 309
+    },
+    {
+      "id": "scene_02_cuan_receh",
+      "background": "ghibli_toy_durian_stall",
+      "timeBadge": "MINGGU KE-1 · CUAN RECEH",
+      "bgm": "bgm_chill",
+      "hud": {
+        "cuan": "JUTAAN",
+        "suspicion": 2,
+        "status": "HOKI PARAH"
+      },
+      "xrayEffect": {
+        "mode": "scan_blindbox_gold",
+        "activeFromFrame": 15,
+        "pulseColor": "#38BDF8",
+        "accentColor": "#FACC15",
+        "targetLabel": "SECRET RARE · Rp4,5 JT"
+      },
+      "camera": {
+        "zoomFrom": 1.02,
+        "zoomTo": 1.2,
+        "panXFrom": -28,
+        "panXTo": 24,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "smirk",
+          "pose": "hold_box",
+          "x": 760,
+          "y": 765,
+          "facing": "right",
+          "xrayEyes": true
+        },
+        {
+          "presetId": "npc_dodi",
+          "mood": "shock",
+          "pose": "idle",
+          "x": 1240,
+          "y": 770,
+          "facing": "left",
+          "xrayEyes": false
+        }
+      ],
+      "floatingLabel": {
+        "text": "HOKI PARAH · SECRET RARE!",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Minggu pertama, main receh dulu... Lu beli blind box, gacha kartu langka, sampai pilih duren.",
+          "tts_engine": "elevenlabs",
+          "sfx": "xray_scan",
+          "sfxVolume": 0.45,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_02_cuan_receh_line_01.mp3",
+          "audioVolume": 0.949,
+          "startFrame": 4,
+          "durationInFrames": 162,
+          "durationSec": 5.303,
+          "words": [
+            {
+              "text": "Minggu",
+              "startSec": 0.0,
+              "endSec": 0.29
+            },
+            {
+              "text": "pertama,",
+              "startSec": 0.337,
+              "endSec": 0.836
+            },
+            {
+              "text": "main",
+              "startSec": 0.894,
+              "endSec": 1.091
+            },
+            {
+              "text": "receh",
+              "startSec": 1.173,
+              "endSec": 1.463
+            },
+            {
+              "text": "dulu...",
+              "startSec": 1.498,
+              "endSec": 1.869
+            },
+            {
+              "text": "Lu",
+              "startSec": 1.95,
+              "endSec": 2.067
+            },
+            {
+              "text": "beli",
+              "startSec": 2.125,
+              "endSec": 2.299
+            },
+            {
+              "text": "blind",
+              "startSec": 2.345,
+              "endSec": 2.601
+            },
+            {
+              "text": "box,",
+              "startSec": 2.647,
+              "endSec": 2.879
+            },
+            {
+              "text": "gacha",
+              "startSec": 2.926,
+              "endSec": 3.228
+            },
+            {
+              "text": "kartu",
+              "startSec": 3.274,
+              "endSec": 3.518
+            },
+            {
+              "text": "langka,",
+              "startSec": 3.576,
+              "endSec": 3.947
+            },
+            {
+              "text": "sampai",
+              "startSec": 3.994,
+              "endSec": 4.412
+            },
+            {
+              "text": "pilih",
+              "startSec": 4.458,
+              "endSec": 4.737
+            },
+            {
+              "text": "duren.",
+              "startSec": 4.795,
+              "endSec": 5.248
+            }
+          ]
+        },
+        {
+          "text": "Selalu dapet item secret rare jutaan! Di mata orang... lu cuma dianggap hoki parah.",
+          "tts_engine": "elevenlabs",
+          "pauseBeforeSec": 0.24,
+          "sfx": "ding",
+          "sfxVolume": 0.4,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_02_cuan_receh_line_02.mp3",
+          "audioVolume": 0.938,
+          "startFrame": 173,
+          "durationInFrames": 149,
+          "durationSec": 4.885,
+          "words": [
+            {
+              "text": "Selalu",
+              "startSec": 0.0,
+              "endSec": 0.372
+            },
+            {
+              "text": "dapet",
+              "startSec": 0.418,
+              "endSec": 0.65
+            },
+            {
+              "text": "item",
+              "startSec": 0.72,
+              "endSec": 0.964
+            },
+            {
+              "text": "secret",
+              "startSec": 1.033,
+              "endSec": 1.393
+            },
+            {
+              "text": "rare",
+              "startSec": 1.509,
+              "endSec": 1.73
+            },
+            {
+              "text": "jutaan!",
+              "startSec": 1.765,
+              "endSec": 2.252
+            },
+            {
+              "text": "Di",
+              "startSec": 2.299,
+              "endSec": 2.403
+            },
+            {
+              "text": "mata",
+              "startSec": 2.45,
+              "endSec": 2.647
+            },
+            {
+              "text": "orang...",
+              "startSec": 2.694,
+              "endSec": 3.065
+            },
+            {
+              "text": "lu",
+              "startSec": 3.123,
+              "endSec": 3.216
+            },
+            {
+              "text": "cuma",
+              "startSec": 3.251,
+              "endSec": 3.448
+            },
+            {
+              "text": "dianggap",
+              "startSec": 3.483,
+              "endSec": 3.855
+            },
+            {
+              "text": "hoki",
+              "startSec": 3.924,
+              "endSec": 4.226
+            },
+            {
+              "text": "parah.",
+              "startSec": 4.296,
+              "endSec": 4.83
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 333
+    },
+    {
+      "id": "scene_03_mobil_bekas",
+      "background": "ghibli_used_car_showroom",
+      "timeBadge": "BULAN KE-1 · RAJA MOBIL BEKAS",
+      "bgm": "bgm_chill",
+      "hud": {
+        "cuan": "PULUHAN JUTA",
+        "suspicion": 6,
+        "status": "INSTING DEWA"
+      },
+      "xrayEffect": {
+        "mode": "scan_car_engines",
+        "activeFromFrame": 12,
+        "pulseColor": "#38BDF8",
+        "accentColor": "#EF4444",
+        "leftCarTag": "MESIN RETAK · ZONK!",
+        "rightCarTag": "MESIN SEHAT 100%"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.16,
+        "panXFrom": -35,
+        "panXTo": 35,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "smirk",
+          "pose": "arms_crossed",
+          "x": 960,
+          "y": 775,
+          "facing": "front",
+          "xrayEyes": true
+        }
+      ],
+      "floatingLabel": {
+        "text": "INSTING MONTIR DEWA",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Bulan pertama, naik kelas ke mobil bekas. Tanpa bongkar kap, mata lu langsung scan retakan mesin... dan kabel keropos.",
+          "tts_engine": "elevenlabs",
+          "sfx": "xray_scan",
+          "sfxVolume": 0.45,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_03_mobil_bekas_line_01.mp3",
+          "audioVolume": 1.029,
+          "startFrame": 4,
+          "durationInFrames": 197,
+          "durationSec": 6.478,
+          "words": [
+            {
+              "text": "Bulan",
+              "startSec": 0.0,
+              "endSec": 0.29
+            },
+            {
+              "text": "pertama,",
+              "startSec": 0.337,
+              "endSec": 0.778
+            },
+            {
+              "text": "naik",
+              "startSec": 0.848,
+              "endSec": 1.091
+            },
+            {
+              "text": "kelas",
+              "startSec": 1.115,
+              "endSec": 1.324
+            },
+            {
+              "text": "ke",
+              "startSec": 1.393,
+              "endSec": 1.451
+            },
+            {
+              "text": "mobil",
+              "startSec": 1.498,
+              "endSec": 1.741
+            },
+            {
+              "text": "bekas.",
+              "startSec": 1.788,
+              "endSec": 2.136
+            },
+            {
+              "text": "Tanpa",
+              "startSec": 2.183,
+              "endSec": 2.508
+            },
+            {
+              "text": "bongkar",
+              "startSec": 2.554,
+              "endSec": 2.902
+            },
+            {
+              "text": "kap,",
+              "startSec": 2.972,
+              "endSec": 3.204
+            },
+            {
+              "text": "mata",
+              "startSec": 3.262,
+              "endSec": 3.518
+            },
+            {
+              "text": "lu",
+              "startSec": 3.564,
+              "endSec": 3.657
+            },
+            {
+              "text": "langsung",
+              "startSec": 3.692,
+              "endSec": 4.029
+            },
+            {
+              "text": "scan",
+              "startSec": 4.063,
+              "endSec": 4.249
+            },
+            {
+              "text": "retakan",
+              "startSec": 4.319,
+              "endSec": 4.679
+            },
+            {
+              "text": "mesin...",
+              "startSec": 4.737,
+              "endSec": 5.155
+            },
+            {
+              "text": "dan",
+              "startSec": 5.283,
+              "endSec": 5.445
+            },
+            {
+              "text": "kabel",
+              "startSec": 5.515,
+              "endSec": 5.782
+            },
+            {
+              "text": "keropos.",
+              "startSec": 5.828,
+              "endSec": 6.409
+            }
+          ]
+        },
+        {
+          "text": "Lu borong mobil sehat harga miring, jual lagi untung puluhan juta. Reputasi lu? Insting montir dewa!",
+          "tts_engine": "elevenlabs",
+          "pauseBeforeSec": 0.25,
+          "sfx": "cash_ding",
+          "sfxVolume": 0.42,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_03_mobil_bekas_line_02.mp3",
+          "audioVolume": 0.824,
+          "startFrame": 209,
+          "durationInFrames": 174,
+          "durationSec": 5.721,
+          "words": [
+            {
+              "text": "Lu",
+              "startSec": 0.0,
+              "endSec": 0.163
+            },
+            {
+              "text": "borong",
+              "startSec": 0.221,
+              "endSec": 0.464
+            },
+            {
+              "text": "mobil",
+              "startSec": 0.499,
+              "endSec": 0.789
+            },
+            {
+              "text": "sehat",
+              "startSec": 0.859,
+              "endSec": 1.126
+            },
+            {
+              "text": "harga",
+              "startSec": 1.184,
+              "endSec": 1.428
+            },
+            {
+              "text": "miring,",
+              "startSec": 1.474,
+              "endSec": 1.8
+            },
+            {
+              "text": "jual",
+              "startSec": 1.869,
+              "endSec": 2.113
+            },
+            {
+              "text": "lagi",
+              "startSec": 2.148,
+              "endSec": 2.403
+            },
+            {
+              "text": "untung",
+              "startSec": 2.496,
+              "endSec": 2.798
+            },
+            {
+              "text": "puluhan",
+              "startSec": 2.844,
+              "endSec": 3.135
+            },
+            {
+              "text": "juta.",
+              "startSec": 3.193,
+              "endSec": 3.541
+            },
+            {
+              "text": "Reputasi",
+              "startSec": 3.599,
+              "endSec": 4.133
+            },
+            {
+              "text": "lu?",
+              "startSec": 4.191,
+              "endSec": 4.389
+            },
+            {
+              "text": "Insting",
+              "startSec": 4.447,
+              "endSec": 4.841
+            },
+            {
+              "text": "montir",
+              "startSec": 4.888,
+              "endSec": 5.166
+            },
+            {
+              "text": "dewa!",
+              "startSec": 5.224,
+              "endSec": 5.666
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 394
+    },
+    {
+      "id": "scene_04_lelang_koper",
+      "background": "ghibli_auction_warehouse",
+      "timeBadge": "BULAN KE-3 · KOLAM SULTAN",
+      "bgm": "bgm_chill",
+      "hud": {
+        "cuan": "RATUSAN JUTA",
+        "suspicion": 14,
+        "status": "SULTAN BARU"
+      },
+      "xrayEffect": {
+        "mode": "scan_suitcase_gold_and_pipe",
+        "activeFromFrame": 14,
+        "pulseColor": "#38BDF8",
+        "accentColor": "#FACC15",
+        "targetLabel": "EMAS BATANGAN + JAM KLASIK"
+      },
+      "camera": {
+        "zoomFrom": 1.04,
+        "zoomTo": 1.22,
+        "panXFrom": 24,
+        "panXTo": -24,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "smirk",
+          "pose": "raise_paddle",
+          "x": 740,
+          "y": 765,
+          "facing": "right",
+          "xrayEyes": true
+        }
+      ],
+      "floatingLabel": {
+        "text": "JACKPOT KOPER TUA!",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Bulan ketiga, masuk kolam sultan... lelang gudang, dan koper tak bertuan.",
+          "tts_engine": "elevenlabs",
+          "sfx": "whoosh",
+          "sfxVolume": 0.42,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_04_lelang_koper_line_01.mp3",
+          "audioVolume": 0.75,
+          "startFrame": 4,
+          "durationInFrames": 133,
+          "durationSec": 4.336,
+          "words": [
+            {
+              "text": "Bulan",
+              "startSec": 0.0,
+              "endSec": 0.313
+            },
+            {
+              "text": "ketiga,",
+              "startSec": 0.36,
+              "endSec": 0.813
+            },
+            {
+              "text": "masuk",
+              "startSec": 0.859,
+              "endSec": 1.196
+            },
+            {
+              "text": "kolam",
+              "startSec": 1.231,
+              "endSec": 1.486
+            },
+            {
+              "text": "sultan...",
+              "startSec": 1.544,
+              "endSec": 1.985
+            },
+            {
+              "text": "lelang",
+              "startSec": 2.02,
+              "endSec": 2.299
+            },
+            {
+              "text": "gudang,",
+              "startSec": 2.334,
+              "endSec": 2.728
+            },
+            {
+              "text": "dan",
+              "startSec": 2.763,
+              "endSec": 2.949
+            },
+            {
+              "text": "koper",
+              "startSec": 3.03,
+              "endSec": 3.437
+            },
+            {
+              "text": "tak",
+              "startSec": 3.529,
+              "endSec": 3.657
+            },
+            {
+              "text": "bertuan.",
+              "startSec": 3.704,
+              "endSec": 4.272
+            }
+          ]
+        },
+        {
+          "text": "Sekali lirik, lu langsung tahu mana rumah yang pipanya bocor... dan koper lusuh mana yang nyimpen emas di dalamnya!",
+          "tts_engine": "elevenlabs",
+          "pauseBeforeSec": 0.25,
+          "sfx": "ding",
+          "sfxVolume": 0.4,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_04_lelang_koper_line_02.mp3",
+          "audioVolume": 0.945,
+          "startFrame": 145,
+          "durationInFrames": 198,
+          "durationSec": 6.531,
+          "words": [
+            {
+              "text": "Sekali",
+              "startSec": 0.0,
+              "endSec": 0.383
+            },
+            {
+              "text": "lirik,",
+              "startSec": 0.418,
+              "endSec": 0.731
+            },
+            {
+              "text": "lu",
+              "startSec": 0.778,
+              "endSec": 0.882
+            },
+            {
+              "text": "langsung",
+              "startSec": 0.929,
+              "endSec": 1.254
+            },
+            {
+              "text": "tahu",
+              "startSec": 1.289,
+              "endSec": 1.521
+            },
+            {
+              "text": "mana",
+              "startSec": 1.567,
+              "endSec": 1.811
+            },
+            {
+              "text": "rumah",
+              "startSec": 1.858,
+              "endSec": 2.171
+            },
+            {
+              "text": "yang",
+              "startSec": 2.229,
+              "endSec": 2.368
+            },
+            {
+              "text": "pipanya",
+              "startSec": 2.415,
+              "endSec": 2.856
+            },
+            {
+              "text": "bocor...",
+              "startSec": 2.914,
+              "endSec": 3.402
+            },
+            {
+              "text": "dan",
+              "startSec": 3.471,
+              "endSec": 3.634
+            },
+            {
+              "text": "koper",
+              "startSec": 3.704,
+              "endSec": 3.994
+            },
+            {
+              "text": "lusuh",
+              "startSec": 4.063,
+              "endSec": 4.354
+            },
+            {
+              "text": "mana",
+              "startSec": 4.377,
+              "endSec": 4.621
+            },
+            {
+              "text": "yang",
+              "startSec": 4.679,
+              "endSec": 4.818
+            },
+            {
+              "text": "nyimpen",
+              "startSec": 4.841,
+              "endSec": 5.19
+            },
+            {
+              "text": "emas",
+              "startSec": 5.271,
+              "endSec": 5.584
+            },
+            {
+              "text": "di",
+              "startSec": 5.654,
+              "endSec": 5.724
+            },
+            {
+              "text": "dalamnya!",
+              "startSec": 5.793,
+              "endSec": 6.455
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 354
+    },
+    {
+      "id": "scene_05_detektor_bohong",
+      "background": "ghibli_modern_cafe",
+      "timeBadge": "BULAN KE-6 · ANTI KETIPU",
+      "bgm": "bgm_tense",
+      "hud": {
+        "cuan": "MILIARAN",
+        "suspicion": 18,
+        "status": "DETEKTOR BOHONG"
+      },
+      "xrayEffect": {
+        "mode": "scan_heartbeat_lie",
+        "activeFromFrame": 18,
+        "pulseColor": "#EF4444",
+        "accentColor": "#FCA5A5",
+        "bpmValue": 138,
+        "targetLabel": "138 BPM · BOHONG!"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.24,
+        "panXFrom": 0,
+        "panXTo": 30,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "smirk",
+          "pose": "push_folder",
+          "x": 620,
+          "y": 770,
+          "facing": "right",
+          "xrayEyes": true
+        },
+        {
+          "presetId": "npc_rekan_bisnis",
+          "mood": "worried",
+          "pose": "offer_contract",
+          "shirt": "#1E293B",
+          "x": 1300,
+          "y": 770,
+          "facing": "left",
+          "xrayEyes": false
+        }
+      ],
+      "floatingLabel": {
+        "text": "138 BPM · TERDETEKSI BOHONG!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Tapi jurus paling sakti bukan soal harta... melainkan anti ketipu!",
+          "tts_engine": "elevenlabs",
+          "sfx": "heartbeat_fast",
+          "sfxVolume": 0.48,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_05_detektor_bohong_line_01.mp3",
+          "audioVolume": 1.092,
+          "startFrame": 4,
+          "durationInFrames": 124,
+          "durationSec": 4.049,
+          "words": [
+            {
+              "text": "Tapi",
+              "startSec": 0.0,
+              "endSec": 0.255
+            },
+            {
+              "text": "jurus",
+              "startSec": 0.325,
+              "endSec": 0.569
+            },
+            {
+              "text": "paling",
+              "startSec": 0.615,
+              "endSec": 0.848
+            },
+            {
+              "text": "sakti",
+              "startSec": 0.882,
+              "endSec": 1.138
+            },
+            {
+              "text": "bukan",
+              "startSec": 1.196,
+              "endSec": 1.544
+            },
+            {
+              "text": "soal",
+              "startSec": 1.602,
+              "endSec": 1.858
+            },
+            {
+              "text": "harta...",
+              "startSec": 1.927,
+              "endSec": 2.415
+            },
+            {
+              "text": "melainkan",
+              "startSec": 2.508,
+              "endSec": 2.972
+            },
+            {
+              "text": "anti",
+              "startSec": 3.053,
+              "endSec": 3.309
+            },
+            {
+              "text": "ketipu!",
+              "startSec": 3.344,
+              "endSec": 3.994
+            }
+          ]
+        },
+        {
+          "text": "Dengan fokus ke detak jantung dan pembuluh darah lawan bicara, lu langsung tahu... siapa rekan bisnis yang lagi panik, dan bohongin lu pas negosiasi.",
+          "tts_engine": "elevenlabs",
+          "pauseBeforeSec": 0.28,
+          "sfx": "stamp_slam",
+          "sfxVolume": 0.4,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_05_detektor_bohong_line_02.mp3",
+          "audioVolume": 0.888,
+          "startFrame": 136,
+          "durationInFrames": 242,
+          "durationSec": 7.967,
+          "words": [
+            {
+              "text": "Dengan",
+              "startSec": 0.0,
+              "endSec": 0.279
+            },
+            {
+              "text": "fokus",
+              "startSec": 0.337,
+              "endSec": 0.58
+            },
+            {
+              "text": "ke",
+              "startSec": 0.627,
+              "endSec": 0.685
+            },
+            {
+              "text": "detak",
+              "startSec": 0.731,
+              "endSec": 0.952
+            },
+            {
+              "text": "jantung",
+              "startSec": 1.022,
+              "endSec": 1.416
+            },
+            {
+              "text": "dan",
+              "startSec": 1.463,
+              "endSec": 1.567
+            },
+            {
+              "text": "pembuluh",
+              "startSec": 1.625,
+              "endSec": 1.974
+            },
+            {
+              "text": "darah",
+              "startSec": 1.997,
+              "endSec": 2.252
+            },
+            {
+              "text": "lawan",
+              "startSec": 2.31,
+              "endSec": 2.543
+            },
+            {
+              "text": "bicara,",
+              "startSec": 2.601,
+              "endSec": 3.077
+            },
+            {
+              "text": "lu",
+              "startSec": 3.123,
+              "endSec": 3.216
+            },
+            {
+              "text": "langsung",
+              "startSec": 3.274,
+              "endSec": 3.587
+            },
+            {
+              "text": "tahu...",
+              "startSec": 3.622,
+              "endSec": 4.017
+            },
+            {
+              "text": "siapa",
+              "startSec": 4.145,
+              "endSec": 4.435
+            },
+            {
+              "text": "rekan",
+              "startSec": 4.47,
+              "endSec": 4.69
+            },
+            {
+              "text": "bisnis",
+              "startSec": 4.737,
+              "endSec": 5.039
+            },
+            {
+              "text": "yang",
+              "startSec": 5.108,
+              "endSec": 5.213
+            },
+            {
+              "text": "lagi",
+              "startSec": 5.259,
+              "endSec": 5.445
+            },
+            {
+              "text": "panik,",
+              "startSec": 5.503,
+              "endSec": 5.863
+            },
+            {
+              "text": "dan",
+              "startSec": 5.898,
+              "endSec": 6.049
+            },
+            {
+              "text": "bohongin",
+              "startSec": 6.118,
+              "endSec": 6.502
+            },
+            {
+              "text": "lu",
+              "startSec": 6.571,
+              "endSec": 6.687
+            },
+            {
+              "text": "pas",
+              "startSec": 6.745,
+              "endSec": 6.908
+            },
+            {
+              "text": "negosiasi.",
+              "startSec": 6.978,
+              "endSec": 7.895
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 389
+    },
+    {
+      "id": "scene_06_aturan_emas",
+      "background": "infographic_board",
+      "timeBadge": "ATURAN EMAS ANTI DICIDUK",
+      "bgm": "bgm_tense",
+      "hud": {
+        "cuan": "AMAN",
+        "suspicion": 78,
+        "suspicionEnd": 0,
+        "status": "LOW PROFILE"
+      },
+      "xrayEffect": {
+        "mode": "cctv_alert_cooldown",
+        "activeFromFrame": 0,
+        "pulseColor": "#EF4444",
+        "accentColor": "#4ADE80"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "panXFrom": 0,
+        "panXTo": 0,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "worried",
+          "pose": "point_board",
+          "x": 220,
+          "y": 850,
+          "facing": "right",
+          "xrayEyes": false
+        }
+      ],
+      "infographic": {
+        "title": "ATURAN EMAS · BIAR RAHASIA AMAN SEUMUR HIDUP",
+        "goodTitle": "AMAN SEUMUR HIDUP",
+        "goodItems": [
+          "Menang cukup 70% aja",
+          "Sesekali pura-pura rugi",
+          "Main di aset fisik (mobil & lelang)",
+          "Hidup santai & low profile"
+        ],
+        "badTitle": "AUTO DICIDUK / DICURIGAI",
+        "badItems": [
+          "Menang 100% beruntun",
+          "Masuk kasino / meja poker",
+          "Pamer hoki ekstrem di sosmed",
+          "Buka jasa tebak-tebakan"
+        ]
+      },
+      "floatingLabel": {
+        "text": "JANGAN MENANG 100%!",
+        "color": "danger"
+      },
+      "dialogues": [
+        {
+          "text": "Biar rahasia lu aman seumur hidup, pegang satu aturan emas... jangan pernah menang seratus persen!",
+          "tts_engine": "elevenlabs",
+          "sfx": "alarm_short",
+          "sfxVolume": 0.36,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_06_aturan_emas_line_01.mp3",
+          "audioVolume": 1.038,
+          "startFrame": 4,
+          "durationInFrames": 166,
+          "durationSec": 5.46,
+          "words": [
+            {
+              "text": "Biar",
+              "startSec": 0.0,
+              "endSec": 0.302
+            },
+            {
+              "text": "rahasia",
+              "startSec": 0.36,
+              "endSec": 0.824
+            },
+            {
+              "text": "lu",
+              "startSec": 0.882,
+              "endSec": 1.022
+            },
+            {
+              "text": "aman",
+              "startSec": 1.138,
+              "endSec": 1.498
+            },
+            {
+              "text": "seumur",
+              "startSec": 1.556,
+              "endSec": 1.881
+            },
+            {
+              "text": "hidup,",
+              "startSec": 1.916,
+              "endSec": 2.206
+            },
+            {
+              "text": "pegang",
+              "startSec": 2.241,
+              "endSec": 2.566
+            },
+            {
+              "text": "satu",
+              "startSec": 2.601,
+              "endSec": 2.833
+            },
+            {
+              "text": "aturan",
+              "startSec": 2.879,
+              "endSec": 3.216
+            },
+            {
+              "text": "emas...",
+              "startSec": 3.274,
+              "endSec": 3.657
+            },
+            {
+              "text": "jangan",
+              "startSec": 3.75,
+              "endSec": 3.971
+            },
+            {
+              "text": "pernah",
+              "startSec": 4.017,
+              "endSec": 4.203
+            },
+            {
+              "text": "menang",
+              "startSec": 4.238,
+              "endSec": 4.458
+            },
+            {
+              "text": "seratus",
+              "startSec": 4.493,
+              "endSec": 4.807
+            },
+            {
+              "text": "persen!",
+              "startSec": 4.865,
+              "endSec": 5.387
+            }
+          ]
+        },
+        {
+          "text": "Sengaja rugi sesekali, dan haram masuk kasino... karena bandar langsung curiga, kalau hoki lu nggak masuk akal.",
+          "tts_engine": "elevenlabs",
+          "pauseBeforeSec": 0.25,
+          "sfx": "ding",
+          "sfxVolume": 0.4,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_06_aturan_emas_line_02.mp3",
+          "audioVolume": 1.023,
+          "startFrame": 178,
+          "durationInFrames": 194,
+          "durationSec": 6.374,
+          "words": [
+            {
+              "text": "Sengaja",
+              "startSec": 0.0,
+              "endSec": 0.418
+            },
+            {
+              "text": "rugi",
+              "startSec": 0.441,
+              "endSec": 0.685
+            },
+            {
+              "text": "sesekali,",
+              "startSec": 0.731,
+              "endSec": 1.3
+            },
+            {
+              "text": "dan",
+              "startSec": 1.335,
+              "endSec": 1.498
+            },
+            {
+              "text": "haram",
+              "startSec": 1.579,
+              "endSec": 1.904
+            },
+            {
+              "text": "masuk",
+              "startSec": 1.95,
+              "endSec": 2.264
+            },
+            {
+              "text": "kasino...",
+              "startSec": 2.299,
+              "endSec": 2.868
+            },
+            {
+              "text": "karena",
+              "startSec": 2.891,
+              "endSec": 3.146
+            },
+            {
+              "text": "bandar",
+              "startSec": 3.193,
+              "endSec": 3.471
+            },
+            {
+              "text": "langsung",
+              "startSec": 3.529,
+              "endSec": 3.866
+            },
+            {
+              "text": "curiga,",
+              "startSec": 3.901,
+              "endSec": 4.365
+            },
+            {
+              "text": "kalau",
+              "startSec": 4.423,
+              "endSec": 4.725
+            },
+            {
+              "text": "hoki",
+              "startSec": 4.76,
+              "endSec": 5.074
+            },
+            {
+              "text": "lu",
+              "startSec": 5.143,
+              "endSec": 5.236
+            },
+            {
+              "text": "nggak",
+              "startSec": 5.271,
+              "endSec": 5.48
+            },
+            {
+              "text": "masuk",
+              "startSec": 5.526,
+              "endSec": 5.817
+            },
+            {
+              "text": "akal.",
+              "startSec": 5.898,
+              "endSec": 6.316
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 383
+    },
+    {
+      "id": "scene_07_dilema_moral",
+      "background": "ghibli_warm_dining_room",
+      "timeBadge": "PLOT TWIST · DILEMA MORAL",
+      "bgm": null,
+      "hud": {
+        "cuan": "MILIARAN",
+        "suspicion": 0,
+        "status": "DILEMA MORAL"
+      },
+      "xrayEffect": {
+        "mode": "accidental_lung_shadow",
+        "activeFromFrame": 22,
+        "pulseColor": "#94A3B8",
+        "accentColor": "#EF4444",
+        "targetLabel": "BAYANGAN ANEH TERDETEKSI"
+      },
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.22,
+        "panXFrom": 0,
+        "panXTo": -18,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "shock",
+          "pose": "freeze_spoon",
+          "x": 700,
+          "y": 770,
+          "facing": "right",
+          "xrayEyes": true
+        },
+        {
+          "presetId": "npc_dodi",
+          "mood": "happy",
+          "pose": "eating",
+          "x": 1240,
+          "y": 770,
+          "facing": "left",
+          "xrayEyes": false
+        }
+      ],
+      "floatingLabel": {
+        "text": "HARUS BILANG GIMANA?",
+        "color": "neutral"
+      },
+      "dialogues": [
+        {
+          "text": "Sampai muncul plot twist yang bikin lu terdiam... Lu lihat bayangan aneh, di paru-paru orang yang lu sayang.",
+          "tts_engine": "elevenlabs",
+          "elevenlabs_settings": {
+            "stability": 0.28,
+            "similarity_boost": 0.85,
+            "style": 0.45,
+            "use_speaker_boost": true
+          },
+          "pauseBeforeSec": 0.25,
+          "sfx": "sub_thud",
+          "sfxVolume": 0.52,
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_07_dilema_moral_line_01.mp3",
+          "audioVolume": 1.063,
+          "startFrame": 12,
+          "durationInFrames": 174,
+          "durationSec": 5.721,
+          "words": [
+            {
+              "text": "Sampai",
+              "startSec": 0.0,
+              "endSec": 0.325
+            },
+            {
+              "text": "muncul",
+              "startSec": 0.36,
+              "endSec": 0.673
+            },
+            {
+              "text": "plot",
+              "startSec": 0.72,
+              "endSec": 0.917
+            },
+            {
+              "text": "twist",
+              "startSec": 0.94,
+              "endSec": 1.184
+            },
+            {
+              "text": "yang",
+              "startSec": 1.242,
+              "endSec": 1.382
+            },
+            {
+              "text": "bikin",
+              "startSec": 1.428,
+              "endSec": 1.649
+            },
+            {
+              "text": "lu",
+              "startSec": 1.707,
+              "endSec": 1.765
+            },
+            {
+              "text": "terdiam...",
+              "startSec": 1.811,
+              "endSec": 2.357
+            },
+            {
+              "text": "Lu",
+              "startSec": 2.45,
+              "endSec": 2.577
+            },
+            {
+              "text": "lihat",
+              "startSec": 2.612,
+              "endSec": 2.844
+            },
+            {
+              "text": "bayangan",
+              "startSec": 2.902,
+              "endSec": 3.297
+            },
+            {
+              "text": "aneh,",
+              "startSec": 3.367,
+              "endSec": 3.657
+            },
+            {
+              "text": "di",
+              "startSec": 3.738,
+              "endSec": 3.831
+            },
+            {
+              "text": "paru-paru",
+              "startSec": 3.889,
+              "endSec": 4.342
+            },
+            {
+              "text": "orang",
+              "startSec": 4.389,
+              "endSec": 4.679
+            },
+            {
+              "text": "yang",
+              "startSec": 4.76,
+              "endSec": 4.899
+            },
+            {
+              "text": "lu",
+              "startSec": 4.946,
+              "endSec": 5.027
+            },
+            {
+              "text": "sayang.",
+              "startSec": 5.074,
+              "endSec": 5.666
+            }
+          ]
+        },
+        {
+          "text": "Lu tahu ada bahaya besar... tapi bingung ngomongnya, takut dikira dukun.",
+          "tts_engine": "elevenlabs",
+          "elevenlabs_settings": {
+            "stability": 0.28,
+            "similarity_boost": 0.85,
+            "style": 0.45,
+            "use_speaker_boost": true
+          },
+          "pauseBeforeSec": 0.35,
+          "sfx": null,
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_07_dilema_moral_line_02.mp3",
+          "audioVolume": 0.847,
+          "startFrame": 196,
+          "durationInFrames": 137,
+          "durationSec": 4.467,
+          "words": [
+            {
+              "text": "Lu",
+              "startSec": 0.0,
+              "endSec": 0.139
+            },
+            {
+              "text": "tahu",
+              "startSec": 0.197,
+              "endSec": 0.476
+            },
+            {
+              "text": "ada",
+              "startSec": 0.569,
+              "endSec": 0.778
+            },
+            {
+              "text": "bahaya",
+              "startSec": 0.836,
+              "endSec": 1.126
+            },
+            {
+              "text": "besar...",
+              "startSec": 1.184,
+              "endSec": 1.637
+            },
+            {
+              "text": "tapi",
+              "startSec": 1.66,
+              "endSec": 1.997
+            },
+            {
+              "text": "bingung",
+              "startSec": 2.078,
+              "endSec": 2.485
+            },
+            {
+              "text": "ngomongnya,",
+              "startSec": 2.566,
+              "endSec": 3.158
+            },
+            {
+              "text": "takut",
+              "startSec": 3.228,
+              "endSec": 3.518
+            },
+            {
+              "text": "dikira",
+              "startSec": 3.553,
+              "endSec": 3.855
+            },
+            {
+              "text": "dukun.",
+              "startSec": 3.901,
+              "endSec": 4.412
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 344
+    },
+    {
+      "id": "scene_08_ending_cta",
+      "background": "ghibli_sunset_hill",
+      "timeBadge": "ENDING · SULTAN DIAM-DIAM",
+      "bgm": "bgm_chill",
+      "hud": {
+        "cuan": "SULTAN AMAN",
+        "suspicion": 0,
+        "status": "TERSELAMATKAN"
+      },
+      "xrayEffect": {
+        "mode": "eye_fade_normal",
+        "activeFromFrame": 0,
+        "pulseColor": "#38BDF8",
+        "accentColor": "#FACC15"
+      },
+      "camera": {
+        "zoomFrom": 1.12,
+        "zoomTo": 1.0,
+        "panXFrom": 15,
+        "panXTo": 0,
+        "shake": false
+      },
+      "characters": [
+        {
+          "presetId": "mc_adit",
+          "mood": "happy",
+          "pose": "point_camera",
+          "x": 960,
+          "y": 755,
+          "facing": "front",
+          "xrayEyes": false
+        }
+      ],
+      "floatingLabel": {
+        "text": "CARI CUAN DI MANA? KOMEN!",
+        "color": "gold"
+      },
+      "dialogues": [
+        {
+          "text": "Akhirnya lu sadar... kekuatan ini paling hebat buat kaya diam-diam, sambil nyelamatin orang sekitar.",
+          "tts_engine": "elevenlabs",
+          "sfx": "pop",
+          "sfxVolume": 0.4,
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_08_ending_cta_line_01.mp3",
+          "audioVolume": 0.822,
+          "startFrame": 4,
+          "durationInFrames": 173,
+          "durationSec": 5.695,
+          "words": [
+            {
+              "text": "Akhirnya",
+              "startSec": 0.0,
+              "endSec": 0.43
+            },
+            {
+              "text": "lu",
+              "startSec": 0.464,
+              "endSec": 0.557
+            },
+            {
+              "text": "sadar...",
+              "startSec": 0.604,
+              "endSec": 1.045
+            },
+            {
+              "text": "kekuatan",
+              "startSec": 1.08,
+              "endSec": 1.556
+            },
+            {
+              "text": "ini",
+              "startSec": 1.614,
+              "endSec": 1.765
+            },
+            {
+              "text": "paling",
+              "startSec": 1.811,
+              "endSec": 2.078
+            },
+            {
+              "text": "hebat",
+              "startSec": 2.125,
+              "endSec": 2.461
+            },
+            {
+              "text": "buat",
+              "startSec": 2.531,
+              "endSec": 2.752
+            },
+            {
+              "text": "kaya",
+              "startSec": 2.81,
+              "endSec": 3.03
+            },
+            {
+              "text": "diam-diam,",
+              "startSec": 3.088,
+              "endSec": 3.715
+            },
+            {
+              "text": "sambil",
+              "startSec": 3.75,
+              "endSec": 4.098
+            },
+            {
+              "text": "nyelamatin",
+              "startSec": 4.156,
+              "endSec": 4.656
+            },
+            {
+              "text": "orang",
+              "startSec": 4.725,
+              "endSec": 4.946
+            },
+            {
+              "text": "sekitar.",
+              "startSec": 4.981,
+              "endSec": 5.619
+            }
+          ]
+        },
+        {
+          "text": "Kalau besok mata lu bisa tembus pandang... tempat pertama yang lu datengin buat cuan di mana? Komen di bawah!",
+          "tts_engine": "elevenlabs",
+          "elevenlabs_settings": {
+            "stability": 0.38,
+            "similarity_boost": 0.85,
+            "style": 0.3,
+            "use_speaker_boost": true
+          },
+          "pauseBeforeSec": 0.32,
+          "sfx": "ding",
+          "sfxVolume": 0.42,
+          "audioFile": "generated/audio/oneshot_tembus_pandang/oneshot_tembus_pandang_scene_08_ending_cta_line_02.mp3",
+          "audioVolume": 0.926,
+          "startFrame": 187,
+          "durationInFrames": 174,
+          "durationSec": 5.721,
+          "words": [
+            {
+              "text": "Kalau",
+              "startSec": 0.0,
+              "endSec": 0.337
+            },
+            {
+              "text": "besok",
+              "startSec": 0.383,
+              "endSec": 0.72
+            },
+            {
+              "text": "mata",
+              "startSec": 0.789,
+              "endSec": 0.998
+            },
+            {
+              "text": "lu",
+              "startSec": 1.045,
+              "endSec": 1.126
+            },
+            {
+              "text": "bisa",
+              "startSec": 1.161,
+              "endSec": 1.324
+            },
+            {
+              "text": "tembus",
+              "startSec": 1.37,
+              "endSec": 1.614
+            },
+            {
+              "text": "pandang...",
+              "startSec": 1.683,
+              "endSec": 2.125
+            },
+            {
+              "text": "tempat",
+              "startSec": 2.183,
+              "endSec": 2.45
+            },
+            {
+              "text": "pertama",
+              "startSec": 2.496,
+              "endSec": 2.833
+            },
+            {
+              "text": "yang",
+              "startSec": 2.891,
+              "endSec": 3.03
+            },
+            {
+              "text": "lu",
+              "startSec": 3.077,
+              "endSec": 3.158
+            },
+            {
+              "text": "datengin",
+              "startSec": 3.216,
+              "endSec": 3.634
+            },
+            {
+              "text": "buat",
+              "startSec": 3.68,
+              "endSec": 3.889
+            },
+            {
+              "text": "cuan",
+              "startSec": 3.924,
+              "endSec": 4.18
+            },
+            {
+              "text": "di",
+              "startSec": 4.214,
+              "endSec": 4.272
+            },
+            {
+              "text": "mana?",
+              "startSec": 4.331,
+              "endSec": 4.656
+            },
+            {
+              "text": "Komen",
+              "startSec": 4.702,
+              "endSec": 5.027
+            },
+            {
+              "text": "di",
+              "startSec": 5.074,
+              "endSec": 5.132
+            },
+            {
+              "text": "bawah!",
+              "startSec": 5.19,
+              "endSec": 5.666
+            }
+          ]
+        }
+      ],
+      "durationInFrames": 372
+    }
+  ],
+  "storyId": "oneshot_tembus_pandang",
+  "ctaFooter": "Kalau besok mata lu tembus pandang, cari cuan di mana? Komen 👇",
+  "watermark": "@andaikanmisalnya",
+  "visualStyle": "ghibli_warm_xray",
+  "defaultVoice": "id-ID-ArdiNeural"
+}

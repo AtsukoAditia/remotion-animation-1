@@ -19,33 +19,58 @@ import timelineRaw from './generated/timeline.json';
 import charactersRaw from '../story/characters.json';
 import {
   ActorState,
+  AnyHudState,
   CharacterAppearance,
+  CharacterMood,
+  CharacterPose,
+  CharacterSpec,
+  CharacterStage,
+  DialogueItem,
   DogState,
+  GestureCue,
+  HudMode,
+  HudState,
+  isSnowHud,
+  isWapresHud,
+  isXRayCuanHud,
   SceneItem,
   ShotSpec,
   TimelineData,
+  VoiceDelivery,
 } from './types';
 import { Background3D } from './components/Background3D';
 import { Character3D } from './components/Character3D';
 import {
   AditReusableRig,
   CharacterArtStyle,
+  CharacterLightingPreset,
   GlobalCharacterId,
 } from './components/characters/AditReusableRig';
 import { Dog3D } from './components/Dog3D';
 import { ParticleSystem } from './components/ParticleSystem';
 import { LightingOverlay } from './components/LightingOverlay';
-import { HudStatus } from './components/HudStatus';
+import { computeXRaySuspicion, HudStatus } from './components/HudStatus';
 import { InfographicOverlay } from './components/InfographicOverlay';
 import { OpticalFocusEffect } from './components/OpticalFocusEffect';
 import { KineticSubtitle } from './components/KineticSubtitle';
 import { TimelapseCounter } from './components/TimelapseCounter';
+import { ResolvedXRayActor, XRayOverlay } from './components/XRayOverlay';
+import { computeDynamicCamera } from './utils/dynamicCamera';
 
 const defaultTimeline = timelineRaw as unknown as TimelineData;
 const characters = charactersRaw as unknown as Record<string, CharacterAppearance>;
 
 export type StudioOptions = {
-  characterPreset: 'mc_adit' | 'npc_dodi' | 'mc_elder';
+  characterPreset:
+    | 'mc_adit'
+    | 'mc_raka'
+    | 'npc_dodi'
+    | 'mc_elder'
+    | 'npc_rekan_bisnis'
+    | 'npc_woman_casual'
+    | 'npc_woman_exec'
+    | 'npc_woman_village';
+  rakaStage?: 'auto' | CharacterStage;
   artStyle?: CharacterArtStyle;
   showHud: boolean;
   showSubtitles: boolean;
@@ -58,6 +83,158 @@ export type ChapterVideoProps = StudioOptions & {
 
 export type FullSeriesProps = StudioOptions & {
   timelines?: TimelineData[];
+};
+
+const getMouthOpenScaleForDelivery = (delivery?: VoiceDelivery): number => {
+  switch (delivery) {
+    case 'excited_gamer':
+    case 'panic_rush':
+      return 1.22;
+    case 'confident_smirk':
+    case 'nervous_hook':
+      return 1.06;
+    case 'intimate_warm':
+    case 'exhausted_sigh':
+    case 'calm_reflective':
+      return 0.78;
+    default:
+      return 1.0;
+  }
+};
+
+const normalizeCueToken = (raw: string): string =>
+  raw
+    .toLowerCase()
+    .replace(/[^a-z0-9]/gi, '');
+
+const findCueTriggerSec = (dialogue: DialogueItem, atWord: string): number | null => {
+  if (!dialogue.words || dialogue.words.length === 0) return null;
+  const parts = atWord
+    .split(/\s+/)
+    .map(normalizeCueToken)
+    .filter(Boolean);
+  if (parts.length === 0) return null;
+  const firstPart = parts[0];
+
+  for (let i = 0; i < dialogue.words.length; i++) {
+    const wNorm = normalizeCueToken(dialogue.words[i].text);
+    if (!wNorm) continue;
+    if (wNorm === firstPart || wNorm.includes(firstPart) || firstPart.includes(wNorm)) {
+      if (parts.length === 1) {
+        return dialogue.words[i].startSec;
+      }
+      const windowJoined = dialogue.words
+        .slice(i, i + parts.length)
+        .map((w) => normalizeCueToken(w.text))
+        .join('');
+      const targetJoined = parts.join('');
+      if (windowJoined.includes(targetJoined) || targetJoined.includes(windowJoined)) {
+        return dialogue.words[i].startSec;
+      }
+    }
+  }
+  return null;
+};
+
+interface ResolvedCueState {
+  mood?: CharacterMood;
+  pose?: CharacterPose;
+  prevPose?: CharacterPose;
+  poseBlend: number;
+  headTilt: number;
+  eyeBlink: boolean;
+  bounceY: number;
+}
+
+const resolveGestureCueState = (
+  scene: SceneItem,
+  beatIdx: number,
+  beatLocalSec: number,
+  beatLocalFrame: number,
+  fps: number,
+  baseMood: CharacterMood,
+  basePose: CharacterPose
+): ResolvedCueState => {
+  let carryMood: CharacterMood = baseMood;
+  let carryPose: CharacterPose = basePose;
+  let carryTilt = 0;
+
+  for (let b = 0; b < beatIdx; b++) {
+    const prevCues = scene.dialogues[b]?.gestureCues ?? [];
+    for (const c of prevCues) {
+      if (c.mood) carryMood = c.mood;
+      if (c.pose) carryPose = c.pose;
+      if (c.headTilt !== undefined) carryTilt = c.headTilt;
+    }
+  }
+
+  const activeBeat = scene.dialogues[beatIdx];
+  const cues = activeBeat?.gestureCues ?? [];
+  if (cues.length === 0) {
+    return {
+      mood: carryMood,
+      pose: carryPose,
+      prevPose: undefined,
+      poseBlend: 1,
+      headTilt: carryTilt,
+      eyeBlink: false,
+      bounceY: 0,
+    };
+  }
+
+  const resolvedEntries = cues
+    .map((cue: GestureCue, idx: number) => {
+      const triggerSec =
+        findCueTriggerSec(activeBeat, cue.atWord) ??
+        (idx / Math.max(1, cues.length)) * activeBeat.durationSec;
+      return { cue, triggerSec };
+    })
+    .filter((item) => beatLocalSec >= item.triggerSec - 0.02);
+
+  if (resolvedEntries.length === 0) {
+    return {
+      mood: carryMood,
+      pose: carryPose,
+      prevPose: undefined,
+      poseBlend: 1,
+      headTilt: carryTilt,
+      eyeBlink: false,
+      bounceY: 0,
+    };
+  }
+
+  let prevMood: CharacterMood = carryMood;
+  let prevPose: CharacterPose = carryPose;
+  let prevTilt = carryTilt;
+  for (let i = 0; i < resolvedEntries.length - 1; i++) {
+    const c = resolvedEntries[i].cue;
+    if (c.mood) prevMood = c.mood;
+    if (c.pose) prevPose = c.pose;
+    if (c.headTilt !== undefined) prevTilt = c.headTilt;
+  }
+
+  const latest = resolvedEntries[resolvedEntries.length - 1];
+  const triggerFrame = Math.floor(latest.triggerSec * fps);
+  const framesSince = Math.max(0, beatLocalFrame - triggerFrame);
+  const cueSpring = spring({
+    frame: framesSince,
+    fps,
+    config: { damping: 13, stiffness: 175 },
+  });
+
+  const targetMood = latest.cue.mood ?? prevMood;
+  const targetPose = latest.cue.pose ?? prevPose;
+  const targetTilt = latest.cue.headTilt ?? prevTilt;
+
+  return {
+    mood: targetMood,
+    pose: targetPose,
+    prevPose: targetPose !== prevPose ? prevPose : undefined,
+    poseBlend: targetPose !== prevPose ? cueSpring : 1,
+    headTilt: interpolate(cueSpring, [0, 1], [prevTilt, targetTilt]),
+    eyeBlink: Boolean(latest.cue.eyeBlink) && framesSince >= 0 && framesSince <= 4,
+    bounceY: -Math.sin(Math.min(1, cueSpring) * Math.PI) * 7,
+  };
 };
 
 const getShotFinalValues = (shot: ShotSpec) => {
@@ -79,13 +256,53 @@ const getShotFinalValues = (shot: ShotSpec) => {
   };
 };
 
+const resolveBeatShot = (scene: SceneItem, index: number): ShotSpec => {
+  const beat = scene.dialogues[index];
+  if (beat?.shot) return beat.shot;
+  const cam = scene.camera;
+  if (!cam) {
+    return { zoomFrom: 1, zoomTo: 1, panXFrom: 0, panXTo: 0 };
+  }
+  const zoomFrom = cam.zoomFrom ?? cam.zoom_from ?? 1;
+  const zoomTo = cam.zoomTo ?? cam.zoom_to ?? zoomFrom;
+  const panXFrom = cam.panXFrom ?? cam.pan_x?.[0] ?? 0;
+  const panXTo = cam.panXTo ?? cam.pan_x?.[1] ?? panXFrom;
+  const panYFrom = cam.panYFrom ?? cam.pan_y?.[0] ?? 0;
+  const panYTo = cam.panYTo ?? cam.pan_y?.[1] ?? panYFrom;
+  const totalBeats = Math.max(1, scene.dialogues.length);
+  const t0 = index / totalBeats;
+  const t1 = (index + 1) / totalBeats;
+  const lerpVal = (a: number, b: number, t: number) => a + (b - a) * t;
+  return {
+    zoomFrom: lerpVal(zoomFrom, zoomTo, t0),
+    zoomTo: lerpVal(zoomFrom, zoomTo, t1),
+    panXFrom: lerpVal(panXFrom, panXTo, t0),
+    panXTo: lerpVal(panXFrom, panXTo, t1),
+    panYFrom: lerpVal(panYFrom, panYTo, t0),
+    panYTo: lerpVal(panYFrom, panYTo, t1),
+    shakeIntensity: cam.shakeIntensity ?? (cam.handheld_shake ? cam.handheld_shake * 14 : cam.shake && index === 0 ? 7 : 0),
+  };
+};
+
 const SingleScene: React.FC<{
   scene: SceneItem;
+  prevSceneHud?: AnyHudState;
   options: StudioOptions;
   transitionFrames: number;
   uidPrefix?: string;
-  hudMode?: 'survival' | 'timestop' | 'inflation';
-}> = ({ scene, options, transitionFrames, uidPrefix = '', hudMode = 'survival' }) => {
+  hudMode?: HudMode;
+  visualStyle?: string;
+  nextSceneBgmNull?: boolean;
+}> = ({
+  scene,
+  prevSceneHud,
+  options,
+  transitionFrames,
+  uidPrefix = '',
+  hudMode = 'survival',
+  visualStyle,
+  nextSceneBgmNull = false,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -113,6 +330,7 @@ const SingleScene: React.FC<{
     activeBeat.words.some(
       (w) => beatLocalSec >= w.startSec - 0.02 && beatLocalSec <= w.endSec + 0.025
     );
+  const deliveryMouthScale = getMouthOpenScaleForDelivery(activeBeat.delivery);
 
   // Smooth spring blend between Shot 1 -> Shot 2
   const cutBlend =
@@ -124,27 +342,29 @@ const SingleScene: React.FC<{
           config: { damping: 16, stiffness: 110 },
         });
 
-  const prevFinal = getShotFinalValues(prevBeat.shot);
+  const activeBeatShot = resolveBeatShot(scene, beatIdx);
+  const prevBeatShot = resolveBeatShot(scene, Math.max(0, beatIdx - 1));
+  const prevFinal = getShotFinalValues(prevBeatShot);
 
   // Support optional 2-stage midShot inside a single dialogue beat
-  const midShot = activeBeat.shot.midShot;
+  const midShot = activeBeatShot.midShot;
   let targetZoom: number;
   let targetPanX: number;
   let targetPanY: number;
-  let targetTilt = activeBeat.shot.tiltDeg ?? 0;
-  let targetDof = activeBeat.shot.dofBlurBg ?? 0;
-  let activeShakePow = activeBeat.shot.shakeIntensity ?? 0;
+  let targetTilt = activeBeatShot.tiltDeg ?? 0;
+  let targetDof = activeBeatShot.dofBlurBg ?? 0;
+  let activeShakePow = activeBeatShot.shakeIntensity ?? 0;
   let activeShakeFrame = beatLocalFrame;
 
   if (midShot) {
     const split = midShot.atProgress;
     if (beatProgress < split) {
       const p1 = beatProgress / Math.max(0.01, split);
-      targetZoom = interpolate(p1, [0, 1], [activeBeat.shot.zoomFrom, activeBeat.shot.zoomTo], {
+      targetZoom = interpolate(p1, [0, 1], [activeBeatShot.zoomFrom, activeBeatShot.zoomTo], {
         easing: Easing.inOut(Easing.ease),
       });
-      targetPanX = interpolate(p1, [0, 1], [activeBeat.shot.panXFrom, activeBeat.shot.panXTo]);
-      targetPanY = interpolate(p1, [0, 1], [activeBeat.shot.panYFrom ?? 0, activeBeat.shot.panYTo ?? 0]);
+      targetPanX = interpolate(p1, [0, 1], [activeBeatShot.panXFrom, activeBeatShot.panXTo]);
+      targetPanY = interpolate(p1, [0, 1], [activeBeatShot.panYFrom ?? 0, activeBeatShot.panYTo ?? 0]);
     } else {
       const midStartFrame = Math.floor(split * activeBeat.durationInFrames);
       const midSpring = spring({
@@ -152,15 +372,15 @@ const SingleScene: React.FC<{
         fps,
         config: { damping: 13, stiffness: 190 },
       });
-      targetZoom = interpolate(midSpring, [0, 1], [activeBeat.shot.zoomTo, midShot.zoomTo]);
-      targetPanX = interpolate(midSpring, [0, 1], [activeBeat.shot.panXTo, midShot.panXTo]);
+      targetZoom = interpolate(midSpring, [0, 1], [activeBeatShot.zoomTo, midShot.zoomTo]);
+      targetPanX = interpolate(midSpring, [0, 1], [activeBeatShot.panXTo, midShot.panXTo]);
       targetPanY = interpolate(
         midSpring,
         [0, 1],
-        [activeBeat.shot.panYTo ?? 0, midShot.panYTo ?? activeBeat.shot.panYTo ?? 0]
+        [activeBeatShot.panYTo ?? 0, midShot.panYTo ?? activeBeatShot.panYTo ?? 0]
       );
-      targetTilt = interpolate(midSpring, [0, 1], [activeBeat.shot.tiltDeg ?? 0, midShot.tiltDeg ?? 0]);
-      targetDof = interpolate(midSpring, [0, 1], [activeBeat.shot.dofBlurBg ?? 0, midShot.dofBlurBg ?? 0]);
+      targetTilt = interpolate(midSpring, [0, 1], [activeBeatShot.tiltDeg ?? 0, midShot.tiltDeg ?? 0]);
+      targetDof = interpolate(midSpring, [0, 1], [activeBeatShot.dofBlurBg ?? 0, midShot.dofBlurBg ?? 0]);
       activeShakePow = midShot.shakeIntensity ?? activeShakePow;
       activeShakeFrame = Math.max(0, beatLocalFrame - midStartFrame);
     }
@@ -168,21 +388,30 @@ const SingleScene: React.FC<{
     targetZoom = interpolate(
       beatProgress,
       [0, 1],
-      [activeBeat.shot.zoomFrom, activeBeat.shot.zoomTo],
+      [activeBeatShot.zoomFrom, activeBeatShot.zoomTo],
       { easing: Easing.inOut(Easing.ease) }
     );
-    targetPanX = interpolate(beatProgress, [0, 1], [activeBeat.shot.panXFrom, activeBeat.shot.panXTo]);
+    targetPanX = interpolate(beatProgress, [0, 1], [activeBeatShot.panXFrom, activeBeatShot.panXTo]);
     targetPanY = interpolate(
       beatProgress,
       [0, 1],
-      [activeBeat.shot.panYFrom ?? 0, activeBeat.shot.panYTo ?? 0]
+      [activeBeatShot.panYFrom ?? 0, activeBeatShot.panYTo ?? 0]
     );
   }
 
-  const zoom = interpolate(cutBlend, [0, 1], [prevFinal.zoom, targetZoom]);
+  const hasPresetCamera = Boolean(scene.camera?.type && !activeBeat.shot);
+  const presetCam = hasPresetCamera
+    ? computeDynamicCamera(scene.camera, frame, scene.durationInFrames)
+    : null;
+
+  const zoom = presetCam
+    ? presetCam.zoom
+    : interpolate(cutBlend, [0, 1], [prevFinal.zoom, targetZoom]);
   const panX = interpolate(cutBlend, [0, 1], [prevFinal.panX, targetPanX]);
   const panY = interpolate(cutBlend, [0, 1], [prevFinal.panY, targetPanY]);
-  const tiltDeg = interpolate(cutBlend, [0, 1], [prevFinal.tiltDeg, targetTilt]);
+  const tiltDeg = presetCam
+    ? presetCam.tiltDeg
+    : interpolate(cutBlend, [0, 1], [prevFinal.tiltDeg, targetTilt]);
   const dofBlurBg = interpolate(cutBlend, [0, 1], [prevFinal.dofBlurBg, targetDof]);
 
   // Subtle organic handheld camera breathing + trauma impact shake
@@ -192,8 +421,8 @@ const SingleScene: React.FC<{
   const shakeX = activeShakePow > 0 ? Math.sin(frame * 2.4) * activeShakePow * shakeDecay : 0;
   const shakeY = activeShakePow > 0 ? Math.cos(frame * 2.9) * activeShakePow * 0.8 * shakeDecay : 0;
 
-  const camX = panX + handheldX + shakeX;
-  const camY = panY + handheldY + shakeY;
+  const camX = presetCam ? presetCam.camX : panX + handheldX + shakeX;
+  const camY = presetCam ? presetCam.camY : panY + handheldY + shakeY;
 
   // Apply mid-beat actor changes with smooth spring blend progress
   const baseActor: ActorState | undefined = activeBeat.actor;
@@ -297,7 +526,10 @@ const SingleScene: React.FC<{
           config: { damping: 14, stiffness: 130 },
         })
     : 0;
-  const resolvedHud = activeBeat.hud
+  const resolvedHud: AnyHudState =
+    isXRayCuanHud(scene.hud) || isWapresHud(scene.hud) || isSnowHud(scene.hud)
+      ? scene.hud
+      : activeBeat.hud
     ? {
         age:
           activeBeat.hud.age !== undefined
@@ -315,6 +547,37 @@ const SingleScene: React.FC<{
         power: activeBeat.hud.power ?? scene.hud.power,
         mode: activeBeat.hud.mode ?? scene.hud.mode,
         calmMode: activeBeat.hud.calmMode ?? scene.hud.calmMode,
+        womenCount:
+          activeBeat.hud.womenCount !== undefined
+            ? Math.round(
+                interpolate(
+                  hudJumpProg,
+                  [0, 1],
+                  [scene.hud.womenCount ?? 0, activeBeat.hud.womenCount]
+                )
+              )
+            : scene.hud.womenCount,
+        confidence:
+          activeBeat.hud.confidence !== undefined
+            ? Math.round(
+                interpolate(
+                  hudJumpProg,
+                  [0, 1],
+                  [scene.hud.confidence ?? 0, activeBeat.hud.confidence]
+                )
+              )
+            : scene.hud.confidence,
+        stamina:
+          activeBeat.hud.stamina !== undefined
+            ? Math.round(
+                interpolate(
+                  hudJumpProg,
+                  [0, 1],
+                  [scene.hud.stamina ?? 100, activeBeat.hud.stamina]
+                )
+              )
+            : scene.hud.stamina,
+        statusLabel: activeBeat.hud.statusLabel ?? scene.hud.statusLabel,
       }
     : scene.hud;
 
@@ -453,6 +716,170 @@ const SingleScene: React.FC<{
       : resolvedNpc.y
     : 650;
 
+  // Multi-character support (`scene.characters` / `scene.character`) via Global Reusable Rig
+  const mapSnowMood = (emotion?: string): CharacterMood => {
+    if (!emotion) return 'neutral';
+    if (emotion.includes('smirk_to_worried')) {
+      return beatProgress >= 0.5 ? 'worried' : 'smirk';
+    }
+    if (emotion.includes('panic_to_worried')) {
+      return beatProgress >= 0.45 ? 'worried' : 'panic';
+    }
+    if (emotion === 'shock' || emotion === 'smirk' || emotion === 'worried' || emotion === 'panic' || emotion === 'happy' || emotion === 'disgusted') {
+      return emotion;
+    }
+    return 'neutral';
+  };
+  const rawSceneChars: CharacterSpec[] =
+    scene.characters && scene.characters.length > 0
+      ? scene.characters
+      : scene.character && 'presetId' in scene.character
+      ? [scene.character]
+      : scene.character && 'preset_id' in scene.character
+      ? [
+          {
+            presetId: scene.character.preset_id,
+            artStyle: scene.character.art_style ?? 'ghibli_cel',
+            mood: mapSnowMood(scene.character.emotion),
+            pose: (scene.character.gesture ?? 'idle') as CharacterPose,
+            x: 960,
+            y: 660,
+            scale: 0.92,
+            facing: scene.character.position?.facing ?? 'front',
+          },
+        ]
+      : [];
+  const hasMultiChars = rawSceneChars.length > 0;
+  const resolvedMultiChars = rawSceneChars.map((spec, idx) => {
+    const app = characters[spec.presetId] ?? characters.mc_adit;
+    const isMainSpeaker = spec.presetId === 'mc_adit' || spec.presetId === 'mc_raka' || idx === 0;
+    const view =
+      spec.view ??
+      (spec.facing === 'left' || spec.facing === 'right' ? 'side' : 'front');
+    const facing: 1 | -1 = spec.facing === 'left' || spec.facing === -1 ? -1 : 1;
+    const scale =
+      spec.scale ?? (scene.background === 'infographic_board' ? 0.56 : 0.94);
+    const outfit =
+      spec.outfit ??
+      app.defaultOutfit ??
+      (spec.shirt ? 'business_suit' : undefined);
+    const animX =
+      spec.moveToX !== undefined
+        ? interpolate(moveEase, [0, 1], [spec.x, spec.moveToX])
+        : spec.x;
+    const animY =
+      spec.moveToY !== undefined
+        ? interpolate(moveEase, [0, 1], [spec.y, spec.moveToY])
+        : spec.y;
+
+    const cueState = isMainSpeaker
+      ? resolveGestureCueState(
+          scene,
+          beatIdx,
+          beatLocalSec,
+          beatLocalFrame,
+          fps,
+          spec.mood,
+          spec.pose
+        )
+      : null;
+
+    const actorObj: ActorState = {
+      characterId: spec.presetId,
+      stage: spec.stage,
+      artStyle: spec.artStyle,
+      view,
+      facing,
+      x: animX,
+      y: animY + (cueState?.bounceY ?? 0),
+      scale,
+      mood: cueState?.mood ?? spec.mood,
+      pose: cueState?.pose ?? spec.pose,
+      outfit,
+      shirt: spec.shirt,
+      beard: spec.beard,
+      xrayEyes: spec.xrayEyes,
+      glasses: spec.glasses,
+      lookX: spec.lookX,
+      lookY: spec.lookY,
+      headTilt: (spec.headTilt ?? 0) + (cueState?.headTilt ?? 0),
+      eyeBlink: spec.eyeBlink || Boolean(cueState?.eyeBlink),
+      mouthOpenScale: isMainSpeaker ? deliveryMouthScale : 1.0,
+    };
+    return {
+      presetId: spec.presetId,
+      appearance: app,
+      actor: actorObj,
+      prevPose: cueState?.prevPose,
+      poseBlend: cueState?.poseBlend ?? 1,
+      isMainSpeaker,
+      uidSuffix: `${idx}_${spec.presetId}`,
+    };
+  });
+
+  const primaryMultiChar =
+    resolvedMultiChars.find((c) => c.presetId === 'mc_adit' || c.presetId === 'mc_raka') ??
+    resolvedMultiChars[0];
+  const hasAnyCharacter = hasMultiChars || Boolean(resolvedActor);
+  const badgeAnchorX = primaryMultiChar ? primaryMultiChar.actor.x : currentActorX;
+  const badgeAnchorY = primaryMultiChar ? primaryMultiChar.actor.y : currentActorY;
+  const badgeAnchorScale = primaryMultiChar
+    ? primaryMultiChar.actor.scale ?? 1
+    : resolvedActor?.scale ?? 1;
+
+  const xrayActors: ResolvedXRayActor[] = hasMultiChars
+    ? resolvedMultiChars.map((c) => ({
+        presetId: c.presetId,
+        x: c.actor.x,
+        y: c.actor.y,
+        scale: c.actor.scale ?? 1,
+        view: c.actor.view,
+        facing: c.actor.facing,
+        xrayEyes: c.actor.xrayEyes,
+      }))
+    : resolvedActor
+    ? [
+        {
+          presetId: resolvedActor.characterId ?? options.characterPreset,
+          x: currentActorX,
+          y: currentActorY,
+          scale: resolvedActor.scale ?? 1,
+          view: resolvedActor.view,
+          facing: resolvedActor.facing,
+          xrayEyes: resolvedActor.xrayEyes,
+        },
+      ]
+    : [];
+
+  const liveSuspicion = isXRayCuanHud(resolvedHud)
+    ? computeXRaySuspicion(resolvedHud, frame, scene.durationInFrames)
+    : 0;
+
+  const ghibliLightingPreset: CharacterLightingPreset =
+    scene.background === 'ghibli_sunset_hill' ||
+    scene.background === 'ghibli_monas_sunset_balcony' ||
+    scene.background === 'ghibli_kos_evening_call' ||
+    scene.background === 'ghibli_sunset_apartment' ||
+    scene.background === 'ghibli_penthouse_balcony' ||
+    scene.background === 'ghibli_skyline_lounge' ||
+    scene.background === 'ghibli_city_chase' ||
+    scene.background === 'ghibli_golden_valley' ||
+    scene.background === 'ghibli_sunset_ridge'
+      ? 'sunset_rim'
+      : scene.background === 'ghibli_warm_dining_room' ||
+        scene.background === 'ghibli_pecel_lele_security' ||
+        scene.background === 'ghibli_candlelit_lounge'
+      ? 'top_warm'
+      : 'sunlit_right';
+
+  const effectiveArtStyle: CharacterArtStyle =
+    (visualStyle === 'ghibli_warm_xray' ||
+      visualStyle === 'A8_ghibli' ||
+      primaryMultiChar?.actor.artStyle === 'ghibli_cel') &&
+    (!options.artStyle || options.artStyle === '3d_wannabe')
+      ? 'ghibli_cel'
+      : options.artStyle ?? '3d_wannabe';
+
   const badgePop = spring({ frame: frame - 8, fps, config: { damping: 12, stiffness: 180 } });
   const badgeBeatPop =
     beatIdx >= 1 && (activeBeat.floatingLabel || scene.floatingLabelBeat2)
@@ -484,15 +911,16 @@ const SingleScene: React.FC<{
       )
     : null;
 
+  const sceneBaseTimeBadge = scene.timeBadge ?? '';
   const activeTimeBadge = scene.timeCounter
     ? `TAHUN KE-${Math.round(
         interpolate(timeCounterProg, [0, 1], [scene.timeCounter.fromYear, scene.timeCounter.toYear])
       )}`
     : scene.timelapseCounter && timelapseLiveYear !== null && scene.timelapseCounter.fromYear >= 80
-    ? `TAHUN KE-${timelapseLiveYear}${scene.timeBadge.includes('MALAM') ? ' · MALAM' : ''}`
+    ? `TAHUN KE-${timelapseLiveYear}${sceneBaseTimeBadge.includes('MALAM') ? ' · MALAM' : ''}`
     : beatIdx >= 1 && scene.timeBadgeBeat2
     ? scene.timeBadgeBeat2
-    : scene.timeBadge;
+    : sceneBaseTimeBadge;
 
   // Whip-Pan Blur & Blackout / Shock Cut outgoing overlays
   const framesToEnd = scene.durationInFrames - frame;
@@ -575,6 +1003,7 @@ const SingleScene: React.FC<{
           <Background3D
             type={scene.background}
             layer="far"
+            visualStyle={visualStyle}
             beatIdx={beatIdx}
             beatProgress={beatProgress}
             frozen={worldFrozen}
@@ -598,6 +1027,7 @@ const SingleScene: React.FC<{
             <Background3D
               type={scene.background}
               layer="mid"
+              visualStyle={visualStyle}
               beatIdx={beatIdx}
               beatProgress={beatProgress}
               frozen={worldFrozen}
@@ -644,6 +1074,7 @@ const SingleScene: React.FC<{
           <Background3D
             type={scene.background}
             layer="fore"
+            visualStyle={visualStyle}
             beatIdx={beatIdx}
             beatProgress={beatProgress}
             frozen={worldFrozen}
@@ -739,41 +1170,76 @@ const SingleScene: React.FC<{
           pointerEvents: 'none',
         }}
       >
-        {resolvedActor && (
+        {(hasMultiChars || resolvedActor || scene.xrayEffect) && (
           <svg
             width="1920"
             height="1080"
             viewBox="0 0 1920 1080"
             style={{ filter: heroCyanRim }}
           >
-            <Character3D
-              appearance={appearance}
-              actor={resolvedActor}
-              prevPose={
-                baseActor?.midChange && beatProgress >= baseActor.midChange.atProgress
-                  ? baseActor.pose
-                  : undefined
-              }
-              poseBlend={midBlend}
-              prevAgeStage={prevAgeStage}
-              ageBlend={ageBlend}
-              isTalking={isTalking}
-              talkFrame={beatLocalFrame}
-              beatIdx={beatIdx}
-              beatProgress={beatProgress}
-              rimColor={frozenAmount > 0.2 ? '#38BDF8' : scene.lighting?.rimColor ?? '#FFFFFF'}
-              uid={`${uidPrefix}${scene.id}_mc`}
+            {hasMultiChars
+              ? resolvedMultiChars.map((ch) => (
+                  <AditReusableRig
+                    key={ch.uidSuffix}
+                    characterId={ch.presetId as GlobalCharacterId}
+                    appearance={ch.appearance}
+                    actor={ch.actor}
+                    prevPose={ch.prevPose}
+                    poseBlend={ch.poseBlend}
+                    artStyle={effectiveArtStyle}
+                    lightingPreset={ghibliLightingPreset}
+                    isTalking={ch.isMainSpeaker ? isTalking : false}
+                    talkFrame={beatLocalFrame}
+                    beatIdx={beatIdx}
+                    beatProgress={beatProgress}
+                    rimColor={
+                      frozenAmount > 0.2
+                        ? '#38BDF8'
+                        : scene.lighting?.rimColor ?? undefined
+                    }
+                    uid={`${uidPrefix}${scene.id}_${ch.uidSuffix}`}
+                  />
+                ))
+              : resolvedActor && (
+                  <Character3D
+                    appearance={appearance}
+                    actor={{
+                      ...resolvedActor,
+                      mouthOpenScale: resolvedActor.mouthOpenScale ?? deliveryMouthScale,
+                    }}
+                    prevPose={
+                      baseActor?.midChange && beatProgress >= baseActor.midChange.atProgress
+                        ? baseActor.pose
+                        : undefined
+                    }
+                    poseBlend={midBlend}
+                    prevAgeStage={prevAgeStage}
+                    ageBlend={ageBlend}
+                    isTalking={isTalking}
+                    talkFrame={beatLocalFrame}
+                    beatIdx={beatIdx}
+                    beatProgress={beatProgress}
+                    rimColor={frozenAmount > 0.2 ? '#38BDF8' : scene.lighting?.rimColor ?? '#FFFFFF'}
+                    uid={`${uidPrefix}${scene.id}_mc`}
+                  />
+                )}
+
+            <XRayOverlay
+              effect={scene.xrayEffect}
+              actors={xrayActors}
+              liveSuspicion={liveSuspicion}
+              layerMode="world"
             />
           </svg>
         )}
 
         {/* World-Anchored Floating Badge (Stays locked above head during camera zoom & movement!) */}
-        {activeFloatingLabel && resolvedActor && (
+        {activeFloatingLabel && hasAnyCharacter && (
           <div
             style={{
               position: 'absolute',
-              left: currentActorX,
-              top: currentActorY - 235 * (resolvedActor.scale ?? 1),
+              left: badgeAnchorX,
+              top: badgeAnchorY - 235 * badgeAnchorScale,
               transform: `translate(-50%, -50%) scale(${badgeBeatPop})`,
               backgroundColor: badgeStyleMap[activeFloatingLabel.color].bg,
               border: `3px solid ${badgeStyleMap[activeFloatingLabel.color].border}`,
@@ -897,11 +1363,21 @@ const SingleScene: React.FC<{
       <HudStatus
         timeBadge={activeTimeBadge}
         hud={resolvedHud}
+        prevHud={prevSceneHud}
         hudMode={hudMode}
         inflationHud={resolvedInflationHud}
         isTimeFrozen={worldFrozen}
         enabled={options.showHud && !scene.hideHud}
         beatProgress={beatProgress}
+        sceneDurationInFrames={scene.durationInFrames}
+      />
+
+      {/* SCREEN-SPACE X-RAY WIDGETS (e.g. Scene 6 CCTV Alert Cooldown) */}
+      <XRayOverlay
+        effect={scene.xrayEffect}
+        actors={xrayActors}
+        liveSuspicion={liveSuspicion}
+        layerMode="screen"
       />
 
       {/* CINEMATIC TOP-CENTER TIMELAPSE COUNTER (Part 4 Humanless Phase) */}
@@ -912,7 +1388,7 @@ const SingleScene: React.FC<{
       />
 
       {/* FLOATING BADGE FOR ZERO-CHARACTER SCENES (Part 4 Scenes 5-8) */}
-      {activeFloatingLabel && !resolvedActor && (
+      {activeFloatingLabel && !hasAnyCharacter && (
         <div
           style={{
             position: 'absolute',
@@ -939,7 +1415,11 @@ const SingleScene: React.FC<{
       )}
 
       {/* KINETIC KARAOKE SUBTITLES */}
-      <KineticSubtitle dialogue={isBeatActive ? activeBeat : undefined} enabled={options.showSubtitles} />
+      <KineticSubtitle
+        dialogue={isBeatActive ? activeBeat : undefined}
+        snowSubtitles={scene.subtitles}
+        enabled={options.showSubtitles}
+      />
 
       {/* BLACKOUT CUT / SHOCK CUT OVERLAYS */}
       {blackoutCutOpacity > 0 && (
@@ -1100,61 +1580,79 @@ const SingleScene: React.FC<{
         )
       )}
 
-      {/* AUDIO: SCENE BGM (supports optional hard-cut to bgmBeat2 on Beat 2!) */}
+      {/* AUDIO: SCENE BGM (supports optional hard-cut to bgmBeat2 on Beat 2, and music-drop before bgm === null!) */}
       {scene.bgm &&
-        (scene.bgmBeat2 && scene.dialogues.length > 1 ? (
-          <>
-            <Sequence from={0} durationInFrames={Math.max(1, scene.dialogues[1].startFrame)}>
-              <Audio src={staticFile(`generated/sfx/${scene.bgm}.wav`)} volume={0.26} loop />
-            </Sequence>
-            <Sequence
-              from={scene.dialogues[1].startFrame}
-              durationInFrames={Math.max(1, scene.durationInFrames - scene.dialogues[1].startFrame)}
-            >
+        (() => {
+          const bgmTotalDur = nextSceneBgmNull
+            ? Math.max(1, scene.durationInFrames - transitionFrames)
+            : scene.durationInFrames;
+          if (scene.bgmBeat2 && scene.dialogues.length > 1) {
+            const b2Start = scene.dialogues[1].startFrame;
+            const b1Dur = Math.max(1, Math.min(b2Start, bgmTotalDur));
+            const b2Dur = bgmTotalDur - b2Start;
+            return (
+              <>
+                <Sequence from={0} durationInFrames={b1Dur}>
+                  <Audio src={staticFile(`generated/sfx/${scene.bgm}.wav`)} volume={0.26} loop />
+                </Sequence>
+                {b2Dur > 0 && (
+                  <Sequence from={b2Start} durationInFrames={b2Dur}>
+                    <Audio
+                      src={staticFile(`generated/sfx/${scene.bgmBeat2}.wav`)}
+                      volume={
+                        scene.bgmFadeOut
+                          ? (f) =>
+                              interpolate(
+                                f,
+                                [Math.max(0, b2Dur - 72), Math.max(1, b2Dur - 4)],
+                                [0.26, 0],
+                                { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
+                              )
+                          : 0.26
+                      }
+                      loop
+                    />
+                  </Sequence>
+                )}
+              </>
+            );
+          }
+          return (
+            <Sequence from={0} durationInFrames={bgmTotalDur}>
               <Audio
-                src={staticFile(`generated/sfx/${scene.bgmBeat2}.wav`)}
+                src={staticFile(`generated/sfx/${scene.bgm}.wav`)}
                 volume={
                   scene.bgmFadeOut
                     ? (f) =>
                         interpolate(
                           f,
-                          [
-                            Math.max(0, scene.durationInFrames - scene.dialogues[1].startFrame - 72),
-                            Math.max(1, scene.durationInFrames - scene.dialogues[1].startFrame - 4),
-                          ],
-                          [0.26, 0],
+                          [Math.max(0, bgmTotalDur - 72), Math.max(1, bgmTotalDur - 4)],
+                          [visualStyle === 'ghibli_warm_xray' ? 0.16 : 0.26, 0],
                           { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
                         )
+                    : visualStyle === 'ghibli_warm_xray'
+                    ? 0.16
                     : 0.26
                 }
                 loop
               />
             </Sequence>
-          </>
-        ) : (
-          <Audio
-            src={staticFile(`generated/sfx/${scene.bgm}.wav`)}
-            volume={
-              scene.bgmFadeOut
-                ? (f) =>
-                    interpolate(
-                      f,
-                      [Math.max(0, scene.durationInFrames - 72), Math.max(1, scene.durationInFrames - 4)],
-                      [0.26, 0],
-                      { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
-                    )
-                : 0.26
-            }
-            loop
-          />
-        ))}
+          );
+        })()}
 
       {/* AUDIO: VOICEOVER + PRIMARY SFX + MULTI-BEAT SFX EVENTS */}
       {scene.dialogues.map((dlg, idx) => (
         <React.Fragment key={idx}>
           <Sequence from={dlg.startFrame} durationInFrames={dlg.durationInFrames}>
-            {dlg.audioFile ? <Audio src={staticFile(dlg.audioFile)} volume={1.0} /> : null}
-            {dlg.sfx ? <Audio src={staticFile(`generated/sfx/${dlg.sfx}.wav`)} volume={0.65} /> : null}
+            {dlg.audioFile ? (
+              <Audio src={staticFile(dlg.audioFile)} volume={dlg.audioVolume ?? 1.0} />
+            ) : null}
+            {dlg.sfx ? (
+              <Audio
+                src={staticFile(`generated/sfx/${dlg.sfx}.wav`)}
+                volume={dlg.sfxVolume ?? (visualStyle === 'ghibli_warm_xray' ? 0.42 : 0.65)}
+              />
+            ) : null}
           </Sequence>
           {dlg.sfxEvents?.map((evt, eIdx) => {
             const offset =
@@ -1204,7 +1702,8 @@ interface TimelineEntry {
   uidPrefix: string;
   scene: SceneItem;
   defaultTFrames: number;
-  hudMode?: 'survival' | 'timestop' | 'inflation';
+  hudMode?: HudMode;
+  visualStyle?: string;
 }
 
 const buildSingleTimelineEntries = (tl: TimelineData, partIdx: number): TimelineEntry[] =>
@@ -1214,6 +1713,7 @@ const buildSingleTimelineEntries = (tl: TimelineData, partIdx: number): Timeline
     scene,
     defaultTFrames: tl.transitionFrames ?? 12,
     hudMode: tl.hudMode ?? 'survival',
+    visualStyle: tl.visualStyle,
   }));
 
 const buildTimelineEntries = (timelines: TimelineData[]): TimelineEntry[] =>
@@ -1372,16 +1872,22 @@ const SceneTimelineSeries: React.FC<{ entries: TimelineEntry[]; options: StudioO
           const { scene, defaultTFrames, key, uidPrefix } = entry;
           const tFrames = scene.transitionFrames ?? defaultTFrames;
           const dir = scene.transitionDirection ?? 'from-right';
+          const prevEntry = idx > 0 ? entries[idx - 1] : undefined;
+          const nextEntry = entries[idx + 1];
+          const nextSceneBgmNull = Boolean(nextEntry && nextEntry.scene.bgm === null);
 
           return (
             <React.Fragment key={key}>
               <TransitionSeries.Sequence durationInFrames={scene.durationInFrames}>
                 <SingleScene
                   scene={scene}
+                  prevSceneHud={prevEntry?.scene.hud}
                   options={options}
                   transitionFrames={tFrames}
                   uidPrefix={uidPrefix}
                   hudMode={entry.hudMode}
+                  visualStyle={entry.visualStyle}
+                  nextSceneBgmNull={nextSceneBgmNull}
                 />
               </TransitionSeries.Sequence>
               {idx < entries.length - 1 &&
@@ -1459,11 +1965,18 @@ export const TikTok9x16: React.FC<ChapterVideoProps> = ({
   ...options
 }) => {
   const tl = propTimeline ?? defaultTimeline;
+  const isXRayGhibli = tl.visualStyle === 'ghibli_warm_xray';
+  const isA8Ghibli = tl.visualStyle === 'A8_ghibli';
+  const isGhibliFrame = isXRayGhibli || isA8Ghibli;
 
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: '#050507',
+        background: isA8Ghibli
+          ? 'radial-gradient(circle at 50% 48%, #1E3A5F 0%, #0F172A 68%, #070B14 100%)'
+          : isXRayGhibli
+          ? 'radial-gradient(circle at 50% 48%, #0F172A 0%, #090D16 68%, #020617 100%)'
+          : '#050507',
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
@@ -1476,15 +1989,26 @@ export const TikTok9x16: React.FC<ChapterVideoProps> = ({
         <div
           style={{
             display: 'inline-block',
-            background: 'linear-gradient(135deg, #EF4444, #B91C1C)',
-            color: '#FFFFFF',
+            background: isA8Ghibli
+              ? 'linear-gradient(135deg, #1D4ED8, #0F172A)'
+              : isXRayGhibli
+              ? 'linear-gradient(135deg, #0284C7, #0F172A)'
+              : 'linear-gradient(135deg, #EF4444, #B91C1C)',
+            border: isA8Ghibli
+              ? '2px solid #FDE68A'
+              : isXRayGhibli
+              ? '2px solid #38BDF8'
+              : undefined,
+            color: isGhibliFrame ? '#FACC15' : '#FFFFFF',
             padding: '10px 28px',
             borderRadius: 999,
             fontSize: 30,
             fontWeight: 900,
             letterSpacing: 1.5,
             marginBottom: 24,
-            boxShadow: '0 8px 24px rgba(220,38,38,0.45)',
+            boxShadow: isGhibliFrame
+              ? '0 8px 26px rgba(56,189,248,0.32)'
+              : '0 8px 24px rgba(220,38,38,0.45)',
           }}
         >
           {tl.partLabel}
@@ -1509,9 +2033,11 @@ export const TikTok9x16: React.FC<ChapterVideoProps> = ({
           height: 608,
           overflow: 'hidden',
           position: 'relative',
-          borderTop: '4px solid #1E293B',
-          borderBottom: '4px solid #1E293B',
-          boxShadow: '0 0 60px rgba(0,0,0,0.9)',
+          borderTop: isGhibliFrame ? '4px solid #38BDF8' : '4px solid #1E293B',
+          borderBottom: isGhibliFrame ? '4px solid #FACC15' : '4px solid #1E293B',
+          boxShadow: isGhibliFrame
+            ? '0 0 60px rgba(56,189,248,0.22)'
+            : '0 0 60px rgba(0,0,0,0.9)',
         }}
       >
         <div
@@ -1538,7 +2064,7 @@ export const TikTok9x16: React.FC<ChapterVideoProps> = ({
             pointerEvents: 'none',
           }}
         >
-          {tl.brandHandle ?? '@andaikanmisalnya'}
+          {tl.watermark ?? tl.brandHandle ?? '@andaikanmisalnya'}
         </div>
       </div>
 
@@ -1554,7 +2080,7 @@ export const TikTok9x16: React.FC<ChapterVideoProps> = ({
           fontWeight: 800,
         }}
       >
-        {tl.ctaText ?? 'Tahan berapa hari lu kalau dunia kosong? Tulis di komentar 👇'}
+        {tl.ctaFooter ?? tl.ctaText ?? 'Tahan berapa hari lu kalau dunia kosong? Tulis di komentar 👇'}
       </div>
     </AbsoluteFill>
   );
@@ -1566,6 +2092,7 @@ export const TikTok9x16: React.FC<ChapterVideoProps> = ({
  */
 export const CharacterShowcase: React.FC<StudioOptions> = ({
   characterPreset,
+  rakaStage = 'auto',
   artStyle = 'ghibli_cel',
 }) => {
   const frame = useCurrentFrame();
@@ -1573,6 +2100,26 @@ export const CharacterShowcase: React.FC<StudioOptions> = ({
   const appearance = characters[charId] ?? characters.mc_adit;
   const moods = ['neutral', 'happy', 'shock', 'worried', 'disgusted', 'smirk', 'panic'] as const;
   const mood = moods[Math.floor(frame / 25) % moods.length];
+  const rakaStages: CharacterStage[] = [
+    'c1_gamer',
+    'c2_sultan',
+    'c3_overwhelmed',
+    'c4_philosopher',
+  ];
+  const resolvedRakaStage: CharacterStage | undefined =
+    charId === 'mc_raka'
+      ? rakaStage === 'auto'
+        ? rakaStages[Math.floor(frame / 44) % rakaStages.length]
+        : rakaStage
+      : undefined;
+  const showcasePose =
+    resolvedRakaStage === 'c1_gamer'
+      ? 'phone'
+      : resolvedRakaStage === 'c3_overwhelmed'
+      ? 'sigh_slouch'
+      : resolvedRakaStage === 'c4_philosopher'
+      ? 'hold_cup'
+      : 'idle';
 
   const bgGradient =
     artStyle === 'ghibli_cel'
@@ -1603,7 +2150,8 @@ export const CharacterShowcase: React.FC<StudioOptions> = ({
           textShadow: artStyle === 'neutral' ? 'none' : '0 3px 10px rgba(15, 23, 42, 0.45)',
         }}
       >
-        {appearance.displayName} · STYLE:{' '}
+        {appearance.displayName}
+        {resolvedRakaStage ? ` · STAGE: ${resolvedRakaStage.toUpperCase()}` : ''} · STYLE:{' '}
         <span style={{ color: accentColor }}>{artStyle.toUpperCase()}</span> · EMOSI:{' '}
         <span style={{ color: accentColor }}>{mood.toUpperCase()}</span>
       </div>
@@ -1626,7 +2174,16 @@ export const CharacterShowcase: React.FC<StudioOptions> = ({
           characterId={charId}
           artStyle={artStyle}
           lightingPreset={artStyle === 'ghibli_cel' ? 'sunlit_right' : 'neutral'}
-          actor={{ view: 'front', facing: 1, x: 460, y: 600, scale: 1.15, mood, pose: 'idle' }}
+          actor={{
+            view: 'front',
+            facing: 1,
+            x: 460,
+            y: 600,
+            scale: 1.15,
+            mood,
+            pose: showcasePose,
+            stage: resolvedRakaStage,
+          }}
           isTalking={true}
           talkFrame={frame}
           uid="show_front"
@@ -1635,7 +2192,16 @@ export const CharacterShowcase: React.FC<StudioOptions> = ({
           characterId={charId}
           artStyle={artStyle}
           lightingPreset={artStyle === 'ghibli_cel' ? 'sunlit_right' : 'neutral'}
-          actor={{ view: 'side', facing: 1, x: 960, y: 600, scale: 1.15, mood, pose: 'walk' }}
+          actor={{
+            view: 'side',
+            facing: 1,
+            x: 960,
+            y: 600,
+            scale: 1.15,
+            mood,
+            pose: 'walk',
+            stage: resolvedRakaStage,
+          }}
           isTalking={true}
           talkFrame={frame}
           uid="show_side"
@@ -1644,7 +2210,16 @@ export const CharacterShowcase: React.FC<StudioOptions> = ({
           characterId={charId}
           artStyle={artStyle}
           lightingPreset={artStyle === 'ghibli_cel' ? 'sunlit_right' : 'neutral'}
-          actor={{ view: 'back', facing: 1, x: 1460, y: 600, scale: 1.15, mood, pose: 'celebrate' }}
+          actor={{
+            view: 'back',
+            facing: 1,
+            x: 1460,
+            y: 600,
+            scale: 1.15,
+            mood,
+            pose: 'celebrate',
+            stage: resolvedRakaStage,
+          }}
           isTalking={false}
           talkFrame={frame}
           uid="show_back"

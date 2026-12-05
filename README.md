@@ -22,3 +22,14 @@ npm run render:showcase  # out/character_showcase.mp4 (Test MC & NPC)
 Buka 2 terminal terpisah:
 - Terminal 1: `npm run dev`
 - Terminal 2: `npm run watch:story`
+
+## Hybrid TTS: ElevenLabs + Edge-TTS (Hemat Kuota)
+Pipeline mendukung mode hybrid per segmen dialog di `story/*.json` lewat properti `"tts_engine": "elevenlabs"` atau `"edge"` (default `"edge"`).
+
+Setelah `git pull` di mesin lain (**MacBook Pro M1** atau **Windows PC kantor**):
+1. Salin `.env.example` menjadi `.env`:
+   - macOS/Linux: `cp .env.example .env`
+   - Windows (PowerShell): `Copy-Item .env.example .env`
+2. Buka `.env` dan isi `ELEVENLABS_API_KEY=<api_key_anda>`.
+   - `ELEVENLABS_VOICE_ID=` boleh dikosongkan; skrip otomatis mencari voice `"Misskiners"` via API.
+3. File `.env` sudah masuk `.gitignore` sehingga aman dan tidak akan ter-commit ke GitHub.

@@ -223,7 +223,7 @@ const computePoseKinematics = (
     leftForearmRot = 6;
     rightArmRot = -126 - shake;
     rightForearmRot = -96;
-  } else if (p === 'phone_check') {
+  } else if (p === 'phone_check' || p === 'phone') {
     leftArmRot = 12;
     rightArmRot = -52 + Math.sin(frame * 0.12) * 3;
     rightForearmRot = -62;
@@ -427,6 +427,114 @@ const computePoseKinematics = (
     leftForearmRot = -76;
     rightArmRot = -28 - shiver;
     rightForearmRot = 76;
+  } else if (p === 'swipe_reject') {
+    const sweep = Math.sin(frame * 0.25) * 14;
+    leftArmRot = 18;
+    leftForearmRot = -36;
+    rightArmRot = -76 + sweep;
+    rightForearmRot = -34 + sweep * 0.7;
+  } else if (p === 'hold_box') {
+    leftArmRot = 36;
+    leftForearmRot = -74;
+    rightArmRot = -36;
+    rightForearmRot = 74;
+  } else if (p === 'arms_crossed') {
+    leftArmRot = 32;
+    leftForearmRot = -96;
+    rightArmRot = -32;
+    rightForearmRot = 96;
+  } else if (p === 'raise_paddle') {
+    const bidWave = Math.sin(frame * 0.14) * 5;
+    leftArmRot = 16;
+    leftForearmRot = -24;
+    rightArmRot = -148 + bidWave;
+    rightForearmRot = -16;
+  } else if (p === 'push_folder') {
+    leftArmRot = 20;
+    leftForearmRot = -32;
+    rightArmRot = -52;
+    rightForearmRot = -36;
+  } else if (p === 'offer_contract') {
+    const nod = Math.sin(frame * 0.15) * 3;
+    leftArmRot = 42 + nod;
+    leftForearmRot = -54;
+    rightArmRot = -44 - nod;
+    rightForearmRot = 52;
+  } else if (p === 'point_board') {
+    leftArmRot = 18;
+    leftForearmRot = -22;
+    rightArmRot = -102 + Math.sin(frame * 0.16) * 5;
+    rightForearmRot = -22;
+  } else if (p === 'freeze_spoon') {
+    leftArmRot = 20;
+    leftForearmRot = -40;
+    rightArmRot = -54;
+    rightForearmRot = -82;
+  } else if (p === 'eating') {
+    const scoop = Math.sin(frame * 0.18) * 14;
+    leftArmRot = 18;
+    leftForearmRot = -36;
+    rightArmRot = -48;
+    rightForearmRot = -88 + scoop;
+  } else if (p === 'lean_forward') {
+    leftArmRot = 24;
+    leftForearmRot = -42;
+    rightArmRot = -24;
+    rightForearmRot = 42;
+  } else if (p === 'sigh_slouch') {
+    const sighDrop = Math.sin(frame * 0.12) * 2.5;
+    leftArmRot = 8;
+    leftForearmRot = -10 + sighDrop;
+    rightArmRot = -8;
+    rightForearmRot = 10 - sighDrop;
+  } else if (p === 'hold_cup') {
+    leftArmRot = 22;
+    leftForearmRot = -58;
+    rightArmRot = -38;
+    rightForearmRot = -70;
+  } else if (p === 'show_ktp') {
+    leftArmRot = 14;
+    leftForearmRot = -18;
+    rightArmRot = -74 + Math.sin(frame * 0.14) * 3;
+    rightForearmRot = -38;
+  } else if (p === 'phone_choice') {
+    leftArmRot = 36 + Math.sin(frame * 0.16) * 4;
+    leftForearmRot = -52;
+    rightArmRot = -56 + Math.sin(frame * 0.24) * 2.5;
+    rightForearmRot = -58;
+  } else if (p === 'look_up_shield_head') {
+    const tremor = Math.sin(frame * 0.55) * 4;
+    leftArmRot = 148 + tremor;
+    leftForearmRot = 88;
+    rightArmRot = -148 - tremor;
+    rightForearmRot = -88;
+  } else if (p === 'hold_phone_selfie_then_shiver_hug') {
+    const isShiverPhase = beatProgress >= 0.5;
+    const blend = isShiverPhase ? Math.min(1, (beatProgress - 0.5) * 5) : 0;
+    const shiver = isShiverPhase ? Math.sin(frame * 1.4) * 3.5 : 0;
+    leftArmRot = interpolate(blend, [0, 1], [24, 54 + shiver]);
+    leftForearmRot = interpolate(blend, [0, 1], [-46, -112]);
+    rightArmRot = interpolate(blend, [0, 1], [-110, -54 - shiver]);
+    rightForearmRot = interpolate(blend, [0, 1], [-48, 112]);
+  } else if (p === 'wrapped_in_blanket_check_dead_phone') {
+    const shiver = Math.sin(frame * 0.85) * 2.2;
+    leftArmRot = 38 + shiver;
+    leftForearmRot = -88;
+    rightArmRot = -52 + Math.sin(frame * 0.2) * 2.5;
+    rightForearmRot = -64;
+  } else if (p === 'twist_frozen_faucet_frustrated') {
+    const jerk = Math.sin(frame * 0.65) * 14 + Math.cos(frame * 1.45) * 6;
+    leftArmRot = 24;
+    leftForearmRot = -42;
+    rightArmRot = -72 + jerk;
+    rightForearmRot = -34 + jerk * 0.6;
+  } else if (p === 'sling_backpack_point_camera') {
+    const isPointing = beatProgress >= 0.48;
+    const pBlend = isPointing ? Math.min(1, (beatProgress - 0.48) * 5) : 0;
+    leftArmRot = 22;
+    leftForearmRot = -48;
+    rightArmRot = interpolate(pBlend, [0, 1], [-34, -84]);
+    rightForearmRot = interpolate(pBlend, [0, 1], [-56, -12]);
   }
 
   const bedTilt = p === 'wake_shock_bed' ? interpolate(wakeSpring, [0, 1], [-72, 2]) : 0;
@@ -467,6 +575,12 @@ const computePoseKinematics = (
       ? -5.5
       : p === 'celebrate' || p === 'flex_healthy' || p === 'thumbs_up'
       ? -2.5
+      : p === 'lean_forward'
+      ? 9.0
+      : p === 'sigh_slouch'
+      ? 7.5
+      : p === 'hold_cup'
+      ? 2.0
       : bedTilt + Math.sin(frame * 0.05) * 1.0;
 
   return {
@@ -541,9 +655,49 @@ export const Character3D: React.FC<Character3DProps> = ({
   const resolvedSkinMid = lerpHex(appearance.skinMid, '#CE9B7D', elderFactor);
   const resolvedSkinShadow = lerpHex(appearance.skinShadow, '#A37054', elderFactor);
 
-  const defaultOutfit = isPrime32 ? 'outdoor_vest' : isElderStage ? 'elder_cardigan' : 'casual_hoodie';
+  const rakaStage = actor.stage ?? appearance.defaultStage;
+  const isRaka = appearance.id === 'mc_raka' || Boolean(rakaStage);
+  const isFemale = appearance.gender === 'female';
+
+  const stageOutfit =
+    rakaStage === 'c1_gamer'
+      ? 'raka_gamer'
+      : rakaStage === 'c2_sultan'
+      ? 'raka_sultan'
+      : rakaStage === 'c3_overwhelmed'
+      ? 'raka_overwhelmed'
+      : rakaStage === 'c4_philosopher'
+      ? 'raka_philosopher'
+      : undefined;
+
+  const defaultOutfit = stageOutfit
+    ? stageOutfit
+    : isPrime32
+    ? 'outdoor_vest'
+    : isElderStage
+    ? 'elder_cardigan'
+    : appearance.defaultOutfit ?? (actor.shirt ? 'business_suit' : 'casual_hoodie');
   const outfit = actor.outfit ?? defaultOutfit;
   const pose = actor.pose;
+  const suitBaseColor = actor.shirt ?? appearance.hoodieMid ?? '#1E293B';
+  const tieColor = appearance.tieColor ?? '#DC2626';
+  const resolvedHairStyle =
+    rakaStage === 'c2_sultan'
+      ? 'slick_back'
+      : rakaStage === 'c1_gamer' || rakaStage === 'c3_overwhelmed'
+      ? 'curtain_bangs'
+      : rakaStage === 'c4_philosopher'
+      ? 'messy_asian'
+      : appearance.hairStyle;
+  const eyeBagOpacity =
+    rakaStage === 'c3_overwhelmed'
+      ? 0.46
+      : rakaStage === 'c1_gamer'
+      ? 0.24
+      : pose === 'hallucinate_head' || pose === 'hold_medicine'
+      ? 0.34
+      : 0;
+  const stageSlump = rakaStage === 'c3_overwhelmed' ? 4.5 : 0;
 
   // Entrance motion (smooth spring)
   let entranceX = 0;
@@ -603,6 +757,8 @@ export const Character3D: React.FC<Character3DProps> = ({
       : pose === 'cautious_retreat'
       ? 0.24
       : 0.32;
+  const isShiveringWinter =
+    pose === 'hold_phone_selfie_then_shiver_hug' && beatProgress >= 0.5;
   const isPanicking =
     pose === 'panic' || pose === 'car_panic' || pose === 'hallucinate_head' || actor.mood === 'panic';
   const breathe = Math.sin(frame * 0.085);
@@ -613,8 +769,16 @@ export const Character3D: React.FC<Character3DProps> = ({
       (pose === 'rush_dress' ? -14 : pose === 'hold_handrail' || pose === 'walk_cane' ? -3.5 : -10)
     : bikeBob;
   const talkBounce = effectiveIsTalking && !isAsleepInBed ? (0.5 - 0.5 * Math.cos(effectiveTalkFrame * 0.42)) * -3.0 : 0;
-  const panicTremorX = isPanicking ? Math.sin(frame * 0.85) * 1.4 : 0;
-  const panicTremorY = isPanicking ? Math.cos(frame * 1.05) * 1.0 : 0;
+  const panicTremorX = isShiveringWinter
+    ? Math.sin(frame * 1.4) * 2.4
+    : isPanicking
+    ? Math.sin(frame * 0.85) * 1.4
+    : 0;
+  const panicTremorY = isShiveringWinter
+    ? Math.cos(frame * 1.65) * 1.4
+    : isPanicking
+    ? Math.cos(frame * 1.05) * 1.0
+    : 0;
 
   // Squash & Stretch
   let squashX = 1;
@@ -703,7 +867,9 @@ export const Character3D: React.FC<Character3DProps> = ({
     (actor.mood === 'worried' ? 3.5 : 0) +
     (pose === 'confused_shrug' ? 7 : 0) +
     (pose === 'read_book' || pose === 'inspect_fuel' || pose === 'inspect_can' ? 5 : 0) +
-    (pose === 'look_around' ? lookAroundSweep * 6 : 0);
+    (pose === 'sigh_slouch' ? 6 : 0) +
+    (pose === 'look_around' ? lookAroundSweep * 6 : 0) +
+    (actor.headTilt ?? 0);
 
   const stringSway = Math.sin(frame * 0.15) * 3.5 + walkCycle * 8 + (pose === 'rush_dress' ? -7 : 0);
   const hairBounce = isMoving
@@ -716,7 +882,8 @@ export const Character3D: React.FC<Character3DProps> = ({
   const blinkCycle = frame % 112;
   const isBlinking =
     !frozen &&
-    (isAsleepInBed ||
+    (Boolean(actor.eyeBlink) ||
+      isAsleepInBed ||
       isPeacefulClosed ||
       (actor.mood !== 'shock' &&
         actor.mood !== 'panic' &&
@@ -725,7 +892,8 @@ export const Character3D: React.FC<Character3DProps> = ({
 
   // Continuous smooth mouth kinematics (STRICTLY gated by isTalking!)
   const voiceActive = effectiveIsTalking && !isAsleepInBed;
-  const mouthOpen = voiceActive ? 0.24 + 0.76 * Math.abs(Math.sin(effectiveTalkFrame * 0.66)) : 0;
+  const mouthOpenScale = actor.mouthOpenScale ?? 1.0;
+  const mouthOpen = voiceActive ? (0.24 + 0.76 * Math.abs(Math.sin(effectiveTalkFrame * 0.66))) * mouthOpenScale : 0;
   const mouthRx = voiceActive ? 10.5 + 5.0 * (0.5 + 0.5 * Math.cos(effectiveTalkFrame * 0.42)) : 0;
   const mouthRy = voiceActive ? 2.2 + mouthOpen * 9.5 : 0;
 
@@ -773,10 +941,14 @@ export const Character3D: React.FC<Character3DProps> = ({
   const leftLegRot = interpolate(poseBlend, [0, 1], [prevKin.leftLegRot, targetKin.leftLegRot]);
   const rightLegRot = interpolate(poseBlend, [0, 1], [prevKin.rightLegRot, targetKin.rightLegRot]);
   const baseBodyLean = interpolate(poseBlend, [0, 1], [prevKin.bodyLean, targetKin.bodyLean]);
-  const bodyLean = pose === 'peaceful_chair' ? baseBodyLean : baseBodyLean + shoulderSlump;
+  const bodyLean = pose === 'peaceful_chair' ? baseBodyLean : baseBodyLean + shoulderSlump + stageSlump;
 
-  const beardLevel = actor.beardLevel ?? (isPrime32 ? 3 : isOlderStage ? 2 : 0);
-  const showSurvivorBeard = (isOlderStage || beardFullness > 0.1) && beardLevel > 0;
+  const beardLevel =
+    actor.beard === false
+      ? 0
+      : actor.beardLevel ?? (actor.beard === true ? 1 : isPrime32 ? 3 : isOlderStage ? 2 : 0);
+  const showSurvivorBeard =
+    actor.beard !== false && (actor.beard === true || isOlderStage || beardFullness > 0.1) && beardLevel > 0;
 
   // Unique gradient IDs
   const gSkin = `${uid}_skin`;
@@ -785,6 +957,7 @@ export const Character3D: React.FC<Character3DProps> = ({
   const gSleep = `${uid}_sleepwear`;
   const gCasualTee = `${uid}_casual_tee`;
   const gSmartShirt = `${uid}_smart_shirt`;
+  const gBusinessSuit = `${uid}_business_suit`;
   const gTee = `${uid}_survival_tee`;
   const gJacket = `${uid}_survival_jacket`;
   const gVest = `${uid}_outdoor_vest`;
@@ -909,11 +1082,31 @@ export const Character3D: React.FC<Character3DProps> = ({
             <g key={idx} transform={`translate(${ex}, -8) scale(1, ${eyeScaleY})`}>
               <ellipse cx="0" cy="-2" rx="15.5" ry="16.5" fill="rgba(60,30,18,0.18)" />
               <ellipse cx="0" cy="0" rx="14.5" ry="15.5" fill="#FDFDFD" />
-              <circle cx={gx} cy={gy} r="9.2" fill={`url(#${gEye})`} />
-              <circle cx={gx} cy={gy} r="4.8" fill="#0F0B0A" />
-              <circle cx={gx - 3.6} cy={gy - 4.2} r="3.2" fill="#FFFFFF" opacity="0.96" />
-              <circle cx={gx + 3.2} cy={gy + 3.0} r="1.4" fill="#FFFFFF" opacity="0.72" />
+              {actor.xrayEyes ? (
+                <>
+                  <circle cx={gx} cy={gy} r="12.5" fill="#38BDF8" opacity="0.28" />
+                  <circle cx={gx} cy={gy} r="9.4" fill="#38BDF8" stroke="#E0F2FE" strokeWidth="1.5" />
+                  <circle cx={gx} cy={gy} r="6.2" fill="none" stroke="#FACC15" strokeWidth="1.8" strokeDasharray="4 3" />
+                  <circle cx={gx} cy={gy} r="3.6" fill="#0F172A" />
+                  <circle cx={gx - 3.2} cy={gy - 3.6} r="2.8" fill="#FFFFFF" opacity="0.96" />
+                </>
+              ) : (
+                <>
+                  <circle cx={gx} cy={gy} r="9.2" fill={`url(#${gEye})`} />
+                  <circle cx={gx} cy={gy} r="4.8" fill="#0F0B0A" />
+                  <circle cx={gx - 3.6} cy={gy - 4.2} r="3.2" fill="#FFFFFF" opacity="0.96" />
+                  <circle cx={gx + 3.2} cy={gy + 3.0} r="1.4" fill="#FFFFFF" opacity="0.72" />
+                </>
+              )}
               <path d="M -14.5 -3 Q 0 -18 14.5 -3" stroke="#1E1715" strokeWidth="3.6" fill="none" strokeLinecap="round" />
+              {isFemale && (
+                <path
+                  d={idx === 0 ? 'M -14 -4 L -19 -9 M -11 -8 L -15 -13' : 'M 14 -4 L 19 -9 M 11 -8 L 15 -13'}
+                  stroke="#1E1715"
+                  strokeWidth="2.4"
+                  strokeLinecap="round"
+                />
+              )}
             </g>
           )
         )}
@@ -950,17 +1143,23 @@ export const Character3D: React.FC<Character3DProps> = ({
           </g>
         )}
 
-        {/* Tired under-eye shadows when hallucinating / feverish */}
-        {(pose === 'hallucinate_head' || pose === 'hold_medicine') && (
-          <g fill="#475569" opacity="0.34">
-            <ellipse cx="-29" cy="8" rx="13" ry="4.5" />
-            <ellipse cx="29" cy="8" rx="13" ry="4.5" />
+        {/* Tired under-eye shadows when hallucinating / feverish / Raka gamer & overwhelmed */}
+        {eyeBagOpacity > 0 && (
+          <g fill="#334155" opacity={eyeBagOpacity}>
+            <ellipse cx="-29" cy="9.5" rx="13.5" ry="4.8" />
+            <ellipse cx="29" cy="9.5" rx="13.5" ry="4.8" />
+            {rakaStage === 'c3_overwhelmed' && (
+              <>
+                <path d="M -41 11 Q -29 16 -17 11" stroke="#1E293B" strokeWidth="2.2" fill="none" />
+                <path d="M 17 11 Q 29 16 41 11" stroke="#1E293B" strokeWidth="2.2" fill="none" />
+              </>
+            )}
           </g>
         )}
 
-        {/* Survivor Beard (thicker & fuller for prime_32 & elder_72) */}
+        {/* Survivor Beard (thicker & fuller for prime_32 & elder_72, light stubble for Raka beard:true) */}
         {showSurvivorBeard && (
-          <g opacity={0.86}>
+          <g opacity={actor.beard === true && !isOlderStage ? 0.38 : 0.86}>
             <path
               d={
                 beardLevel >= 3 || beardFullness >= 0.85
@@ -1071,6 +1270,7 @@ export const Character3D: React.FC<Character3DProps> = ({
 
   const renderPhonePropFront = () => {
     const mode = actor.phoneScreen ?? 'default';
+    const isCracked = pose === 'phone' || isRaka;
     return (
       <g transform="translate(-8, 66) rotate(22)">
         <rect x="-14" y="-34" width="28" height="50" rx="5" fill="#0F172A" stroke="#64748B" strokeWidth="2.5" />
@@ -1082,6 +1282,15 @@ export const Character3D: React.FC<Character3DProps> = ({
           rx="3"
           fill={mode === 'no_service' ? '#EF4444' : mode === 'flashlight_dim' ? '#FEF08A' : '#38BDF8'}
         />
+        {isCracked && (
+          <path
+            d="M -9 -24 L 2 -8 L -4 4 L 9 10 M 2 -8 L 10 -14"
+            stroke="#0F172A"
+            strokeWidth="1.6"
+            fill="none"
+            opacity="0.75"
+          />
+        )}
         <circle
           cx="0"
           cy="-10"
@@ -1092,6 +1301,30 @@ export const Character3D: React.FC<Character3DProps> = ({
       </g>
     );
   };
+
+  const renderWarmCupProp = (counterAngle: number) => (
+    <g transform={`translate(-2, 74) rotate(${counterAngle})`}>
+      <path
+        d={`M -4 -22 Q ${-8 + Math.sin(frame * 0.14) * 4} -34 -2 -44`}
+        stroke="#FFFFFF"
+        strokeWidth="2.4"
+        fill="none"
+        opacity="0.65"
+        strokeLinecap="round"
+      />
+      <path
+        d={`M 5 -20 Q ${9 + Math.cos(frame * 0.14) * 4} -32 4 -42`}
+        stroke="#FFFFFF"
+        strokeWidth="2.2"
+        fill="none"
+        opacity="0.55"
+        strokeLinecap="round"
+      />
+      <rect x="-14" y="-16" width="28" height="26" rx="6" fill="#FFFBEB" stroke="#78350F" strokeWidth="2.5" />
+      <path d="M 14 -10 Q 22 -10 22 -3 Q 22 4 14 4" stroke="#78350F" strokeWidth="3" fill="none" />
+      <ellipse cx="0" cy="-14" rx="11" ry="3.5" fill="#92400E" />
+    </g>
+  );
 
   const renderPhoneCalloutUpright = () => {
     if (pose !== 'phone_check') return null;
@@ -1169,6 +1402,10 @@ export const Character3D: React.FC<Character3DProps> = ({
     outfit === 'casual_tee' ||
     outfit === 'survival_tee' ||
     outfit === 'outdoor_vest';
+  const isShorts = outfit === 'raka_gamer';
+  const isFlipFlops = outfit === 'raka_gamer';
+  const isLoafers = outfit === 'raka_sultan' || outfit === 'raka_overwhelmed' || outfit === 'woman_exec';
+  const isSkirt = outfit === 'woman_village';
   const isSurvivalGear =
     outfit === 'survival_tee' ||
     outfit === 'survival_jacket' ||
@@ -1181,6 +1418,8 @@ export const Character3D: React.FC<Character3DProps> = ({
       ? `url(#${gCasualTee})`
       : outfit === 'smart_shirt'
       ? `url(#${gSmartShirt})`
+      : outfit === 'business_suit'
+      ? `url(#${gBusinessSuit})`
       : outfit === 'survival_tee'
       ? `url(#${gTee})`
       : outfit === 'survival_jacket'
@@ -1189,6 +1428,20 @@ export const Character3D: React.FC<Character3DProps> = ({
       ? `url(#${gVest})`
       : outfit === 'elder_cardigan'
       ? `url(#${gCardigan})`
+      : outfit === 'raka_gamer'
+      ? (actor.shirt ?? '#4B5563')
+      : outfit === 'raka_sultan'
+      ? (actor.shirt ?? '#1E3A8A')
+      : outfit === 'raka_overwhelmed'
+      ? (actor.shirt ?? '#475569')
+      : outfit === 'raka_philosopher'
+      ? (actor.shirt ?? '#4D7C0F')
+      : outfit === 'woman_casual'
+      ? (actor.shirt ?? '#0284C7')
+      : outfit === 'woman_exec'
+      ? (actor.shirt ?? '#B45309')
+      : outfit === 'woman_village'
+      ? (actor.shirt ?? '#FEF3C7')
       : `url(#${gHoodie})`;
   const sleeveFill = outfit === 'outdoor_vest' ? '#334155' : torsoFill;
   const cuffShadowColor =
@@ -1198,35 +1451,73 @@ export const Character3D: React.FC<Character3DProps> = ({
       ? '#0F766E'
       : outfit === 'smart_shirt'
       ? '#94A3B8'
+      : outfit === 'business_suit'
+      ? '#F8FAFC'
       : outfit === 'survival_tee'
       ? '#274209'
       : outfit === 'outdoor_vest'
       ? '#3F4A2C'
       : outfit === 'elder_cardigan'
       ? '#44403C'
+      : outfit === 'raka_gamer'
+      ? '#374151'
+      : outfit === 'raka_sultan'
+      ? '#172554'
+      : outfit === 'raka_overwhelmed'
+      ? '#334155'
+      : outfit === 'raka_philosopher'
+      ? '#365314'
+      : outfit === 'woman_casual'
+      ? '#0369A1'
+      : outfit === 'woman_exec'
+      ? '#78350F'
+      : outfit === 'woman_village'
+      ? '#D97706'
       : appearance.hoodieShadow;
   const pantsFill =
     outfit === 'sleepwear'
       ? '#334155'
       : outfit === 'casual_tee'
       ? '#334155'
-      : outfit === 'smart_shirt'
+      : outfit === 'smart_shirt' || outfit === 'business_suit'
       ? '#1E293B'
+      : outfit === 'raka_gamer'
+      ? '#1F2937'
+      : outfit === 'raka_sultan' || outfit === 'raka_overwhelmed' || outfit === 'woman_exec'
+      ? '#1E293B'
+      : outfit === 'raka_philosopher' || outfit === 'woman_casual'
+      ? '#334155'
+      : outfit === 'woman_village'
+      ? '#4D7C0F'
       : outfit === 'elder_cardigan'
       ? '#44403C'
       : isSurvivalGear
       ? '#3F3B36'
       : `url(#${gPants})`;
   const bootColor =
-    outfit === 'smart_shirt'
-      ? '#1E293B'
+    outfit === 'smart_shirt' || outfit === 'business_suit'
+      ? '#0F172A'
+      : isLoafers
+      ? '#271A12'
+      : isFlipFlops
+      ? '#0F172A'
+      : outfit === 'woman_village'
+      ? '#78350F'
       : outfit === 'elder_cardigan'
       ? '#57534E'
       : isSurvivalGear
       ? '#6B4226'
       : appearance.shoeColor;
   const bootSoleColor =
-    outfit === 'smart_shirt' ? '#0F172A' : isSurvivalGear ? '#292524' : appearance.soleColor;
+    outfit === 'smart_shirt' || outfit === 'business_suit'
+      ? '#1E293B'
+      : isLoafers
+      ? '#1C1917'
+      : isFlipFlops
+      ? '#38BDF8'
+      : isSurvivalGear
+      ? '#292524'
+      : appearance.soleColor;
 
   // ==============================================================
   // FRONT VIEW FULL BODY
@@ -1259,67 +1550,105 @@ export const Character3D: React.FC<Character3DProps> = ({
           }
         >
           <g transform={`translate(-34, 152) rotate(${leftLegRot}) scale(1, ${isBedWake ? 0.72 : 1})`}>
-            <rect x="-24" y="0" width="46" height="148" rx="18" fill={pantsFill} />
-            {isSurvivalGear && (
-              <rect x="-19" y="54" width="36" height="32" rx="6" fill="#292524" opacity="0.45" />
-            )}
-            {outfit !== 'sleepwear' && (
+            {isShorts ? (
               <>
-                <rect
-                  x="-26"
-                  y="136"
-                  width="50"
-                  height="20"
-                  rx="8"
-                  fill={isSurvivalGear ? '#57534E' : appearance.cuffColor}
-                  stroke="rgba(0,0,0,0.12)"
-                  strokeWidth="2"
-                />
-                <rect x="-18" y="154" width="34" height="14" fill="#374151" />
-                <path d="M -30 164 Q -32 192 -12 196 L 26 196 Q 34 192 28 164 Z" fill={bootColor} />
-                <path d="M -31 186 L 29 186 L 28 197 Q 0 201 -30 196 Z" fill={bootSoleColor} />
-                <rect x="-30" y="195" width="58" height="5" rx="2.5" fill="#1F2937" />
-                <line x1="-12" y1="169" x2="10" y2="169" stroke={isSurvivalGear ? '#D6D3D1' : '#FFFFFF'} strokeWidth="3" strokeLinecap="round" />
-                <line x1="-14" y1="176" x2="12" y2="176" stroke={isSurvivalGear ? '#D6D3D1' : '#FFFFFF'} strokeWidth="3" strokeLinecap="round" />
+                <rect x="-24" y="0" width="46" height="84" rx="14" fill={pantsFill} />
+                <rect x="-26" y="42" width="16" height="28" rx="4" fill="#111827" stroke="#374151" strokeWidth="1.5" />
+                <rect x="-15" y="78" width="30" height="84" rx="14" fill={`url(#${gSkin})`} />
+                <ellipse cx="-2" cy="186" rx="28" ry="9" fill={bootColor} stroke="#0F172A" strokeWidth="2" />
+                <ellipse cx="-2" cy="183" rx="26" ry="6" fill={bootSoleColor} opacity="0.45" />
+                <path d="M -20 183 Q -2 164 18 183" stroke="#38BDF8" strokeWidth="4.5" fill="none" strokeLinecap="round" />
               </>
-            )}
-            {outfit === 'sleepwear' && (
-              <ellipse cx="0" cy="158" rx="18" ry="14" fill={`url(#${gSkin})`} />
+            ) : (
+              <>
+                <rect x="-24" y="0" width="46" height="148" rx="18" fill={pantsFill} />
+                {isSurvivalGear && (
+                  <rect x="-19" y="54" width="36" height="32" rx="6" fill="#292524" opacity="0.45" />
+                )}
+                {outfit !== 'sleepwear' && (
+                  <>
+                    <rect
+                      x="-26"
+                      y="136"
+                      width="50"
+                      height="20"
+                      rx="8"
+                      fill={isLoafers ? pantsFill : isSurvivalGear ? '#57534E' : appearance.cuffColor}
+                      stroke={isLoafers ? undefined : 'rgba(0,0,0,0.12)'}
+                      strokeWidth={isLoafers ? undefined : 2}
+                    />
+                    <rect x="-18" y="154" width="34" height="14" fill={isLoafers ? '#1F2937' : '#374151'} />
+                    <path d="M -30 164 Q -32 192 -12 196 L 26 196 Q 34 192 28 164 Z" fill={bootColor} />
+                    <path d="M -31 186 L 29 186 L 28 197 Q 0 201 -30 196 Z" fill={bootSoleColor} />
+                    <rect x="-30" y="195" width="58" height="5" rx="2.5" fill="#1F2937" />
+                    {!isLoafers && (
+                      <>
+                        <line x1="-12" y1="169" x2="10" y2="169" stroke={isSurvivalGear ? '#D6D3D1' : '#FFFFFF'} strokeWidth="3" strokeLinecap="round" />
+                        <line x1="-14" y1="176" x2="12" y2="176" stroke={isSurvivalGear ? '#D6D3D1' : '#FFFFFF'} strokeWidth="3" strokeLinecap="round" />
+                      </>
+                    )}
+                  </>
+                )}
+                {outfit === 'sleepwear' && (
+                  <ellipse cx="0" cy="158" rx="18" ry="14" fill={`url(#${gSkin})`} />
+                )}
+              </>
             )}
           </g>
 
           <g transform={`translate(34, 152) rotate(${rightLegRot}) scale(1, ${isBedWake ? 0.72 : 1})`}>
-            <rect x="-22" y="0" width="46" height="148" rx="18" fill={pantsFill} />
-            {isSurvivalGear && (
-              <rect x="-17" y="54" width="36" height="32" rx="6" fill="#292524" opacity="0.45" />
-            )}
-            {outfit !== 'sleepwear' && (
+            {isShorts ? (
               <>
-                <rect
-                  x="-24"
-                  y="136"
-                  width="50"
-                  height="20"
-                  rx="8"
-                  fill={isSurvivalGear ? '#57534E' : appearance.cuffColor}
-                  stroke="rgba(0,0,0,0.12)"
-                  strokeWidth="2"
-                />
-                <rect x="-16" y="154" width="34" height="14" fill="#374151" />
-                <path d="M -28 164 Q -34 192 -26 196 L 12 196 Q 32 192 30 164 Z" fill={bootColor} />
-                <path d="M -29 186 L 31 186 L 30 196 Q 0 201 -28 197 Z" fill={bootSoleColor} />
-                <rect x="-28" y="195" width="58" height="5" rx="2.5" fill="#1F2937" />
-                <line x1="-10" y1="169" x2="12" y2="169" stroke={isSurvivalGear ? '#D6D3D1' : '#FFFFFF'} strokeWidth="3" strokeLinecap="round" />
-                <line x1="-12" y1="176" x2="14" y2="176" stroke={isSurvivalGear ? '#D6D3D1' : '#FFFFFF'} strokeWidth="3" strokeLinecap="round" />
+                <rect x="-22" y="0" width="46" height="84" rx="14" fill={pantsFill} />
+                <rect x="12" y="42" width="16" height="28" rx="4" fill="#111827" stroke="#374151" strokeWidth="1.5" />
+                <rect x="-15" y="78" width="30" height="84" rx="14" fill={`url(#${gSkin})`} />
+                <ellipse cx="2" cy="186" rx="28" ry="9" fill={bootColor} stroke="#0F172A" strokeWidth="2" />
+                <ellipse cx="2" cy="183" rx="26" ry="6" fill={bootSoleColor} opacity="0.45" />
+                <path d="M -18 183 Q 2 164 20 183" stroke="#38BDF8" strokeWidth="4.5" fill="none" strokeLinecap="round" />
               </>
-            )}
-            {outfit === 'sleepwear' && (
-              <ellipse cx="0" cy="158" rx="18" ry="14" fill={`url(#${gSkin})`} />
+            ) : (
+              <>
+                <rect x="-22" y="0" width="46" height="148" rx="18" fill={pantsFill} />
+                {isSurvivalGear && (
+                  <rect x="-17" y="54" width="36" height="32" rx="6" fill="#292524" opacity="0.45" />
+                )}
+                {outfit !== 'sleepwear' && (
+                  <>
+                    <rect
+                      x="-24"
+                      y="136"
+                      width="50"
+                      height="20"
+                      rx="8"
+                      fill={isLoafers ? pantsFill : isSurvivalGear ? '#57534E' : appearance.cuffColor}
+                      stroke={isLoafers ? undefined : 'rgba(0,0,0,0.12)'}
+                      strokeWidth={isLoafers ? undefined : 2}
+                    />
+                    <rect x="-16" y="154" width="34" height="14" fill={isLoafers ? '#1F2937' : '#374151'} />
+                    <path d="M -28 164 Q -34 192 -26 196 L 12 196 Q 32 192 30 164 Z" fill={bootColor} />
+                    <path d="M -29 186 L 31 186 L 30 196 Q 0 201 -28 197 Z" fill={bootSoleColor} />
+                    <rect x="-28" y="195" width="58" height="5" rx="2.5" fill="#1F2937" />
+                    {!isLoafers && (
+                      <>
+                        <line x1="-10" y1="169" x2="12" y2="169" stroke={isSurvivalGear ? '#D6D3D1' : '#FFFFFF'} strokeWidth="3" strokeLinecap="round" />
+                        <line x1="-12" y1="176" x2="14" y2="176" stroke={isSurvivalGear ? '#D6D3D1' : '#FFFFFF'} strokeWidth="3" strokeLinecap="round" />
+                      </>
+                    )}
+                  </>
+                )}
+                {outfit === 'sleepwear' && (
+                  <ellipse cx="0" cy="158" rx="18" ry="14" fill={`url(#${gSkin})`} />
+                )}
+              </>
             )}
           </g>
 
-          {/* PELVIS BRIDGE */}
-          <path d="M -58 142 L 58 142 L 54 185 L 6 185 L 0 174 L -6 185 L -54 185 Z" fill={pantsFill} />
+          {/* PELVIS BRIDGE OR MODEST VILLAGE SKIRT */}
+          {isSkirt ? (
+            <path d="M -56 142 L 56 142 L 76 286 Q 0 296 -76 286 Z" fill={pantsFill} stroke="#365314" strokeWidth="2.5" />
+          ) : (
+            <path d="M -58 142 L 58 142 L 54 185 L 6 185 L 0 174 L -6 185 L -54 185 Z" fill={pantsFill} />
+          )}
         </g>
       )}
 
@@ -1328,10 +1657,26 @@ export const Character3D: React.FC<Character3DProps> = ({
         transform={`translate(0, 140) rotate(${bodyLean}) scale(${(1 + breathe * 0.01) * squashX * muscleScale}, ${(1 - breathe * 0.008) * squashY}) translate(0, -140)`}
       >
         {/* BACKPACK BEHIND TORSO WHEN WORK RUSH */}
-        {outfit === 'work_rush' && (
+        {(outfit === 'work_rush' || pose === 'sling_backpack_point_camera') && (
           <g transform="translate(-14, -8)">
-            <rect x="-78" y="2" width="144" height="142" rx="28" fill="#1E293B" stroke="#0F172A" strokeWidth="4" />
-            <rect x="-70" y="18" width="22" height="106" rx="10" fill="#334155" />
+            <rect
+              x="-78"
+              y="2"
+              width="144"
+              height="142"
+              rx="28"
+              fill={pose === 'sling_backpack_point_camera' ? '#3F6212' : '#1E293B'}
+              stroke={pose === 'sling_backpack_point_camera' ? '#1A2E05' : '#0F172A'}
+              strokeWidth="4"
+            />
+            <rect
+              x="-70"
+              y="18"
+              width="22"
+              height="106"
+              rx="10"
+              fill={pose === 'sling_backpack_point_camera' ? '#65A30D' : '#334155'}
+            />
           </g>
         )}
 
@@ -1437,6 +1782,76 @@ export const Character3D: React.FC<Character3DProps> = ({
             {/* Leather Belt + Silver Buckle */}
             <line x1="-64" y1="140" x2="64" y2="140" stroke="#0F172A" strokeWidth="13" />
             <rect x="-12" y="133" width="24" height="14" rx="3" fill="#CBD5E1" stroke="#475569" strokeWidth="2" />
+          </g>
+        ) : outfit === 'business_suit' ? (
+          <g>
+            <polygon points="-26,-22 0,48 26,-22" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="2" />
+            <polygon points="-7,-8 7,-8 10,46 0,56 -10,46" fill={tieColor} stroke="#7F1D1D" strokeWidth="1.8" />
+            <polygon points="-8,-12 8,-12 5,-2 -5,-2" fill={tieColor} />
+            <polygon points="-28,-22 -4,44 -34,36 -42,-4" fill="#0F172A" stroke="#334155" strokeWidth="2" />
+            <polygon points="28,-22 4,44 34,36 42,-4" fill="#0F172A" stroke="#334155" strokeWidth="2" />
+            <line x1="0" y1="48" x2="0" y2="150" stroke="#0F172A" strokeWidth="3.5" />
+            <circle cx="0" cy="76" r="4.5" fill="#475569" stroke="#CBD5E1" strokeWidth="1.2" />
+            <circle cx="0" cy="110" r="4.5" fill="#475569" stroke="#CBD5E1" strokeWidth="1.2" />
+            <polygon points="22,34 46,34 42,22 26,26" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.5" />
+          </g>
+        ) : outfit === 'raka_gamer' ? (
+          <>
+            <rect x="-64" y="134" width="128" height="20" rx="8" fill="#374151" opacity="0.45" />
+            <path d="M -44 74 L 44 74 L 52 132 L -52 132 Z" fill="#374151" stroke="rgba(0,0,0,0.14)" strokeWidth="2" />
+            <path d="M -52 -24 Q -56 -48 -28 -44 L 28 -44 Q 56 -48 52 -24 Q 44 2 0 4 Q -44 2 -52 -24 Z" fill="#374151" />
+            <path d="M -48 -20 Q -40 4 0 8 Q 40 4 48 -20 Q 28 -8 0 -6 Q -28 -8 -48 -20 Z" fill="#6B7280" />
+            <path d={`M -16 -2 Q ${-18 + stringSway * 0.5} 34 ${-16 + stringSway} 68`} stroke="#F8FAFC" strokeWidth="5.5" fill="none" strokeLinecap="round" />
+            <path d={`M 16 -2 Q ${18 + stringSway * 0.5} 34 ${16 + stringSway} 68`} stroke="#F8FAFC" strokeWidth="5.5" fill="none" strokeLinecap="round" />
+            {/* Gaming Headset Around Neck */}
+            <path d="M -32 -18 Q 0 18 32 -18" stroke="#0F172A" strokeWidth="7" fill="none" strokeLinecap="round" />
+            <rect x="-40" y="-12" width="16" height="26" rx="7" fill="#1E293B" stroke="#38BDF8" strokeWidth="2" />
+            <rect x="24" y="-12" width="16" height="26" rx="7" fill="#1E293B" stroke="#38BDF8" strokeWidth="2" />
+          </>
+        ) : outfit === 'raka_sultan' ? (
+          <g>
+            <polygon points="-24,-22 0,68 24,-22" fill="#9CA3AF" stroke="#64748B" strokeWidth="1.5" />
+            <path d="M -22 -22 Q 0 -6 22 -22" stroke="#E2E8F0" strokeWidth="4" fill="none" strokeLinecap="round" />
+            <polygon points="-28,-22 -4,52 -36,40 -44,-4" fill="#172554" stroke="#3B82F6" strokeWidth="1.6" />
+            <polygon points="28,-22 4,52 36,40 44,-4" fill="#172554" stroke="#3B82F6" strokeWidth="1.6" />
+            <line x1="0" y1="54" x2="0" y2="150" stroke="#0F172A" strokeWidth="3" />
+            <circle cx="0" cy="82" r="4.5" fill="#1E293B" stroke="#93C5FD" strokeWidth="1.2" />
+            <circle cx="0" cy="114" r="4.5" fill="#1E293B" stroke="#93C5FD" strokeWidth="1.2" />
+            <polygon points="22,34 46,34 42,22 26,26" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1.5" />
+          </g>
+        ) : outfit === 'raka_overwhelmed' ? (
+          <g>
+            <polygon points="-24,-22 -18,148 18,148 24,-22" fill="#94A3B8" />
+            <path d="M -22 -22 Q 0 -4 22 -22" stroke="#E2E8F0" strokeWidth="4.5" fill="none" strokeLinecap="round" />
+            <polygon points="-28,-22 -14,16 -40,20 -44,-6" fill="#334155" stroke="#1E293B" strokeWidth="2" />
+            <polygon points="28,-22 14,16 40,20 44,-6" fill="#334155" stroke="#1E293B" strokeWidth="2" />
+            <path d="M -46 46 Q -28 54 -18 48 M 20 68 Q 38 74 48 64" stroke="#1E293B" strokeWidth="2.5" fill="none" opacity="0.55" />
+            <rect x="-50" y="34" width="26" height="30" rx="4" fill="#334155" stroke="#1E293B" strokeWidth="2" />
+          </g>
+        ) : outfit === 'raka_philosopher' ? (
+          <g>
+            <path d="M -28 -20 Q 0 6 28 -20" stroke="#ECFCCB" strokeWidth="5.5" fill="none" strokeLinecap="round" />
+            <rect x="-64" y="138" width="128" height="14" rx="5" fill="#365314" opacity="0.45" />
+          </g>
+        ) : outfit === 'woman_casual' ? (
+          <g>
+            <polygon points="-20,-22 -14,148 14,148 20,-22" fill="#F8FAFC" />
+            <path d="M -18 -20 Q 0 -4 18 -20" stroke="#CBD5E1" strokeWidth="3.5" fill="none" />
+            <circle cx="0" cy="24" r="3.5" fill="#0369A1" />
+            <circle cx="0" cy="58" r="3.5" fill="#0369A1" />
+            <circle cx="0" cy="92" r="3.5" fill="#0369A1" />
+          </g>
+        ) : outfit === 'woman_exec' ? (
+          <g>
+            <polygon points="-22,-22 0,54 22,-22" fill="#FFFBEB" stroke="#E2E8F0" strokeWidth="1.5" />
+            <polygon points="-24,-22 -4,46 -34,36 -42,-4" fill="#78350F" stroke="#FDE68A" strokeWidth="1.5" />
+            <polygon points="24,-22 4,46 34,36 42,-4" fill="#78350F" stroke="#FDE68A" strokeWidth="1.5" />
+            <line x1="0" y1="54" x2="0" y2="150" stroke="#451A03" strokeWidth="2.5" />
+          </g>
+        ) : outfit === 'woman_village' ? (
+          <g>
+            <path d="M -28 -20 L -10 4 L 0 -6 L 10 4 L 28 -20" fill="#FFFFFF" stroke="#D97706" strokeWidth="2" />
+            <rect x="-56" y="134" width="112" height="18" rx="6" fill="#4D7C0F" stroke="#365314" strokeWidth="2" />
           </g>
         ) : outfit === 'survival_tee' ? (
           <g>
@@ -1578,11 +1993,67 @@ export const Character3D: React.FC<Character3DProps> = ({
           {renderFrontFace()}
 
           <g transform={`translate(0, ${hairBounce})`}>
-            <path
-              d="M -64 -16 C -72 -62 -44 -94 0 -92 C 44 -94 72 -62 64 -16 C 58 -34 46 -46 30 -44 C 24 -56 8 -58 -4 -46 C -16 -56 -36 -54 -44 -38 C -52 -42 -58 -30 -64 -16 Z"
-              fill={`url(#${gHair})`}
-            />
-            <path d="M -46 -78 Q -34 -106 -14 -88 Q 2 -114 26 -90 Q 48 -102 54 -70 Z" fill={`url(#${gHair})`} />
+            {resolvedHairStyle === 'slick_back' ? (
+              <>
+                <path
+                  d="M -60 -16 C -64 -68 -36 -94 0 -92 C 36 -94 64 -68 60 -16 C 54 -38 36 -54 0 -52 C -36 -54 -54 -38 -60 -16 Z"
+                  fill={`url(#${gHair})`}
+                />
+                <path d="M -36 -74 Q 0 -90 36 -74" stroke={resolvedHairHighlight} strokeWidth="5" fill="none" strokeLinecap="round" opacity="0.72" />
+              </>
+            ) : resolvedHairStyle === 'curtain_bangs' ? (
+              <>
+                <path
+                  d="M -64 -14 C -72 -62 -44 -94 0 -92 C 44 -94 72 -62 64 -14 C 54 -32 42 -42 26 -38 C 14 -16 4 -12 -2 -34 C -8 -12 -18 -16 -28 -38 C -42 -42 -54 -30 -64 -14 Z"
+                  fill={`url(#${gHair})`}
+                />
+                <path d="M -46 -76 Q -30 -106 -10 -86 Q 4 -110 26 -88 Q 48 -100 54 -68 Z" fill={`url(#${gHair})`} />
+                <path d="M -32 -44 Q -18 -14 -4 -18 M 32 -44 Q 18 -14 4 -18" stroke={resolvedHairHighlight} strokeWidth="3.5" fill="none" opacity="0.55" strokeLinecap="round" />
+              </>
+            ) : resolvedHairStyle === 'woman_bob' ? (
+              <>
+                <path d="M -68 -14 C -78 24 -76 62 -56 72 L -44 58 C -56 32 -54 -14 -48 -36 Z" fill={`url(#${gHair})`} />
+                <path d="M 68 -14 C 78 24 76 62 56 72 L 44 58 C 56 32 54 -14 48 -36 Z" fill={`url(#${gHair})`} />
+                <path
+                  d="M -66 -16 C -72 -64 -42 -94 0 -92 C 42 -94 72 -64 66 -16 C 54 -36 32 -46 6 -44 C -10 -24 -22 -24 -36 -44 C -52 -42 -58 -30 -66 -16 Z"
+                  fill={`url(#${gHair})`}
+                />
+                <path d="M -28 -76 Q 0 -90 28 -72" stroke={resolvedHairHighlight} strokeWidth="5" fill="none" strokeLinecap="round" opacity="0.65" />
+              </>
+            ) : resolvedHairStyle === 'woman_long' ? (
+              <>
+                <path d="M -70 -16 C -82 38 -80 104 -60 124 L -46 108 C -58 64 -56 10 -50 -30 Z" fill={`url(#${gHair})`} />
+                <path d="M 70 -16 C 82 38 80 104 60 124 L 46 108 C 58 64 56 10 50 -30 Z" fill={`url(#${gHair})`} />
+                <path
+                  d="M -66 -18 C -72 -66 -42 -96 0 -94 C 42 -96 72 -66 66 -18 C 52 -40 24 -52 0 -46 C -24 -52 -52 -40 -66 -18 Z"
+                  fill={`url(#${gHair})`}
+                />
+                <path d="M -28 -76 Q 0 -90 30 -74" stroke={resolvedHairHighlight} strokeWidth="5" fill="none" strokeLinecap="round" opacity="0.7" />
+              </>
+            ) : resolvedHairStyle === 'woman_braid' ? (
+              <>
+                <path
+                  d="M -64 -16 C -70 -62 -42 -92 0 -90 C 42 -92 70 -62 64 -16 C 52 -36 28 -48 0 -42 C -28 -48 -52 -36 -64 -16 Z"
+                  fill={`url(#${gHair})`}
+                />
+                {/* Soft low braid resting over shoulder */}
+                <g transform="translate(54, 34)">
+                  <ellipse cx="0" cy="14" rx="12" ry="15" fill={`url(#${gHair})`} />
+                  <ellipse cx="2" cy="36" rx="10" ry="13" fill={`url(#${gHair})`} />
+                  <ellipse cx="0" cy="56" rx="8" ry="11" fill={`url(#${gHair})`} />
+                  <rect x="-7" y="64" width="14" height="6" rx="3" fill="#EF4444" />
+                </g>
+                <path d="M -26 -74 Q 0 -88 26 -72" stroke={resolvedHairHighlight} strokeWidth="4.5" fill="none" strokeLinecap="round" opacity="0.6" />
+              </>
+            ) : (
+              <>
+                <path
+                  d="M -64 -16 C -72 -62 -44 -94 0 -92 C 44 -94 72 -62 64 -16 C 58 -34 46 -46 30 -44 C 24 -56 8 -58 -4 -46 C -16 -56 -36 -54 -44 -38 C -52 -42 -58 -30 -64 -16 Z"
+                  fill={`url(#${gHair})`}
+                />
+                <path d="M -46 -78 Q -34 -106 -14 -88 Q 2 -114 26 -90 Q 48 -102 54 -70 Z" fill={`url(#${gHair})`} />
+              </>
+            )}
             {/* Longer wilder survivor hair locks (year2_5 -> prime_32) */}
             {(isYear2_5 || hairLong > 0.2) && (
               <g fill={`url(#${gHair})`} opacity={Math.max(isYear2_5 ? 1 : 0, Math.min(1, hairLong * 1.1))}>
@@ -1613,6 +2084,76 @@ export const Character3D: React.FC<Character3DProps> = ({
             )}
           </g>
         </g>
+
+        {/* Crossed Arms Front Overlap Visual Wrap */}
+        {pose === 'arms_crossed' && (
+          <g transform="translate(0, 86)" filter={`url(#${gShadow})`}>
+            <rect x="-56" y="-14" width="112" height="32" rx="15" fill={sleeveFill} stroke="rgba(15,23,42,0.22)" strokeWidth="2.5" />
+            <ellipse cx="-52" cy="2" rx="14" ry="12" fill={`url(#${gSkin})`} />
+            <ellipse cx="52" cy="2" rx="14" ry="12" fill={`url(#${gSkin})`} />
+          </g>
+        )}
+
+        {/* Cozy Blanket Wrap (Front View) */}
+        {pose === 'wrapped_in_blanket_check_dead_phone' && (
+          <g filter={`url(#${gShadow})`}>
+            <path
+              d="M -78 -16 Q -84 -32 -32 -28 L 32 -28 Q 84 -32 78 -16 L 86 154 Q 0 166 -86 154 Z"
+              fill="#991B1B"
+              stroke="#450A0A"
+              strokeWidth="4"
+              opacity="0.94"
+            />
+            <path d="M -68 -6 L 68 8 M -72 48 L 72 62 M -76 104 L 76 116" stroke="#F59E0B" strokeWidth="5" opacity="0.48" />
+            <path d="M -38 -26 Q 0 18 38 -26" fill="none" stroke="#FCA5A5" strokeWidth="12" strokeLinecap="round" />
+          </g>
+        )}
+
+        {/* Emergency Towel Scarf (Front View) */}
+        {pose === 'twist_frozen_faucet_frustrated' && (
+          <g transform="translate(0, -24)">
+            <ellipse cx="0" cy="4" rx="52" ry="18" fill="#38BDF8" stroke="#0369A1" strokeWidth="3.5" />
+            <rect x="8" y="8" width="24" height="58" rx="8" fill="#0EA5E9" stroke="#0369A1" strokeWidth="3" />
+          </g>
+        )}
+
+        {/* Survival Backpack Chest Strap (Front View) */}
+        {pose === 'sling_backpack_point_camera' && (
+          <g>
+            <line x1="-50" y1="-22" x2="54" y2="128" stroke="#D97706" strokeWidth="14" strokeLinecap="round" />
+            <rect x="-8" y="42" width="18" height="22" rx="4" fill="#1E293B" stroke="#FACC15" strokeWidth="2" />
+          </g>
+        )}
+
+        {/* Mystery Blind Box Prop (Front View) */}
+        {pose === 'hold_box' && (
+          <g transform="translate(0, 74)" filter={`url(#${gShadow})`}>
+            <rect x="-42" y="-42" width="84" height="84" rx="12" fill="#A855F7" stroke="#2B2118" strokeWidth="4" />
+            <rect x="-42" y="-42" width="84" height="20" rx="8" fill="#FACC15" stroke="#2B2118" strokeWidth="3" />
+            <text x="0" y="20" fill="#FFFFFF" fontSize="34" fontWeight="900" textAnchor="middle" fontFamily="sans-serif">
+              ?
+            </text>
+          </g>
+        )}
+
+        {/* Business Contract Folder / Document (Front View Fallback) */}
+        {(pose === 'offer_contract' || pose === 'push_folder') && (
+          <g transform="translate(0, 76)" filter={`url(#${gShadow})`}>
+            <rect
+              x="-44"
+              y="-30"
+              width="88"
+              height="64"
+              rx="6"
+              fill={pose === 'offer_contract' ? '#FFFBEB' : '#1E3A8A'}
+              stroke="#0F172A"
+              strokeWidth="3.5"
+            />
+            <line x1="-28" y1="-10" x2="28" y2="-10" stroke={pose === 'offer_contract' ? '#64748B' : '#93C5FD'} strokeWidth="3" />
+            <line x1="-28" y1="6" x2="22" y2="6" stroke={pose === 'offer_contract' ? '#64748B' : '#93C5FD'} strokeWidth="3" />
+            {pose === 'offer_contract' && <circle cx="20" cy="18" r="8" fill="#DC2626" />}
+          </g>
+        )}
 
         {/* Open Aged Journal for try_glasses or sit_journals */}
         {(pose === 'try_glasses' || pose === 'sit_journals') && (
@@ -1866,7 +2407,55 @@ export const Character3D: React.FC<Character3DProps> = ({
                 <rect x="-19" y="54" width="38" height="16" rx="6" fill={cuffShadowColor} opacity="0.65" />
                 <ellipse cx="0" cy="82" rx="16" ry="18" fill={`url(#${gSkin})`} />
 
-                {pose === 'phone_check' && renderPhonePropFront()}
+                {(pose === 'phone_check' ||
+                  pose === 'phone' ||
+                  pose === 'phone_choice' ||
+                  (pose === 'hold_phone_selfie_then_shiver_hug' && beatProgress < 0.5) ||
+                  pose === 'wrapped_in_blanket_check_dead_phone') && (
+                  <g>
+                    {renderPhonePropFront()}
+                    {pose === 'wrapped_in_blanket_check_dead_phone' && (
+                      <g transform="translate(-8, 56) rotate(22)">
+                        <rect x="-11" y="-19" width="22" height="40" rx="3" fill="#991B1B" />
+                        <text x="0" y="3" fill="#FECACA" fontSize="11" fontWeight="900" textAnchor="middle">
+                          ✕
+                        </text>
+                      </g>
+                    )}
+                  </g>
+                )}
+
+                {pose === 'sling_backpack_point_camera' && beatProgress >= 0.48 && (
+                  <g transform={`translate(-4, 78) rotate(${-rightArmRot - rightForearmRot})`}>
+                    <circle cx="0" cy="0" r="16" fill={`url(#${gSkin})`} stroke={resolvedSkinShadow} strokeWidth="2.5" />
+                    <circle cx="0" cy="0" r="7" fill={resolvedSkinLight} />
+                  </g>
+                )}
+
+                {pose === 'show_ktp' && (
+                  <g transform={`translate(-14, 72) rotate(${-rightArmRot - rightForearmRot - 8})`}>
+                    <rect
+                      x="-32"
+                      y="-22"
+                      width="66"
+                      height="42"
+                      rx="6"
+                      fill="#0EA5E9"
+                      stroke="#E0F2FE"
+                      strokeWidth="2.5"
+                    />
+                    <rect x="-26" y="-16" width="54" height="8" rx="2" fill="#0369A1" />
+                    <rect x="12" y="-4" width="16" height="19" rx="2" fill="#DC2626" />
+                    <circle cx="20" cy="3" r="4" fill="#FDE68A" />
+                    <line x1="-25" y1="0" x2="6" y2="0" stroke="#F8FAFC" strokeWidth="2.5" />
+                    <line x1="-25" y1="7" x2="2" y2="7" stroke="#E0F2FE" strokeWidth="2" />
+                    <text x="-25" y="16" fill="#FEF08A" fontSize="8" fontWeight="900" fontFamily="sans-serif">
+                      25 TH
+                    </text>
+                  </g>
+                )}
+
+                {pose === 'hold_cup' && renderWarmCupProp(-rightArmRot - rightForearmRot)}
 
                 {pose === 'phone_rich' && renderPhoneRichProp()}
 
@@ -1987,6 +2576,23 @@ export const Character3D: React.FC<Character3DProps> = ({
                     ))}
                   </g>
                 )}
+
+                {pose === 'raise_paddle' && (
+                  <g transform={`translate(0, 74) rotate(${-rightArmRot - rightForearmRot})`} filter={`url(#${gShadow})`}>
+                    <rect x="-5" y="-56" width="10" height="60" rx="4" fill="#9A5B25" stroke="#2B2118" strokeWidth="2" />
+                    <circle cx="0" cy="-84" r="32" fill="#FACC15" stroke="#2B2118" strokeWidth="4" />
+                    <text x="0" y="-74" fill="#0F172A" fontSize="26" fontWeight="900" textAnchor="middle" fontFamily="sans-serif">
+                      88
+                    </text>
+                  </g>
+                )}
+
+                {(pose === 'freeze_spoon' || pose === 'eating') && (
+                  <g transform={`translate(-8, 76) rotate(${-rightArmRot - rightForearmRot - 18})`}>
+                    <rect x="-3" y="-42" width="6" height="44" rx="3" fill="#CBD5E1" stroke="#475569" strokeWidth="1.5" />
+                    <ellipse cx="0" cy="-50" rx="9" ry="13" fill="#E2E8F0" stroke="#475569" strokeWidth="2" />
+                  </g>
+                )}
               </g>
             </>
           )}
@@ -2059,7 +2665,7 @@ export const Character3D: React.FC<Character3DProps> = ({
         ? -18
         : pose === 'seal_steel_box'
         ? -42
-        : pose === 'phone_check'
+        : pose === 'phone_check' || pose === 'phone'
         ? -45
         : pose === 'turn_faucet'
         ? -68 + Math.sin(frame * 0.42) * 9
@@ -2085,10 +2691,54 @@ export const Character3D: React.FC<Character3DProps> = ({
         ? -42
         : pose === 'cut_metal_hurt'
         ? -44
+        : pose === 'swipe_reject'
+        ? -68 + Math.sin(frame * 0.25) * 12
+        : pose === 'hold_box'
+        ? -48
+        : pose === 'arms_crossed'
+        ? 18
+        : pose === 'raise_paddle'
+        ? -142 + Math.sin(frame * 0.14) * 5
+        : pose === 'push_folder'
+        ? -58
+        : pose === 'offer_contract'
+        ? -64
+        : pose === 'point_board'
+        ? -102 + Math.sin(frame * 0.16) * 5
+        : pose === 'freeze_spoon'
+        ? -56
+        : pose === 'eating'
+        ? -50
+        : pose === 'point_camera'
+        ? -78
+        : pose === 'lean_forward'
+        ? -22
+        : pose === 'sigh_slouch'
+        ? 8
+        : pose === 'hold_cup'
+        ? -36
+        : pose === 'show_ktp'
+        ? -74
+        : pose === 'phone_choice'
+        ? -52
+        : pose === 'look_up_shield_head'
+        ? -142
+        : pose === 'hold_phone_selfie_then_shiver_hug'
+        ? beatProgress >= 0.5
+          ? 16
+          : -96
+        : pose === 'wrapped_in_blanket_check_dead_phone'
+        ? -52
+        : pose === 'twist_frozen_faucet_frustrated'
+        ? -74 + Math.sin(frame * 0.65) * 14
+        : pose === 'sling_backpack_point_camera'
+        ? beatProgress >= 0.48
+          ? -82
+          : -28
         : 4;
 
     const sideForearmRot =
-      pose === 'phone_check'
+      pose === 'phone_check' || pose === 'phone'
         ? -68
         : pose === 'walk_cane'
         ? -24
@@ -2116,6 +2766,50 @@ export const Character3D: React.FC<Character3DProps> = ({
         ? -58
         : pose === 'cut_metal_hurt'
         ? -32
+        : pose === 'swipe_reject'
+        ? -34
+        : pose === 'hold_box'
+        ? -54
+        : pose === 'arms_crossed'
+        ? -92
+        : pose === 'raise_paddle'
+        ? -22
+        : pose === 'push_folder'
+        ? -26
+        : pose === 'offer_contract'
+        ? -32
+        : pose === 'point_board'
+        ? -18
+        : pose === 'freeze_spoon'
+        ? -76
+        : pose === 'eating'
+        ? -84 + Math.sin(frame * 0.18) * 15
+        : pose === 'point_camera'
+        ? -16
+        : pose === 'lean_forward'
+        ? -34
+        : pose === 'sigh_slouch'
+        ? -10
+        : pose === 'hold_cup'
+        ? -68
+        : pose === 'show_ktp'
+        ? -24
+        : pose === 'phone_choice'
+        ? -64
+        : pose === 'look_up_shield_head'
+        ? -76
+        : pose === 'hold_phone_selfie_then_shiver_hug'
+        ? beatProgress >= 0.5
+          ? -92
+          : -54
+        : pose === 'wrapped_in_blanket_check_dead_phone'
+        ? -66
+        : pose === 'twist_frozen_faucet_frustrated'
+        ? -30 + Math.cos(frame * 1.45) * 8
+        : pose === 'sling_backpack_point_camera'
+        ? beatProgress >= 0.48
+          ? -12
+          : -48
         : -8;
 
     const wheelSpin = (frame * 16) % 360;
@@ -2310,11 +3004,11 @@ export const Character3D: React.FC<Character3DProps> = ({
         )}
 
         <g transform={`translate(0, 140) rotate(${bodyLean}) scale(${muscleScale}, 1) translate(0, -140)`}>
-          {outfit === 'casual_hoodie' && (
+          {(outfit === 'casual_hoodie' || outfit === 'raka_gamer') && (
             <>
               <path
                 d="M -26 -24 C -68 -30 -90 -4 -84 36 C -76 62 -46 62 -28 42 Z"
-                fill={appearance.hoodieShadow}
+                fill={outfit === 'raka_gamer' ? '#374151' : appearance.hoodieShadow}
               />
               <path
                 d="M -24 -20 C -62 -24 -80 -2 -76 30 C -68 50 -44 48 -28 32 Z"
@@ -2328,6 +3022,49 @@ export const Character3D: React.FC<Character3DProps> = ({
             fill={torsoFill}
             filter={`url(#${gShadow})`}
           />
+          {outfit === 'business_suit' && (
+            <g>
+              <polygon points="10,-20 38,-10 44,24 22,22" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1.5" />
+              <polygon points="34,-4 46,8 48,54 34,48" fill={tieColor} stroke="#7F1D1D" strokeWidth="1.5" />
+              <path d="M 6 -16 L 34 28 L 16 32 Z" fill="#0F172A" />
+            </g>
+          )}
+          {outfit === 'raka_gamer' && (
+            <g>
+              <path d="M -12 -14 Q 10 12 36 -8" stroke="#0F172A" strokeWidth="7" fill="none" strokeLinecap="round" />
+              <rect x="4" y="-6" width="16" height="24" rx="7" fill="#1E293B" stroke="#38BDF8" strokeWidth="2" />
+            </g>
+          )}
+          {outfit === 'raka_sultan' && (
+            <g>
+              <polygon points="12,-18 36,-8 42,24 20,22" fill="#9CA3AF" stroke="#64748B" strokeWidth="1.5" />
+              <path d="M 6 -16 L 34 30 L 16 34 Z" fill="#172554" />
+            </g>
+          )}
+          {pose === 'wrapped_in_blanket_check_dead_phone' && (
+            <g>
+              <path
+                d="M -56 -14 Q 0 -30 50 -10 L 54 148 Q 0 158 -58 148 Z"
+                fill="#991B1B"
+                stroke="#450A0A"
+                strokeWidth="3.5"
+                opacity="0.94"
+              />
+              <path d="M -46 18 L 46 28 M -48 76 L 48 86" stroke="#F59E0B" strokeWidth="4.5" opacity="0.48" />
+            </g>
+          )}
+          {pose === 'twist_frozen_faucet_frustrated' && (
+            <g transform="translate(4, -22)">
+              <ellipse cx="0" cy="4" rx="44" ry="15" fill="#38BDF8" stroke="#0369A1" strokeWidth="3" />
+              <rect x="14" y="6" width="20" height="52" rx="7" fill="#0EA5E9" stroke="#0369A1" strokeWidth="2.5" />
+            </g>
+          )}
+          {pose === 'sling_backpack_point_camera' && (
+            <g transform="translate(-52, 4)">
+              <rect x="-24" y="-8" width="44" height="118" rx="14" fill="#3F6212" stroke="#1A2E05" strokeWidth="3.5" />
+              <line x1="20" y1="6" x2="72" y2="112" stroke="#D97706" strokeWidth="10" strokeLinecap="round" />
+            </g>
+          )}
           <rect x="-44" y="134" width="90" height="20" rx="8" fill={cuffShadowColor} opacity="0.35" />
 
           <g transform={`translate(${4 + elderFactor * 4}, ${-88 + elderFactor * 6}) rotate(${headTilt})`}>
@@ -2361,8 +3098,19 @@ export const Character3D: React.FC<Character3DProps> = ({
             ) : (
               <g transform={`translate(28, -10) scale(1, ${isBlinking ? 0.1 : 1})`}>
                 <ellipse cx="0" cy="0" rx="8" ry="13" fill="#FFFFFF" />
-                <ellipse cx="3" cy={gy * 0.5} rx="5" ry="8" fill={appearance.eyeColor} />
-                <circle cx="4" cy={gy * 0.5 - 3} r="2.2" fill="#FFFFFF" />
+                {actor.xrayEyes ? (
+                  <>
+                    <circle cx="3" cy={gy * 0.5} r="10.5" fill="#38BDF8" opacity="0.35" />
+                    <ellipse cx="3" cy={gy * 0.5} rx="5.5" ry="8.5" fill="#38BDF8" stroke="#E0F2FE" strokeWidth="1.2" />
+                    <circle cx="3" cy={gy * 0.5} r="4.2" fill="none" stroke="#FACC15" strokeWidth="1.5" strokeDasharray="3 2" />
+                    <circle cx="4" cy={gy * 0.5 - 3} r="2.2" fill="#FFFFFF" />
+                  </>
+                ) : (
+                  <>
+                    <ellipse cx="3" cy={gy * 0.5} rx="5" ry="8" fill={appearance.eyeColor} />
+                    <circle cx="4" cy={gy * 0.5 - 3} r="2.2" fill="#FFFFFF" />
+                  </>
+                )}
               </g>
             )}
             {/* Subtle Side Aging Wrinkles */}
@@ -2408,16 +3156,33 @@ export const Character3D: React.FC<Character3DProps> = ({
               />
             )}
             <ellipse cx="-6" cy="6" rx="12" ry="17" fill={resolvedSkinMid} />
-            {/* Survivor Tied Ponytail for prime_32 */}
-            {hairLong > 0.65 && (
-              <g opacity={Math.min(1, (hairLong - 0.6) * 2.5)}>
-                <path d="M -48 -14 Q -84 -4 -80 34 Q -62 24 -48 6 Z" fill={`url(#${gHair})`} />
-                <circle cx="-50" cy="-6" r="6" fill="#0F172A" />
+            {/* Survivor Tied Ponytail for prime_32 or Female Long/Braid Hair */}
+            {(hairLong > 0.65 || resolvedHairStyle === 'woman_long' || resolvedHairStyle === 'woman_braid') && (
+              <g opacity={resolvedHairStyle === 'woman_long' || resolvedHairStyle === 'woman_braid' ? 1 : Math.min(1, (hairLong - 0.6) * 2.5)}>
+                {resolvedHairStyle === 'woman_long' ? (
+                  <path d="M -48 -14 C -74 28 -68 92 -52 124 L -32 108 C -44 58 -42 12 -46 -12 Z" fill={`url(#${gHair})`} />
+                ) : resolvedHairStyle === 'woman_braid' ? (
+                  <g transform="translate(-54, 18)">
+                    <ellipse cx="0" cy="14" rx="11" ry="14" fill={`url(#${gHair})`} />
+                    <ellipse cx="-2" cy="36" rx="9.5" ry="12" fill={`url(#${gHair})`} />
+                    <ellipse cx="-2" cy="56" rx="8" ry="10" fill={`url(#${gHair})`} />
+                    <rect x="-8" y="64" width="12" height="5" rx="2.5" fill="#EF4444" />
+                  </g>
+                ) : (
+                  <>
+                    <path d="M -48 -14 Q -84 -4 -80 34 Q -62 24 -48 6 Z" fill={`url(#${gHair})`} />
+                    <circle cx="-50" cy="-6" r="6" fill="#0F172A" />
+                  </>
+                )}
               </g>
             )}
             <path
               d={
-                isYear2_5 || hairLong > 0.45
+                resolvedHairStyle === 'slick_back'
+                  ? 'M -54 -14 C -58 -66 -24 -94 16 -90 C 42 -86 50 -64 42 -42 C 24 -52 4 -42 -4 -18 C -12 4 -26 20 -40 12 C -50 4 -52 -4 -54 -14 Z'
+                  : resolvedHairStyle === 'woman_bob'
+                  ? 'M -58 -10 C -66 -64 -28 -96 14 -92 C 44 -88 54 -64 46 -40 C 30 -52 6 -44 -2 -18 C -10 22 -24 58 -48 54 C -58 34 -56 12 -58 -10 Z'
+                  : isYear2_5 || hairLong > 0.45
                   ? 'M -58 -10 C -66 -64 -28 -98 16 -94 C 46 -90 56 -64 48 -38 C 30 -52 6 -44 -2 -16 C -10 12 -28 34 -46 28 C -56 20 -54 4 -58 -10 Z'
                   : 'M -56 -12 C -62 -64 -28 -96 14 -92 C 44 -88 54 -64 46 -40 C 30 -52 6 -44 -2 -18 C -8 6 -22 24 -36 16 C -48 8 -52 -2 -56 -12 Z'
               }
@@ -2493,12 +3258,32 @@ export const Character3D: React.FC<Character3DProps> = ({
                 <g transform={`translate(0, 82) rotate(${sideForearmRot})`}>
                   <rect x="-18" y="-8" width="36" height="72" rx="18" fill={sleeveFill} />
                   <ellipse cx="0" cy="80" rx="15" ry="17" fill={`url(#${gSkin})`} />
-                  {pose === 'phone_check' && (
+                  {(pose === 'phone_check' ||
+                    pose === 'phone' ||
+                    pose === 'phone_choice' ||
+                    (pose === 'hold_phone_selfie_then_shiver_hug' && beatProgress < 0.5) ||
+                    pose === 'wrapped_in_blanket_check_dead_phone') && (
                     <g transform="translate(14, 62) rotate(18)">
                       <rect x="-6" y="-26" width="14" height="44" rx="4" fill="#0F172A" />
-                      <rect x="-4" y="-22" width="10" height="36" rx="2" fill="#38BDF8" />
+                      <rect
+                        x="-4"
+                        y="-22"
+                        width="10"
+                        height="36"
+                        rx="2"
+                        fill={pose === 'wrapped_in_blanket_check_dead_phone' ? '#EF4444' : '#38BDF8'}
+                      />
                     </g>
                   )}
+                  {pose === 'show_ktp' && (
+                    <g transform={`translate(18, 68) rotate(${-sideArmRot - sideForearmRot - bodyLean})`}>
+                      <rect x="-26" y="-18" width="54" height="36" rx="5" fill="#0EA5E9" stroke="#E0F2FE" strokeWidth="2.5" />
+                      <rect x="8" y="-8" width="14" height="18" rx="2" fill="#DC2626" />
+                      <line x1="-20" y1="-4" x2="2" y2="-4" stroke="#FFFFFF" strokeWidth="2.5" />
+                      <line x1="-20" y1="5" x2="0" y2="5" stroke="#FEF08A" strokeWidth="2.5" />
+                    </g>
+                  )}
+                  {pose === 'hold_cup' && renderWarmCupProp(-sideArmRot - sideForearmRot - bodyLean)}
                   {pose === 'cautious_retreat' && (
                     <g transform="translate(10, 74) rotate(32)">
                       <rect x="-6" y="-135" width="12" height="175" rx="5" fill="#78350F" stroke="#451A03" strokeWidth="2.5" />
@@ -2530,6 +3315,49 @@ export const Character3D: React.FC<Character3DProps> = ({
                   )}
                   {pose === 'walk_cane' &&
                     renderWoodenCaneProp(-sideArmRot - sideForearmRot - bodyLean + walkCycle * 5)}
+                  {pose === 'hold_box' && (
+                    <g transform={`translate(14, 72) rotate(${-sideArmRot - sideForearmRot - bodyLean})`} filter={`url(#${gShadow})`}>
+                      <rect x="-32" y="-34" width="64" height="64" rx="10" fill="#A855F7" stroke="#2B2118" strokeWidth="3.5" />
+                      <rect x="-32" y="-34" width="64" height="16" rx="6" fill="#FACC15" stroke="#2B2118" strokeWidth="2.5" />
+                      <g transform={`scale(${actor.facing}, 1)`}>
+                        <text x="0" y="14" fill="#FFFFFF" fontSize="26" fontWeight="900" textAnchor="middle" fontFamily="sans-serif">
+                          ?
+                        </text>
+                      </g>
+                    </g>
+                  )}
+                  {pose === 'raise_paddle' && (
+                    <g transform={`translate(4, 76) rotate(${-sideArmRot - sideForearmRot - bodyLean})`} filter={`url(#${gShadow})`}>
+                      <rect x="-5" y="-56" width="10" height="58" rx="4" fill="#9A5B25" stroke="#2B2118" strokeWidth="2" />
+                      <circle cx="0" cy="-84" r="30" fill="#FACC15" stroke="#2B2118" strokeWidth="4" />
+                      <g transform={`scale(${actor.facing}, 1)`}>
+                        <text x="0" y="-75" fill="#0F172A" fontSize="24" fontWeight="900" textAnchor="middle" fontFamily="sans-serif">
+                          88
+                        </text>
+                      </g>
+                    </g>
+                  )}
+                  {pose === 'push_folder' && (
+                    <g transform={`translate(20, 74) rotate(${-sideArmRot - sideForearmRot - bodyLean + 6})`} filter={`url(#${gShadow})`}>
+                      <rect x="-12" y="-12" width="72" height="22" rx="5" fill="#1E3A8A" stroke="#0F172A" strokeWidth="3" />
+                      <rect x="-6" y="-8" width="58" height="7" rx="2" fill="#93C5FD" />
+                    </g>
+                  )}
+                  {pose === 'offer_contract' && (
+                    <g transform={`translate(18, 70) rotate(${-sideArmRot - sideForearmRot - bodyLean - 12})`} filter={`url(#${gShadow})`}>
+                      <rect x="-10" y="-38" width="56" height="68" rx="5" fill="#FFFBEB" stroke="#0F172A" strokeWidth="3" />
+                      <line x1="0" y1="-22" x2="36" y2="-22" stroke="#64748B" strokeWidth="3" />
+                      <line x1="0" y1="-8" x2="36" y2="-8" stroke="#64748B" strokeWidth="3" />
+                      <line x1="0" y1="6" x2="28" y2="6" stroke="#64748B" strokeWidth="3" />
+                      <circle cx="30" cy="18" r="7" fill="#DC2626" />
+                    </g>
+                  )}
+                  {(pose === 'freeze_spoon' || pose === 'eating') && (
+                    <g transform={`translate(8, 72) rotate(${-sideArmRot - sideForearmRot - bodyLean - 16})`}>
+                      <rect x="-3" y="-38" width="6" height="40" rx="3" fill="#CBD5E1" stroke="#475569" strokeWidth="1.5" />
+                      <ellipse cx="0" cy="-46" rx="8" ry="12" fill="#E2E8F0" stroke="#475569" strokeWidth="2" />
+                    </g>
+                  )}
                 </g>
               </>
             )}
@@ -2617,10 +3445,10 @@ export const Character3D: React.FC<Character3DProps> = ({
         />
         <rect x="-64" y="134" width="128" height="20" rx="8" fill={cuffShadowColor} opacity="0.35" />
 
-        {outfit === 'casual_hoodie' && (
+        {(outfit === 'casual_hoodie' || outfit === 'raka_gamer') && (
           <path
             d="M -52 -24 Q 0 -36 52 -24 L 40 38 Q 0 68 -40 38 Z"
-            fill={appearance.hoodieLight}
+            fill={outfit === 'raka_gamer' ? '#6B7280' : appearance.hoodieLight}
             stroke="rgba(0,0,0,0.16)"
             strokeWidth="3"
             filter={`url(#${gShadow})`}
@@ -2633,7 +3461,11 @@ export const Character3D: React.FC<Character3DProps> = ({
           <rect x="-22" y="32" width="44" height="36" rx="14" fill={resolvedSkinShadow} />
           <path
             d={
-              isYear2_5 || hairLong > 0.4
+              resolvedHairStyle === 'woman_long'
+                ? 'M -64 -10 C -74 -64 -42 -96 0 -94 C 42 -96 74 -64 64 -10 L 62 128 Q 0 140 -62 128 Z'
+                : resolvedHairStyle === 'woman_bob'
+                ? 'M -64 -10 C -72 -64 -42 -96 0 -94 C 42 -96 72 -64 64 -10 L 58 68 Q 0 80 -58 68 Z'
+                : isYear2_5 || hairLong > 0.4
                 ? 'M -64 -10 C -72 -64 -42 -96 0 -94 C 42 -96 72 -64 64 -10 C 58 40 38 62 0 64 C -38 62 -58 40 -64 -10 Z'
                 : 'M -62 -10 C -68 -62 -42 -94 0 -92 C 42 -94 68 -62 62 -10 C 56 34 34 52 0 54 C -34 52 -56 34 -62 -10 Z'
             }
@@ -2642,6 +3474,14 @@ export const Character3D: React.FC<Character3DProps> = ({
             strokeWidth="3"
             strokeOpacity="0.55"
           />
+          {resolvedHairStyle === 'woman_braid' && (
+            <g transform="translate(0, 44)">
+              <ellipse cx="0" cy="14" rx="13" ry="15" fill={`url(#${gHair})`} />
+              <ellipse cx="0" cy="36" rx="11" ry="13" fill={`url(#${gHair})`} />
+              <ellipse cx="0" cy="56" rx="9" ry="11" fill={`url(#${gHair})`} />
+              <rect x="-7" y="64" width="14" height="6" rx="3" fill="#EF4444" />
+            </g>
+          )}
           {hairLong > 0.65 && (
             <g opacity={Math.min(1, (hairLong - 0.6) * 2.5)}>
               <path d="M -16 42 Q 0 92 16 42 Z" fill={`url(#${gHair})`} />
@@ -2691,6 +3531,12 @@ export const Character3D: React.FC<Character3DProps> = ({
           <stop offset="0%" stopColor="#FFFFFF" />
           <stop offset="55%" stopColor="#F1F5F9" />
           <stop offset="100%" stopColor="#CBD5E1" />
+        </linearGradient>
+
+        <linearGradient id={gBusinessSuit} x1="15%" y1="0%" x2="85%" y2="100%">
+          <stop offset="0%" stopColor="#334155" />
+          <stop offset="55%" stopColor={suitBaseColor} />
+          <stop offset="100%" stopColor="#0F172A" />
         </linearGradient>
 
         <linearGradient id={gTee} x1="15%" y1="0%" x2="85%" y2="100%">

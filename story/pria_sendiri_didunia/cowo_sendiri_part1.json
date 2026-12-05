@@ -1,0 +1,197 @@
+{
+  "seriesTitle": "ANDAIKAN MISALNYA LU JADI COWO SENDIRI DI DUNIA INI",
+  "partLabel": "CHAPTER 1 · 10 WANITA PERTAMA",
+  "chapter": 1,
+  "visualStyle": "A8_ghibli",
+  "hudMode": "last_man",
+  "defaultCharacter": "mc_raka",
+  "targetWomenMilestone": 10,
+  "shadowbanSafe": true,
+  "fps": 30,
+  "defaultVoice": "id-ID-ArdiNeural",
+  "watermark": "@andaikanmisalnya",
+  "ctaFooter": "Kalau hari pertama kejadian ke lu, hal pertama yang lu cari apa? 👇",
+  "characterBible": {
+    "presetId": "mc_raka",
+    "stage": "c1_gamer",
+    "artStyle": "ghibli_cel",
+    "anchors": "Indonesian man 25yo, messy dark curtain bangs, subtle dark eye circles, faded charcoal oversized hoodie with white drawstrings, black cargo shorts, rubber flip-flops, gaming headset around neck, cracked phone"
+  },
+  "scenes": [
+    {
+      "id": "c1_s1_hook",
+      "background": "ghibli_sunlit_room",
+      "visualNotes": "Kamar gamer terang gaya gouache Ghibli, monitor game bertuliskan DEFEAT, jendela terbuka ke jalanan cerah tanpa satu pun pria.",
+      "timeBadge": "HARI KE-1 · 07.30",
+      "bgm": "bgm_chill",
+      "hud": { "age": 25, "phys": 95, "mental": 90, "power": true, "womenCount": 0, "confidence": 5, "stamina": 100, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.16, "panXFrom": 0, "panXTo": -24 },
+      "character": { "presetId": "mc_raka", "stage": "c1_gamer", "artStyle": "ghibli_cel", "mood": "shock", "pose": "phone", "shirt": "#4B5563", "beard": false, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "POPULASI PRIA: 1", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Andaikan misalnya lu bangun tidur, dan tiba-tiba semua cowok di bumi lenyap—cuma nyisain lu sendirian di antara empat miliar cewek.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "nervous_hook",
+          "gestureCues": [
+            { "atWord": "bangun", "mood": "shock", "pose": "idle", "headTilt": -4, "eyeBlink": true },
+            { "atWord": "empat", "mood": "shock", "pose": "lean_forward", "headTilt": 3 }
+          ],
+          "sfx": "whoosh"
+        },
+        {
+          "text": "Awalnya lu kira ini nge-bug. Tapi pas cek hape retak lu, grup mabar kosong dan semua berita teriak hal yang sama: lu adalah pria terakhir di planet ini.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "nervous_hook",
+          "gestureCues": [
+            { "atWord": "retak", "mood": "worried", "pose": "phone", "headTilt": 5, "eyeBlink": true },
+            { "atWord": "terakhir", "mood": "shock", "pose": "point_camera", "headTilt": -3 }
+          ],
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "c1_s2_cek_fakta",
+      "background": "ghibli_convenience_store",
+      "visualNotes": "Minimarket cerah bergaya Ghibli, Raka masuk pakai hoodie pudar dan sandal jepit, kasir wanita menatap melongo tak percaya.",
+      "timeBadge": "HARI KE-1 · 09.15",
+      "bgm": "bgm_chill",
+      "hud": { "age": 25, "phys": 95, "mental": 92, "power": true, "womenCount": 0, "confidence": 18, "stamina": 98, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.04, "zoomTo": 1.14, "panXFrom": -20, "panXTo": 20 },
+      "character": { "presetId": "mc_raka", "stage": "c1_gamer", "artStyle": "ghibli_cel", "mood": "shock", "pose": "idle", "shirt": "#4B5563", "beard": false, "x": 860, "y": 760 },
+      "floatingLabel": { "text": "PRIA TERAKHIR DI BUMI", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Pas lu keluar kamar pakai hoodie pudar sama sandal jepit, jalanan nggak ada ojol cowok sama sekali.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "nervous_hook",
+          "gestureCues": [
+            { "atWord": "keluar", "mood": "neutral", "pose": "idle", "headTilt": -3 },
+            { "atWord": "nggak", "mood": "shock", "pose": "lean_forward", "headTilt": 4, "eyeBlink": true }
+          ],
+          "sfx": "whoosh"
+        },
+        {
+          "text": "Begitu masuk minimarket, mbak kasirnya langsung melongo—natap lu kayak baru nemu makhluk langka.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "excited_gamer",
+          "gestureCues": [
+            { "atWord": "melongo", "mood": "shock", "pose": "wave", "headTilt": -5 },
+            { "atWord": "langka", "mood": "smirk", "pose": "idle", "headTilt": 3 }
+          ],
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "c1_s3_euforia_gamer",
+      "background": "ghibli_luxury_mall",
+      "visualNotes": "Mal mewah berlangit-langit kaca dengan cahaya emas god rays; Raka memeluk konsol game baru sambil dilihat puluhan wanita di lobi.",
+      "timeBadge": "HARI KE-5 · 15.00",
+      "bgm": "bgm_chill",
+      "hud": { "age": 25, "phys": 96, "mental": 95, "power": true, "womenCount": 3, "confidence": 45, "stamina": 95, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.15, "panXFrom": 20, "panXTo": -20 },
+      "character": { "presetId": "mc_raka", "stage": "c1_gamer", "artStyle": "ghibli_cel", "mood": "happy", "pose": "wave", "shirt": "#4B5563", "beard": false, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "WISHLIST GRATIS · Rp0", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Sebagai introvert pengangguran yang seumur hidup cuma ditemenin layar monitor, insting pertama lu jelas: sikat semua konsol game dan PC sultan yang dulu cuma jadi wishlist.",
+          "rate": "+8%",
+          "pitch": "0Hz",
+          "delivery": "excited_gamer",
+          "gestureCues": [
+            { "atWord": "sikat", "mood": "happy", "pose": "wave", "headTilt": -4 },
+            { "atWord": "wishlist", "mood": "smirk", "pose": "point_camera", "headTilt": 4, "eyeBlink": true }
+          ],
+          "sfx": "cash_ding"
+        },
+        {
+          "text": "Tapi di lobi mal, ratusan pasang mata berhenti melangkah. Cowok yang dulu dianggap nggak kasat mata, sekarang jadi pusat perhatian seluruh kota.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "confident_smirk",
+          "gestureCues": [
+            { "atWord": "berhenti", "mood": "shock", "pose": "idle", "headTilt": -2 },
+            { "atWord": "perhatian", "mood": "smirk", "pose": "lean_forward", "headTilt": 5 }
+          ],
+          "sfx": "heartbeat_fast"
+        }
+      ]
+    },
+    {
+      "id": "c1_s4_misi_10_wanita",
+      "background": "ghibli_sunset_apartment",
+      "visualNotes": "Sofa apartemen hangat bermandikan cahaya sore Ghibli, suasana intim sopan PG-13 bersama wanita tersenyum hangat.",
+      "timeBadge": "MINGGU KE-2 · 18.20",
+      "bgm": "bgm_chill",
+      "hud": { "age": 25, "phys": 92, "mental": 97, "power": true, "womenCount": 10, "confidence": 72, "stamina": 88, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.14, "panXFrom": -15, "panXTo": 15 },
+      "character": { "presetId": "mc_raka", "stage": "c1_gamer", "artStyle": "ghibli_cel", "mood": "smirk", "pose": "idle", "shirt": "#374151", "beard": false, "x": 850, "y": 760 },
+      "floatingLabel": { "text": "MISI REGENERASI: 10 WANITA", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Sampai masuk fase yang dulu cuma berani lu hayalin di kamar gelap. Lu yang belum pernah pegangan tangan atau ngerasain kedekatan dewasa, akhirnya mulai misi regenerasi populasi.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "intimate_warm",
+          "gestureCues": [
+            { "atWord": "hayalin", "mood": "neutral", "pose": "lean_forward", "headTilt": 4, "eyeBlink": true },
+            { "atWord": "regenerasi", "mood": "happy", "pose": "idle", "headTilt": -3 }
+          ],
+          "sfx": "ding"
+        },
+        {
+          "text": "Pelan-pelan tapi pasti, angka kedekatan lu nembus sepuluh wanita pertama dengan suasana hangat, canggung, tapi bikin jantung deg-degan parah.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "intimate_warm",
+          "gestureCues": [
+            { "atWord": "sepuluh", "mood": "happy", "pose": "wave", "headTilt": -4 },
+            { "atWord": "parah", "mood": "smirk", "pose": "idle", "headTilt": 3 }
+          ],
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "c1_s5_cliffhanger",
+      "background": "ghibli_penthouse_balcony",
+      "visualNotes": "Balkon penthouse tinggi menghadap lobi bawah yang mulai dipenuhi antrean wanita membawa bunga dan papan nama.",
+      "timeBadge": "AKHIR BULAN KE-1",
+      "bgm": "bgm_tense",
+      "hud": { "age": 25, "phys": 90, "mental": 92, "power": true, "womenCount": 10, "confidence": 80, "stamina": 85, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.05, "zoomTo": 1.22, "panXFrom": 0, "panXTo": 0 },
+      "character": { "presetId": "mc_raka", "stage": "c1_gamer", "artStyle": "ghibli_cel", "mood": "smirk", "pose": "idle", "shirt": "#374151", "beard": false, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "LANJUT CHAPTER 2 · TARGET 50", "color": "neutral" },
+      "dialogues": [
+        {
+          "text": "Buat cowok kesepian yang dulu sering diremehin, rasa diingini ini berasa kayak mimpi yang nggak mau kelar.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "confident_smirk",
+          "gestureCues": [
+            { "atWord": "diremehin", "mood": "smirk", "pose": "idle", "headTilt": 4 },
+            { "atWord": "mimpi", "mood": "happy", "pose": "lean_forward", "headTilt": -3, "eyeBlink": true }
+          ],
+          "sfx": "pop"
+        },
+        {
+          "text": "Tapi lu belum tahu, sepuluh wanita pertama itu baru pemanasan sebelum status lu meledak di seluruh negeri. Lanjut Chapter 2.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "delivery": "nervous_hook",
+          "gestureCues": [
+            { "atWord": "meledak", "mood": "shock", "pose": "point_camera", "headTilt": -5 },
+            { "atWord": "Chapter", "mood": "smirk", "pose": "idle", "headTilt": 2 }
+          ],
+          "sfx": "sub_thud"
+        }
+      ]
+    }
+  ]
+}

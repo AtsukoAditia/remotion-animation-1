@@ -1,0 +1,205 @@
+{
+  "seriesTitle": "PAK PRESIDEN NELPON LU JADI WAKIL PRESIDEN?",
+  "partLabel": "@ANDAIKANMISALNYA · 1 EPISODE TAMAT",
+  "visualStyle": "A8_ghibli",
+  "hudMode": "wapres_status",
+  "pacing": "fast",
+  "fps": 30,
+  "defaultVoice": "id-ID-ArdiNeural",
+  "watermark": "@andaikanmisalnya",
+  "ctaFooter": "Kalau telepon itu beneran masuk, lu terima atau langsung reject? 👇",
+  "scenes": [
+    {
+      "id": "wp_s1_hook_call",
+      "background": "ghibli_kos_evening_call",
+      "timeBadge": "MALAM INI · 20.15",
+      "bgm": "bgm_chill",
+      "hud": { "status": "WARGA BIASA", "privacy": 100, "privacyEnd": 100, "level": "normal" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.32, "panXFrom": 0, "panXTo": -18, "shake": true },
+      "character": { "presetId": "mc_adit", "artStyle": "ghibli_cel", "mood": "shock", "pose": "phone_check", "x": 960, "y": 760 },
+      "floatingLabel": { "text": "ISTANA NEGARA MEMANGGIL", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Andaikan misalnya malam ini Pak Presiden nelpon langsung dan nawarin lu jadi Wakil Presiden.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "nervous_hook",
+          "elevenlabs_settings": { "stability": 0.36, "similarity_boost": 0.85, "style": 0.38, "speed": 1.08, "use_speaker_boost": true },
+          "sfx": "phone_vibrate"
+        },
+        {
+          "text": "Lu kira besok langsung dilantik? Secara hukum, lu langsung ditolak di menit pertama.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "confident_smirk",
+          "elevenlabs_settings": { "stability": 0.38, "similarity_boost": 0.85, "style": 0.42, "speed": 1.08, "use_speaker_boost": true },
+          "sfx": "stamp_slam"
+        }
+      ]
+    },
+    {
+      "id": "wp_s2_uud_pasal8",
+      "background": "ghibli_archive_uud_desk",
+      "timeBadge": "FAKTA KONSTITUSI",
+      "bgm": "bgm_tense",
+      "hud": { "status": "CEK UUD 1945", "privacy": 100, "privacyEnd": 100, "level": "warning" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.14, "panXFrom": -15, "panXTo": 15 },
+      "character": null,
+      "floatingLabel": { "text": "PASAL 8 UUD 1945 · MAX 60 HARI", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Fakta yang jarang orang tahu: Presiden nggak punya kuasa angkat Wapres lewat telepon.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "calm_reflective",
+          "elevenlabs_settings": { "stability": 0.44, "similarity_boost": 0.85, "style": 0.32, "speed": 1.10, "use_speaker_boost": true },
+          "sfx": "page_flip"
+        },
+        {
+          "text": "Sesuai Pasal delapan UUD empat lima, kalau kursi Wapres kosong, Presiden cuma boleh ngusulin dua calon—dan MPR yang sidang maksimal enam puluh hari buat milih.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "calm_reflective",
+          "elevenlabs_settings": { "stability": 0.45, "similarity_boost": 0.85, "style": 0.30, "speed": 1.12, "use_speaker_boost": true },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "wp_s3_syarat_umur",
+      "background": "ghibli_palace_age_gate",
+      "timeBadge": "SYARAT HUKUM RI",
+      "bgm": "bgm_tense",
+      "hud": { "status": "USIA KURANG", "privacy": 100, "privacyEnd": 100, "level": "danger" },
+      "camera": { "zoomFrom": 1.02, "zoomTo": 1.18, "panXFrom": 18, "panXTo": -18 },
+      "character": { "presetId": "mc_adit", "artStyle": "ghibli_cel", "mood": "worried", "pose": "show_ktp", "x": 860, "y": 760 },
+      "floatingLabel": { "text": "MINIMAL 40 TAHUN!", "color": "danger" },
+      "dialogues": [
+        {
+          "text": "Belum lagi syarat umurnya. Di aturan Indonesia, calon Wapres wajib berusia minimal empat puluh tahun, kecuali lu pernah jadi kepala daerah.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "exhausted_sigh",
+          "elevenlabs_settings": { "stability": 0.40, "similarity_boost": 0.85, "style": 0.36, "speed": 1.10, "use_speaker_boost": true },
+          "sfx": "alarm_short"
+        },
+        {
+          "text": "Jadi kalau lu masih umur dua puluhan dan anak kosan, lamaran lu otomatis gugur.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "confident_smirk",
+          "elevenlabs_settings": { "stability": 0.38, "similarity_boost": 0.85, "style": 0.40, "speed": 1.08, "use_speaker_boost": true },
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "wp_s4_fasilitas_ri2",
+      "background": "ghibli_menteng_ri2_convoy",
+      "timeBadge": "HARI KE-1 · DILANTIK",
+      "bgm": "bgm_chill",
+      "hud": { "status": "RESMI RI 2", "privacy": 100, "privacyEnd": 35, "level": "gold" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.16, "panXFrom": -30, "panXTo": 30 },
+      "character": null,
+      "floatingLabel": { "text": "PELAT RI 2 · PASPAMPRES GRUP B", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Tapi anggap aja lewat keajaiban lu resmi lolos dan dilantik. Dalam hitungan detik, hidup lu berubah total: mobil dinas pelat RI dua, rumah dinas di Menteng, gaji plus tunjangan puluhan juta, dan pengawalan ketat Paspampres Grup B dua puluh empat jam.",
+          "rate": "+9%",
+          "pitch": "0Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "excited_gamer",
+          "elevenlabs_settings": { "stability": 0.34, "similarity_boost": 0.85, "style": 0.45, "speed": 1.12, "use_speaker_boost": true },
+          "sfx": "cash_ding"
+        }
+      ]
+    },
+    {
+      "id": "wp_s5_privasi_hilang",
+      "background": "ghibli_pecel_lele_security",
+      "timeBadge": "HARI KE-2 · PLOT TWIST",
+      "bgm": "bgm_tense",
+      "hud": { "status": "PROTOKOL KETAT", "privacy": 35, "privacyEnd": 0, "level": "danger" },
+      "camera": { "zoomFrom": 1.04, "zoomTo": 1.24, "panXFrom": 0, "panXTo": -15 },
+      "character": { "presetId": "mc_adit", "artStyle": "ghibli_cel", "mood": "panic", "pose": "freeze_spoon", "x": 920, "y": 760 },
+      "floatingLabel": { "text": "PRIVASI: 0% · JEJAK DIGITAL DIKULITI", "color": "danger" },
+      "dialogues": [
+        {
+          "text": "Kedengarannya enak, sampai hari kedua lu sadar: kebebasan lu resmi tamat.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "panic_rush",
+          "elevenlabs_settings": { "stability": 0.30, "similarity_boost": 0.85, "style": 0.48, "speed": 1.08, "use_speaker_boost": true },
+          "sfx": "power_down"
+        },
+        {
+          "text": "Lu dilarang nyetir sendiri, nggak bisa jajan pecel lele dadakan tanpa sterilisasi rute dan tes keamanan makanan—bahkan jejak digital lu dari zaman SMP langsung dikuliti satu negara.",
+          "rate": "+9%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "panic_rush",
+          "elevenlabs_settings": { "stability": 0.32, "similarity_boost": 0.85, "style": 0.46, "speed": 1.12, "use_speaker_boost": true },
+          "sfx": "camera_flash"
+        }
+      ]
+    },
+    {
+      "id": "wp_s6_siaga_panglima",
+      "background": "ghibli_situation_room_map",
+      "timeBadge": "TANGGUNG JAWAB ASLI",
+      "bgm": "bgm_tense",
+      "hud": { "status": "SIAGA 1 DETIK", "privacy": 0, "privacyEnd": 0, "level": "danger" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.18, "panXFrom": 0, "panXTo": 0 },
+      "character": null,
+      "floatingLabel": { "text": "BUKAN CUMA GUNTING PITA", "color": "danger" },
+      "dialogues": [
+        {
+          "text": "Dan banyak yang kira Wapres cuma tukang gunting pita. Faktanya, lu adalah satu-satunya orang yang dalam satu detik wajib siap naik jadi Presiden sekaligus Panglima Tertinggi kalau terjadi krisis darurat.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "confident_smirk",
+          "elevenlabs_settings": { "stability": 0.36, "similarity_boost": 0.85, "style": 0.42, "speed": 1.12, "use_speaker_boost": true },
+          "sfx": "sub_thud"
+        }
+      ]
+    },
+    {
+      "id": "wp_s7_outro_cta",
+      "background": "ghibli_monas_sunset_balcony",
+      "timeBadge": "@ANDAIKANMISALNYA",
+      "bgm": "bgm_chill",
+      "hud": { "status": "TERIMA / REJECT?", "privacy": 0, "privacyEnd": 0, "level": "gold" },
+      "camera": { "zoomFrom": 1.04, "zoomTo": 1.2, "panXFrom": 0, "panXTo": 0 },
+      "character": { "presetId": "mc_adit", "artStyle": "ghibli_cel", "mood": "smirk", "pose": "phone_choice", "x": 960, "y": 760 },
+      "floatingLabel": { "text": "TERIMA ATAU REJECT?", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Dikasih fasilitas tertinggi di negeri ini, tapi seluruh privasi dan ketenangan lu disita negara.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "calm_reflective",
+          "elevenlabs_settings": { "stability": 0.42, "similarity_boost": 0.85, "style": 0.32, "speed": 1.08, "use_speaker_boost": true },
+          "sfx": "phone_vibrate"
+        },
+        {
+          "text": "Kalau besok telepon itu beneran masuk, lu bakal terima atau langsung reject? Komen di bawah!",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "tts_engine": "elevenlabs",
+          "delivery": "nervous_hook",
+          "elevenlabs_settings": { "stability": 0.36, "similarity_boost": 0.85, "style": 0.42, "speed": 1.08, "use_speaker_boost": true },
+          "sfx": "pop"
+        }
+      ]
+    }
+  ]
+}

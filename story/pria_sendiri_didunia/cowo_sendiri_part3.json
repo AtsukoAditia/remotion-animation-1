@@ -1,0 +1,197 @@
+{
+  "seriesTitle": "ANDAIKAN MISALNYA LU JADI COWO SENDIRI DI DUNIA INI",
+  "partLabel": "CHAPTER 3 · TITIK 80 WANITA",
+  "chapter": 3,
+  "visualStyle": "A8_ghibli",
+  "hudMode": "last_man",
+  "defaultCharacter": "mc_raka",
+  "targetWomenMilestone": 80,
+  "shadowbanSafe": true,
+  "fps": 30,
+  "defaultVoice": "id-ID-ArdiNeural",
+  "watermark": "@andaikanmisalnya",
+  "ctaFooter": "Buat lu yang introvert, kuat nggak dikelilingi 80 ekspektasi tiap hari? 👇",
+  "characterBible": {
+    "presetId": "mc_raka",
+    "stage": "c3_overwhelmed",
+    "artStyle": "ghibli_cel",
+    "anchors": "Same Raka face, messy disheveled hair again, deeper dark under-eye circles, rumpled unbuttoned dark overshirt over grey tee, tired posture"
+  },
+  "scenes": [
+    {
+      "id": "c3_s1_hook",
+      "background": "ghibli_dim_penthouse",
+      "visualNotes": "Close-up Raka duduk lemas di sofa mewah dikelilingi tumpukan kotak hadiah yang tidak lagi dibuka, pencahayaan senja mendung Ghibli.",
+      "timeBadge": "TAHUN KE-1 · 06.30",
+      "bgm": "bgm_tense",
+      "hud": { "age": 26, "phys": 68, "mental": 65, "power": true, "womenCount": 68, "confidence": 65, "stamina": 40, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.18, "panXFrom": 0, "panXTo": -20 },
+      "character": { "presetId": "mc_raka", "stage": "c3_overwhelmed", "artStyle": "ghibli_cel", "mood": "worried", "pose": "sigh_slouch", "shirt": "#475569", "beard": true, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "STAMINA MENIPIS · 68 WANITA", "color": "danger" },
+      "dialogues": [
+        {
+          "text": "Andaikan misalnya semua fantasi terliar lu dikabulin tiap hari sampai mendekati delapan puluh wanita—ternyata rasanya bukan surga, tapi kelelahan ekstrem.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "delivery": "exhausted_sigh",
+          "gestureCues": [
+            { "atWord": "delapan", "mood": "worried", "pose": "sigh_slouch", "headTilt": 5 },
+            { "atWord": "kelelahan", "mood": "worried", "pose": "sigh_slouch", "headTilt": 7, "eyeBlink": true }
+          ],
+          "sfx": "pop"
+        },
+        {
+          "text": "Tumpukan kado mewah di ruang tamu bahkan udah nggak sempat lu buka satu per satu.",
+          "rate": "+8%",
+          "pitch": "-4Hz",
+          "delivery": "exhausted_sigh",
+          "gestureCues": [
+            { "atWord": "kado", "mood": "neutral", "pose": "idle", "headTilt": 4 },
+            { "atWord": "nggak", "mood": "worried", "pose": "sigh_slouch", "headTilt": 6 }
+          ],
+          "sfx": "power_down"
+        }
+      ]
+    },
+    {
+      "id": "c3_s2_baterai_sosial",
+      "background": "ghibli_crowded_hall",
+      "visualNotes": "Ruangan ramai penuh wanita antusias mengelilingi Raka; di sudut ruangan terlihat monitor gaming berdebu yang tak pernah tersentuh.",
+      "timeBadge": "BULAN KE-15 · 17.40",
+      "bgm": "bgm_tense",
+      "hud": { "age": 26, "phys": 60, "mental": 52, "power": true, "womenCount": 75, "confidence": 50, "stamina": 25, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.04, "zoomTo": 1.16, "panXFrom": 20, "panXTo": -20 },
+      "character": { "presetId": "mc_raka", "stage": "c3_overwhelmed", "artStyle": "ghibli_cel", "mood": "worried", "pose": "panic", "shirt": "#475569", "beard": true, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "BATERAI SOSIAL: MINUS", "color": "danger" },
+      "dialogues": [
+        {
+          "text": "Sebagai introvert sejati, dikelilingi ribuan tuntutan kedekatan tanpa jeda bikin baterai sosial lu rontok parah.",
+          "rate": "+8%",
+          "pitch": "-4Hz",
+          "delivery": "panic_rush",
+          "gestureCues": [
+            { "atWord": "dikelilingi", "mood": "worried", "pose": "panic", "headTilt": -4 },
+            { "atWord": "rontok", "mood": "worried", "pose": "sigh_slouch", "headTilt": 6, "eyeBlink": true }
+          ],
+          "sfx": "heartbeat_fast"
+        },
+        {
+          "text": "Monitor game impian lu di sudut kamar malah berdebu. Lu bahkan nggak punya sepuluh menit buat duduk diam sendirian.",
+          "rate": "+8%",
+          "pitch": "-4Hz",
+          "delivery": "exhausted_sigh",
+          "gestureCues": [
+            { "atWord": "berdebu", "mood": "worried", "pose": "idle", "headTilt": 4 },
+            { "atWord": "sendirian", "mood": "worried", "pose": "sigh_slouch", "headTilt": 7 }
+          ],
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "c3_s3_realitas_80",
+      "background": "ghibli_rainy_window",
+      "visualNotes": "Jendela kaca berembun hujan sore gaya Ghibli; Raka menatap pantulan dirinya sendiri dengan ekspresi hampa.",
+      "timeBadge": "BULAN KE-18 · 22.10",
+      "bgm": "bgm_tense",
+      "hud": { "age": 27, "phys": 58, "mental": 48, "power": true, "womenCount": 80, "confidence": 42, "stamina": 18, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.15, "panXFrom": -15, "panXTo": 15 },
+      "character": { "presetId": "mc_raka", "stage": "c3_overwhelmed", "artStyle": "ghibli_cel", "mood": "worried", "pose": "idle", "shirt": "#475569", "beard": true, "x": 880, "y": 760 },
+      "floatingLabel": { "text": "80 WANITA · CINTA ATAU STATUS?", "color": "danger" },
+      "dialogues": [
+        {
+          "text": "Pukulan paling telak datang tepat di angka delapan puluh wanita. Di tengah keramaian itu, lu justru ngerasa jauh lebih sepi daripada dulu.",
+          "rate": "+8%",
+          "pitch": "-4Hz",
+          "delivery": "exhausted_sigh",
+          "gestureCues": [
+            { "atWord": "delapan", "mood": "worried", "pose": "sigh_slouch", "headTilt": 5, "eyeBlink": true },
+            { "atWord": "sepi", "mood": "worried", "pose": "idle", "headTilt": 6 }
+          ],
+          "sfx": "ding"
+        },
+        {
+          "text": "Lu sadar satu kenyataan pahit: mereka ngejar lu bukan karena sifat atau cerita lu—tapi murni karena lu satu-satunya cowok yang tersisa.",
+          "rate": "+8%",
+          "pitch": "-4Hz",
+          "delivery": "exhausted_sigh",
+          "gestureCues": [
+            { "atWord": "pahit", "mood": "worried", "pose": "lean_forward", "headTilt": 4 },
+            { "atWord": "tersisa", "mood": "worried", "pose": "sigh_slouch", "headTilt": 7 }
+          ],
+          "sfx": "sub_thud"
+        }
+      ]
+    },
+    {
+      "id": "c3_s4_sangkar_emas",
+      "background": "ghibli_estate_gates",
+      "visualNotes": "Wide shot luar jendela: antrean mobil mengular berkilo-kilometer di gerbang kompleks mewah bertuliskan ASET NEGARA DILINDUNGI.",
+      "timeBadge": "TAHUN KE-2 · 13.00",
+      "bgm": "bgm_tense",
+      "hud": { "age": 27, "phys": 55, "mental": 45, "power": true, "womenCount": 80, "confidence": 35, "stamina": 15, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.02, "zoomTo": 1.18, "panXFrom": -20, "panXTo": 20 },
+      "character": { "presetId": "mc_raka", "stage": "c3_overwhelmed", "artStyle": "ghibli_cel", "mood": "shock", "pose": "idle", "shirt": "#475569", "beard": true, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "STATUS: ASET NEGARA", "color": "danger" },
+      "dialogues": [
+        {
+          "text": "Pemerintah dunia bahkan mulai bikin aturan jadwal ketat dan menetapkan lu sebagai aset negara yang dilindungi.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "delivery": "panic_rush",
+          "gestureCues": [
+            { "atWord": "ketat", "mood": "shock", "pose": "panic", "headTilt": -4 },
+            { "atWord": "aset", "mood": "worried", "pose": "idle", "headTilt": 4, "eyeBlink": true }
+          ],
+          "sfx": "alarm_short"
+        },
+        {
+          "text": "Dari manusia bebas, lu resmi berubah jadi tahanan di dalam sangkar emas paling mewah di bumi.",
+          "rate": "+8%",
+          "pitch": "-4Hz",
+          "delivery": "exhausted_sigh",
+          "gestureCues": [
+            { "atWord": "tahanan", "mood": "worried", "pose": "sigh_slouch", "headTilt": 6 },
+            { "atWord": "emas", "mood": "worried", "pose": "lean_forward", "headTilt": 4 }
+          ],
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "c3_s5_cliffhanger",
+      "background": "ghibli_night_escape",
+      "visualNotes": "Tengah malam lampu penthouse padam sengaja; Raka memakai kembali hoodie abu pudarnya dan menyelinap lewat pintu darurat membawa ransel.",
+      "timeBadge": "TAHUN KE-2 · 01.00",
+      "bgm": "bgm_tense",
+      "hud": { "age": 27, "phys": 62, "mental": 60, "power": false, "womenCount": 80, "confidence": 48, "stamina": 20, "statusLabel": "POPULASI PRIA: 1" },
+      "camera": { "zoomFrom": 1.05, "zoomTo": 1.24, "panXFrom": 0, "panXTo": 0 },
+      "character": { "presetId": "mc_raka", "stage": "c1_gamer", "artStyle": "ghibli_cel", "mood": "smirk", "pose": "idle", "shirt": "#4B5563", "beard": true, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "MENGHILANG · FINALE CH.4", "color": "neutral" },
+      "dialogues": [
+        {
+          "text": "Di titik terendah itu, lu ambil keputusan paling gila: matiin sekring, pakai lagi hoodie lama lu, dan ninggalin semua kemewahan.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "delivery": "nervous_hook",
+          "gestureCues": [
+            { "atWord": "gila", "mood": "smirk", "pose": "lean_forward", "headTilt": -4 },
+            { "atWord": "hoodie", "mood": "smirk", "pose": "idle", "headTilt": 3, "eyeBlink": true }
+          ],
+          "sfx": "power_down"
+        },
+        {
+          "text": "Lu milih menghilang dari peradaban sebelum benar-benar kehilangan diri lu sendiri. Lanjut Chapter 4 Finale.",
+          "rate": "+8%",
+          "pitch": "-3Hz",
+          "delivery": "calm_reflective",
+          "gestureCues": [
+            { "atWord": "menghilang", "mood": "neutral", "pose": "idle", "headTilt": -2 },
+            { "atWord": "Finale", "mood": "smirk", "pose": "point_camera", "headTilt": 4 }
+          ],
+          "sfx": "whoosh"
+        }
+      ]
+    }
+  ]
+}

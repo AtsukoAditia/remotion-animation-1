@@ -93,3 +93,28 @@ Setiap scene di seluruh chapter WAJIB memenuhi standar sinematik Part 1:
 - **Quality Gate Wajib Sebelum Lanjut Chapter:**
   - `npm run typecheck` (`npx tsc --noEmit`) wajib lolos dengan **0 error**.
   - `build_assets.py --part N` wajib selesai tanpa error dan menghasilkan durasi akurat untuk setiap line VO.
+
+---
+
+## 4. Serial Baru: "Cowo Sendiri di Dunia Ini" (A8_ghibli + `last_man` HUD + ElevenLabs)
+
+- **Story Files:** `story/pria_sendiri_didunia/cowo_sendiri_part1.json` s/d `part4.json` (PG-13 shadowban-safe, maks ≤ 120 detik per chapter, selalu dibuka dengan `"Andaikan misalnya..."`).
+- **Karakter Utama (`mc_raka`) & NPC Wanita:**
+  - Terdaftar di `story/pria_sendiri_didunia/characters.json` & `story/characters.json`, serta dapat diuji langsung di `CharacterShowcase` (`rakaStage`: `auto | c1_gamer | c2_sultan | c3_overwhelmed | c4_philosopher`).
+  - 4 evolusi tampilan di `Character3D.tsx`: `c1_gamer` (hoodie arang pudar + headset gaming + celana kargo pendek + sandal jepit + hape retak), `c2_sultan` (blazer navy + rambut sisir rapi + loafers), `c3_overwhelmed` (overshirt kusut + kantung mata gelap + bahu merosot), `c4_philosopher` (kaus lengan panjang hijau zaitun + cangkir teh hangat).
+  - 3 NPC wanita modular (`npc_woman_casual`, `npc_woman_exec`, `npc_woman_village`) bergaya `ghibli_cel` sopan.
+- **HUD Mode `last_man` (`src/components/HudStatus.tsx`):**
+  - Kiri atas: kartu kaca hangat Ghibli berisi `statusLabel` (`"POPULASI PRIA: 1"` di Ch.1–3, `"STATUS: BEBAS"` aksen hijau di Ch.4) + `timeBadge`.
+  - Kanan atas: *rolling counter* `WANITA` dengan *spring pop* pada milestone **10, 50, 80, 100+**, bar `PD` (0–100%), dan bar `STAMINA` (hijau/oranye/merah berkedip pelan saat `< 30%`).
+- **Sistem Latar Modular `A8_ghibli` (`src/components/backgrounds/ghibli/`):**
+  - 20 latar 3-layer parallax (`far`, `mid`, `fore`) dengan filter tekstur *gouache/paper grain*, awan kumulus bergerak, *god rays* berdenyut halus, dan bayangan cel `rgba(30, 58, 138, 0.22)`.
+  - `infographic_board` otomatis dialihkan ke gaya buku catatan gouache Ghibli saat `visualStyle === 'A8_ghibli'` tanpa mengubah `part1_story.json`.
+- **ElevenLabs Expressive Voice & Gesture Sync (`scripts/tts_elevenlabs.py` + `MainVideo.tsx`):**
+  - Mendukung `--tts elevenlabs` (produksi) dan `--tts edge` (draft hemat kuota) di `scripts/build_assets.py`.
+  - 7 preset `delivery` (`nervous_hook`, `excited_gamer`, `intimate_warm`, `confident_smirk`, `exhausted_sigh`, `panic_rush`, `calm_reflective`) + tag `[sighs]` bila memakai `eleven_v3`.
+  - **Smart Credit Cache** SHA-256 di `public/generated/audio/_elevenlabs_cache/` agar rebuild tanpa perubahan teks tidak memakan kredit.
+  - Sinkronisasi `gestureCues` (`atWord` → `mood`, `pose`, `headTilt`, `eyeBlink`) dan bukaan mulut dinamis berdasarkan `delivery` & `words` timestamps.
+- **Komposisi Remotion & Script:**
+  - `CowoSendiriPart1-9x16` / `CowoSendiriPart1-16x9` s/d `CowoSendiriPart4-*` di `src/Root.tsx`.
+  - `npm run build:cowo:part{1..4}` (ElevenLabs), `npm run build:cowo:part{1..4}:draft` (Edge), dan `npm run render:cowo:part{1..4}:tiktok` → `out/cowo_sendiri_part{1..4}/tiktok_9x16.mp4`.
+

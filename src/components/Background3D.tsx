@@ -10,10 +10,15 @@ import { renderPart3ElderScene } from './backgrounds/Part3ElderScenes';
 import { renderPart4FinaleScene } from './backgrounds/Part4FinaleScenes';
 import { renderTimeStopOneShotScene } from './backgrounds/TimeStopOneShotScenes';
 import { renderInflationOneShotScene } from './backgrounds/InflationOneShotScenes';
+import { renderXRayStoryBackground } from './backgrounds/XRayStoryBackgrounds';
+import { renderWapresGhibliBackground } from './backgrounds/WapresGhibliBackgrounds';
+import { renderGhibliSeriesBackground } from './backgrounds/ghibli';
+import { renderSaljuIndonesiaBackground } from './backgrounds/ghibli/SaljuIndonesiaBackgrounds';
 
 interface Background3DProps {
   type: string;
   layer: 'far' | 'mid' | 'fore';
+  visualStyle?: string;
   beatIdx?: number;
   beatProgress?: number;
   frozen?: boolean;
@@ -28,6 +33,7 @@ interface Background3DProps {
 export const Background3D: React.FC<Background3DProps> = ({
   type,
   layer,
+  visualStyle,
   beatIdx = 0,
   beatProgress = 0,
   frozen = false,
@@ -36,6 +42,18 @@ export const Background3D: React.FC<Background3DProps> = ({
   const rawFrame = useCurrentFrame();
   const frame = frozen ? freezeFrame : rawFrame;
   const props = { layer, frame, beatIdx, beatProgress, frozen, liveFrame: rawFrame };
+
+  const ghibliSeriesBg = renderGhibliSeriesBackground(type, props, visualStyle);
+  if (ghibliSeriesBg !== null) return <>{ghibliSeriesBg}</>;
+
+  const saljuBg = renderSaljuIndonesiaBackground(type, props);
+  if (saljuBg !== null) return <>{saljuBg}</>;
+
+  const wapresGhibliBg = renderWapresGhibliBackground(type, props);
+  if (wapresGhibliBg !== null) return <>{wapresGhibliBg}</>;
+
+  const xrayStoryBg = renderXRayStoryBackground(type, props);
+  if (xrayStoryBg !== null) return <>{xrayStoryBg}</>;
 
   const oneShot = renderTimeStopOneShotScene(type, props);
   if (oneShot !== null) return <>{oneShot}</>;

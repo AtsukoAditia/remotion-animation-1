@@ -1,0 +1,186 @@
+{
+  "seriesTitle": "ANDAIKAN MISALNYA LU JADI COWO SENDIRI DI DUNIA INI",
+  "partLabel": "CHAPTER 4 (FINALE) · 100+ WANITA",
+  "chapter": 4,
+  "visualStyle": "A8_ghibli",
+  "hudMode": "last_man",
+  "defaultCharacter": "mc_raka",
+  "targetWomenMilestone": 100,
+  "shadowbanSafe": true,
+  "fps": 30,
+  "defaultVoice": "id-ID-ArdiNeural",
+  "watermark": "@andaikanmisalnya",
+  "ctaFooter": "Bertahan kejar angka setinggi mungkin, atau cari ketenangan di desa? 👇",
+  "characterBible": {
+    "presetId": "mc_raka",
+    "stage": "c4_philosopher",
+    "artStyle": "ghibli_cel",
+    "anchors": "Same Raka face, relaxed natural dark hair, calm gentle eyes without heavy dark circles, simple olive-green long-sleeve tee, dark casual trousers, warm peaceful aura"
+  },
+  "scenes": [
+    {
+      "id": "c4_s1_hook",
+      "background": "ghibli_hill_cabin",
+      "visualNotes": "Panoramic wide shot kabin kayu hangat di lereng bukit berkabut dengan awan kumulus Ghibli; Raka menyiram tanaman pagi dengan tenang.",
+      "timeBadge": "TAHUN KE-3 · 08.00",
+      "bgm": "bgm_chill",
+      "hud": { "age": 28, "phys": 84, "mental": 90, "power": true, "womenCount": 105, "confidence": 85, "stamina": 82, "statusLabel": "STATUS: BEBAS" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.15, "panXFrom": -20, "panXTo": 20 },
+      "character": { "presetId": "mc_raka", "stage": "c4_philosopher", "artStyle": "ghibli_cel", "mood": "happy", "pose": "idle", "shirt": "#4D7C0F", "beard": false, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "LEWAT 100+ WANITA · BEBAS", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Andaikan misalnya setelah perjalanan hidup lu melewati angka seratus wanita dan dipuja seisi bumi, lu justru milih ngilang ke desa terpencil tanpa identitas.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "calm_reflective",
+          "gestureCues": [
+            { "atWord": "seratus", "mood": "neutral", "pose": "idle", "headTilt": -2 },
+            { "atWord": "terpencil", "mood": "happy", "pose": "wave", "headTilt": 4, "eyeBlink": true }
+          ],
+          "sfx": "ding"
+        },
+        {
+          "text": "Di titik itulah lu akhirnya ngerti satu hal: kedewasaan nggak diukur dari seberapa tinggi angkanya.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "calm_reflective",
+          "gestureCues": [
+            { "atWord": "kedewasaan", "mood": "happy", "pose": "lean_forward", "headTilt": 3 },
+            { "atWord": "angkanya", "mood": "smirk", "pose": "idle", "headTilt": -2 }
+          ],
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "c4_s2_hidup_tenang",
+      "background": "ghibli_meadow_porch",
+      "visualNotes": "Beranda kayu menghadap padang rumput hijau berangin; Raka membetulkan radio tua dan santai main game offline sore hari.",
+      "timeBadge": "TAHUN KE-4 · 16.00",
+      "bgm": "bgm_chill",
+      "hud": { "age": 29, "phys": 88, "mental": 95, "power": true, "womenCount": 112, "confidence": 90, "stamina": 90, "statusLabel": "STATUS: BEBAS" },
+      "camera": { "zoomFrom": 1.04, "zoomTo": 1.14, "panXFrom": 15, "panXTo": -15 },
+      "character": { "presetId": "mc_raka", "stage": "c4_philosopher", "artStyle": "ghibli_cel", "mood": "happy", "pose": "idle", "shirt": "#4D7C0F", "beard": false, "x": 920, "y": 760 },
+      "floatingLabel": { "text": "HIDUP SEDERHANA · DAMAI", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Bertahun-tahun berlalu. Dunia di luar sana mulai belajar beradaptasi dengan generasi baru yang lahir dari misi panjang lu.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "calm_reflective",
+          "gestureCues": [
+            { "atWord": "berlalu", "mood": "happy", "pose": "idle", "headTilt": 3, "eyeBlink": true },
+            { "atWord": "generasi", "mood": "happy", "pose": "lean_forward", "headTilt": -2 }
+          ],
+          "sfx": "whoosh"
+        },
+        {
+          "text": "Sementara lu balik ke hobi sederhana yang bikin lu waras—tanpa sorotan kamera, tanpa jadwal, dan tanpa harus pura-pura kuat.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "calm_reflective",
+          "gestureCues": [
+            { "atWord": "sederhana", "mood": "happy", "pose": "hold_cup", "headTilt": 4 },
+            { "atWord": "kuat", "mood": "smirk", "pose": "idle", "headTilt": -2 }
+          ],
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "c4_s3_pertemuan_tulus",
+      "background": "ghibli_village_bench",
+      "visualNotes": "Bangku kayu di bawah pohon rindang desa Ghibli; seorang wanita lokal penjaga perpustakaan tertawa tulus mengobrol santai dengan Raka.",
+      "timeBadge": "TAHUN KE-5 · 16.45",
+      "bgm": "bgm_chill",
+      "hud": { "age": 30, "phys": 90, "mental": 97, "power": true, "womenCount": 115, "confidence": 94, "stamina": 94, "statusLabel": "STATUS: BEBAS" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.12, "panXFrom": -15, "panXTo": 15 },
+      "character": { "presetId": "mc_raka", "stage": "c4_philosopher", "artStyle": "ghibli_cel", "mood": "happy", "pose": "idle", "shirt": "#4D7C0F", "beard": false, "x": 860, "y": 760 },
+      "floatingLabel": { "text": "PERTEMUAN TANPA STATUS", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Sampai suatu hari, lu ketemu seseorang yang sama sekali nggak peduli sama reputasi legendaris lu di kota besar.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "intimate_warm",
+          "gestureCues": [
+            { "atWord": "seseorang", "mood": "happy", "pose": "lean_forward", "headTilt": 4 },
+            { "atWord": "peduli", "mood": "happy", "pose": "idle", "headTilt": -3, "eyeBlink": true }
+          ],
+          "sfx": "ding"
+        },
+        {
+          "text": "Dia ngobrol sama lu bukan karena lu langka atau kaya, tapi karena dia beneran nyaman dengerin candaan gamer lu yang canggung.",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "intimate_warm",
+          "gestureCues": [
+            { "atWord": "nyaman", "mood": "happy", "pose": "wave", "headTilt": 3 },
+            { "atWord": "canggung", "mood": "smirk", "pose": "idle", "headTilt": -4 }
+          ],
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "c4_s4_golden_hour",
+      "background": "ghibli_golden_valley",
+      "visualNotes": "Emotional close-up di beranda menghadap lembah hijau saat golden hour jingga keemasan; Raka dan pasangannya memegang cangkir teh hangat.",
+      "timeBadge": "TAHUN KE-5 · 17.45",
+      "bgm": "bgm_chill",
+      "hud": { "age": 30, "phys": 90, "mental": 99, "power": true, "womenCount": 115, "confidence": 98, "stamina": 96, "statusLabel": "STATUS: BEBAS" },
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.16, "panXFrom": -10, "panXTo": 10 },
+      "character": { "presetId": "mc_raka", "stage": "c4_philosopher", "artStyle": "ghibli_cel", "mood": "happy", "pose": "hold_cup", "shirt": "#4D7C0F", "beard": false, "x": 880, "y": 760 },
+      "floatingLabel": { "text": "TERASA NYATA & UTUH", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Di momen sederhana sambil megang cangkir teh hangat saat senja, sentuhan yang dulu cuma jadi hayalan di kamar gelap akhirnya terasa utuh dan berarti.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "intimate_warm",
+          "gestureCues": [
+            { "atWord": "cangkir", "mood": "happy", "pose": "hold_cup", "headTilt": 4, "eyeBlink": true },
+            { "atWord": "berarti", "mood": "happy", "pose": "hold_cup", "headTilt": -2 }
+          ],
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "c4_s5_outro_cta",
+      "background": "ghibli_sunset_ridge",
+      "visualNotes": "Slow pull-out memperlihatkan kabin hangat di tengah lembah hijau dengan langit senja bersih Ghibli dan watermark @andaikanmisalnya.",
+      "timeBadge": "FINALE · #ANDAIIKANMISALNYA",
+      "bgm": "bgm_chill",
+      "hud": { "age": 30, "phys": 90, "mental": 100, "power": true, "womenCount": 115, "confidence": 100, "stamina": 100, "statusLabel": "STATUS: BEBAS" },
+      "camera": { "zoomFrom": 1.04, "zoomTo": 1.18, "panXFrom": 0, "panXTo": 0 },
+      "character": { "presetId": "mc_raka", "stage": "c4_philosopher", "artStyle": "ghibli_cel", "mood": "smirk", "pose": "wave", "shirt": "#4D7C0F", "beard": false, "x": 960, "y": 760 },
+      "floatingLabel": { "text": "ANGKA ATAU KETENANGAN?", "color": "gold" },
+      "dialogues": [
+        {
+          "text": "Ternyata, yang dicari cowok kesepian bukan ratusan orang yang memuja statusnya—tapi satu ketulusan yang nerima dirinya apa adanya.",
+          "rate": "+8%",
+          "pitch": "-2Hz",
+          "delivery": "calm_reflective",
+          "gestureCues": [
+            { "atWord": "bukan", "mood": "neutral", "pose": "idle", "headTilt": 3 },
+            { "atWord": "ketulusan", "mood": "happy", "pose": "lean_forward", "headTilt": -2, "eyeBlink": true }
+          ],
+          "sfx": "ding"
+        },
+        {
+          "text": "Kalau lu di posisi Raka, lu bakal bertahan ngejar angka setinggi mungkin di kota atau kabur cari ketenangan ke desa? Tulis jujur di kolom komentar!",
+          "rate": "+8%",
+          "pitch": "-1Hz",
+          "delivery": "calm_reflective",
+          "gestureCues": [
+            { "atWord": "posisi", "mood": "smirk", "pose": "point_camera", "headTilt": -3 },
+            { "atWord": "komentar", "mood": "happy", "pose": "wave", "headTilt": 4 }
+          ],
+          "sfx": "pop"
+        }
+      ]
+    }
+  ]
+}

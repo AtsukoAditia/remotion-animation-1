@@ -24,6 +24,14 @@ export type CharacterAgeStage =
   | 'elder_92'
   | 'part4_final';
 
+export type CharacterStage =
+  | 'c1_gamer'
+  | 'c2_sultan'
+  | 'c3_overwhelmed'
+  | 'c4_philosopher';
+
+export type CharacterArtStyle = 'ghibli_cel' | '3d_wannabe' | 'neutral';
+
 export type CharacterPose =
   | 'idle'
   | 'walk'
@@ -72,20 +80,50 @@ export type CharacterPose =
   | 'throw_lanyard'
   | 'shock_price'
   | 'hold_worthless_cash'
-  | 'hold_passbook';
+  | 'hold_passbook'
+  | 'swipe_reject'
+  | 'hold_box'
+  | 'arms_crossed'
+  | 'raise_paddle'
+  | 'push_folder'
+  | 'offer_contract'
+  | 'point_board'
+  | 'freeze_spoon'
+  | 'eating'
+  | 'phone'
+  | 'lean_forward'
+  | 'sigh_slouch'
+  | 'hold_cup'
+  | 'show_ktp'
+  | 'phone_choice'
+  | 'look_up_shield_head'
+  | 'hold_phone_selfie_then_shiver_hug'
+  | 'wrapped_in_blanket_check_dead_phone'
+  | 'twist_frozen_faucet_frustrated'
+  | 'sling_backpack_point_camera';
 
 export type CharacterOutfit =
   | 'sleepwear'
   | 'casual_hoodie'
   | 'casual_tee'
   | 'smart_shirt'
+  | 'business_suit'
   | 'work_rush'
   | 'survival_tee'
   | 'survival_jacket'
   | 'outdoor_vest'
-  | 'elder_cardigan';
+  | 'elder_cardigan'
+  | 'raka_gamer'
+  | 'raka_sultan'
+  | 'raka_overwhelmed'
+  | 'raka_philosopher'
+  | 'woman_casual'
+  | 'woman_exec'
+  | 'woman_village';
 
 export type CharacterView = 'front' | 'side' | 'back';
+
+export type CharacterFacing = 'front' | 'left' | 'right' | 1 | -1;
 
 export type EntranceType = 'none' | 'slide_left' | 'slide_right' | 'pop_up';
 
@@ -100,8 +138,9 @@ export interface CharacterAppearance {
   blush: string;
   hairBase: string;
   hairHighlight: string;
-  hairStyle: 'messy_asian' | 'short_crop';
+  hairStyle: 'messy_asian' | 'short_crop' | 'curtain_bangs' | 'slick_back' | 'woman_bob' | 'woman_long' | 'woman_braid';
   eyeColor: string;
+  gender?: 'male' | 'female';
   hoodieLight: string;
   hoodieMid: string;
   hoodieShadow: string;
@@ -113,6 +152,9 @@ export interface CharacterAppearance {
   shoeColor: string;
   soleColor: string;
   glasses?: boolean;
+  defaultOutfit?: CharacterOutfit;
+  tieColor?: string;
+  defaultStage?: CharacterStage;
 }
 
 export interface MidShotSpec {
@@ -143,20 +185,28 @@ export interface ActorMidChange {
   pose?: CharacterPose;
   mood?: CharacterMood;
   outfit?: CharacterOutfit;
+  shirt?: string;
   ageStage?: CharacterAgeStage;
+  stage?: CharacterStage;
   glasses?: boolean;
+  xrayEyes?: boolean;
   view?: CharacterView;
   facing?: 1 | -1;
   lookX?: number;
   lookY?: number;
   whiteStreak?: boolean;
+  headTilt?: number;
+  eyeBlink?: boolean;
 }
 
 export interface ActorState {
   characterId?: string;
   ageStage?: CharacterAgeStage;
+  stage?: CharacterStage;
+  artStyle?: CharacterArtStyle;
   propVariant?: 'logistics' | 'books' | 'thumbs_up';
   glasses?: boolean;
+  xrayEyes?: boolean;
   whiteStreak?: boolean;
   view: CharacterView;
   facing: 1 | -1;
@@ -168,12 +218,137 @@ export interface ActorState {
   mood: CharacterMood;
   pose: CharacterPose;
   outfit?: CharacterOutfit;
+  shirt?: string;
   phoneScreen?: PhoneScreenMode;
   lookX?: number;
   lookY?: number;
+  beard?: boolean;
   beardLevel?: 0 | 1 | 2 | 3;
+  headTilt?: number;
+  eyeBlink?: boolean;
+  mouthOpenScale?: number;
   entrance?: EntranceType;
   midChange?: ActorMidChange;
+}
+
+export interface CharacterSpec {
+  presetId: string;
+  stage?: CharacterStage;
+  artStyle?: CharacterArtStyle;
+  mood: CharacterMood;
+  pose: CharacterPose;
+  x: number;
+  y: number;
+  moveToX?: number;
+  moveToY?: number;
+  scale?: number;
+  facing?: CharacterFacing;
+  view?: CharacterView;
+  outfit?: CharacterOutfit;
+  shirt?: string;
+  beard?: boolean;
+  xrayEyes?: boolean;
+  glasses?: boolean;
+  lookX?: number;
+  lookY?: number;
+  headTilt?: number;
+  eyeBlink?: boolean;
+}
+
+export interface CameraSpec {
+  zoomFrom?: number;
+  zoomTo?: number;
+  panXFrom?: number;
+  panXTo?: number;
+  panYFrom?: number;
+  panYTo?: number;
+  shake?: boolean;
+  shakeIntensity?: number;
+  type?: string;
+  zoom_from?: number;
+  zoom_to?: number;
+  pan_x?: [number, number];
+  pan_y?: [number, number];
+  handheld_shake?: number;
+}
+
+export type SceneMode = 'WITH_CHARACTER' | 'NO_CHARACTER';
+
+export interface SnowFloatingCardSpec {
+  enabled: boolean;
+  appear_at_sec?: number;
+  label?: string;
+  tone?: 'warning' | 'danger' | 'gold';
+}
+
+export interface SnowHudSpec {
+  top_left: string;
+  top_right: string;
+  status_level: 'normal' | 'warning' | 'danger' | 'gold';
+  temp_c?: number;
+  floating_card?: SnowFloatingCardSpec;
+}
+
+export interface SnowElevenLabsSpec {
+  text: string;
+  emotion_cue: string;
+  stability: number;
+  similarity_boost: number;
+  style: number;
+  speed: number;
+}
+
+export interface SnowSubtitleCue {
+  start_sec: number;
+  end_sec: number;
+  text: string;
+  highlight: string[];
+}
+
+export interface SnowSfxCue {
+  at_sec: number;
+  cue: string;
+  volume: number;
+}
+
+export interface SnowEnvironmentLayersSpec {
+  background: string;
+  midground: string;
+  foreground: string;
+  lighting: string;
+}
+
+export interface SnowCharacterSpec {
+  preset_id: string;
+  art_style?: CharacterArtStyle;
+  emotion?: string;
+  gesture?: CharacterPose | string;
+  position?: {
+    x: number;
+    y: number;
+    scale?: number;
+    facing?: CharacterFacing;
+  };
+}
+
+export interface SnowChapterSpec {
+  chapter_id: number;
+  title: string;
+  start_sec: number;
+  end_sec: number;
+  bgm_mood: string;
+}
+
+export interface XRayEffectSpec {
+  mode: string;
+  activeFromFrame: number;
+  pulseColor?: string;
+  accentColor?: string;
+  shatterTriggerFrame?: number;
+  targetLabel?: string;
+  leftCarTag?: string;
+  rightCarTag?: string;
+  bpmValue?: number;
 }
 
 export type DogPose =
@@ -240,19 +415,54 @@ export interface FloatingLabelSpec {
   y?: number;
 }
 
+export interface ElevenLabsVoiceSettings {
+  stability?: number;
+  similarity_boost?: number;
+  style?: number;
+  speed?: number;
+  use_speaker_boost?: boolean;
+}
+
+export type VoiceDelivery =
+  | 'nervous_hook'
+  | 'excited_gamer'
+  | 'intimate_warm'
+  | 'confident_smirk'
+  | 'exhausted_sigh'
+  | 'panic_rush'
+  | 'calm_reflective';
+
+export interface GestureCue {
+  atWord: string;
+  mood?: 'shock' | 'happy' | 'smirk' | 'worried' | 'neutral';
+  pose?: 'idle' | 'phone' | 'wave' | 'panic' | 'lean_forward' | 'point_camera' | 'sigh_slouch' | 'hold_cup';
+  headTilt?: number;
+  eyeBlink?: boolean;
+}
+
 export interface DialogueItem {
   text: string;
   voice?: string;
   rate?: string;
   pitch?: string;
+  ttsProvider?: 'elevenlabs' | 'edge';
+  delivery?: VoiceDelivery;
+  voiceSettings?: ElevenLabsVoiceSettings;
+  gestureCues?: GestureCue[];
+  tts_engine?: 'edge' | 'elevenlabs';
+  elevenlabs_voice_id?: string;
+  elevenlabs_settings?: ElevenLabsVoiceSettings;
+  pauseBeforeSec?: number;
   audioFile: string;
+  audioVolume?: number;
   sfx?: string | null;
+  sfxVolume?: number;
   sfxEvents?: SfxEvent[];
   startFrame: number;
   durationInFrames: number;
   durationSec: number;
   words: WordStamp[];
-  shot: ShotSpec;
+  shot?: ShotSpec;
   actor?: ActorState;
   npc?: ActorState;
   dog?: DogState;
@@ -268,11 +478,53 @@ export interface HudState {
   phys: number;
   mental: number;
   power: boolean;
-  mode?: 'survival' | 'population_zero' | 'fade_to_zero' | 'timestop' | 'inflation';
+  mode?: 'survival' | 'population_zero' | 'fade_to_zero' | 'timestop' | 'inflation' | 'last_man';
   statusText?: 'NORMAL' | 'FROZEN';
   quotaText?: string;
   calmMode?: boolean;
+  womenCount?: number;
+  confidence?: number;
+  stamina?: number;
+  statusLabel?: string;
 }
+
+export interface XRayCuanHudState {
+  cuan: string;
+  suspicion: number;
+  suspicionEnd?: number;
+  status?: string;
+}
+
+export interface WapresHudState {
+  status: string;
+  privacy: number;
+  privacyEnd?: number;
+  level?: 'normal' | 'warning' | 'danger' | 'gold';
+}
+
+export type HudMode =
+  | 'default'
+  | 'survival'
+  | 'timestop'
+  | 'inflation'
+  | 'xray_cuan'
+  | 'wapres_status'
+  | 'snow_survival'
+  | 'last_man';
+
+export type AnyHudState = HudState | XRayCuanHudState | WapresHudState | SnowHudSpec;
+
+export const isXRayCuanHud = (
+  hud: AnyHudState
+): hud is XRayCuanHudState => 'cuan' in hud;
+
+export const isWapresHud = (
+  hud: AnyHudState
+): hud is WapresHudState => 'privacy' in hud && 'status' in hud;
+
+export const isSnowHud = (
+  hud: AnyHudState
+): hud is SnowHudSpec => 'top_left' in hud && 'top_right' in hud;
 
 export interface TimeStopSpec {
   mode: 'none' | 'activate' | 'frozen' | 'resume';
@@ -336,7 +588,13 @@ export type ParticlePreset =
   | 'glass'
   | 'meteors'
   | 'water_rush'
-  | 'money_bills';
+  | 'money_bills'
+  | 'snow_light'
+  | 'snow_heavy'
+  | 'cold_breath'
+  | 'plaster_dust'
+  | 'indoor_smoke_haze'
+  | 'meltwater_splash';
 
 export type SceneTransitionType = 'slide' | 'fade' | 'wipe' | 'blackout' | 'shock_cut';
 
@@ -351,13 +609,20 @@ export interface EndCardSpec {
 
 export interface SceneItem {
   id: string;
+  scene_id?: string;
+  chapter?: number;
+  duration_sec?: number;
+  mode?: SceneMode;
   background: string;
-  timeBadge: string;
+  environment_layers?: SnowEnvironmentLayersSpec;
+  props?: string[];
+  visualNotes?: string;
+  timeBadge?: string;
   timeBadgeBeat2?: string;
   timeCounter?: TimeCounterSpec;
   timelapseCounter?: TimelapseCounterSpec;
   hideHud?: boolean;
-  bgm?: string;
+  bgm?: string | null;
   bgmBeat2?: string;
   bgmFadeOut?: boolean;
   transition?: SceneTransitionType;
@@ -367,8 +632,10 @@ export interface SceneItem {
   exitSfx?: string;
   tailPadFrames?: number;
   particles?: ParticlePreset;
+  frostIntensity?: number;
   lighting?: LightingSpec;
-  hud: HudState;
+  hud: AnyHudState;
+  snowHud?: SnowHudSpec;
   inflationHud?: InflationHudSpec;
   floatingLabel?: FloatingLabelSpec;
   floatingLabelBeat2?: FloatingLabelSpec;
@@ -379,20 +646,50 @@ export interface SceneItem {
   timeStop?: TimeStopSpec;
   freezeNpc?: boolean;
   snapFrame?: number;
+  camera?: CameraSpec;
+  xrayEffect?: XRayEffectSpec;
+  characters?: CharacterSpec[];
+  character?: CharacterSpec | ActorState | SnowCharacterSpec | null;
+  elevenlabs?: SnowElevenLabsSpec;
+  subtitles?: SnowSubtitleCue[];
+  sfx?: SnowSfxCue[];
   durationInFrames: number;
   dialogues: DialogueItem[];
 }
 
 export interface TimelineData {
+  storyId?: string;
+  story_id?: string;
+  title?: string;
   seriesTitle: string;
   partLabel: string;
+  brand_handle?: string;
+  format?: string;
+  chapter?: number;
+  chapters?: SnowChapterSpec[];
+  targetWomenMilestone?: number;
+  shadowbanSafe?: boolean;
+  characterBible?: {
+    presetId?: string;
+    stage?: CharacterStage;
+    artStyle?: CharacterArtStyle;
+    anchors?: string;
+  };
   ctaText?: string;
+  ctaFooter?: string;
   brandHandle?: string;
-  hudMode?: 'survival' | 'timestop' | 'inflation';
+  watermark?: string;
+  visualStyle?: string;
+  visual_style?: string;
+  resolution?: { width: number; height: number };
+  total_duration_sec?: number;
+  transition_gap_sec?: number;
+  hudMode?: HudMode;
+  defaultVoice?: string;
   pacing?: string;
   fps: number;
   transitionFrames: number;
-  defaultCharacter: string;
+  defaultCharacter?: string;
   totalDurationInFrames: number;
   totalDurationSec: number;
   scenes: SceneItem[];

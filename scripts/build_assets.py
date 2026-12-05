@@ -1118,7 +1118,538 @@ def generate_all_sfx():
         pwind.append(max(-0.95, min(0.95, 1.15 * bp * flutter * env)))
     write_wav(SFX_OUT / "paper_wind.wav", pwind)
 
-    print(f"      -> 50 file SFX & BGM selesai di {SFX_OUT}")
+    # 51. xray_scan.wav (0.60s: smooth frequency sweep + futuristic X-ray scanner hum)
+    dur = 0.60
+    n = int(SAMPLE_RATE * dur)
+    xscan, ph_sw, ph_hm = [], 0.0, 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        f_sweep = 380.0 + 1300.0 * math.sin(math.pi * min(1.0, p * 0.85))
+        ph_sw += 2 * math.pi * f_sweep / SAMPLE_RATE
+        sweep = (0.55 * math.sin(ph_sw) + 0.22 * math.sin(2.0 * ph_sw)) * (math.sin(math.pi * p) ** 0.75)
+        f_hum = 110.0 + 18.0 * math.sin(2 * math.pi * 6.0 * t)
+        ph_hm += 2 * math.pi * f_hum / SAMPLE_RATE
+        hum = 0.48 * math.sin(ph_hm) + 0.30 * math.sin(1.5 * ph_hm) + 0.16 * math.sin(3.0 * ph_hm)
+        env = min(1.0, t / 0.025) * min(1.0, (dur - t) / 0.08)
+        xscan.append(max(-0.95, min(0.95, 0.56 * (0.68 * sweep + 0.48 * hum) * env)))
+    write_wav(SFX_OUT / "xray_scan.wav", xscan)
+
+    # 52. heartbeat_fast.wav (1.20s: 3x rapid low-pass lub-dub heartbeat)
+    dur = 1.20
+    n = int(SAMPLE_RATE * dur)
+    hbfast, lp = [], 0.0
+    beat_starts = [0.06, 0.44, 0.82]
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        raw = 0.0
+        for bs in beat_starts:
+            b1 = 0.90 * math.exp(-((t - bs) / 0.036) ** 2) * math.sin(2 * math.pi * 58.0 * t)
+            b2 = 0.72 * math.exp(-((t - (bs + 0.12)) / 0.034) ** 2) * math.sin(2 * math.pi * 47.0 * t)
+            raw += b1 + b2
+        lp += 0.16 * (raw - lp)
+        fade = min(1.0, t / 0.015) * min(1.0, (dur - t) / 0.05)
+        hbfast.append(max(-0.95, min(0.95, 0.84 * lp * fade)))
+    write_wav(SFX_OUT / "heartbeat_fast.wav", hbfast)
+
+    # 53. stamp_slam.wav (0.25s: crisp folder/contract slam impact)
+    dur = 0.25
+    n = int(SAMPLE_RATE * dur)
+    sslam, lp, ph = [], 0.0, 0.0
+    rng = random.Random(7401)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        f_thump = 44.0 + 135.0 * math.exp(-t * 28.0)
+        ph += 2 * math.pi * f_thump / SAMPLE_RATE
+        thump = 0.82 * math.sin(ph) * math.exp(-t * 14.0)
+        noise = rng.uniform(-1.0, 1.0)
+        lp += 0.28 * (noise - lp)
+        paper_slap = 0.65 * (noise - lp * 0.45) * math.exp(-t * 38.0)
+        attack = min(1.0, t / 0.002)
+        fade = min(1.0, (dur - t) / 0.025)
+        sslam.append(max(-0.95, min(0.95, 0.80 * (thump + paper_slap) * attack * fade)))
+    write_wav(SFX_OUT / "stamp_slam.wav", sslam)
+
+    # 54. alarm_short.wav (0.45s: 2x short CCTV warning beeps)
+    dur = 0.45
+    n = int(SAMPLE_RATE * dur)
+    ashort = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        val = 0.0
+        for st, bdur in [(0.02, 0.15), (0.23, 0.16)]:
+            dt = t - st
+            if 0.0 <= dt < bdur:
+                env = min(1.0, dt / 0.008) * min(1.0, (bdur - dt) / 0.015)
+                tone = (
+                    0.62 * math.sin(2 * math.pi * 1480.0 * dt)
+                    + 0.34 * math.sin(2 * math.pi * 2220.0 * dt)
+                )
+                val += 0.56 * tone * env
+        ashort.append(max(-0.95, min(0.95, val)))
+    write_wav(SFX_OUT / "alarm_short.wav", ashort)
+
+    # 55. sub_thud.wav (0.90s: gentle dramatic bass drop for plot twist)
+    dur = 0.90
+    n = int(SAMPLE_RATE * dur)
+    sthud, ph = [], 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        f_sub = 32.0 + 88.0 * math.exp(-t * 4.8)
+        ph += 2 * math.pi * f_sub / SAMPLE_RATE
+        sub = 0.85 * math.sin(ph) * math.exp(-t * 2.4)
+        undertone = 0.24 * math.sin(2 * math.pi * 65.41 * t) * math.exp(-t * 3.1)
+        env = min(1.0, t / 0.014) * min(1.0, (dur - t) / 0.09)
+        sthud.append(max(-0.95, min(0.95, 0.82 * (sub + undertone) * env)))
+    write_wav(SFX_OUT / "sub_thud.wav", sthud)
+
+    # 56. phone_vibrate.wav (0.75s: 2 short smartphone vibration pulses, low-freq 120Hz buzz)
+    dur = 0.75
+    n = int(SAMPLE_RATE * dur)
+    pvib = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p1 = min(1.0, max(0.0, t - 0.04) / 0.015) * min(1.0, max(0.0, 0.28 - t) / 0.025) if 0.04 <= t <= 0.28 else 0.0
+        p2 = min(1.0, max(0.0, t - 0.40) / 0.015) * min(1.0, max(0.0, 0.68 - t) / 0.025) if 0.40 <= t <= 0.68 else 0.0
+        gate = max(p1, p2)
+        buzz = (
+            0.66 * math.sin(2 * math.pi * 120.0 * t)
+            + 0.26 * math.sin(2 * math.pi * 240.0 * t)
+            + 0.14 * math.sin(2 * math.pi * 360.0 * t)
+            + 0.08 * math.sin(2 * math.pi * 60.0 * t)
+        )
+        pvib.append(max(-0.95, min(0.95, 0.76 * buzz * gate)))
+    write_wav(SFX_OUT / "phone_vibrate.wav", pvib)
+
+    # 57. page_flip.wav (0.30s: filtered white noise sweep resembling crisp paper page flip)
+    dur = 0.30
+    n = int(SAMPLE_RATE * dur)
+    pflip, lp1, lp2 = [], 0.0, 0.0
+    rng = random.Random(8810)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        alpha_hi = 0.22 + 0.36 * math.sin(math.pi * p)
+        alpha_lo = 0.06 + 0.10 * p
+        lp1 += alpha_hi * (noise - lp1)
+        lp2 += alpha_lo * (lp1 - lp2)
+        bp = lp1 - lp2 * 0.72
+        env = (math.sin(math.pi * p) ** 1.15) * min(1.0, t / 0.015) * min(1.0, (dur - t) / 0.03)
+        pflip.append(max(-0.95, min(0.95, 1.25 * bp * env)))
+    write_wav(SFX_OUT / "page_flip.wav", pflip)
+
+    # 58. camera_flash.wav (0.25s: sharp shutter click + soft flash capacitor chime)
+    dur = 0.25
+    n = int(SAMPLE_RATE * dur)
+    cflash, lp = [], 0.0
+    rng = random.Random(9921)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        noise = rng.uniform(-1.0, 1.0)
+        lp += 0.42 * (noise - lp)
+        shutter = (0.72 * (noise - lp * 0.4) + 0.35 * math.sin(2 * math.pi * 1950.0 * t)) * math.exp(-t * 85.0)
+        dt_chime = max(0.0, t - 0.025)
+        chime_env = (min(1.0, dt_chime / 0.005) * math.exp(-dt_chime * 18.0)) if t >= 0.025 else 0.0
+        chime = (
+            0.34 * math.sin(2 * math.pi * 2489.0 * dt_chime)
+            + 0.16 * math.sin(2 * math.pi * 3733.0 * dt_chime)
+        ) * chime_env
+        fade = min(1.0, (dur - t) / 0.02)
+        cflash.append(max(-0.95, min(0.95, 0.78 * (shutter + chime) * fade)))
+    write_wav(SFX_OUT / "camera_flash.wav", cflash)
+
+    # 59. whoosh_cold_in.wav (0.55s: icy sweeping cold breeze rush)
+    dur = 0.55
+    n = int(SAMPLE_RATE * dur)
+    wcold, lp1, lp2, ph = [], 0.0, 0.0, 0.0
+    rng = random.Random(10101)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += (0.08 + 0.34 * p) * (noise - lp1)
+        lp2 += 0.06 * (lp1 - lp2)
+        ph += 2 * math.pi * (520.0 + 780.0 * p) / SAMPLE_RATE
+        whistle = 0.14 * math.sin(ph) * (math.sin(math.pi * p) ** 1.4)
+        env = (math.sin(math.pi * p) ** 1.3) * min(1.0, t / 0.02)
+        wcold.append(max(-0.95, min(0.95, 0.72 * ((lp1 - lp2 * 0.6) * 1.4 + whistle) * env)))
+    write_wav(SFX_OUT / "whoosh_cold_in.wav", wcold)
+
+    # 60. whoosh_wind.wav (0.75s: crisp cold winter gust)
+    dur = 0.75
+    n = int(SAMPLE_RATE * dur)
+    wwind, lp1, lp2 = [], 0.0, 0.0
+    rng = random.Random(10102)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += (0.05 + 0.18 * math.sin(math.pi * p)) * (noise - lp1)
+        lp2 += 0.035 * (lp1 - lp2)
+        env = math.sin(math.pi * p) ** 1.1
+        wwind.append(max(-0.95, min(0.95, 0.78 * (lp1 - lp2 * 0.5) * 1.3 * env)))
+    write_wav(SFX_OUT / "whoosh_wind.wav", wwind)
+
+    # 61. whoosh_transition.wav (0.45s: clean airy scene transition whoosh)
+    dur = 0.45
+    n = int(SAMPLE_RATE * dur)
+    wtran, lp1, lp2 = [], 0.0, 0.0
+    rng = random.Random(10103)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += (0.04 + 0.28 * math.sin(math.pi * p)) * (noise - lp1)
+        lp2 += 0.04 * (lp1 - lp2)
+        env = math.sin(math.pi * p) ** 1.4
+        wtran.append(max(-0.95, min(0.95, 0.70 * (lp1 - lp2 * 0.45) * 1.35 * env)))
+    write_wav(SFX_OUT / "whoosh_transition.wav", wtran)
+
+    # 62. shiver_wind_soft.wav (0.95s: chilly trembling air draft)
+    dur = 0.95
+    n = int(SAMPLE_RATE * dur)
+    shw, lp1, lp2 = [], 0.0, 0.0
+    rng = random.Random(10104)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        trem = 0.65 + 0.35 * math.sin(2 * math.pi * 11.0 * t)
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += 0.09 * (noise - lp1)
+        lp2 += 0.025 * (lp1 - lp2)
+        env = (math.sin(math.pi * p) ** 0.85) * trem
+        shw.append(max(-0.95, min(0.95, 0.62 * (lp1 - lp2 * 0.4) * env)))
+    write_wav(SFX_OUT / "shiver_wind_soft.wav", shw)
+
+    # 63. wind_howl_low.wav (1.80s: deep eerie winter wind howl)
+    dur = 1.80
+    n = int(SAMPLE_RATE * dur)
+    whowl, lp1, ph = [], 0.0, 0.0
+    rng = random.Random(10105)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += (0.03 + 0.04 * math.sin(math.pi * p)) * (noise - lp1)
+        ph += 2 * math.pi * (145.0 + 65.0 * math.sin(math.pi * p)) / SAMPLE_RATE
+        howl = 0.25 * math.sin(ph) * (0.7 + 0.3 * math.sin(2 * math.pi * 1.8 * t))
+        env = math.sin(math.pi * p) ** 0.9
+        whowl.append(max(-0.95, min(0.95, 0.72 * (lp1 * 1.4 + howl) * env)))
+    write_wav(SFX_OUT / "wind_howl_low.wav", whowl)
+
+    # 64. wood_creak_heavy.wav (0.85s: strained wooden roof beam creak)
+    dur = 0.85
+    n = int(SAMPLE_RATE * dur)
+    wcreak, ph = [], 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        pulse = 0.45 + 0.55 * max(0.0, math.sin(2 * math.pi * (14.0 - 6.0 * p) * t))
+        f = 135.0 + 48.0 * math.sin(2 * math.pi * 2.2 * t)
+        ph += 2 * math.pi * f / SAMPLE_RATE
+        body = 0.55 * math.sin(ph) + 0.32 * math.sin(2.0 * ph) + 0.18 * math.sin(3.1 * ph)
+        env = (math.sin(math.pi * p) ** 0.7) * pulse
+        wcreak.append(max(-0.95, min(0.95, 0.68 * body * env)))
+    write_wav(SFX_OUT / "wood_creak_heavy.wav", wcreak)
+
+    # 65. roof_crash_muted.wav (0.95s: muffled heavy roof/tile thud & debris rumble)
+    dur = 0.95
+    n = int(SAMPLE_RATE * dur)
+    rcrash, lp1, lp2, ph = [], 0.0, 0.0, 0.0
+    rng = random.Random(10106)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        f_sub = 98.0 * math.exp(-t * 5.2) + 28.0
+        ph += 2 * math.pi * f_sub / SAMPLE_RATE
+        thud = 0.78 * math.sin(ph) * min(1.0, t / 0.008) * math.exp(-t * 3.8)
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += 0.11 * (noise - lp1)
+        lp2 += 0.04 * (lp1 - lp2)
+        debris = 0.64 * lp1 * math.exp(-t * 2.4) + 0.35 * (noise - lp1) * math.exp(-t * 9.0)
+        fade = min(1.0, (dur - t) / 0.08)
+        rcrash.append(max(-0.95, min(0.95, 0.78 * (thud + debris) * fade)))
+    write_wav(SFX_OUT / "roof_crash_muted.wav", rcrash)
+
+    # 66. bass_thud.wav (0.75s: crisp deep cinematic bass impact)
+    dur = 0.75
+    n = int(SAMPLE_RATE * dur)
+    bthud, ph = [], 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        f_sub = 28.0 + 96.0 * math.exp(-t * 7.5)
+        ph += 2 * math.pi * f_sub / SAMPLE_RATE
+        sub = 0.88 * math.sin(ph) * min(1.0, t / 0.006) * math.exp(-t * 3.0)
+        fade = min(1.0, (dur - t) / 0.05)
+        bthud.append(max(-0.95, min(0.95, 0.85 * sub * fade)))
+    write_wav(SFX_OUT / "bass_thud.wav", bthud)
+
+    # 67. ice_chime.wav (0.85s: sparkling crystalline ice chime)
+    dur = 0.85
+    n = int(SAMPLE_RATE * dur)
+    ichime = [0.0] * n
+    for st, freq, amp in [(0.0, 1567.98, 0.42), (0.09, 2093.0, 0.38), (0.20, 2637.02, 0.34)]:
+        st_i = int(st * SAMPLE_RATE)
+        clen = int(0.65 * SAMPLE_RATE)
+        for j in range(clen):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.004) * math.exp(-dt * 7.2)
+            tone = 0.65 * math.sin(2 * math.pi * freq * dt) + 0.35 * math.sin(2 * math.pi * freq * 2.01 * dt)
+            ichime[idx] += amp * tone * env
+    write_wav(SFX_OUT / "ice_chime.wav", [max(-0.95, min(0.95, x)) for x in ichime])
+
+    # 68. ice_crack_soft.wav (0.55s: crisp frosted plant & ice crackle)
+    dur = 0.55
+    n = int(SAMPLE_RATE * dur)
+    icrack = [0.0] * n
+    rng = random.Random(10107)
+    for st in [0.02, 0.14, 0.28, 0.38]:
+        st_i = int(st * SAMPLE_RATE)
+        for j in range(int(0.11 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            snap = (0.65 * rng.uniform(-1.0, 1.0) + 0.35 * math.sin(2 * math.pi * 2450.0 * dt)) * math.exp(-dt * 48.0)
+            icrack[idx] += 0.68 * snap
+    write_wav(SFX_OUT / "ice_crack_soft.wav", [max(-0.95, min(0.95, x)) for x in icrack])
+
+    # 69. pipe_burst_crack.wav (0.75s: sharp PVC rupture snap + pressurized ice spray)
+    dur = 0.75
+    n = int(SAMPLE_RATE * dur)
+    pburst, lp = [], 0.0
+    rng = random.Random(10108)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        noise = rng.uniform(-1.0, 1.0)
+        lp += 0.18 * (noise - lp)
+        crack = (0.8 * noise + 0.45 * math.sin(2 * math.pi * 1650.0 * t)) * math.exp(-t * 36.0)
+        spray = 0.55 * (noise - lp * 0.5) * math.exp(-max(0.0, t - 0.05) * 4.5) * (1.0 if t > 0.03 else 0.0)
+        thump = 0.52 * math.sin(2 * math.pi * 115.0 * t) * math.exp(-t * 18.0)
+        pburst.append(max(-0.95, min(0.95, 0.76 * (crack + spray + thump))))
+    write_wav(SFX_OUT / "pipe_burst_crack.wav", pburst)
+
+    # 70. camera_shutter.wav (0.20s: crisp mechanical smartphone/SLR shutter double click)
+    dur = 0.20
+    n = int(SAMPLE_RATE * dur)
+    cshutter = []
+    rng = random.Random(10109)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        noise = rng.uniform(-1.0, 1.0)
+        c1 = (0.72 * noise + 0.38 * math.sin(2 * math.pi * 2400.0 * t)) * math.exp(-t * 110.0)
+        dt2 = max(0.0, t - 0.055)
+        c2 = ((0.64 * noise + 0.32 * math.sin(2 * math.pi * 1850.0 * dt2)) * math.exp(-dt2 * 95.0)) if t >= 0.055 else 0.0
+        cshutter.append(max(-0.95, min(0.95, 0.75 * (c1 + c2))))
+    write_wav(SFX_OUT / "camera_shutter.wav", cshutter)
+
+    # 71. car_horn_distant.wav (0.75s: distant muffled dual-tone traffic horn in snow)
+    dur = 0.75
+    n = int(SAMPLE_RATE * dur)
+    chorn = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        gate = 1.0 if (0.04 <= t <= 0.28 or 0.36 <= t <= 0.70) else 0.0
+        tone = 0.52 * math.sin(2 * math.pi * 392.0 * t) + 0.44 * math.sin(2 * math.pi * 493.88 * t) + 0.14 * math.sin(2 * math.pi * 784.0 * t)
+        env = min(1.0, t / 0.025) * min(1.0, (dur - t) / 0.04) * gate
+        chorn.append(max(-0.95, min(0.95, 0.36 * tone * env)))
+    write_wav(SFX_OUT / "car_horn_distant.wav", chorn)
+
+    # 72. tire_skid_ice.wav (0.95s: slippery sliding tire on black ice + curb thump)
+    dur = 0.95
+    n = int(SAMPLE_RATE * dur)
+    tskid, lp1, lp2, ph = [], 0.0, 0.0, 0.0
+    rng = random.Random(10110)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += 0.32 * (noise - lp1)
+        lp2 += 0.12 * (lp1 - lp2)
+        f_squeal = 780.0 - 240.0 * p + 25.0 * math.sin(2 * math.pi * 9.0 * t)
+        ph += 2 * math.pi * f_squeal / SAMPLE_RATE
+        squeal = (0.38 * math.sin(ph) + 0.58 * (lp1 - lp2)) * (math.sin(math.pi * min(1.0, p * 1.15)) ** 0.7)
+        dt_hit = max(0.0, t - 0.76)
+        hit = (0.68 * math.sin(2 * math.pi * 68.0 * dt_hit) * math.exp(-dt_hit * 14.0)) if t >= 0.76 else 0.0
+        tskid.append(max(-0.95, min(0.95, 0.65 * (squeal + hit))))
+    write_wav(SFX_OUT / "tire_skid_ice.wav", tskid)
+
+    # 73. electric_spark.wav (0.70s: PLN transformer arc snaps + 50Hz hum)
+    dur = 0.70
+    n = int(SAMPLE_RATE * dur)
+    espark = []
+    rng = random.Random(10111)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        hum = (0.35 * math.sin(2 * math.pi * 100.0 * t) + 0.25 * math.sin(2 * math.pi * 300.0 * t)) * math.exp(-t * 3.0)
+        burst = 1.0 if (0.0 <= t < 0.18 or 0.26 <= t < 0.45 or 0.52 <= t < 0.65) else 0.12
+        zap = rng.uniform(-1.0, 1.0) if rng.random() < 0.42 else 0.0
+        espark.append(max(-0.95, min(0.95, 0.62 * (hum + 0.75 * zap * burst) * min(1.0, (dur - t) / 0.04))))
+    write_wav(SFX_OUT / "electric_spark.wav", espark)
+
+    # 74. faucet_squeak.wav (0.50s: stiff metal faucet valve twist squeak)
+    dur = 0.50
+    n = int(SAMPLE_RATE * dur)
+    fsq, ph = [], 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        gate = 1.0 if (0.04 <= t <= 0.18 or 0.26 <= t <= 0.42) else 0.0
+        f = 920.0 + 380.0 * math.sin(2 * math.pi * 5.0 * t)
+        ph += 2 * math.pi * f / SAMPLE_RATE
+        squeak = (0.55 * math.sin(ph) + 0.28 * math.sin(1.98 * ph)) * gate * min(1.0, (dur - t) / 0.03)
+        fsq.append(max(-0.95, min(0.95, 0.48 * squeak)))
+    write_wav(SFX_OUT / "faucet_squeak.wav", fsq)
+
+    # 75. fire_crackle_low.wav (1.40s: warm low charcoal/wood stove crackle)
+    dur = 1.40
+    n = int(SAMPLE_RATE * dur)
+    fcrack, lp = [], 0.0
+    rng = random.Random(10112)
+    pop_times = [0.12, 0.34, 0.58, 0.77, 1.02, 1.24]
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        noise = rng.uniform(-1.0, 1.0)
+        lp += 0.05 * (noise - lp)
+        bed = 0.32 * lp * math.sin(math.pi * (t / dur)) ** 0.5
+        pops = 0.0
+        for pt in pop_times:
+            dt = t - pt
+            if 0.0 <= dt < 0.04:
+                pops += 0.65 * noise * math.exp(-dt * 95.0)
+        fade = min(1.0, t / 0.06) * min(1.0, (dur - t) / 0.12)
+        fcrack.append(max(-0.95, min(0.95, 0.64 * (bed + pops) * fade)))
+    write_wav(SFX_OUT / "fire_crackle_low.wav", fcrack)
+
+    # 76. heartbeat_low_pulse.wav (1.10s: deep muffled anxious double heartbeat)
+    dur = 1.10
+    n = int(SAMPLE_RATE * dur)
+    hbp = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        val = 0.0
+        for st in (0.08, 0.56):
+            b1 = 0.90 * math.exp(-((t - st) / 0.045) ** 2) * math.sin(2 * math.pi * 48.0 * t)
+            b2 = 0.70 * math.exp(-((t - (st + 0.14)) / 0.04) ** 2) * math.sin(2 * math.pi * 42.0 * t)
+            val += b1 + b2
+        hbp.append(max(-0.95, min(0.95, 0.80 * val)))
+    write_wav(SFX_OUT / "heartbeat_low_pulse.wav", hbp)
+
+    # 77. sun_swell_cinematic.wav (1.35s: glowing golden major chord swell)
+    dur = 1.35
+    n = int(SAMPLE_RATE * dur)
+    sswell = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        swell = (p ** 1.4) * min(1.0, (dur - t) / 0.18)
+        chord = (
+            0.35 * math.sin(2 * math.pi * 261.63 * t)
+            + 0.30 * math.sin(2 * math.pi * 329.63 * t)
+            + 0.28 * math.sin(2 * math.pi * 392.00 * t)
+            + 0.25 * math.sin(2 * math.pi * 523.25 * t)
+        )
+        sswell.append(max(-0.95, min(0.95, 0.58 * chord * swell)))
+    write_wav(SFX_OUT / "sun_swell_cinematic.wav", sswell)
+
+    # 78. water_rush_flood.wav (1.85s: massive flash flood meltwater surge)
+    dur = 1.85
+    n = int(SAMPLE_RATE * dur)
+    wflood, lp1, lp2 = [], 0.0, 0.0
+    rng = random.Random(10113)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += 0.16 * (noise - lp1)
+        lp2 += 0.04 * (lp1 - lp2)
+        env = min(1.0, t / 0.18) * min(1.0, (dur - t) / 0.25)
+        roar = (0.78 * lp1 + 0.55 * lp2 + 0.22 * math.sin(2 * math.pi * (58.0 + 12.0 * math.sin(3.0 * t)) * t))
+        wflood.append(max(-0.95, min(0.95, 0.72 * roar * env * (0.75 + 0.25 * math.sin(math.pi * p)))))
+    write_wav(SFX_OUT / "water_rush_flood.wav", wflood)
+
+    # 79. ding_soft.wav (0.60s: soft warm CTA bell ding)
+    dur = 0.60
+    n = int(SAMPLE_RATE * dur)
+    dsoft = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env = min(1.0, t / 0.008) * math.exp(-t * 5.8)
+        tone = 0.58 * math.sin(2 * math.pi * 783.99 * t) + 0.26 * math.sin(2 * math.pi * 1567.98 * t)
+        dsoft.append(max(-0.95, min(0.95, 0.42 * tone * env)))
+    write_wav(SFX_OUT / "ding_soft.wav", dsoft)
+
+    # 80-83. Seamless Ghibli Winter BGM Moods (4 loops for chapters[].bgm_mood)
+    # 80. ghibli_cold_piano_tension.wav (12s icy felt piano motif)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    gpiano = [0.0] * n
+    cold_bars = [
+        (0.0, 220.00), (0.75, 261.63), (1.50, 329.63), (2.25, 440.00),
+        (3.0, 196.00), (3.75, 246.94), (4.50, 293.66), (5.25, 392.00),
+        (6.0, 174.61), (6.75, 220.00), (7.50, 261.63), (8.25, 349.23),
+        (9.0, 164.81), (9.75, 246.94), (10.50, 329.63), (11.25, 392.00),
+    ]
+    for st, freq in cold_bars:
+        st_i = int(st * SAMPLE_RATE)
+        for j in range(int(2.2 * SAMPLE_RATE)):
+            idx = (st_i + j) % n
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.018) * math.exp(-dt * 1.45)
+            gpiano[idx] += 0.14 * (0.72 * math.sin(2 * math.pi * freq * dt) + 0.22 * math.sin(2 * math.pi * freq * 2.0 * dt) * math.exp(-dt * 1.2)) * env
+    write_wav(SFX_OUT / "ghibli_cold_piano_tension.wav", [max(-0.9, min(0.9, x)) for x in gpiano])
+
+    # 81. ghibli_urgent_strings.wav (12s pulsing stringostinato)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    gstr = []
+    str_roots = [220.00, 196.00, 174.61, 164.81]
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        bar = int(t // 3.0) % 4
+        bt = t % 0.5
+        pulse = min(1.0, bt / 0.04) * math.exp(-bt * 3.8)
+        f = str_roots[bar]
+        val = (0.45 * math.sin(2 * math.pi * f * t) + 0.28 * math.sin(2 * math.pi * f * 1.5 * t) + 0.18 * math.sin(2 * math.pi * f * 0.5 * t))
+        fade = min(1.0, t / 0.08) * min(1.0, (dur - t) / 0.08)
+        gstr.append(max(-0.9, min(0.9, 0.085 * val * (0.45 + 0.55 * pulse) * fade)))
+    write_wav(SFX_OUT / "ghibli_urgent_strings.wav", gstr)
+
+    # 82. ghibli_dark_cello_drone.wav (12s low brooding winter cello drone)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    gcello = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        swell = 0.65 + 0.35 * math.sin(2 * math.pi * (t / 3.0))
+        drone = 0.58 * math.sin(2 * math.pi * 65.41 * t) + 0.34 * math.sin(2 * math.pi * 98.00 * t) + 0.16 * math.sin(2 * math.pi * 155.56 * t)
+        fade = min(1.0, t / 0.10) * min(1.0, (dur - t) / 0.10)
+        gcello.append(max(-0.9, min(0.9, 0.095 * drone * swell * fade)))
+    write_wav(SFX_OUT / "ghibli_dark_cello_drone.wav", gcello)
+
+    # 83. ghibli_climax_to_warm_resolve.wav (12s bright sunlit Ghibli warm resolve chords)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    gwarm = []
+    warm_chords = [
+        [261.63, 329.63, 392.00],  # C
+        [196.00, 293.66, 392.00],  # G
+        [220.00, 261.63, 329.63],  # Am
+        [174.61, 261.63, 349.23],  # F
+    ]
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        bar = int(t // 3.0) % 4
+        bt = t % 3.0
+        env = min(1.0, bt / 0.15) * math.exp(-bt * 0.42)
+        s = sum(math.sin(2 * math.pi * f * t) for f in warm_chords[bar])
+        fade = min(1.0, t / 0.08) * min(1.0, (dur - t) / 0.08)
+        gwarm.append(max(-0.9, min(0.9, 0.068 * s * env * fade)))
+    write_wav(SFX_OUT / "ghibli_climax_to_warm_resolve.wav", gwarm)
+
+    print(f"      -> 83 file SFX & BGM selesai di {SFX_OUT}")
 
 
 def _pure_python_mp3_duration(path: Path) -> float:
@@ -1233,27 +1764,112 @@ def distribute_words_evenly(text: str, duration_sec: float) -> list[dict]:
     return result
 
 
+def measure_mp3_speech_volume(path: Path, target_rms: float = 0.165) -> float:
+    """Measure active speech RMS via afconvert (macOS) or ffmpeg and return normalized gain."""
+    import hashlib  # noqa: F401
+    import tempfile
+
+    ffmpeg_bin = shutil.which("ffmpeg")
+    afconvert_bin = "/usr/bin/afconvert" if os.path.isfile("/usr/bin/afconvert") else None
+    if not ffmpeg_bin and not afconvert_bin:
+        return 1.0
+
+    tmp_wav = None
+    try:
+        fd, tmp_name = tempfile.mkstemp(suffix=".wav")
+        os.close(fd)
+        tmp_wav = Path(tmp_name)
+        if ffmpeg_bin:
+            cmd = [ffmpeg_bin, "-y", "-v", "error", "-i", str(path), "-ac", "1", "-ar", "22050", "-f", "wav", str(tmp_wav)]
+        else:
+            cmd = [afconvert_bin, "-f", "WAVE", "-d", "LEI16@22050", "-c", "1", str(path), str(tmp_wav)]
+        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+        with wave.open(str(tmp_wav), "rb") as wf:
+            raw = wf.readframes(wf.getnframes())
+        if len(raw) < 4:
+            return 1.0
+        samples = struct.unpack(f"<{len(raw) // 2}h", raw)
+        norm = [s / 32768.0 for s in samples]
+        peak = max((abs(v) for v in norm), default=0.0)
+        active = [v for v in norm if abs(v) > 0.015]
+        if len(active) < 100:
+            active = norm
+        rms = math.sqrt(sum(v * v for v in active) / max(1, len(active)))
+        if rms <= 0.005:
+            return 1.0
+        gain = target_rms / rms
+        if peak * gain > 0.94 and peak > 0.0:
+            gain = 0.94 / peak
+        return round(max(0.55, min(1.35, gain)), 3)
+    except Exception:
+        return 1.0
+    finally:
+        if tmp_wav and tmp_wav.exists():
+            try:
+                tmp_wav.unlink()
+            except Exception:
+                pass
+
+
 async def synthesize_line(text: str, voice: str, rate: str, pitch: str, out_file: Path):
     import edge_tts
+    import hashlib
+
+    if rate and rate[0] not in ("+", "-"):
+        rate = f"+{rate}"
+    if pitch and pitch[0] not in ("+", "-"):
+        pitch = f"+{pitch}"
+
+    edge_hash = hashlib.sha256(
+        json.dumps({"text": text, "voice": voice, "rate": rate, "pitch": pitch}, ensure_ascii=False).encode("utf-8")
+    ).hexdigest()
+    sidecar_json = out_file.with_suffix(".words.json")
+    if out_file.exists() and sidecar_json.exists():
+        try:
+            meta = json.loads(sidecar_json.read_text(encoding="utf-8"))
+            if meta.get("edgeHash") == edge_hash and meta.get("words"):
+                return float(meta["durationSec"]), meta["words"], True
+        except Exception:
+            pass
 
     words = []
-    try:
-        comm = edge_tts.Communicate(
-            text=text, voice=voice, rate=rate, pitch=pitch, boundary="WordBoundary"
-        )
-    except TypeError:
-        comm = edge_tts.Communicate(text=text, voice=voice, rate=rate, pitch=pitch)
+    audio_buf = bytearray()
+    last_exc: Optional[Exception] = None
+    for attempt in range(4):
+        words = []
+        audio_buf = bytearray()
+        try:
+            try:
+                comm = edge_tts.Communicate(
+                    text=text, voice=voice, rate=rate, pitch=pitch, boundary="WordBoundary"
+                )
+            except TypeError:
+                comm = edge_tts.Communicate(text=text, voice=voice, rate=rate, pitch=pitch)
 
-    with open(out_file, "wb") as f:
-        async for chunk in comm.stream():
-            if chunk["type"] == "audio":
-                f.write(chunk["data"])
-            elif chunk["type"] == "WordBoundary":
-                words.append({
-                    "text": chunk.get("text", ""),
-                    "startSec": round(chunk["offset"] / 10_000_000, 3),
-                    "endSec": round((chunk["offset"] + chunk["duration"]) / 10_000_000, 3),
-                })
+            async for chunk in comm.stream():
+                if chunk["type"] == "audio":
+                    audio_buf.extend(chunk["data"])
+                elif chunk["type"] == "WordBoundary":
+                    words.append({
+                        "text": chunk.get("text", ""),
+                        "startSec": round(chunk["offset"] / 10_000_000, 3),
+                        "endSec": round((chunk["offset"] + chunk["duration"]) / 10_000_000, 3),
+                    })
+            if len(audio_buf) > 100:
+                break
+            raise RuntimeError("edge-tts mengembalikan audio kosong.")
+        except Exception as exc:
+            last_exc = exc
+            if attempt < 3:
+                await asyncio.sleep(1.2 * (attempt + 1))
+                continue
+            raise
+
+    if len(audio_buf) <= 100:
+        raise last_exc or RuntimeError(f"Gagal sintesis edge-tts untuk: {out_file}")
+
+    out_file.write_bytes(bytes(audio_buf))
 
     duration_sec = get_mp3_duration(out_file)
 
@@ -1261,7 +1877,11 @@ async def synthesize_line(text: str, voice: str, rate: str, pitch: str, out_file
     if len(words) < max(2, len(text.split()) // 2):
         words = distribute_words_evenly(text, duration_sec)
 
-    return duration_sec, words
+    sidecar_json.write_text(
+        json.dumps({"edgeHash": edge_hash, "durationSec": duration_sec, "words": words}, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    return duration_sec, words, False
 
 
 async def build_all_audio(
@@ -1269,13 +1889,69 @@ async def build_all_audio(
     part_num: int = 1,
     story_key: Optional[str] = None,
     write_active_timeline: bool = False,
+    tts_mode: str = "auto",
 ):
-    try:
-        import edge_tts  # noqa: F401
-    except ImportError:
-        print("ERROR: edge-tts belum terinstall.")
-        print("Jalankan: pip3 install --break-system-packages edge-tts")
-        sys.exit(1)
+    fps = story.get("fps", 30)
+    chapter_bgm_map = {
+        ch.get("chapter_id"): ch.get("bgm_mood")
+        for ch in story.get("chapters", [])
+        if ch.get("chapter_id") is not None and ch.get("bgm_mood")
+    }
+
+    def get_scene_id(sc: dict) -> str:
+        return str(sc.get("id") or sc["scene_id"])
+
+    def get_scene_dialogues(sc: dict) -> list[dict]:
+        if isinstance(sc.get("dialogues"), list):
+            return sc["dialogues"]
+        el = sc.get("elevenlabs")
+        if isinstance(el, dict) and el.get("text"):
+            spd = float(el.get("speed", 1.0))
+            rate_pct = int(round((spd - 1.0) * 100))
+            sfx_events = [
+                {
+                    "file": str(item["cue"]),
+                    "delayFrames": max(0, round(float(item.get("at_sec", 0.0)) * fps) - int(0.14 * fps)),
+                    "volume": float(item.get("volume", 0.65)),
+                }
+                for item in sc.get("sfx", [])
+                if isinstance(item, dict) and item.get("cue")
+            ]
+            return [
+                {
+                    "text": el["text"],
+                    "tts_engine": "elevenlabs",
+                    "rate": f"{rate_pct:+d}%",
+                    "pitch": "-1Hz",
+                    "voiceSettings": {
+                        "stability": float(el.get("stability", 0.45)),
+                        "similarity_boost": float(el.get("similarity_boost", 0.80)),
+                        "style": float(el.get("style", 0.40)),
+                        "speed": spd,
+                        "use_speaker_boost": True,
+                    },
+                    "sfxEvents": sfx_events,
+                }
+            ]
+        return []
+
+    def resolve_line_engine(dlg: dict) -> str:
+        if tts_mode in ("elevenlabs", "edge"):
+            return tts_mode
+        return str(dlg.get("ttsProvider") or dlg.get("tts_engine") or "edge").lower()
+
+    uses_edge = any(
+        resolve_line_engine(dlg) != "elevenlabs"
+        for scene in story["scenes"]
+        for dlg in get_scene_dialogues(scene)
+    )
+    if uses_edge:
+        try:
+            import edge_tts  # noqa: F401
+        except ImportError:
+            print("ERROR: edge-tts belum terinstall.")
+            print("Jalankan: pip3 install --break-system-packages edge-tts")
+            sys.exit(1)
 
     is_custom_story = bool(story_key) and part_num == 0
     key = story_key or f"part{part_num}"
@@ -1283,8 +1959,7 @@ async def build_all_audio(
     audio_out.mkdir(parents=True, exist_ok=True)
     timeline_out = GENERATED_SRC_DIR / f"timeline_{key}.json"
 
-    print(f"[2/3] Men-generate Voiceover Bahasa Indonesia ({key}) (edge-tts)...")
-    fps = story.get("fps", 30)
+    print(f"[2/3] Men-generate Voiceover Bahasa Indonesia ({key}) (hybrid edge-tts / elevenlabs)...")
     transition_frames = story.get("transitionFrames", 10)
     default_voice = story.get("defaultVoice", "id-ID-ArdiNeural")
     is_fast_pacing = story.get("pacing") == "fast"
@@ -1292,15 +1967,21 @@ async def build_all_audio(
     # Padding designed for snappy <= 2 min pacing while TransitionSeries overlaps NEVER clip dialogue
     scene_lead_pad = int(0.14 * fps)
     gap_between_lines = int(0.18 * fps) if is_fast_pacing else int(0.14 * fps)
-    default_tail_pad = int(0.28 * fps) if is_fast_pacing else int(0.24 * fps)
+    transition_gap_sec = story.get("transition_gap_sec")
+    if transition_gap_sec is not None:
+        gap_target_frames = round(float(transition_gap_sec) * fps)
+        default_tail_pad = max(8, gap_target_frames + transition_frames - scene_lead_pad)
+    else:
+        default_tail_pad = int(0.28 * fps) if is_fast_pacing else int(0.24 * fps)
 
-    sem = asyncio.Semaphore(6)
+    sem = asyncio.Semaphore(3)
     tasks = []
     meta = []
 
     for scene in story["scenes"]:
-        scene_id = scene["id"]
-        for d_idx, dlg in enumerate(scene["dialogues"]):
+        scene_id = get_scene_id(scene)
+        scene_dialogues = get_scene_dialogues(scene)
+        for d_idx, dlg in enumerate(scene_dialogues):
             fname = (
                 f"{key}_{scene_id}_line_{d_idx + 1:02d}.mp3"
                 if is_custom_story
@@ -1310,12 +1991,68 @@ async def build_all_audio(
             voice = dlg.get("voice", default_voice)
             rate = dlg.get("rate", "+30%")
             pitch = dlg.get("pitch", "-2Hz")
+            tts_engine = resolve_line_engine(dlg)
+            elevenlabs_voice_id = dlg.get("elevenlabs_voice_id")
+            elevenlabs_settings = dlg.get("voiceSettings") or dlg.get("elevenlabs_settings")
+            delivery = dlg.get("delivery")
+            scene_char = scene.get("character")
+            if isinstance(scene_char, dict):
+                scene_mood = scene_char.get("mood") or scene_char.get("emotion")
+            elif isinstance(scene.get("characters"), list) and scene["characters"]:
+                scene_mood = scene["characters"][0].get("mood")
+            else:
+                scene_mood = None
+            line_mood = (dlg.get("actor") or {}).get("mood") or scene_mood
 
-            async def _run(text=dlg["text"], v=voice, r=rate, p=pitch, path=out_mp3, name=fname):
+            async def _run(
+                text=dlg["text"],
+                v=voice,
+                r=rate,
+                p=pitch,
+                path=out_mp3,
+                name=fname,
+                engine=tts_engine,
+                el_vid=elevenlabs_voice_id,
+                el_cfg=elevenlabs_settings,
+                el_deliv=delivery,
+                el_mood=line_mood,
+            ):
                 async with sem:
-                    dur_sec, words = await synthesize_line(text, v, r, p, path)
-                    print(f"   -> {key}/{name}: {dur_sec:.2f}s ({len(words)} kata)", flush=True)
-                    return dur_sec, words
+                    if engine == "elevenlabs":
+                        from tts_elevenlabs import synthesize_elevenlabs
+
+                        dur_sec, words, cache_hit = await asyncio.to_thread(
+                            synthesize_elevenlabs,
+                            text,
+                            path,
+                            el_vid,
+                            el_cfg,
+                            None,
+                            ROOT / "public" / "generated" / "audio" / "_elevenlabs_cache",
+                            el_deliv,
+                            el_mood,
+                        )
+                        mp3_dur = get_mp3_duration(path)
+                        if mp3_dur > dur_sec:
+                            dur_sec = mp3_dur
+                        if len(words) < max(2, len(text.split()) // 2):
+                            words = distribute_words_evenly(text, dur_sec)
+                        audio_vol = await asyncio.to_thread(measure_mp3_speech_volume, path)
+                        tag = "elevenlabs:cache" if cache_hit else "elevenlabs:api"
+                        print(
+                            f"   -> {key}/{name} [{tag}]: {dur_sec:.2f}s ({len(words)} kata, vol={audio_vol:.2f}x)",
+                            flush=True,
+                        )
+                        return dur_sec, words, audio_vol
+
+                    dur_sec, words, cache_hit = await synthesize_line(text, v, r, p, path)
+                    audio_vol = await asyncio.to_thread(measure_mp3_speech_volume, path)
+                    tag = "edge:cache" if cache_hit else "edge"
+                    print(
+                        f"   -> {key}/{name} [{tag}]: {dur_sec:.2f}s ({len(words)} kata, vol={audio_vol:.2f}x)",
+                        flush=True,
+                    )
+                    return dur_sec, words, audio_vol
 
             tasks.append(_run())
             meta.append((scene_id, d_idx, fname))
@@ -1327,25 +2064,33 @@ async def build_all_audio(
     timeline_scenes = []
     sum_scene_durations = 0
 
-    for scene in story["scenes"]:
-        scene_id = scene["id"]
+    for sc_idx, scene in enumerate(story["scenes"]):
+        scene_id = get_scene_id(scene)
+        scene_dialogues = get_scene_dialogues(scene)
         cur_frame = scene_lead_pad
         built_dialogues = []
 
-        for d_idx, dlg in enumerate(scene["dialogues"]):
+        for d_idx, dlg in enumerate(scene_dialogues):
             fname = (
                 f"{key}_{scene_id}_line_{d_idx + 1:02d}.mp3"
                 if is_custom_story
                 else f"{scene_id}_line_{d_idx + 1:02d}.mp3"
             )
             generated_files.add(fname)
-            dur_sec, words = res_map[(scene_id, d_idx)]
+            dur_sec, words, audio_vol = res_map[(scene_id, d_idx)]
+            pause_before_sec = float(dlg.get("pauseBeforeSec", 0.0) or 0.0)
+            if pause_before_sec > 0.0:
+                if d_idx == 0:
+                    cur_frame += round(pause_before_sec * fps)
+                else:
+                    cur_frame += max(0, round(pause_before_sec * fps) - gap_between_lines)
             # Add +2 frames safety margin so trailing syllables NEVER clip
             dur_frames = max(20, math.ceil(dur_sec * fps) + 2)
 
             built_dialogues.append({
                 **dlg,
                 "audioFile": f"generated/audio/{key}/{fname}",
+                "audioVolume": audio_vol,
                 "startFrame": cur_frame,
                 "durationInFrames": dur_frames,
                 "durationSec": round(dur_sec, 3),
@@ -1353,13 +2098,26 @@ async def build_all_audio(
             })
             cur_frame += dur_frames + gap_between_lines
 
-        tail_pad = scene.get("tailPadFrames", default_tail_pad)
+        if transition_gap_sec is not None and sc_idx == len(story["scenes"]) - 1:
+            tail_pad = scene.get("tailPadFrames", max(8, round(0.35 * fps)))
+        else:
+            tail_pad = scene.get("tailPadFrames", default_tail_pad)
         scene_dur = cur_frame + tail_pad
-        timeline_scenes.append({
+
+        out_scene = {
             **scene,
+            "id": scene_id,
             "durationInFrames": scene_dur,
             "dialogues": built_dialogues,
-        })
+        }
+        if not out_scene.get("background") and isinstance(scene.get("environment_layers"), dict):
+            out_scene["background"] = scene["environment_layers"].get("midground") or scene["environment_layers"].get("background") or scene_id
+        if "bgm" not in out_scene and scene.get("chapter") in chapter_bgm_map:
+            out_scene["bgm"] = chapter_bgm_map[scene["chapter"]]
+        if isinstance(scene.get("hud"), dict) and "top_left" in scene["hud"]:
+            out_scene["snowHud"] = scene["hud"]
+
+        timeline_scenes.append(out_scene)
         sum_scene_durations += scene_dur
 
     # Remove stale audio files inside this story's folder only (never touch Part 1 files)
@@ -1374,11 +2132,11 @@ async def build_all_audio(
     total_frames = sum_scene_durations - total_transition_overlap
 
     payload = {
-        "seriesTitle": story["seriesTitle"],
-        "partLabel": story["partLabel"],
+        "seriesTitle": story.get("seriesTitle") or story.get("title") or key,
+        "partLabel": story.get("partLabel") or story.get("brand_handle") or "@ANDAIKANMISALNYA",
         "ctaText": story.get("ctaText"),
-        "brandHandle": story.get("brandHandle"),
-        "hudMode": story.get("hudMode"),
+        "brandHandle": story.get("brandHandle") or story.get("brand_handle"),
+        "hudMode": story.get("hudMode") or ("snow_survival" if story.get("story_id") == "oneshot_salju_indonesia" else None),
         "pacing": story.get("pacing"),
         "fps": fps,
         "transitionFrames": transition_frames,
@@ -1387,6 +2145,28 @@ async def build_all_audio(
         "totalDurationSec": round(total_frames / fps, 2),
         "scenes": timeline_scenes,
     }
+    for opt_key in (
+        "storyId",
+        "story_id",
+        "title",
+        "brand_handle",
+        "format",
+        "ctaFooter",
+        "watermark",
+        "visualStyle",
+        "visual_style",
+        "resolution",
+        "total_duration_sec",
+        "transition_gap_sec",
+        "chapters",
+        "defaultVoice",
+        "chapter",
+        "targetWomenMilestone",
+        "shadowbanSafe",
+        "characterBible",
+    ):
+        if story.get(opt_key) is not None:
+            payload[opt_key] = story[opt_key]
 
     with open(timeline_out, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, ensure_ascii=False)
@@ -1402,7 +2182,7 @@ async def build_all_audio(
     )
 
 
-def build_part(part_num: int, ignore_missing: bool = False):
+def build_part(part_num: int, ignore_missing: bool = False, tts_mode: str = "auto"):
     story_path = STORY_DIR / f"part{part_num}_story.json"
     if not story_path.exists():
         if ignore_missing:
@@ -1413,24 +2193,34 @@ def build_part(part_num: int, ignore_missing: bool = False):
 
     with open(story_path, "r", encoding="utf-8") as f:
         story = json.load(f)
-    asyncio.run(build_all_audio(story, part_num, write_active_timeline=(part_num == 1)))
+    asyncio.run(
+        build_all_audio(
+            story,
+            part_num,
+            write_active_timeline=(part_num == 1),
+            tts_mode=tts_mode,
+        )
+    )
 
 
-def build_story(story_arg: str, ignore_missing: bool = False):
+def build_story(story_arg: str, ignore_missing: bool = False, tts_mode: str = "auto"):
     candidate = Path(story_arg)
-    if candidate.is_file():
-        story_path = candidate
-    elif (ROOT / story_arg).is_file():
-        story_path = ROOT / story_arg
-    else:
-        clean_name = story_arg.removesuffix(".json")
-        story_path = STORY_DIR / f"{clean_name}.json"
+    clean_name = story_arg.removesuffix(".json")
+    clean_stem = Path(clean_name).name
+    search_candidates = [
+        candidate,
+        ROOT / story_arg,
+        STORY_DIR / f"{clean_name}.json",
+        STORY_DIR / f"{clean_stem}.json",
+        STORY_DIR / "oneshot" / f"{clean_stem}.json",
+    ]
+    story_path = next((p for p in search_candidates if p.is_file()), candidate)
 
     if not story_path.exists():
         if ignore_missing:
             print(f"[SKIP] {story_arg}: {story_path.name} belum tersedia.")
             return
-        print(f"ERROR: Story file tidak ditemukan: {story_path}")
+        print(f"ERROR: Story file tidak ditemukan: {story_arg}")
         sys.exit(1)
 
     part_match = re.fullmatch(r"part(\d+)_story", story_path.stem)
@@ -1439,14 +2229,26 @@ def build_story(story_arg: str, ignore_missing: bool = False):
 
     if part_match:
         p_num = int(part_match.group(1))
-        asyncio.run(build_all_audio(story, part_num=p_num, write_active_timeline=True))
+        asyncio.run(
+            build_all_audio(
+                story,
+                part_num=p_num,
+                write_active_timeline=True,
+                tts_mode=tts_mode,
+            )
+        )
     else:
+        skip_legacy_sync = (
+            story_path.stem.startswith("cowo_sendiri")
+            or story_path.stem in ("oneshot_wapres", "oneshot_salju_indonesia")
+        )
         asyncio.run(
             build_all_audio(
                 story,
                 part_num=0,
                 story_key=story_path.stem,
-                write_active_timeline=True,
+                write_active_timeline=(not skip_legacy_sync),
+                tts_mode=tts_mode,
             )
         )
 
@@ -1466,6 +2268,12 @@ def main():
         default=None,
         help="Pilih chapter part serial yang akan di-build (1|2|3|4|all)",
     )
+    parser.add_argument(
+        "--tts",
+        choices=["auto", "elevenlabs", "edge"],
+        default="auto",
+        help="Engine TTS: auto (ikuti story JSON), elevenlabs, atau edge (draft hemat kuota)",
+    )
     args = parser.parse_args()
 
     generate_all_sfx()
@@ -1475,11 +2283,11 @@ def main():
     if args.part is not None:
         if args.part == "all":
             for part_num in (1, 2, 3, 4):
-                build_part(part_num, ignore_missing=True)
+                build_part(part_num, ignore_missing=True, tts_mode=args.tts)
         else:
-            build_part(int(args.part), ignore_missing=False)
+            build_part(int(args.part), ignore_missing=False, tts_mode=args.tts)
     else:
-        build_story(args.story, ignore_missing=False)
+        build_story(args.story, ignore_missing=False, tts_mode=args.tts)
 
 
 if __name__ == "__main__":

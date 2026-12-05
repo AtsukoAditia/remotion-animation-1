@@ -5,6 +5,68 @@ import { InfographicSpec } from '../types';
 const renderSurvivalIcon = (kind: 'good' | 'bad', index: number, text = '') => {
   const lower = text.toLowerCase();
 
+  // X-Ray Vision Golden Rules Icons (Scene 6)
+  if (lower.includes('70%') || lower.includes('100%')) {
+    const isGreedy = lower.includes('100%');
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <circle cx="20" cy="20" r="14" fill={isGreedy ? '#991B1B' : '#14532D'} stroke={isGreedy ? '#FCA5A5' : '#4ADE80'} strokeWidth="2.5" />
+        <text x="20" y="24" fill="#FFFFFF" fontSize="10" fontWeight="900" textAnchor="middle">
+          {isGreedy ? '100%' : '70%'}
+        </text>
+      </svg>
+    );
+  }
+  if (lower.includes('rugi') || lower.includes('low profile') || lower.includes('santai')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <path d="M 20 6 L 32 11 V 21 C 32 28 26 33 20 35 C 14 33 8 28 8 21 V 11 Z" fill="#0284C7" stroke="#BAE6FD" strokeWidth="2.5" />
+        <polyline points="14,20 18,24 27,15" stroke="#FFFFFF" strokeWidth="3.2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    );
+  }
+  if (lower.includes('aset fisik') || lower.includes('mobil')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <rect x="6" y="17" width="28" height="12" rx="4" fill="#38BDF8" stroke="#E0F2FE" strokeWidth="2" />
+        <path d="M 11 17 L 15 10 L 25 10 L 29 17 Z" fill="#BAE6FD" />
+        <circle cx="12" cy="29" r="3.5" fill="#0F172A" stroke="#F8FAFC" strokeWidth="1.5" />
+        <circle cx="28" cy="29" r="3.5" fill="#0F172A" stroke="#F8FAFC" strokeWidth="1.5" />
+      </svg>
+    );
+  }
+  if (lower.includes('kasino') || lower.includes('poker')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <rect x="9" y="8" width="22" height="24" rx="4" fill="#F8FAFC" stroke="#EF4444" strokeWidth="2.5" />
+        <text x="20" y="25" fill="#DC2626" fontSize="14" fontWeight="900" textAnchor="middle">
+          ♠
+        </text>
+        <line x1="9" y1="31" x2="31" y2="9" stroke="#EF4444" strokeWidth="3.5" strokeLinecap="round" />
+      </svg>
+    );
+  }
+  if (lower.includes('pamer') || lower.includes('sosmed')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <rect x="12" y="6" width="16" height="28" rx="4" fill="#1E293B" stroke="#FCA5A5" strokeWidth="2.5" />
+        <circle cx="20" cy="18" r="4" fill="#FACC15" />
+        <line x1="8" y1="30" x2="32" y2="10" stroke="#EF4444" strokeWidth="3.5" strokeLinecap="round" />
+      </svg>
+    );
+  }
+  if (lower.includes('jasa') || lower.includes('tebak')) {
+    return (
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <circle cx="20" cy="20" r="13" fill="#7F1D1D" stroke="#FCA5A5" strokeWidth="2.5" />
+        <text x="20" y="25" fill="#FEF08A" fontSize="16" fontWeight="900" textAnchor="middle">
+          ?
+        </text>
+        <line x1="9" y1="31" x2="31" y2="9" stroke="#EF4444" strokeWidth="3.5" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
   // Hyperinflation Economic Infographic Icons
   if (lower.includes('beras') || lower.includes('pangan')) {
     return (
