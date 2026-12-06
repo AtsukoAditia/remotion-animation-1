@@ -6,7 +6,7 @@ interface Props {
   dialogue?: DialogueItem;
   snowSubtitles?: SnowSubtitleCue[];
   enabled?: boolean;
-  variant?: 'default' | 'snow_9x16';
+  variant?: 'default' | 'snow_9x16' | 'cozy_9x16';
 }
 
 function buildHighlightSet(highlights: string[]): string[] {
@@ -36,18 +36,23 @@ export const KineticSubtitle: React.FC<Props> = ({
 
   if (!enabled) return null;
 
-  // Mode 2: Snow 9:16 Timed Highlight Subtitles (with optional word-level timing)
+  // Mode 2: Snow / Cozy 9:16 Timed Highlight Subtitles (frame-exact word-synced switching)
   if (snowSubtitles && snowSubtitles.length > 0) {
-    const sceneLocalSec = frame / fps;
-    let activeCue = snowSubtitles.find(
-      (c) => sceneLocalSec >= c.start_sec && sceneLocalSec <= c.end_sec + 0.15
-    );
-    if (!activeCue && dialogue) {
-      const firstEnd = snowSubtitles[0].start_sec;
-      if (sceneLocalSec >= firstEnd * 0.4 && sceneLocalSec < firstEnd) {
-        activeCue = snowSubtitles[0];
-      }
-    }
+    // Mid-frame sample avoids 1-frame boundary jitter on start_sec / end_sec
+    const sceneLocalSec = (frame + 0.35) / fps;
+    // Pick exact active cue FIRST so expired cues NEVER linger over the next cue
+    const activeCue =
+      snowSubtitles.find(
+        (c) => sceneLocalSec >= c.start_sec && sceneLocalSec <= c.end_sec
+      ) ??
+      [...snowSubtitles]
+        .reverse()
+        .find((c) => sceneLocalSec >= c.start_sec && sceneLocalSec <= c.end_sec + 0.14) ??
+      (dialogue &&
+      sceneLocalSec >= snowSubtitles[0].start_sec * 0.45 &&
+      sceneLocalSec < snowSubtitles[0].start_sec
+        ? snowSubtitles[0]
+        : undefined);
     if (!activeCue) return null;
 
     const cueStartFrame = Math.floor(activeCue.start_sec * fps);
@@ -60,23 +65,24 @@ export const KineticSubtitle: React.FC<Props> = ({
     const wordsUpper = activeCue.text.toUpperCase().trim().split(/\s+/);
     const highlightTokens = buildHighlightSet(activeCue.highlight || []);
     const highlightPhrases = (activeCue.highlight || []).map((p) => p.toUpperCase());
+    const isVertical9x16 = variant === 'snow_9x16' || variant === 'cozy_9x16';
+    const isCozy = variant === 'cozy_9x16';
     const splitAt = wordsUpper.length > 2 ? Math.ceil(wordsUpper.length / 2) : wordsUpper.length;
-    const lines =
-      variant === 'snow_9x16'
-        ? [wordsUpper.slice(0, splitAt), wordsUpper.slice(splitAt)].filter((ln) => ln.length > 0)
-        : [wordsUpper];
+    const lines = isVertical9x16
+      ? [wordsUpper.slice(0, splitAt), wordsUpper.slice(splitAt)].filter((ln) => ln.length > 0)
+      : [wordsUpper];
 
     return (
       <div
         style={{
           position: 'absolute',
-          bottom: variant === 'snow_9x16' ? 285 : 42,
+          bottom: isVertical9x16 ? 285 : 42,
           left: 48,
           right: 88,
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
-          gap: variant === 'snow_9x16' ? 14 : 8,
+          gap: isVertical9x16 ? 14 : 8,
           transform: `scale(${0.92 + 0.08 * cuePop})`,
           transformOrigin: 'center center',
           fontFamily: "Impact, 'Arial Black', Inter, sans-serif",
@@ -92,33 +98,50 @@ export const KineticSubtitle: React.FC<Props> = ({
               flexWrap: 'nowrap',
               justifyContent: 'center',
               alignItems: 'center',
-              columnGap: variant === 'snow_9x16' ? 18 : 14,
+              columnGap: isVertical9x16 ? 18 : 14,
             }}
           >
             {lineWords.map((rawWord, idx) => {
+              const globalWordIdx = lineIdx === 0 ? idx : splitAt + idx;
+              const wordTiming = activeCue.words?.[globalWordIdx];
+              const isSpokenNow = Boolean(
+                wordTiming &&
+                  sceneLocalSec >= wordTiming.startSec - 0.015 &&
+                  sceneLocalSec <= wordTiming.endSec + 0.035
+              );
               const cleanToken = rawWord.replace(/[^A-Z0-9°%-]/g, '');
               const isHighlighted =
                 highlightTokens.includes(cleanToken) ||
                 highlightPhrases.some((ph) => cleanToken.length >= 2 && ph.includes(cleanToken));
-              const pulseScale = isHighlighted ? 1.06 + 0.03 * cuePop : 1;
+              const pulseScale = isHighlighted
+                ? isSpokenNow
+                  ? 1.11
+                  : 1.06 + 0.02 * cuePop
+                : isSpokenNow
+                ? 1.06
+                : 1;
+              const strokeColor = isCozy ? '#1C1917' : '#090D16';
 
               return (
                 <span
                   key={`${cueStartFrame}_${lineIdx}_${idx}`}
                   style={{
-                    fontSize: variant === 'snow_9x16' ? 48 : 54,
+                    fontSize: isVertical9x16 ? 48 : 54,
                     fontWeight: 900,
                     lineHeight: 1.2,
                     letterSpacing: 0.8,
                     color: isHighlighted ? '#FACC15' : '#FFFFFF',
-                    transform: isHighlighted ? `translateY(-2px) scale(${pulseScale})` : 'scale(1)',
+                    transform:
+                      pulseScale !== 1
+                        ? `translateY(${isSpokenNow ? -3 : -1.5}px) scale(${pulseScale})`
+                        : 'scale(1)',
                     display: 'inline-block',
                     whiteSpace: 'nowrap',
-                    WebkitTextStroke: variant === 'snow_9x16' ? '8px #090D16' : '10px #090D16',
+                    WebkitTextStroke: isVertical9x16 ? `8px ${strokeColor}` : `10px ${strokeColor}`,
                     paintOrder: 'stroke fill',
                     textShadow: isHighlighted
-                      ? '0 6px 18px rgba(15, 23, 42, 0.94), 0 0 18px rgba(250, 204, 21, 0.52)'
-                      : '0 6px 14px rgba(15, 23, 42, 0.92)',
+                      ? '0 6px 18px rgba(28, 25, 23, 0.92), 0 0 18px rgba(250, 204, 21, 0.52)'
+                      : '0 6px 14px rgba(28, 25, 23, 0.88)',
                   }}
                 >
                   {rawWord}

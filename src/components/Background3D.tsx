@@ -14,6 +14,7 @@ import { renderXRayStoryBackground } from './backgrounds/XRayStoryBackgrounds';
 import { renderWapresGhibliBackground } from './backgrounds/WapresGhibliBackgrounds';
 import { renderGhibliSeriesBackground } from './backgrounds/ghibli';
 import { renderSaljuIndonesiaBackground } from './backgrounds/ghibli/SaljuIndonesiaBackgrounds';
+import { renderKucingBackground } from './backgrounds/cozy/KucingHilangBackgrounds';
 
 interface Background3DProps {
   type: string;
@@ -23,6 +24,7 @@ interface Background3DProps {
   beatProgress?: number;
   frozen?: boolean;
   freezeFrame?: number;
+  figuransNode?: React.ReactNode;
 }
 
 /**
@@ -38,6 +40,7 @@ export const Background3D: React.FC<Background3DProps> = ({
   beatProgress = 0,
   frozen = false,
   freezeFrame = 0,
+  figuransNode,
 }) => {
   const rawFrame = useCurrentFrame();
   const frame = frozen ? freezeFrame : rawFrame;
@@ -48,6 +51,9 @@ export const Background3D: React.FC<Background3DProps> = ({
 
   const saljuBg = renderSaljuIndonesiaBackground(type, props);
   if (saljuBg !== null) return <>{saljuBg}</>;
+
+  const kucingBg = renderKucingBackground(type, { ...props, figuransNode });
+  if (kucingBg !== null) return <>{kucingBg}</>;
 
   const wapresGhibliBg = renderWapresGhibliBackground(type, props);
   if (wapresGhibliBg !== null) return <>{wapresGhibliBg}</>;

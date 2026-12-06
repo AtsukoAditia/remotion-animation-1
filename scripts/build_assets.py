@@ -1649,7 +1649,384 @@ def generate_all_sfx():
         gwarm.append(max(-0.9, min(0.9, 0.068 * s * env * fade)))
     write_wav(SFX_OUT / "ghibli_climax_to_warm_resolve.wav", gwarm)
 
-    print(f"      -> 83 file SFX & BGM selesai di {SFX_OUT}")
+    # 84. bell_drop_soft.wav (0.48s: small cat collar bell clink + soft wooden surface drop)
+    dur = 0.48
+    n = int(SAMPLE_RATE * dur)
+    bdrop = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        # Initial metallic cat bell ring (high harmonic pair) + small bounce at 0.14s
+        b1 = math.exp(-t * 14.0) * (
+            0.48 * math.sin(2 * math.pi * 2840.0 * t)
+            + 0.28 * math.sin(2 * math.pi * 4280.0 * t)
+        )
+        dt2 = max(0.0, t - 0.14)
+        b2 = (
+            math.exp(-dt2 * 18.0) * (
+                0.30 * math.sin(2 * math.pi * 2920.0 * dt2)
+                + 0.18 * math.sin(2 * math.pi * 4350.0 * dt2)
+            )
+            if t >= 0.14
+            else 0.0
+        )
+        thud = 0.25 * math.exp(-t * 48.0) * math.sin(2 * math.pi * 210.0 * t)
+        fade = min(1.0, t / 0.003) * min(1.0, (dur - t) / 0.04)
+        bdrop.append(max(-0.95, min(0.95, 0.72 * (b1 + b2 + thud) * fade)))
+    write_wav(SFX_OUT / "bell_drop_soft.wav", bdrop)
+
+    # 85. low_tension_boom.wav (1.20s: dramatic deep tension boom + ominous undertone)
+    dur = 1.20
+    n = int(SAMPLE_RATE * dur)
+    ltboom, ph = [], 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        f = 28.0 + 92.0 * math.exp(-t * 5.0)
+        ph += 2 * math.pi * f / SAMPLE_RATE
+        sub = 0.88 * math.sin(ph) * math.exp(-t * 2.1)
+        drone = 0.26 * math.sin(2 * math.pi * 55.0 * t) * math.exp(-t * 1.5)
+        fade = min(1.0, t / 0.008) * min(1.0, (dur - t) / 0.08)
+        ltboom.append(max(-0.95, min(0.95, 0.85 * (sub + drone) * fade)))
+    write_wav(SFX_OUT / "low_tension_boom.wav", ltboom)
+
+    # 86. door_chime_minimarket.wav (0.70s: 2-note Indonesian minimarket entry chime)
+    dur = 0.70
+    n = int(SAMPLE_RATE * dur)
+    dchime = [0.0] * n
+    for st, freq, amp in [(0.02, 1046.50, 0.46), (0.20, 783.99, 0.42)]:
+        st_i = int(st * SAMPLE_RATE)
+        for j in range(int(0.45 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.005) * math.exp(-dt * 6.5)
+            tone = 0.70 * math.sin(2 * math.pi * freq * dt) + 0.22 * math.sin(2 * math.pi * freq * 2.0 * dt)
+            dchime[idx] += amp * tone * env
+    write_wav(SFX_OUT / "door_chime_minimarket.wav", [max(-0.95, min(0.95, x)) for x in dchime])
+
+    # 87. morning_breeze_soft.wav (1.10s: gentle warm morning courtyard breeze)
+    dur = 1.10
+    n = int(SAMPLE_RATE * dur)
+    mbreeze, lp1, lp2 = [], 0.0, 0.0
+    rng = random.Random(20261)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += (0.04 + 0.06 * math.sin(math.pi * p)) * (noise - lp1)
+        lp2 += 0.02 * (lp1 - lp2)
+        env = math.sin(math.pi * p) ** 0.9
+        mbreeze.append(max(-0.95, min(0.95, 0.62 * (lp1 - lp2 * 0.35) * env)))
+    write_wav(SFX_OUT / "morning_breeze_soft.wav", mbreeze)
+
+    # 88. whoosh_soft.wav (0.45s: soft cozy storybook transition sweep)
+    dur = 0.45
+    n = int(SAMPLE_RATE * dur)
+    wsoft, lp1, lp2 = [], 0.0, 0.0
+    rng = random.Random(20262)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += (0.05 + 0.22 * math.sin(math.pi * p)) * (noise - lp1)
+        lp2 += 0.04 * (lp1 - lp2)
+        env = math.sin(math.pi * p) ** 1.35
+        wsoft.append(max(-0.95, min(0.95, 0.68 * (lp1 - lp2 * 0.45) * 1.25 * env)))
+    write_wav(SFX_OUT / "whoosh_soft.wav", wsoft)
+
+    # 89. whoosh_bright_reveal.wav (0.65s: uplifting airy sweep + warm bright harmonic shimmer)
+    dur = 0.65
+    n = int(SAMPLE_RATE * dur)
+    wbright, lp1 = [], 0.0
+    rng = random.Random(20263)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += (0.06 + 0.28 * p) * (noise - lp1)
+        air = 0.52 * lp1 * (math.sin(math.pi * p) ** 1.1)
+        shimmer = (
+            0.22 * math.sin(2 * math.pi * 523.25 * t)
+            + 0.18 * math.sin(2 * math.pi * 783.99 * t)
+            + 0.14 * math.sin(2 * math.pi * 1046.50 * t)
+        ) * (p ** 0.8) * min(1.0, (dur - t) / 0.12)
+        wbright.append(max(-0.95, min(0.95, 0.72 * (air + shimmer))))
+    write_wav(SFX_OUT / "whoosh_bright_reveal.wav", wbright)
+
+    # 90. phone_notif_burst.wav (0.65s: 3 crisp rapid breaking-news notification pings)
+    dur = 0.65
+    n = int(SAMPLE_RATE * dur)
+    pnotif = [0.0] * n
+    for st, freq in [(0.02, 1318.5), (0.20, 1568.0), (0.38, 1760.0)]:
+        st_i = int(st * SAMPLE_RATE)
+        for j in range(int(0.18 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.004) * math.exp(-dt * 18.0)
+            pnotif[idx] += 0.45 * (0.72 * math.sin(2 * math.pi * freq * dt) + 0.24 * math.sin(2 * math.pi * freq * 2.0 * dt)) * env
+    write_wav(SFX_OUT / "phone_notif_burst.wav", [max(-0.95, min(0.95, x)) for x in pnotif])
+
+    # 91. door_lock_click.wav (0.30s: crisp shop deadbolt latch lock click)
+    dur = 0.30
+    n = int(SAMPLE_RATE * dur)
+    dlock = []
+    rng = random.Random(20264)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        c1 = (0.7 * rng.uniform(-1.0, 1.0) + 0.4 * math.sin(2 * math.pi * 1450.0 * t)) * math.exp(-t * 65.0)
+        dt2 = max(0.0, t - 0.08)
+        c2 = ((0.75 * rng.uniform(-1.0, 1.0) + 0.45 * math.sin(2 * math.pi * 980.0 * dt2)) * math.exp(-dt2 * 55.0)) if t >= 0.08 else 0.0
+        dlock.append(max(-0.95, min(0.95, 0.72 * (c1 + c2))))
+    write_wav(SFX_OUT / "door_lock_click.wav", dlock)
+
+    # 92. page_turn_warm.wav (0.42s: soft storybook parchment turn)
+    dur = 0.42
+    n = int(SAMPLE_RATE * dur)
+    pwarm, lp1, lp2 = [], 0.0, 0.0
+    rng = random.Random(20265)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += 0.24 * (noise - lp1)
+        lp2 += 0.07 * (lp1 - lp2)
+        env = math.sin(math.pi * p) ** 1.2
+        pwarm.append(max(-0.95, min(0.95, 0.72 * (lp1 - lp2 * 0.65) * 1.3 * env)))
+    write_wav(SFX_OUT / "page_turn_warm.wav", pwarm)
+
+    # 93. scurry_rustle.wav (0.85s: fast rustling scurrying patter through market sacks)
+    dur = 0.85
+    n = int(SAMPLE_RATE * dur)
+    scurry, lp1 = [], 0.0
+    rng = random.Random(20266)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += 0.32 * (noise - lp1)
+        patter = max(0.0, math.sin(2 * math.pi * 16.0 * t)) * 0.6 + max(0.0, math.sin(2 * math.pi * 23.0 * t + 0.9)) * 0.4
+        env = math.sin(math.pi * p) ** 0.7
+        scurry.append(max(-0.95, min(0.95, 0.78 * (noise - lp1 * 0.45) * patter * env)))
+    write_wav(SFX_OUT / "scurry_rustle.wav", scurry)
+
+    # 94. wood_scratch.wav (0.65s: crisp rhythmic gnawing/scratching on timber)
+    dur = 0.65
+    n = int(SAMPLE_RATE * dur)
+    wscr, lp = [], 0.0
+    rng = random.Random(20267)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        burst = max(0.0, math.sin(2 * math.pi * 9.5 * t)) ** 2
+        noise = rng.uniform(-1.0, 1.0)
+        lp += 0.25 * (noise - lp)
+        grain = 0.6 * (noise - lp * 0.4) + 0.35 * math.sin(2 * math.pi * 640.0 * t)
+        wscr.append(max(-0.95, min(0.95, 0.70 * grain * burst * min(1.0, (dur - t) / 0.05))))
+    write_wav(SFX_OUT / "wood_scratch.wav", wscr)
+
+    # 95. grain_spill.wav (0.80s: dry white rice grains pouring cleanly onto floor)
+    dur = 0.80
+    n = int(SAMPLE_RATE * dur)
+    gspill, lp1, lp2 = [], 0.0, 0.0
+    rng = random.Random(20268)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += 0.55 * (noise - lp1)
+        lp2 += 0.18 * (lp1 - lp2)
+        hiss = (noise - lp2 * 0.65)
+        grains = 0.5 + 0.5 * (1.0 if rng.random() < 0.42 else 0.0)
+        env = math.sin(math.pi * p) ** 0.75
+        gspill.append(max(-0.95, min(0.95, 0.55 * hiss * grains * env)))
+    write_wav(SFX_OUT / "grain_spill.wav", gspill)
+
+    # 96. electric_spark_short.wav (0.45s: crisp wire short-circuit snap + electric arc)
+    dur = 0.45
+    n = int(SAMPLE_RATE * dur)
+    eshort = []
+    rng = random.Random(20269)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        gate = 1.0 if (0.0 <= t < 0.14 or 0.21 <= t < 0.38) else 0.1
+        buzz = 0.40 * math.sin(2 * math.pi * 100.0 * t) + 0.28 * math.sin(2 * math.pi * 300.0 * t)
+        snap = rng.uniform(-1.0, 1.0) if rng.random() < 0.45 else 0.0
+        env = math.exp(-t * 3.5) * gate
+        eshort.append(max(-0.95, min(0.95, 0.68 * (buzz * 0.5 + snap * 0.85) * env)))
+    write_wav(SFX_OUT / "electric_spark_short.wav", eshort)
+
+    # 97. alarm_fire_distant.wav (1.20s: distant muffled city siren wail)
+    dur = 1.20
+    n = int(SAMPLE_RATE * dur)
+    afire, ph = [], 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p = t / dur
+        f = 580.0 + 260.0 * math.sin(2 * math.pi * 1.4 * t)
+        ph += 2 * math.pi * f / SAMPLE_RATE
+        wail = 0.52 * math.sin(ph) + 0.18 * math.sin(2 * ph)
+        env = min(1.0, t / 0.12) * min(1.0, (dur - t) / 0.18) * (0.65 + 0.35 * math.sin(math.pi * p))
+        afire.append(max(-0.95, min(0.95, 0.28 * wail * env)))
+    write_wav(SFX_OUT / "alarm_fire_distant.wav", afire)
+
+    # 98. rain_ambient_soft.wav (1.80s: gentle twilight alley rain drizzle)
+    dur = 1.80
+    n = int(SAMPLE_RATE * dur)
+    rainsoft, lp1, lp2 = [], 0.0, 0.0
+    rng = random.Random(20270)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += 0.28 * (noise - lp1)
+        lp2 += 0.06 * (lp1 - lp2)
+        env = min(1.0, t / 0.12) * min(1.0, (dur - t) / 0.15)
+        rainsoft.append(max(-0.95, min(0.95, 0.42 * (lp1 - lp2 * 0.4) * env)))
+    write_wav(SFX_OUT / "rain_ambient_soft.wav", rainsoft)
+
+    # 99. water_drip_echo.wav (0.65s: hollow drain water droplet plink)
+    dur = 0.65
+    n = int(SAMPLE_RATE * dur)
+    wdrip = [0.0] * n
+    for st, base_f, amp in [(0.04, 780.0, 0.55), (0.28, 810.0, 0.24)]:
+        st_i = int(st * SAMPLE_RATE)
+        ph = 0.0
+        for j in range(int(0.24 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            f = base_f + 420.0 * min(1.0, dt * 16.0)
+            ph += 2 * math.pi * f / SAMPLE_RATE
+            wdrip[idx] += amp * math.sin(ph) * math.exp(-dt * 24.0)
+    write_wav(SFX_OUT / "water_drip_echo.wav", [max(-0.95, min(0.95, x)) for x in wdrip])
+
+    # 100. wings_flutter_birds_chorus.wav (1.60s: gentle wing beats + joyful songbird chirps)
+    dur = 1.60
+    n = int(SAMPLE_RATE * dur)
+    birds = [0.0] * n
+    rng = random.Random(20271)
+    # Soft wing flutter 0..0.45s
+    lp = 0.0
+    for i in range(int(0.48 * SAMPLE_RATE)):
+        t = i / SAMPLE_RATE
+        flap = max(0.0, math.sin(2 * math.pi * 8.5 * t)) ** 2
+        noise = rng.uniform(-1.0, 1.0)
+        lp += 0.18 * (noise - lp)
+        birds[i] += 0.42 * lp * flap * math.sin(math.pi * (t / 0.48))
+    # Harmonic songbird chirps
+    chirps = [(0.22, 2400.0, 0.14), (0.42, 2900.0, 0.16), (0.72, 2650.0, 0.14), (0.98, 3200.0, 0.15), (1.22, 2750.0, 0.18)]
+    for st, f0, cdur in chirps:
+        st_i = int(st * SAMPLE_RATE)
+        ph = 0.0
+        for j in range(int(cdur * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            p = dt / cdur
+            f = f0 + 620.0 * math.sin(math.pi * p)
+            ph += 2 * math.pi * f / SAMPLE_RATE
+            env = math.sin(math.pi * p) ** 1.1
+            birds[idx] += 0.34 * math.sin(ph) * env
+    write_wav(SFX_OUT / "wings_flutter_birds_chorus.wav", [max(-0.95, min(0.95, x)) for x in birds])
+
+    # 101. spray_hiss_chemical.wav (0.75s: pressurized pesticide sprayer mist hiss)
+    dur = 0.75
+    n = int(SAMPLE_RATE * dur)
+    shiss, lp1 = [], 0.0
+    rng = random.Random(20272)
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        noise = rng.uniform(-1.0, 1.0)
+        lp1 += 0.46 * (noise - lp1)
+        env = min(1.0, t / 0.02) * min(1.0, (dur - t) / 0.06)
+        shiss.append(max(-0.95, min(0.95, 0.56 * (noise - lp1 * 0.35) * env)))
+    write_wav(SFX_OUT / "spray_hiss_chemical.wav", shiss)
+
+    # 102. wind_chime_gentle.wav (1.80s: soft warm terrace wind chime)
+    dur = 1.80
+    n = int(SAMPLE_RATE * dur)
+    wcg = [0.0] * n
+    for st, freq, amp in [(0.06, 659.25, 0.30), (0.28, 783.99, 0.28), (0.52, 987.77, 0.26), (0.85, 1318.51, 0.22), (1.18, 1046.50, 0.24)]:
+        st_i = int(st * SAMPLE_RATE)
+        for j in range(int(0.95 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.01) * math.exp(-dt * 3.4)
+            wcg[idx] += amp * (0.72 * math.sin(2 * math.pi * freq * dt) + 0.24 * math.sin(2 * math.pi * freq * 2.0 * dt) * math.exp(-dt * 1.5)) * env
+    write_wav(SFX_OUT / "wind_chime_gentle.wav", [max(-0.95, min(0.95, x)) for x in wcg])
+
+    # 103-106. Seamless Cozy Storytelling BGM Loops (4 moods)
+    # 103. cozy_piano_subtle_mystery.wav (12s)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    cpiano = [0.0] * n
+    mystery_notes = [
+        (0.0, 261.63), (0.75, 329.63), (1.50, 392.00), (2.25, 493.88),
+        (3.0, 220.00), (3.75, 293.66), (4.50, 349.23), (5.25, 440.00),
+        (6.0, 174.61), (6.75, 261.63), (7.50, 329.63), (8.25, 392.00),
+        (9.0, 196.00), (9.75, 246.94), (10.50, 311.13), (11.25, 392.00),
+    ]
+    for st, freq in mystery_notes:
+        st_i = int(st * SAMPLE_RATE)
+        for j in range(int(2.4 * SAMPLE_RATE)):
+            idx = (st_i + j) % n
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.02) * math.exp(-dt * 1.35)
+            cpiano[idx] += 0.13 * (0.72 * math.sin(2 * math.pi * freq * dt) + 0.20 * math.sin(2 * math.pi * freq * 2.0 * dt) * math.exp(-dt * 1.2)) * env
+    write_wav(SFX_OUT / "cozy_piano_subtle_mystery.wav", [max(-0.9, min(0.9, x)) for x in cpiano])
+
+    # 104. documentary_rising_tension.wav (12s)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    dtension = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        bar = int(t // 3.0) % 4
+        roots = [130.81, 123.47, 110.00, 98.00]
+        bt = t % 0.5
+        plk = min(1.0, bt / 0.02) * math.exp(-bt * 4.5)
+        f = roots[bar]
+        val = 0.55 * math.sin(2 * math.pi * f * t) + 0.30 * math.sin(2 * math.pi * f * 2.0 * t)
+        fade = min(1.0, t / 0.08) * min(1.0, (dur - t) / 0.08)
+        dtension.append(max(-0.9, min(0.9, 0.075 * val * (0.35 + 0.65 * plk) * fade)))
+    write_wav(SFX_OUT / "documentary_rising_tension.wav", dtension)
+
+    # 105. dark_cello_to_radiant_wonder_then_reflective.wav (12s)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    dcrw = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        swell = 0.55 + 0.45 * math.sin(2 * math.pi * (t / 4.0))
+        val = 0.52 * math.sin(2 * math.pi * 73.42 * t) + 0.32 * math.sin(2 * math.pi * 146.83 * t) + 0.22 * math.sin(2 * math.pi * 220.00 * t)
+        fade = min(1.0, t / 0.10) * min(1.0, (dur - t) / 0.10)
+        dcrw.append(max(-0.9, min(0.9, 0.085 * val * swell * fade)))
+    write_wav(SFX_OUT / "dark_cello_to_radiant_wonder_then_reflective.wav", dcrw)
+
+    # 106. cozy_golden_hour_piano_resolve.wav (12s)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    cgold = [0.0] * n
+    gold_notes = [
+        (0.0, 261.63), (0.75, 329.63), (1.50, 392.00), (2.25, 493.88),
+        (3.0, 174.61), (3.75, 261.63), (4.50, 329.63), (5.25, 440.00),
+        (6.0, 196.00), (6.75, 293.66), (7.50, 392.00), (8.25, 493.88),
+        (9.0, 261.63), (9.75, 329.63), (10.50, 392.00), (11.25, 523.25),
+    ]
+    for st, freq in gold_notes:
+        st_i = int(st * SAMPLE_RATE)
+        for j in range(int(2.6 * SAMPLE_RATE)):
+            idx = (st_i + j) % n
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.022) * math.exp(-dt * 1.15)
+            cgold[idx] += 0.14 * (0.74 * math.sin(2 * math.pi * freq * dt) + 0.22 * math.sin(2 * math.pi * freq * 2.0 * dt) * math.exp(-dt * 1.1)) * env
+    write_wav(SFX_OUT / "cozy_golden_hour_piano_resolve.wav", [max(-0.9, min(0.9, x)) for x in cgold])
+
+    print(f"      -> 106 file SFX & BGM selesai di {SFX_OUT}")
 
 
 def _pure_python_mp3_duration(path: Path) -> float:
@@ -2131,12 +2508,19 @@ async def build_all_audio(
     )
     total_frames = sum_scene_durations - total_transition_overlap
 
+    resolved_hud_mode = story.get("hudMode")
+    if not resolved_hud_mode:
+        if story.get("story_id") == "oneshot_salju_indonesia":
+            resolved_hud_mode = "snow_survival"
+        elif story.get("story_id") == "oneshot_kucing_hilang" or story.get("visual_style") == "A4_cozy_storytelling":
+            resolved_hud_mode = "cozy_ecosystem"
+
     payload = {
         "seriesTitle": story.get("seriesTitle") or story.get("title") or key,
         "partLabel": story.get("partLabel") or story.get("brand_handle") or "@ANDAIKANMISALNYA",
         "ctaText": story.get("ctaText"),
         "brandHandle": story.get("brandHandle") or story.get("brand_handle"),
-        "hudMode": story.get("hudMode") or ("snow_survival" if story.get("story_id") == "oneshot_salju_indonesia" else None),
+        "hudMode": resolved_hud_mode,
         "pacing": story.get("pacing"),
         "fps": fps,
         "transitionFrames": transition_frames,
@@ -2155,6 +2539,7 @@ async def build_all_audio(
         "watermark",
         "visualStyle",
         "visual_style",
+        "engine_preset",
         "resolution",
         "total_duration_sec",
         "transition_gap_sec",
@@ -2240,7 +2625,7 @@ def build_story(story_arg: str, ignore_missing: bool = False, tts_mode: str = "a
     else:
         skip_legacy_sync = (
             story_path.stem.startswith("cowo_sendiri")
-            or story_path.stem in ("oneshot_wapres", "oneshot_salju_indonesia")
+            or story_path.stem in ("oneshot_wapres", "oneshot_salju_indonesia", "oneshot_kucing_hilang")
         )
         asyncio.run(
             build_all_audio(

@@ -92,12 +92,22 @@ export const ParticleSystem: React.FC<{
   const hasParticles = Boolean(preset && preset !== 'none');
 
   const count =
-    preset === 'rain'
+    preset === 'rain' || preset === 'twilight_rain'
       ? 64
       : preset === 'snow_heavy'
       ? 72
       : preset === 'snow_light'
       ? 42
+      : preset === 'cozy_dust_and_fur' || preset === 'golden_motes_sepia'
+      ? 36
+      : preset === 'birds_and_petals'
+      ? 26
+      : preset === 'scurrying_shadows'
+      ? 14
+      : preset === 'electric_sparks_smoke'
+      ? 32
+      : preset === 'toxic_mist_haze'
+      ? 16
       : preset === 'water_rush'
       ? 52
       : preset === 'meltwater_splash'
@@ -160,6 +170,212 @@ export const ParticleSystem: React.FC<{
             const r1 = seededRandom(i * 11 + 1);
             const r2 = seededRandom(i * 11 + 2);
             const r3 = seededRandom(i * 11 + 3);
+
+            if (preset === 'cozy_dust_and_fur') {
+              const isFur = i % 4 === 0;
+              const cyc = ((frame * (1.2 + r3 * 1.1) + r2 * height) % (height + 100)) - 50;
+              const x =
+                ((r1 * width + Math.sin(frame * 0.035 + i * 1.5) * 42 + frame * 0.45) %
+                  (width + 60)) -
+                30;
+              if (isFur) {
+                const rot = frame * (1.4 + r3) + i * 42;
+                return (
+                  <path
+                    key={i}
+                    d="M -12 4 Q 0 -6 14 2"
+                    fill="none"
+                    stroke="#FB923C"
+                    strokeWidth="2.8"
+                    strokeLinecap="round"
+                    opacity={0.78}
+                    transform={`translate(${x}, ${cyc}) rotate(${rot})`}
+                  />
+                );
+              }
+              return (
+                <circle
+                  key={i}
+                  cx={x}
+                  cy={cyc}
+                  r={2.4 + r3 * 4.2}
+                  fill="#FEF08A"
+                  opacity={0.35 + 0.4 * Math.abs(Math.sin(frame * 0.06 + i))}
+                />
+              );
+            }
+
+            if (preset === 'golden_motes_sepia') {
+              const x = ((r1 * width + frame * (1.1 + r2 * 1.4)) % (width + 80)) - 40;
+              const y = r2 * (height * 0.85) + Math.sin(frame * 0.05 + i) * 24;
+              return (
+                <circle
+                  key={i}
+                  cx={x}
+                  cy={y}
+                  r={2.5 + r3 * 4.8}
+                  fill={i % 2 === 0 ? '#FBBF24' : '#FDE68A'}
+                  opacity={0.28 + 0.48 * Math.abs(Math.sin(frame * 0.07 + i))}
+                />
+              );
+            }
+
+            if (preset === 'scurrying_shadows') {
+              const period = 42 + Math.floor(r3 * 34);
+              const local = (frame + Math.floor(r1 * 80)) % period;
+              const p = local / period;
+              const dir = i % 2 === 0 ? 1 : -1;
+              const x = dir > 0 ? -90 + p * (width + 180) : width + 90 - p * (width + 180);
+              const y = height * (0.72 + r2 * 0.22) + Math.sin(p * Math.PI * 6) * 5;
+              const sz = 0.8 + r3 * 0.6;
+              return (
+                <g
+                  key={i}
+                  transform={`translate(${x}, ${y}) scale(${dir * sz}, ${sz})`}
+                  opacity={Math.sin(p * Math.PI) * 0.72}
+                >
+                  <ellipse cx="0" cy="0" rx="26" ry="11" fill="#1C1917" />
+                  <circle cx="22" cy="-3" r="8" fill="#1C1917" />
+                  <path d="M -24 2 Q -48 -8 -66 4" stroke="#1C1917" strokeWidth="3.5" fill="none" strokeLinecap="round" />
+                </g>
+              );
+            }
+
+            if (preset === 'electric_sparks_smoke') {
+              const isSmoke = i % 3 === 0;
+              if (isSmoke) {
+                const life = ((frame * (1.1 + r3) + r2 * 140) % 140) / 140;
+                const sx = width * 0.52 + (r1 - 0.5) * 220 + Math.sin(frame * 0.08 + i) * 24;
+                const sy = height * 0.34 - life * (height * 0.28);
+                return (
+                  <ellipse
+                    key={i}
+                    cx={sx}
+                    cy={sy}
+                    rx={26 + life * 40}
+                    ry={14 + life * 22}
+                    fill="#94A3B8"
+                    opacity={Math.sin(life * Math.PI) * 0.28}
+                    filter="url(#particle_soft_blur)"
+                  />
+                );
+              }
+              const sparkOn = (frame % 48) >= 18 || frame > 175;
+              const burst = (frame + Math.floor(r1 * 28)) % 30;
+              const t = burst / 30;
+              const vx = (r2 - 0.5) * 420;
+              const vy = 480 * t * t - 80 * r3;
+              const x = width * 0.5 + (r1 - 0.5) * 140 + vx * t;
+              const y = height * 0.36 + vy;
+              return sparkOn ? (
+                <line
+                  key={i}
+                  x1={x}
+                  y1={y}
+                  x2={x - vx * 0.04}
+                  y2={y - 16}
+                  stroke={i % 2 === 0 ? '#38BDF8' : '#FB923C'}
+                  strokeWidth="3.8"
+                  strokeLinecap="round"
+                  opacity={Math.max(0, 1 - t * 1.4)}
+                />
+              ) : null;
+            }
+
+            if (preset === 'twilight_rain') {
+              const isRipple = i % 6 === 0;
+              if (isRipple) {
+                const cyc = (frame + Math.floor(r1 * 40)) % 40;
+                const p = cyc / 40;
+                const rx = 8 + p * 34;
+                const cx = width * (0.15 + r2 * 0.7);
+                const cy = height * (0.72 + r3 * 0.22);
+                return (
+                  <ellipse
+                    key={i}
+                    cx={cx}
+                    cy={cy}
+                    rx={rx}
+                    ry={rx * 0.28}
+                    fill="none"
+                    stroke="#BAE6FD"
+                    strokeWidth="2"
+                    opacity={(1 - p) * 0.52}
+                  />
+                );
+              }
+              const dropLen = 28 + r3 * 24;
+              const speed = 22 + r2 * 14;
+              const y = ((r2 * (height + 120) + frame * speed) % (height + 140)) - 80;
+              const x = (r1 * (width + 120) - y * 0.16 + (width + 120)) % (width + 60);
+              return (
+                <line
+                  key={i}
+                  x1={x}
+                  y1={y}
+                  x2={x - dropLen * 0.16}
+                  y2={y + dropLen}
+                  stroke="#93C5FD"
+                  strokeWidth={1.6 + r3 * 1.3}
+                  strokeLinecap="round"
+                  opacity={0.34 + r3 * 0.32}
+                />
+              );
+            }
+
+            if (preset === 'birds_and_petals') {
+              const isBird = i < 10;
+              if (isBird) {
+                const speedX = 3.2 + r2 * 2.4;
+                const x = ((r1 * (width + 240) + frame * speedX) % (width + 240)) - 120;
+                const y = height * (0.15 + r2 * 0.30) + Math.sin(frame * 0.08 + i) * 16;
+                const flap = Math.sin(frame * 0.34 + i * 1.2) * 8;
+                return (
+                  <path
+                    key={i}
+                    d={`M -16 ${flap} Q -6 -10 0 0 Q 6 -10 16 ${flap}`}
+                    fill="none"
+                    stroke="#1E293B"
+                    strokeWidth="3.2"
+                    strokeLinecap="round"
+                    transform={`translate(${x}, ${y}) scale(${0.75 + r3 * 0.55})`}
+                    opacity={0.78}
+                  />
+                );
+              }
+              const y = ((r2 * (height + 100) + frame * (2.2 + r3 * 2)) % (height + 100)) - 50;
+              const x = r1 * width + Math.sin(frame * 0.06 + i) * 38;
+              const rot = frame * 2.2 + i * 40;
+              return (
+                <ellipse
+                  key={i}
+                  cx={x}
+                  cy={y}
+                  rx="7"
+                  ry="4"
+                  fill={i % 2 === 0 ? '#FDE68A' : '#FCA5A5'}
+                  opacity={0.72}
+                  transform={`rotate(${rot} ${x} ${y})`}
+                />
+              );
+            }
+
+            if (preset === 'toxic_mist_haze') {
+              const cyc = ((frame * (1.2 + r3 * 0.8) + r1 * width) % (width + 260)) - 130;
+              const y = height * (0.64 + r2 * 0.32) + Math.sin(frame * 0.05 + i) * 18;
+              return (
+                <ellipse
+                  key={i}
+                  cx={cyc}
+                  cy={y}
+                  rx={85 + r3 * 75}
+                  ry={28 + r2 * 26}
+                  fill={i % 2 === 0 ? '#86EFAC' : '#94A3B8'}
+                  opacity={0.22 + 0.14 * Math.sin(frame * 0.07 + i)}
+                  filter="url(#particle_soft_blur)"
+                />
+              );
+            }
 
             if (preset === 'snow_light') {
               const isFore = i % 4 === 0;

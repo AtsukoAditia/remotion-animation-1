@@ -11,6 +11,7 @@ import timelineOneshot10MiliarRaw from './generated/timeline_oneshot_10miliar.js
 import timelineOneshotXRayRaw from './generated/timeline_oneshot_tembus_pandang.json';
 import timelineOneshotWapresRaw from './generated/timeline_oneshot_wapres.json';
 import timelineOneshotSaljuRaw from './generated/timeline_oneshot_salju_indonesia.json';
+import timelineOneshotKucingRaw from './generated/timeline_oneshot_kucing_hilang.json';
 import timelineCowoPart1Raw from './generated/timeline_cowo_sendiri_part1.json';
 import timelineCowoPart2Raw from './generated/timeline_cowo_sendiri_part2.json';
 import timelineCowoPart3Raw from './generated/timeline_cowo_sendiri_part3.json';
@@ -28,6 +29,7 @@ import {
 import { OneShotXRayFull9x16 } from './components/OneShotXRayFull9x16';
 import { OneShotWapresFull9x16 } from './components/OneShotWapresFull9x16';
 import { OneShotSalju9x16 } from './components/OneShotSalju9x16';
+import { OneShotKucing9x16 } from './components/OneShotKucing9x16';
 import { SKILL_PRODUCTIONS, SkillProductionEntry } from './productions/registry';
 import {
   CharacterShowcase,
@@ -51,6 +53,7 @@ const timelineOneshot10Miliar = timelineOneshot10MiliarRaw as unknown as Timelin
 const timelineOneshotXRay = timelineOneshotXRayRaw as unknown as TimelineData;
 const timelineOneshotWapres = timelineOneshotWapresRaw as unknown as TimelineData;
 const timelineOneshotSalju = timelineOneshotSaljuRaw as unknown as TimelineData;
+const timelineOneshotKucing = timelineOneshotKucingRaw as unknown as TimelineData;
 const timelineCowoPart1 = timelineCowoPart1Raw as unknown as TimelineData;
 const timelineCowoPart2 = timelineCowoPart2Raw as unknown as TimelineData;
 const timelineCowoPart3 = timelineCowoPart3Raw as unknown as TimelineData;
@@ -360,6 +363,34 @@ export const RemotionRoot: React.FC = () => {
         }}
         durationInFrames={Math.max(1, timelineOneshotSalju.totalDurationInFrames || 300)}
         fps={timelineOneshotSalju.fps || 30}
+        width={1920}
+        height={1080}
+      />
+
+      {/* Oneshot Semua Kucing Hilang dari Dunia (Full-Screen 9:16 A4 Cozy Storytelling + No-Character) */}
+      <Composition
+        id="OneShotKucing9x16"
+        component={OneShotKucing9x16}
+        schema={studioSchema}
+        defaultProps={{
+          ...defaultStudioProps,
+          artStyle: 'ghibli_cel',
+        }}
+        durationInFrames={Math.max(1, timelineOneshotKucing.totalDurationInFrames || 300)}
+        fps={timelineOneshotKucing.fps || 30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OneShotKucing16x9"
+        component={makeMasterComponent(timelineOneshotKucing)}
+        schema={studioSchema}
+        defaultProps={{
+          ...defaultStudioProps,
+          artStyle: 'ghibli_cel',
+        }}
+        durationInFrames={Math.max(1, timelineOneshotKucing.totalDurationInFrames || 300)}
+        fps={timelineOneshotKucing.fps || 30}
         width={1920}
         height={1080}
       />

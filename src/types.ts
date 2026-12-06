@@ -272,7 +272,7 @@ export interface CameraSpec {
   handheld_shake?: number;
 }
 
-export type SceneMode = 'WITH_CHARACTER' | 'NO_CHARACTER';
+export type SceneMode = 'WITH_CHARACTER' | 'NO_CHARACTER' | 'BACKGROUND_EXTRAS';
 
 export interface SnowFloatingCardSpec {
   enabled: boolean;
@@ -303,6 +303,7 @@ export interface SnowSubtitleCue {
   end_sec: number;
   text: string;
   highlight: string[];
+  words?: WordStamp[];
 }
 
 export interface SnowSfxCue {
@@ -502,6 +503,8 @@ export interface WapresHudState {
   level?: 'normal' | 'warning' | 'danger' | 'gold';
 }
 
+export type CozyEcosystemHudSpec = SnowHudSpec;
+
 export type HudMode =
   | 'default'
   | 'survival'
@@ -510,6 +513,7 @@ export type HudMode =
   | 'xray_cuan'
   | 'wapres_status'
   | 'snow_survival'
+  | 'cozy_ecosystem'
   | 'last_man';
 
 export type AnyHudState = HudState | XRayCuanHudState | WapresHudState | SnowHudSpec;
@@ -594,7 +598,14 @@ export type ParticlePreset =
   | 'cold_breath'
   | 'plaster_dust'
   | 'indoor_smoke_haze'
-  | 'meltwater_splash';
+  | 'meltwater_splash'
+  | 'cozy_dust_and_fur'
+  | 'golden_motes_sepia'
+  | 'scurrying_shadows'
+  | 'electric_sparks_smoke'
+  | 'twilight_rain'
+  | 'birds_and_petals'
+  | 'toxic_mist_haze';
 
 export type SceneTransitionType = 'slide' | 'fade' | 'wipe' | 'blackout' | 'shock_cut';
 
@@ -649,6 +660,7 @@ export interface SceneItem {
   camera?: CameraSpec;
   xrayEffect?: XRayEffectSpec;
   characters?: CharacterSpec[];
+  figurans?: CharacterSpec[];
   character?: CharacterSpec | ActorState | SnowCharacterSpec | null;
   elevenlabs?: SnowElevenLabsSpec;
   subtitles?: SnowSubtitleCue[];
@@ -680,7 +692,8 @@ export interface TimelineData {
   brandHandle?: string;
   watermark?: string;
   visualStyle?: string;
-  visual_style?: string;
+  visual_style?: 'A4_cozy_storytelling' | 'A8_ghibli' | string;
+  engine_preset?: string;
   resolution?: { width: number; height: number };
   total_duration_sec?: number;
   transition_gap_sec?: number;

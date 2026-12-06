@@ -59,10 +59,11 @@ export const HudStatus: React.FC<Props> = ({
 
   if (!enabled) return null;
 
-  const isSnowMode = hudMode === 'snow_survival' || isSnowHud(rawHud);
+  const isCozyMode = hudMode === 'cozy_ecosystem';
+  const isSnowMode = !isCozyMode && (hudMode === 'snow_survival' || isSnowHud(rawHud));
   const snowHud = isSnowHud(rawHud) ? rawHud : null;
 
-  const isWapresMode = !isSnowMode && (hudMode === 'wapres_status' || isWapresHud(rawHud));
+  const isWapresMode = !isCozyMode && !isSnowMode && (hudMode === 'wapres_status' || isWapresHud(rawHud));
   const wapresHud: WapresHudState | null = isWapresHud(rawHud) ? rawHud : null;
 
   const isXRayCuanMode = !isSnowMode && !isWapresMode && (hudMode === 'xray_cuan' || isXRayCuanHud(rawHud));
@@ -84,9 +85,9 @@ export const HudStatus: React.FC<Props> = ({
 
   const pop = spring({ frame, fps, config: { damping: 13, stiffness: 190 } });
   const isLastManMode =
-    !isSnowMode && !isWapresMode && !isXRayCuanMode && (hudMode === 'last_man' || hud.mode === 'last_man');
-  const isTimeStopMode = !isSnowMode && !isWapresMode && !isXRayCuanMode && !isLastManMode && (hudMode === 'timestop' || hud.mode === 'timestop');
-  const isInflationMode = !isSnowMode && !isWapresMode && !isXRayCuanMode && !isLastManMode && (hudMode === 'inflation' || hud.mode === 'inflation');
+    !isCozyMode && !isSnowMode && !isWapresMode && !isXRayCuanMode && (hudMode === 'last_man' || hud.mode === 'last_man');
+  const isTimeStopMode = !isCozyMode && !isSnowMode && !isWapresMode && !isXRayCuanMode && !isLastManMode && (hudMode === 'timestop' || hud.mode === 'timestop');
+  const isInflationMode = !isCozyMode && !isSnowMode && !isWapresMode && !isXRayCuanMode && !isLastManMode && (hudMode === 'inflation' || hud.mode === 'inflation');
   const infStatus = inflationHud?.status ?? 'normal';
   const infSaldo = inflationHud?.saldo ?? 'Rp10.000.000.000';
   const infNoodlePrice = inflationHud?.noodlePrice ?? 'Rp3.500';
@@ -159,6 +160,151 @@ export const HudStatus: React.FC<Props> = ({
     : isZeroMode
     ? 1
     : 0;
+
+  if (isCozyMode && snowHud) {
+    const badgeAccent =
+      snowHud.status_level === 'gold'
+        ? '#FBBF24'
+        : snowHud.status_level === 'danger'
+        ? '#EF4444'
+        : snowHud.status_level === 'warning'
+        ? '#F59E0B'
+        : '#38BDF8';
+    const isDanger = snowHud.status_level === 'danger';
+    const dangerPulse = isDanger ? 0.65 + 0.35 * Math.abs(Math.sin(frame * 0.22)) : 1;
+
+    const fCard = snowHud.floating_card;
+    const appearFrame = fCard?.enabled ? Math.round((fCard.appear_at_sec ?? 0) * fps) : 999999;
+    const showFloatingCard = Boolean(fCard?.enabled && frame >= appearFrame);
+    const fCardPop = showFloatingCard
+      ? spring({
+          frame: Math.max(0, frame - appearFrame),
+          fps,
+          config: { damping: 12, stiffness: 205 },
+        })
+      : 0;
+    const fCardTone = fCard?.tone ?? snowHud.status_level;
+    const fCardBg =
+      fCardTone === 'danger'
+        ? 'linear-gradient(135deg, rgba(153, 27, 27, 0.92), rgba(69, 10, 10, 0.92))'
+        : fCardTone === 'gold'
+        ? 'linear-gradient(135deg, rgba(180, 83, 9, 0.92), rgba(120, 53, 15, 0.92))'
+        : 'linear-gradient(135deg, rgba(217, 119, 6, 0.90), rgba(146, 64, 14, 0.90))';
+    const fCardBorder =
+      fCardTone === 'danger'
+        ? '#FCA5A5'
+        : fCardTone === 'gold'
+        ? '#FEF08A'
+        : '#FDE68A';
+
+    return (
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          pointerEvents: 'none',
+          fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, sans-serif',
+          zIndex: 40,
+        }}
+      >
+        {/* Top-Left Cozy Storybook Context Pill */}
+        <div
+          style={{
+            position: 'absolute',
+            top: 48,
+            left: 32,
+            maxWidth: '49%',
+            padding: '10px 18px',
+            borderRadius: 16,
+            background: 'linear-gradient(135deg, rgba(41, 31, 24, 0.78), rgba(28, 25, 23, 0.76))',
+            backdropFilter: 'blur(10px)',
+            border: '2px solid rgba(255, 251, 235, 0.35)',
+            color: '#FFFBEB',
+            fontSize: 18,
+            fontWeight: 800,
+            letterSpacing: 0.6,
+            boxShadow: '0 8px 22px rgba(28, 25, 23, 0.30)',
+            transform: `scale(${pop})`,
+            transformOrigin: 'top left',
+            whiteSpace: 'nowrap',
+            overflow: 'hidden',
+            textOverflow: 'ellipsis',
+          }}
+        >
+          {snowHud.top_left}
+        </div>
+
+        {/* Top-Right Ecosystem Status Pill */}
+        <div
+          style={{
+            position: 'absolute',
+            top: 48,
+            right: 32,
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: 10,
+            padding: '10px 18px',
+            borderRadius: 16,
+            background: isDanger
+              ? 'linear-gradient(135deg, rgba(69, 10, 10, 0.84), rgba(28, 25, 23, 0.82))'
+              : 'linear-gradient(135deg, rgba(41, 31, 24, 0.78), rgba(28, 25, 23, 0.76))',
+            backdropFilter: 'blur(10px)',
+            border: `2px solid rgba(255, 251, 235, 0.35)`,
+            boxShadow: isDanger
+              ? `0 8px 24px rgba(239, 68, 68, ${0.38 * dangerPulse})`
+              : '0 8px 22px rgba(28, 25, 23, 0.30)',
+            opacity: isDanger ? 0.88 + 0.12 * dangerPulse : 1,
+            transform: `scale(${pop})`,
+            transformOrigin: 'top right',
+          }}
+        >
+          <span
+            style={{
+              width: 11,
+              height: 11,
+              borderRadius: 999,
+              backgroundColor: badgeAccent,
+              boxShadow: `0 0 10px ${badgeAccent}`,
+            }}
+          />
+          <span
+            style={{
+              color: badgeAccent,
+              fontSize: 18,
+              fontWeight: 900,
+              letterSpacing: 0.6,
+            }}
+          >
+            {snowHud.top_right}
+          </span>
+        </div>
+
+        {/* Top-Center Floating Storybook Info Card */}
+        {showFloatingCard && fCard?.label && (
+          <div
+            style={{
+              position: 'absolute',
+              top: 126,
+              left: '50%',
+              transform: `translateX(-50%) scale(${0.86 + 0.14 * fCardPop})`,
+              background: fCardBg,
+              border: `2.5px solid ${fCardBorder}`,
+              color: '#FFFBEB',
+              padding: '10px 26px',
+              borderRadius: 999,
+              fontSize: 23,
+              fontWeight: 900,
+              letterSpacing: 0.9,
+              whiteSpace: 'nowrap',
+              boxShadow: '0 10px 28px rgba(28, 25, 23, 0.40)',
+            }}
+          >
+            {fCard.label}
+          </div>
+        )}
+      </div>
+    );
+  }
 
   if (isSnowMode && snowHud) {
     const tempMatch = snowHud.top_right.match(/([+-]?\d+)\s*°?C/i);

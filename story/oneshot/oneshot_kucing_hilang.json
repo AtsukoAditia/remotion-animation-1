@@ -1,0 +1,1438 @@
+{
+  "story_id": "oneshot_kucing_hilang",
+  "title": "Semua Kucing Hilang! Dunia Dikuasai Tikus?",
+  "brand_handle": "@ANDAIKANMISALNYA",
+  "format": "one-shot",
+  "visual_style": "A4_cozy_storytelling",
+  "engine_preset": "A8_ghibli",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "fps": 30,
+  "total_duration_sec": 102.0,
+  "transition_gap_sec": 0.4,
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "title": "Hook & Keheningan Aneh",
+      "start_sec": 0.0,
+      "end_sec": 14.5,
+      "bgm_mood": "cozy_piano_subtle_mystery"
+    },
+    {
+      "chapter_id": 2,
+      "title": "Dampak Nyata & Eskalasi Lokal",
+      "start_sec": 14.5,
+      "end_sec": 51.5,
+      "bgm_mood": "documentary_rising_tension"
+    },
+    {
+      "chapter_id": 3,
+      "title": "Wabah & Plot Twist Ekosistem",
+      "start_sec": 51.5,
+      "end_sec": 84.5,
+      "bgm_mood": "dark_cello_to_radiant_wonder_then_reflective"
+    },
+    {
+      "chapter_id": 4,
+      "title": "Konklusi & Debat CTA",
+      "start_sec": 84.5,
+      "end_sec": 102.0,
+      "bgm_mood": "cozy_golden_hour_piano_resolve"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01_hook_600juta_kucing",
+      "chapter": 1,
+      "duration_sec": 5.5,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "HARI KE-1 · @ANDAIKANMISALNYA",
+        "top_right": "KUCING: 0 · TIKUS: NORMAL",
+        "status_level": "warning",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 2.6,
+          "label": "600 JUTA+ LENYAP",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "snap_pan_zoom_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.24,
+        "pan_x": [
+          18,
+          -22
+        ],
+        "pan_y": [
+          -10,
+          20
+        ],
+        "handheld_shake": 0.25
+      },
+      "environment_layers": {
+        "background": "cozy_indonesian_alley_morning_pastel_houses_golden_sky",
+        "midground": "parked_scooter_warm_seat_empty_cat_collar_dark_drain_glowing_eyes",
+        "foreground": "potted_terrace_leaves_floating_orange_fur_sunbeams",
+        "lighting": "warm_golden_morning_vs_deep_dark_drain_shadow"
+      },
+      "props": [
+        "scooter_seat_indentation",
+        "fallen_cat_bell_collar",
+        "floating_orange_cat_fur",
+        "open_concrete_storm_drain_eyes"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Pagi ini lebih dari enam ratus juta kucing lenyap dari bumi — dan dalam tiga bulan, kota kita resmi jatuh ke tangan tikus!",
+        "emotion_cue": "Serius, cepat, menekan di punchline",
+        "stability": 0.44,
+        "similarity_boost": 0.78,
+        "style": 0.42,
+        "speed": 1.05
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.133,
+          "end_sec": 1.069,
+          "text": "PAGI INI LEBIH",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.073,
+          "end_sec": 1.987,
+          "text": "DARI ENAM RATUS",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.991,
+          "end_sec": 3.74,
+          "text": "JUTA KUCING LENYAP DARI BUMI",
+          "highlight": [
+            "LENYAP",
+            "DARI",
+            "BUMI"
+          ]
+        },
+        {
+          "start_sec": 3.744,
+          "end_sec": 4.959,
+          "text": "DAN DALAM TIGA BULAN",
+          "highlight": []
+        },
+        {
+          "start_sec": 4.963,
+          "end_sec": 6.085,
+          "text": "KOTA KITA RESMI",
+          "highlight": []
+        },
+        {
+          "start_sec": 6.089,
+          "end_sec": 7.796,
+          "text": "JATUH KE TANGAN TIKUS!",
+          "highlight": [
+            "JATUH",
+            "KE",
+            "TANGAN",
+            "TIKUS"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.4,
+          "cue": "bell_drop_soft",
+          "volume": 0.65
+        },
+        {
+          "at_sec": 6.0,
+          "cue": "sub_thud",
+          "volume": 0.85
+        }
+      ]
+    },
+    {
+      "scene_id": "s02_minimarket_warteg_sepi",
+      "chapter": 1,
+      "duration_sec": 9.0,
+      "mode": "BACKGROUND_EXTRAS",
+      "hud": {
+        "top_left": "KEHENINGAN PAGI · @ANDAIKANMISALNYA",
+        "top_right": "HARI 1 · 07.00",
+        "status_level": "normal",
+        "floating_card": {
+          "enabled": false
+        }
+      },
+      "camera": {
+        "type": "slow_lateral_pan_push_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.14,
+        "pan_x": [
+          -35,
+          25
+        ],
+        "pan_y": [
+          0,
+          8
+        ],
+        "handheld_shake": 0.08
+      },
+      "environment_layers": {
+        "background": "cozy_indonesian_shophouses_morning_trees_slanted_sunlight",
+        "midground": "empty_minimarket_doormat_warteg_wooden_bench_untouched_blue_cat_bowl",
+        "foreground": "clear_warteg_plastic_curtain_swaying_gentle_breeze",
+        "lighting": "warm_sunlit_storybook_cream_terracotta_soft_blue_shadows"
+      },
+      "props": [
+        "empty_minimarket_entrance_mat",
+        "warteg_wooden_bench",
+        "untouched_blue_cat_food_bowl",
+        "morning_street_sign"
+      ],
+      "character": null,
+      "figurans": [
+        {
+          "presetId": "npc_kasir",
+          "artStyle": "ghibli_cel",
+          "mood": "worried",
+          "pose": "look_around",
+          "x": 225,
+          "y": 970,
+          "scale": 0.68,
+          "facing": "right",
+          "view": "front"
+        },
+        {
+          "presetId": "npc_woman_village",
+          "artStyle": "ghibli_cel",
+          "mood": "worried",
+          "pose": "confused_shrug",
+          "x": 945,
+          "y": 935,
+          "scale": 0.63,
+          "facing": "left",
+          "view": "front"
+        }
+      ],
+      "elevenlabs": {
+        "text": "Jam tujuh pagi, ada yang terasa janggal. Nggak ada lagi kucing oren tidur di depan minimarket, nggak ada yang ngeong di warteg, dan mangkuk makan di teras... utuh tak tersentuh.",
+        "emotion_cue": "Tenang, observatif, sedikit ganjil di akhir",
+        "stability": 0.5,
+        "similarity_boost": 0.78,
+        "style": 0.35,
+        "speed": 1.02
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.133,
+          "end_sec": 1.127,
+          "text": "JAM TUJUH PAGI",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.131,
+          "end_sec": 2.451,
+          "text": "ADA YANG TERASA JANGGAL",
+          "highlight": [
+            "TERASA",
+            "JANGGAL"
+          ]
+        },
+        {
+          "start_sec": 2.455,
+          "end_sec": 3.484,
+          "text": "NGGAK ADA LAGI KUCING",
+          "highlight": []
+        },
+        {
+          "start_sec": 3.488,
+          "end_sec": 5.086,
+          "text": "OREN TIDUR DI DEPAN MINIMARKET",
+          "highlight": [
+            "DI",
+            "DEPAN",
+            "MINIMARKET"
+          ]
+        },
+        {
+          "start_sec": 5.09,
+          "end_sec": 5.528,
+          "text": "NGGAK ADA",
+          "highlight": []
+        },
+        {
+          "start_sec": 5.532,
+          "end_sec": 6.735,
+          "text": "YANG NGEONG DI WARTEG",
+          "highlight": []
+        },
+        {
+          "start_sec": 6.739,
+          "end_sec": 8.36,
+          "text": "DAN MANGKUK MAKAN DI TERAS...",
+          "highlight": []
+        },
+        {
+          "start_sec": 8.364,
+          "end_sec": 9.84,
+          "text": "UTUH TAK TERSENTUH",
+          "highlight": [
+            "UTUH",
+            "TAK",
+            "TERSENTUH"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.2,
+          "cue": "door_chime_minimarket",
+          "volume": 0.45
+        },
+        {
+          "at_sec": 5.2,
+          "cue": "morning_breeze_soft",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "scene_id": "s03_petshop_kolaps_digital",
+      "chapter": 2,
+      "duration_sec": 9.0,
+      "mode": "BACKGROUND_EXTRAS",
+      "hud": {
+        "top_left": "EKONOMI & DIGITAL · @ANDAIKANMISALNYA",
+        "top_right": "MINGGU 1 · BISNIS KOLAPS",
+        "status_level": "warning",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.8,
+          "label": "PASAR PETSHOP: ANJLOK",
+          "tone": "warning"
+        }
+      },
+      "camera": {
+        "type": "slow_zoom_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.18,
+        "pan_x": [
+          0,
+          14
+        ],
+        "pan_y": [
+          0,
+          10
+        ],
+        "handheld_shake": 0.1
+      },
+      "environment_layers": {
+        "background": "cozy_petshop_wooden_shelves_dusty_litter_sacks_canned_food",
+        "midground": "wooden_counter_closed_sign_glowing_smartphone_breaking_news_chart",
+        "foreground": "shop_window_cat_sticker_street_reflection_blur",
+        "lighting": "dim_muted_amber_indoor_dusty_brown_glow"
+      },
+      "props": [
+        "hanging_closed_permanently_sign",
+        "smartphone_cats_gone_headline",
+        "falling_red_market_chart",
+        "dusty_cat_litter_bags"
+      ],
+      "character": null,
+      "figurans": [
+        {
+          "presetId": "npc_dodi",
+          "artStyle": "ghibli_cel",
+          "mood": "worried",
+          "pose": "sigh_slouch",
+          "x": 235,
+          "y": 990,
+          "scale": 0.78,
+          "facing": "right",
+          "view": "front"
+        }
+      ],
+      "elevenlabs": {
+        "text": "Dampak pertamanya langsung terasa di dompet dan layar. Klinik hewan serta bisnis petshop bernilai ratusan triliun kolaps — dan internet kehilangan hiburan paling menenangkannya.",
+        "emotion_cue": "Informatif tajam, tempo terjaga",
+        "stability": 0.48,
+        "similarity_boost": 0.78,
+        "style": 0.36,
+        "speed": 1.03
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.133,
+          "end_sec": 1.917,
+          "text": "DAMPAK PERTAMANYA LANGSUNG TERASA",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.921,
+          "end_sec": 3.078,
+          "text": "DI DOMPET DAN LAYAR",
+          "highlight": [
+            "DOMPET",
+            "DAN",
+            "LAYAR"
+          ]
+        },
+        {
+          "start_sec": 3.082,
+          "end_sec": 4.355,
+          "text": "KLINIK HEWAN SERTA BISNIS",
+          "highlight": []
+        },
+        {
+          "start_sec": 4.359,
+          "end_sec": 6.631,
+          "text": "PETSHOP BERNILAI RATUSAN TRILIUN KOLAPS",
+          "highlight": [
+            "RATUSAN",
+            "TRILIUN",
+            "KOLAPS"
+          ]
+        },
+        {
+          "start_sec": 6.635,
+          "end_sec": 7.687,
+          "text": "DAN INTERNET KEHILANGAN",
+          "highlight": []
+        },
+        {
+          "start_sec": 7.691,
+          "end_sec": 9.468,
+          "text": "HIBURAN PALING MENENANGKANNYA",
+          "highlight": [
+            "PALING",
+            "MENENANGKANNYA"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.5,
+          "cue": "phone_notif_burst",
+          "volume": 0.55
+        },
+        {
+          "at_sec": 4.2,
+          "cue": "door_lock_click",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "scene_id": "s04_sejarah_10ribu_tahun",
+      "chapter": 2,
+      "duration_sec": 9.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "FAKTA SEJARAH · @ANDAIKANMISALNYA",
+        "top_right": "10.000 TAHUN PENJAGA",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": false
+        }
+      },
+      "camera": {
+        "type": "smooth_horizontal_drift",
+        "zoom_from": 1.02,
+        "zoom_to": 1.12,
+        "pan_x": [
+          35,
+          -35
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.05
+      },
+      "environment_layers": {
+        "background": "storybook_ancient_egypt_granary_mural_fading_to_modern_rice_warehouse",
+        "midground": "stacked_grain_and_rice_sacks_wooden_pallets_sunbeam_10000_years_stamp",
+        "foreground": "dry_rice_stalks_floating_golden_dust_motes",
+        "lighting": "golden_sepia_warm_paint_shifting_to_cool_warehouse_slate"
+      },
+      "props": [
+        "ancient_granary_silhouette",
+        "stacked_rice_sacks_pallets",
+        "stamped_10000_years_mark",
+        "high_warehouse_vent_sunbeam"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Banyak yang lupa, kucing bukan cuma hewan manja peminta makan. Selama sepuluh ribu tahun sejak Mesir Kuno, mereka adalah satpam utama penjaga lumbung pangan manusia.",
+        "emotion_cue": "Serius memikat, seperti membuka rahasia",
+        "stability": 0.5,
+        "similarity_boost": 0.8,
+        "style": 0.38,
+        "speed": 1.01
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.133,
+          "end_sec": 1.046,
+          "text": "BANYAK YANG LUPA",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.05,
+          "end_sec": 1.72,
+          "text": "KUCING BUKAN",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.724,
+          "end_sec": 3.542,
+          "text": "CUMA HEWAN MANJA PEMINTA MAKAN",
+          "highlight": [
+            "HEWAN",
+            "MANJA"
+          ]
+        },
+        {
+          "start_sec": 3.546,
+          "end_sec": 4.216,
+          "text": "SELAMA SEPULUH",
+          "highlight": []
+        },
+        {
+          "start_sec": 4.22,
+          "end_sec": 5.922,
+          "text": "RIBU TAHUN SEJAK MESIR KUNO",
+          "highlight": [
+            "MESIR",
+            "KUNO"
+          ]
+        },
+        {
+          "start_sec": 5.926,
+          "end_sec": 7.455,
+          "text": "MEREKA ADALAH SATPAM UTAMA",
+          "highlight": []
+        },
+        {
+          "start_sec": 7.459,
+          "end_sec": 9.468,
+          "text": "PENJAGA LUMBUNG PANGAN MANUSIA",
+          "highlight": [
+            "LUMBUNG",
+            "PANGAN",
+            "MANUSIA"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.0,
+          "cue": "whoosh_soft",
+          "volume": 0.5
+        },
+        {
+          "at_sec": 3.2,
+          "cue": "page_turn_warm",
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "scene_id": "s05_ledakan_tikus_pasar",
+      "chapter": 2,
+      "duration_sec": 9.5,
+      "mode": "BACKGROUND_EXTRAS",
+      "hud": {
+        "top_left": "ESKALASI KOTA · @ANDAIKANMISALNYA",
+        "top_right": "BULAN 3 · TIKUS MELEDAK!",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.0,
+          "label": "1 PASANG → RIBUAN / THN",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "low_angle_tracking_shake",
+        "zoom_from": 1.0,
+        "zoom_to": 1.2,
+        "pan_x": [
+          -40,
+          30
+        ],
+        "pan_y": [
+          10,
+          0
+        ],
+        "handheld_shake": 0.35
+      },
+      "environment_layers": {
+        "background": "indonesian_traditional_market_aisle_tarps_hanging_warm_bulbs_dusk",
+        "midground": "gnawed_vegetable_sacks_wooden_crates_floor_footprints_scurrying_rat_silhouettes",
+        "foreground": "market_stall_wooden_post_hanging_scale_blur",
+        "lighting": "dim_orange_dusk_bulbs_vs_deep_purple_brown_under_table_shadows"
+      },
+      "props": [
+        "gnawed_onion_and_veg_sacks",
+        "wooden_market_crates",
+        "flour_dust_pawprints",
+        "scurrying_rat_silhouettes_group"
+      ],
+      "character": null,
+      "figurans": [
+        {
+          "presetId": "npc_woman_village",
+          "artStyle": "ghibli_cel",
+          "mood": "shock",
+          "pose": "confused_shrug",
+          "x": 935,
+          "y": 810,
+          "scale": 0.6,
+          "facing": "left",
+          "view": "front"
+        },
+        {
+          "presetId": "npc_bima",
+          "artStyle": "ghibli_cel",
+          "mood": "worried",
+          "pose": "panic",
+          "x": 135,
+          "y": 805,
+          "scale": 0.58,
+          "facing": "right",
+          "view": "front"
+        }
+      ],
+      "elevenlabs": {
+        "text": "Begitu predator alaminya hilang, populasi tikus langsung meledak brutal. Sepasang tikus bisa berkembang jadi ribuan dalam setahun — pasar tradisional dan selokan berubah jadi sarang raksasa!",
+        "emotion_cue": "Cepat, urgensi meningkat, menekan angka",
+        "stability": 0.44,
+        "similarity_boost": 0.78,
+        "style": 0.42,
+        "speed": 1.05
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.133,
+          "end_sec": 1.766,
+          "text": "BEGITU PREDATOR ALAMINYA HILANG",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.77,
+          "end_sec": 4.007,
+          "text": "POPULASI TIKUS LANGSUNG MELEDAK BRUTAL",
+          "highlight": [
+            "MELEDAK",
+            "BRUTAL"
+          ]
+        },
+        {
+          "start_sec": 4.011,
+          "end_sec": 5.516,
+          "text": "SEPASANG TIKUS BISA BERKEMBANG",
+          "highlight": []
+        },
+        {
+          "start_sec": 5.52,
+          "end_sec": 7.072,
+          "text": "JADI RIBUAN DALAM SETAHUN",
+          "highlight": [
+            "RIBUAN",
+            "DALAM",
+            "SETAHUN"
+          ]
+        },
+        {
+          "start_sec": 7.076,
+          "end_sec": 8.732,
+          "text": "PASAR TRADISIONAL DAN SELOKAN",
+          "highlight": []
+        },
+        {
+          "start_sec": 8.736,
+          "end_sec": 10.815,
+          "text": "BERUBAH JADI SARANG RAKSASA!",
+          "highlight": [
+            "SARANG",
+            "RAKSASA"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.4,
+          "cue": "scurry_rustle",
+          "volume": 0.65
+        },
+        {
+          "at_sec": 6.2,
+          "cue": "wood_scratch",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "scene_id": "s06_gudang_beras_korsleting",
+      "chapter": 2,
+      "duration_sec": 9.5,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "KRISIS INFRASTRUKTUR · @ANDAIKANMISALNYA",
+        "top_right": "BULAN 6 · PANGAN & LISTRIK",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": false
+        }
+      },
+      "camera": {
+        "type": "upward_tilt_impact_shake",
+        "zoom_from": 1.0,
+        "zoom_to": 1.22,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          35,
+          -35
+        ],
+        "handheld_shake": 0.4
+      },
+      "environment_layers": {
+        "background": "warehouse_leaking_rice_sacks_transition_wooden_house_ceiling_beams",
+        "midground": "chewed_electrical_and_fiber_cables_sparking_blue_orange_smoke",
+        "foreground": "spilled_white_rice_grains_ceiling_rafter_silhouette",
+        "lighting": "dim_warehouse_amber_interrupted_by_sharp_blue_spark_flash"
+      },
+      "props": [
+        "torn_rice_sacks_spilling",
+        "chewed_copper_electrical_wires",
+        "electric_short_circuit_sparks",
+        "rising_thin_smoke_plume"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Gudang beras diserbu, jutaan ton pangan rusak dan terkontaminasi. Di rumah-rumah, kabel listrik dan internet di plafon digerogoti tiap malam — memicu korsleting dan kebakaran!",
+        "emotion_cue": "Tegang, tegas, ritmis",
+        "stability": 0.44,
+        "similarity_boost": 0.78,
+        "style": 0.4,
+        "speed": 1.04
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.133,
+          "end_sec": 1.429,
+          "text": "GUDANG BERAS DISERBU",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.433,
+          "end_sec": 2.521,
+          "text": "JUTAAN TON PANGAN",
+          "highlight": []
+        },
+        {
+          "start_sec": 2.525,
+          "end_sec": 4.018,
+          "text": "RUSAK DAN TERKONTAMINASI",
+          "highlight": [
+            "RUSAK",
+            "DAN",
+            "TERKONTAMINASI"
+          ]
+        },
+        {
+          "start_sec": 4.022,
+          "end_sec": 4.831,
+          "text": "DI RUMAH-RUMAH",
+          "highlight": []
+        },
+        {
+          "start_sec": 4.835,
+          "end_sec": 6.201,
+          "text": "KABEL LISTRIK DAN INTERNET",
+          "highlight": []
+        },
+        {
+          "start_sec": 6.205,
+          "end_sec": 7.977,
+          "text": "DI PLAFON DIGEROGOTI TIAP MALAM",
+          "highlight": [
+            "DIGEROGOTI",
+            "TIAP",
+            "MALAM"
+          ]
+        },
+        {
+          "start_sec": 7.981,
+          "end_sec": 10.443,
+          "text": "MEMICU KORSLETING DAN KEBAKARAN!",
+          "highlight": [
+            "KORSLETING",
+            "DAN",
+            "KEBAKARAN"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.5,
+          "cue": "grain_spill",
+          "volume": 0.55
+        },
+        {
+          "at_sec": 7.9,
+          "cue": "electric_spark_short",
+          "volume": 0.8
+        },
+        {
+          "at_sec": 9.0,
+          "cue": "alarm_fire_distant",
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "scene_id": "s07_wabah_kota_hujan",
+      "chapter": 3,
+      "duration_sec": 11.0,
+      "mode": "BACKGROUND_EXTRAS",
+      "hud": {
+        "top_left": "ANCAMAN WABAH · @ANDAIKANMISALNYA",
+        "top_right": "TAHUN 1 · STATUS SIAGA",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 6.1,
+          "label": "SEJARAH EROPA TERULANG",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "slow_creeping_zoom_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.18,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          15
+        ],
+        "handheld_shake": 0.12
+      },
+      "environment_layers": {
+        "background": "dense_indonesian_alley_rainy_twilight_hazy_yellow_streetlamps",
+        "midground": "rain_puddle_reflecting_yellow_leptospirosis_warning_sign_empty_rat_traps",
+        "foreground": "slanted_raindrops_wet_leaves_frame_edge",
+        "lighting": "moody_rainy_slate_blue_with_muted_yellow_streetlamp_glow"
+      },
+      "props": [
+        "warning_board_leptospirosis",
+        "rain_puddle_reflection",
+        "empty_poison_bottles_trashbin",
+        "streetlamp_rain_halo"
+      ],
+      "character": null,
+      "figurans": [
+        {
+          "presetId": "npc_bima",
+          "artStyle": "ghibli_cel",
+          "mood": "worried",
+          "pose": "cover_nose",
+          "x": 920,
+          "y": 785,
+          "moveToX": 855,
+          "scale": 0.54,
+          "facing": "left",
+          "view": "front"
+        }
+      ],
+      "elevenlabs": {
+        "text": "Lalu datang ancaman yang paling mengerikan... Lonjakan tikus memicu wabah leptospirosis di kota padat — persis sejarah kelam Eropa saat hilangnya kucing memperparah wabah mematikan.",
+        "emotion_cue": "Melambat berat, serius mencekam",
+        "stability": 0.52,
+        "similarity_boost": 0.8,
+        "style": 0.36,
+        "speed": 0.98
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.133,
+          "end_sec": 1.418,
+          "text": "LALU DATANG ANCAMAN",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.422,
+          "end_sec": 2.672,
+          "text": "YANG PALING MENGERIKAN...",
+          "highlight": [
+            "PALING",
+            "MENGERIKAN"
+          ]
+        },
+        {
+          "start_sec": 2.676,
+          "end_sec": 4.448,
+          "text": "LONJAKAN TIKUS MEMICU WABAH",
+          "highlight": [
+            "WABAH"
+          ]
+        },
+        {
+          "start_sec": 4.452,
+          "end_sec": 6.236,
+          "text": "LEPTOSPIROSIS DI KOTA PADAT",
+          "highlight": [
+            "LEPTOSPIROSIS"
+          ]
+        },
+        {
+          "start_sec": 6.24,
+          "end_sec": 7.896,
+          "text": "PERSIS SEJARAH KELAM EROPA",
+          "highlight": [
+            "SEJARAH",
+            "KELAM",
+            "EROPA"
+          ]
+        },
+        {
+          "start_sec": 7.9,
+          "end_sec": 9.069,
+          "text": "SAAT HILANGNYA KUCING",
+          "highlight": []
+        },
+        {
+          "start_sec": 9.073,
+          "end_sec": 11.326,
+          "text": "MEMPERPARAH WABAH MEMATIKAN",
+          "highlight": [
+            "WABAH",
+            "MEMATIKAN"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.0,
+          "cue": "rain_ambient_soft",
+          "volume": 0.5
+        },
+        {
+          "at_sec": 6.1,
+          "cue": "low_tension_boom",
+          "volume": 0.75
+        }
+      ]
+    },
+    {
+      "scene_id": "s08_plot_twist_burung_selamat",
+      "chapter": 3,
+      "duration_sec": 11.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "PLOT TWIST ALAM · @ANDAIKANMISALNYA",
+        "top_right": "SATWA LIAR: PULIH!",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.7,
+          "label": "MILIARAN BURUNG SELAMAT",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "sweeping_upward_pan",
+        "zoom_from": 1.0,
+        "zoom_to": 1.12,
+        "pan_x": [
+          -20,
+          20
+        ],
+        "pan_y": [
+          30,
+          -35
+        ],
+        "handheld_shake": 0.05
+      },
+      "environment_layers": {
+        "background": "breaking_rain_clouds_radiant_blue_sky_golden_morning_sun",
+        "midground": "lush_city_park_banyan_branches_flocks_colorful_wild_birds_basking_lizard",
+        "foreground": "dewy_green_leaves_drifting_blossom_petals_sun_sparkle",
+        "lighting": "radiant_cozy_golden_blue_storybook_sunlight"
+      },
+      "props": [
+        "flocks_of_wild_songbirds",
+        "sunlit_banyan_tree_branches",
+        "small_garden_lizard_on_stone",
+        "drifting_flower_petals"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Tapi tunggu — di balik kekacauan itu, ada plot twist alam yang gila. Tanpa kucing, miliaran burung liar dan satwa kecil yang tiap tahun diburu... mendadak selamat dari kepunahan!",
+        "emotion_cue": "Kaget positif, nada terbuka & mindblowing",
+        "stability": 0.45,
+        "similarity_boost": 0.78,
+        "style": 0.45,
+        "speed": 1.02
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.133,
+          "end_sec": 1.023,
+          "text": "TAPI TUNGGU",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.027,
+          "end_sec": 2.254,
+          "text": "DI BALIK KEKACAUAN ITU",
+          "highlight": []
+        },
+        {
+          "start_sec": 2.258,
+          "end_sec": 3.09,
+          "text": "ADA PLOT TWIST",
+          "highlight": [
+            "PLOT",
+            "TWIST"
+          ]
+        },
+        {
+          "start_sec": 3.094,
+          "end_sec": 3.925,
+          "text": "ALAM YANG GILA",
+          "highlight": [
+            "ALAM"
+          ]
+        },
+        {
+          "start_sec": 3.929,
+          "end_sec": 4.761,
+          "text": "TANPA KUCING",
+          "highlight": []
+        },
+        {
+          "start_sec": 4.765,
+          "end_sec": 5.911,
+          "text": "MILIARAN BURUNG LIAR",
+          "highlight": [
+            "MILIARAN",
+            "BURUNG",
+            "LIAR"
+          ]
+        },
+        {
+          "start_sec": 5.915,
+          "end_sec": 6.874,
+          "text": "DAN SATWA KECIL",
+          "highlight": []
+        },
+        {
+          "start_sec": 6.878,
+          "end_sec": 8.047,
+          "text": "YANG TIAP TAHUN DIBURU...",
+          "highlight": []
+        },
+        {
+          "start_sec": 8.051,
+          "end_sec": 10.025,
+          "text": "MENDADAK SELAMAT DARI KEPUNAHAN!",
+          "highlight": [
+            "SELAMAT",
+            "DARI",
+            "KEPUNAHAN"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.2,
+          "cue": "whoosh_bright_reveal",
+          "volume": 0.6
+        },
+        {
+          "at_sec": 4.6,
+          "cue": "wings_flutter_birds_chorus",
+          "volume": 0.65
+        }
+      ]
+    },
+    {
+      "scene_id": "s09_paradoks_racun_kimia",
+      "chapter": 3,
+      "duration_sec": 11.0,
+      "mode": "BACKGROUND_EXTRAS",
+      "hud": {
+        "top_left": "PARADOKS EKOSISTEM · @ANDAIKANMISALNYA",
+        "top_right": "RACUN KIMIA: EKSTREM",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": false
+        }
+      },
+      "camera": {
+        "type": "continuous_downward_tilt",
+        "zoom_from": 1.04,
+        "zoom_to": 1.16,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          -45,
+          45
+        ],
+        "handheld_shake": 0.15
+      },
+      "environment_layers": {
+        "background": "bright_bird_sky_top_fading_to_grey_city_drainage_below",
+        "midground": "chemical_sprayer_tanks_skull_bait_boxes_murky_toxic_runoff_stream",
+        "foreground": "drifting_chemical_mist_bottom_lens",
+        "lighting": "vertical_contrast_clean_gold_sky_to_murky_toxic_teal_ground"
+      },
+      "props": [
+        "chemical_sprayer_canister",
+        "toxic_bait_warning_boxes",
+        "murky_contaminated_water_stream",
+        "chemical_spray_mist"
+      ],
+      "character": null,
+      "figurans": [
+        {
+          "presetId": "npc_dodi",
+          "artStyle": "ghibli_cel",
+          "mood": "disgusted",
+          "pose": "cover_nose",
+          "x": 155,
+          "y": 808,
+          "scale": 0.62,
+          "facing": "right",
+          "view": "front"
+        }
+      ],
+      "elevenlabs": {
+        "text": "Langit kota memang jauh lebih ramai suara burung. Tapi di tanah, manusia terpaksa menyebar jutaan ton racun kimia — yang akhirnya malah meracuni air dan makanan kita sendiri.",
+        "emotion_cue": "Serius reflektif, menusuk pelan",
+        "stability": 0.5,
+        "similarity_boost": 0.8,
+        "style": 0.36,
+        "speed": 1.0
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.133,
+          "end_sec": 1.151,
+          "text": "LANGIT KOTA MEMANG",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.155,
+          "end_sec": 2.73,
+          "text": "JAUH LEBIH RAMAI SUARA BURUNG",
+          "highlight": [
+            "RAMAI",
+            "SUARA",
+            "BURUNG"
+          ]
+        },
+        {
+          "start_sec": 2.734,
+          "end_sec": 3.554,
+          "text": "TAPI DI TANAH",
+          "highlight": []
+        },
+        {
+          "start_sec": 3.558,
+          "end_sec": 4.936,
+          "text": "MANUSIA TERPAKSA MENYEBAR",
+          "highlight": []
+        },
+        {
+          "start_sec": 4.94,
+          "end_sec": 6.468,
+          "text": "JUTAAN TON RACUN KIMIA",
+          "highlight": [
+            "JUTAAN",
+            "TON",
+            "RACUN",
+            "KIMIA"
+          ]
+        },
+        {
+          "start_sec": 6.472,
+          "end_sec": 7.977,
+          "text": "YANG AKHIRNYA MALAH MERACUNI",
+          "highlight": [
+            "MERACUNI"
+          ]
+        },
+        {
+          "start_sec": 7.981,
+          "end_sec": 9.84,
+          "text": "AIR DAN MAKANAN KITA SENDIRI",
+          "highlight": [
+            "AIR",
+            "MAKANAN",
+            "KITA",
+            "SENDIRI"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 3.4,
+          "cue": "spray_hiss_chemical",
+          "volume": 0.6
+        },
+        {
+          "at_sec": 7.5,
+          "cue": "water_drip_echo",
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "scene_id": "s10_konklusi_penjaga_peradaban",
+      "chapter": 4,
+      "duration_sec": 9.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "REALITA SEBENARNYA · @ANDAIKANMISALNYA",
+        "top_right": "PENJAGA PERADABAN",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": false
+        }
+      },
+      "camera": {
+        "type": "ultra_slow_intimate_push_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.15,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          -6
+        ],
+        "handheld_shake": 0.04
+      },
+      "environment_layers": {
+        "background": "cozy_golden_hour_sunset_over_indonesian_rooftops_pink_orange_clouds",
+        "midground": "warm_wooden_windowsill_single_cat_bell_collar_faint_pawprint_dust",
+        "foreground": "sheer_white_curtain_swaying_warm_evening_breeze",
+        "lighting": "iconic_cozy_golden_hour_warm_amber_intimacy"
+      },
+      "props": [
+        "wooden_windowsill_dust",
+        "shining_small_cat_bell_collar",
+        "faint_cat_pawprint_in_dust",
+        "swaying_sheer_curtain"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Di titik itu kita baru sadar satu fakta aneh: bukan manusia yang selama ini memelihara kucing... tapi kucing yang diam-diam menjaga peradaban kita tetap waras dan aman.",
+        "emotion_cue": "Hangat, mendalam, penuh penekanan jeda",
+        "stability": 0.52,
+        "similarity_boost": 0.8,
+        "style": 0.4,
+        "speed": 0.99
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.133,
+          "end_sec": 1.104,
+          "text": "DI TITIK ITU KITA",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.108,
+          "end_sec": 2.753,
+          "text": "BARU SADAR SATU FAKTA ANEH",
+          "highlight": []
+        },
+        {
+          "start_sec": 2.757,
+          "end_sec": 3.693,
+          "text": "BUKAN MANUSIA",
+          "highlight": []
+        },
+        {
+          "start_sec": 3.697,
+          "end_sec": 5.667,
+          "text": "YANG SELAMA INI MEMELIHARA KUCING...",
+          "highlight": [
+            "MEMELIHARA",
+            "KUCING"
+          ]
+        },
+        {
+          "start_sec": 5.671,
+          "end_sec": 7.258,
+          "text": "TAPI KUCING YANG DIAM-DIAM",
+          "highlight": [
+            "KUCING"
+          ]
+        },
+        {
+          "start_sec": 7.262,
+          "end_sec": 8.72,
+          "text": "MENJAGA PERADABAN KITA",
+          "highlight": [
+            "MENJAGA",
+            "PERADABAN"
+          ]
+        },
+        {
+          "start_sec": 8.724,
+          "end_sec": 10.397,
+          "text": "TETAP WARAS DAN AMAN",
+          "highlight": [
+            "TETAP",
+            "WARAS",
+            "DAN",
+            "AMAN"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.2,
+          "cue": "wind_chime_gentle",
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "scene_id": "s11_outro_debat_cta",
+      "chapter": 4,
+      "duration_sec": 8.5,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "@ANDAIKANMISALNYA",
+        "top_right": "PILIHAN LU?",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 1.4,
+          "label": "BURUNG LANGKA VS BEBAS TIKUS?",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "gentle_pull_out",
+        "zoom_from": 1.1,
+        "zoom_to": 1.0,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.04
+      },
+      "environment_layers": {
+        "background": "warm_terrace_sunset_soft_glowing_garden_lanterns",
+        "midground": "wooden_terrace_table_ceramic_cat_bowl_left_glowing_bird_feather_right",
+        "foreground": "hanging_vine_leaves_gentle_dusk_breeze",
+        "lighting": "warm_sunlit_amber_and_crisp_dusk_blue_clean_contrast"
+      },
+      "props": [
+        "ceramic_cat_bowl_empty",
+        "golden_lit_bird_feather",
+        "warm_wooden_terrace_table",
+        "glowing_garden_lantern"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Sekarang jujur: lu pilih dunia tanpa kucing biar satwa langka selamat, atau tetap ada kucing biar kota nggak dikuasai tikus? Tulis di komentar!",
+        "emotion_cue": "Santai tajam, langsung menantang penonton",
+        "stability": 0.46,
+        "similarity_boost": 0.78,
+        "style": 0.42,
+        "speed": 1.03
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.133,
+          "end_sec": 0.942,
+          "text": "SEKARANG JUJUR",
+          "highlight": []
+        },
+        {
+          "start_sec": 0.946,
+          "end_sec": 1.603,
+          "text": "LU PILIH DUNIA",
+          "highlight": []
+        },
+        {
+          "start_sec": 1.607,
+          "end_sec": 2.207,
+          "text": "TANPA KUCING",
+          "highlight": []
+        },
+        {
+          "start_sec": 2.211,
+          "end_sec": 3.519,
+          "text": "BIAR SATWA LANGKA SELAMAT",
+          "highlight": [
+            "SATWA",
+            "LANGKA",
+            "SELAMAT"
+          ]
+        },
+        {
+          "start_sec": 3.523,
+          "end_sec": 4.552,
+          "text": "ATAU TETAP ADA KUCING",
+          "highlight": []
+        },
+        {
+          "start_sec": 4.556,
+          "end_sec": 6.224,
+          "text": "BIAR KOTA NGGAK DIKUASAI TIKUS?",
+          "highlight": [
+            "DIKUASAI",
+            "TIKUS"
+          ]
+        },
+        {
+          "start_sec": 6.228,
+          "end_sec": 7.425,
+          "text": "TULIS DI KOMENTAR!",
+          "highlight": [
+            "TULIS",
+            "DI",
+            "KOMENTAR"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 3.6,
+          "cue": "pop",
+          "volume": 0.65
+        },
+        {
+          "at_sec": 6.2,
+          "cue": "ding_soft",
+          "volume": 0.55
+        }
+      ]
+    }
+  ]
+}

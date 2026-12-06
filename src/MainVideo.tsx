@@ -53,6 +53,11 @@ import { computeXRaySuspicion, HudStatus } from './components/HudStatus';
 import { InfographicOverlay } from './components/InfographicOverlay';
 import { OpticalFocusEffect } from './components/OpticalFocusEffect';
 import { KineticSubtitle } from './components/KineticSubtitle';
+import {
+  alignCozySubtitlesToWords,
+  getKucingSceneAtmosphere,
+} from './components/backgrounds/cozy/kucingHelpers';
+import { KucingFiguransLayer } from './components/backgrounds/cozy/KucingFiguransLayer';
 import { TimelapseCounter } from './components/TimelapseCounter';
 import { ResolvedXRayActor, XRayOverlay } from './components/XRayOverlay';
 import { computeDynamicCamera } from './utils/dynamicCamera';
@@ -424,8 +429,10 @@ const SingleScene: React.FC<{
   const camX = presetCam ? presetCam.camX : panX + handheldX + shakeX;
   const camY = presetCam ? presetCam.camY : panY + handheldY + shakeY;
 
-  // Apply mid-beat actor changes with smooth spring blend progress
-  const baseActor: ActorState | undefined = activeBeat.actor;
+  // Apply mid-beat actor changes with smooth spring blend progress (skipped cleanly in NO_CHARACTER / BACKGROUND_EXTRAS mode)
+  const isNoCharacterMode =
+    scene.mode === 'NO_CHARACTER' || scene.mode === 'BACKGROUND_EXTRAS';
+  const baseActor: ActorState | undefined = isNoCharacterMode ? undefined : activeBeat.actor;
   let resolvedActor: ActorState | undefined = baseActor;
   let midBlend = 1;
   const prevEndAgeStage = prevBeat.actor?.midChange?.ageStage ?? prevBeat.actor?.ageStage;
@@ -730,8 +737,9 @@ const SingleScene: React.FC<{
     }
     return 'neutral';
   };
-  const rawSceneChars: CharacterSpec[] =
-    scene.characters && scene.characters.length > 0
+  const rawSceneChars: CharacterSpec[] = isNoCharacterMode
+    ? []
+    : scene.characters && scene.characters.length > 0
       ? scene.characters
       : scene.character && 'presetId' in scene.character
       ? [scene.character]
@@ -1032,6 +1040,18 @@ const SingleScene: React.FC<{
               beatProgress={beatProgress}
               frozen={worldFrozen}
               freezeFrame={worldFreezeFrame}
+              figuransNode={
+                hudMode === 'cozy_ecosystem' && scene.figurans?.length ? (
+                  <KucingFiguransLayer
+                    scene={scene}
+                    frame={frame}
+                    fps={fps}
+                    beatIdx={beatIdx}
+                    artStyle={options.artStyle ?? 'ghibli_cel'}
+                    uidPrefix={`${uidPrefix}fig`}
+                  />
+                ) : undefined
+              }
             />
           </g>
           {resolvedDog?.zOrder === 'behind' && dogElement}
@@ -1086,7 +1106,12 @@ const SingleScene: React.FC<{
       {/* PROCEDURAL PARTICLE LAYER */}
       <div style={{ position: 'absolute', inset: 0, filter: worldFilter || undefined, pointerEvents: 'none' }}>
         <ParticleSystem
-          preset={scene.particles}
+          preset={
+            scene.particles ??
+            (hudMode === 'cozy_ecosystem'
+              ? getKucingSceneAtmosphere(scene.scene_id ?? scene.id).primaryParticle
+              : undefined)
+          }
           beatIdx={beatIdx}
           frozen={worldFrozen}
           freezeFrame={worldFreezeFrame}
@@ -1417,7 +1442,11 @@ const SingleScene: React.FC<{
       {/* KINETIC KARAOKE SUBTITLES */}
       <KineticSubtitle
         dialogue={isBeatActive ? activeBeat : undefined}
-        snowSubtitles={scene.subtitles}
+        snowSubtitles={
+          hudMode === 'cozy_ecosystem'
+            ? alignCozySubtitlesToWords(scene.subtitles, scene, fps)
+            : scene.subtitles
+        }
         enabled={options.showSubtitles}
       />
 
@@ -1713,7 +1742,7 @@ const buildSingleTimelineEntries = (tl: TimelineData, partIdx: number): Timeline
     scene,
     defaultTFrames: tl.transitionFrames ?? 12,
     hudMode: tl.hudMode ?? 'survival',
-    visualStyle: tl.visualStyle,
+    visualStyle: tl.visualStyle ?? tl.visual_style,
   }));
 
 const buildTimelineEntries = (timelines: TimelineData[]): TimelineEntry[] =>

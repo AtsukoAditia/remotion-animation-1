@@ -32,7 +32,7 @@ export function computeDynamicCamera(
   let eased = progress;
   let tiltDeg = 0;
 
-  if (camType === 'snap_zoom_in') {
+  if (camType === 'snap_zoom_in' || camType === 'snap_pan_zoom_in') {
     eased = interpolate(progress, [0, 0.28, 1], [0, 0.84, 1], {
       easing: Easing.out(Easing.cubic),
     });
@@ -42,24 +42,35 @@ export function computeDynamicCamera(
     });
     const smashImpact = progress >= 0.58 && progress <= 0.72 ? Math.sin(frame * 2.6) * 1.1 : 0;
     tiltDeg = smashImpact;
-  } else if (camType === 'low_angle_tilt_up_impact') {
-    eased = interpolate(progress, [0, 0.7, 1], [0, 0.78, 1], {
+  } else if (camType === 'low_angle_tilt_up_impact' || camType === 'upward_tilt_impact_shake') {
+    eased = interpolate(progress, [0, 0.7, 1], [0, 0.82, 1], {
       easing: Easing.inOut(Easing.ease),
     });
-    tiltDeg = interpolate(progress, [0, 0.75, 1], [-1.2, 0.8, 0]);
+    tiltDeg = interpolate(progress, [0, 0.72, 1], [-1.2, 0.9, 0]);
   } else if (camType === 'quick_zoom_in_on_blackout') {
     eased = progress < 0.24
       ? progress * 0.6
       : interpolate(progress, [0.24, 0.42, 1], [0.14, 0.86, 1], {
           easing: Easing.out(Easing.cubic),
         });
-  } else if (camType === 'dramatic_tilt_down_shake') {
-    eased = interpolate(progress, [0, 0.35, 1], [0, 0.7, 1], {
+  } else if (camType === 'dramatic_tilt_down_shake' || camType === 'continuous_downward_tilt') {
+    eased = interpolate(progress, [0, 0.38, 1], [0, 0.66, 1], {
       easing: Easing.inOut(Easing.quad),
     });
-    tiltDeg = Math.sin(progress * Math.PI) * 1.4;
-  } else if (camType === 'steady_pull_out') {
+    tiltDeg = camType === 'dramatic_tilt_down_shake' ? Math.sin(progress * Math.PI) * 1.4 : 0;
+  } else if (camType === 'sweeping_upward_pan') {
+    eased = Easing.out(Easing.cubic)(progress);
+  } else if (camType === 'steady_pull_out' || camType === 'gentle_pull_out') {
     eased = Easing.out(Easing.quad)(progress);
+  } else if (
+    camType === 'smooth_horizontal_drift' ||
+    camType === 'slow_lateral_pan_push_in' ||
+    camType === 'ultra_slow_intimate_push_in'
+  ) {
+    eased = Easing.inOut(Easing.sin)(progress);
+  } else if (camType === 'low_angle_tracking_shake') {
+    eased = Easing.inOut(Easing.quad)(progress);
+    tiltDeg = Math.sin(frame * 0.14) * 0.45;
   } else {
     eased = Easing.inOut(Easing.ease)(progress);
   }
