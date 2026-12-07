@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+  <rect width="1200" height="680" fill="#F2ECE0" />
+  <text x="600" y="68" text-anchor="middle" font-family="Caveat, cursive, sans-serif" font-size="44" font-weight="700" fill="#2F2A25">
+    B2-Colorful Hand-Drawn · Pure Stickman Cast Reference (mlbb-rank-gaji)
+  </text>
+  <text x="600" y="102" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#5B5248">
+    100% New Pure Round-Headed Stickman · Sparse Dot Eyes · Short Line Mouth · Fine Charcoal Ink
+  </text>
+
+  <!-- 1. Hero Applicant (Neutral / Hold Phone) -->
+  <g transform="translate(180, 560)">
+    <ellipse cx="0" cy="4" rx="48" ry="9" fill="rgba(47,42,37,0.12)" />
+    <path d="M 0 -92 L -20 -46 L -32 0 L -44 0 M 0 -92 L 20 -46 L 32 0 L 44 0 M 0 -92 L 0 -164" stroke="#2F2A25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M 0 -160 L -28 -120 L -16 -88 M 0 -160 L 34 -118 L 54 -152" stroke="#2F2A25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <rect x="46" y="-186" width="26" height="44" rx="5" fill="#2F2A25" />
+    <rect x="49" y="-181" width="20" height="33" rx="2" fill="#F4E5B8" />
+    <circle cx="0" cy="-210" r="42" fill="#FAF7F0" stroke="#2F2A25" stroke-width="5" />
+    <circle cx="-11" cy="-214" r="3.8" fill="#2F2A25" />
+    <circle cx="11" cy="-214" r="3.8" fill="#2F2A25" />
+    <line x1="-6" y1="-195" x2="6" y2="-195" stroke="#2F2A25" stroke-width="3.4" stroke-linecap="round" />
+    <text x="0" y="48" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#2F2A25">Hero (Pelamar)</text>
+  </g>
+
+  <!-- 2. Hero Worried / Sweat -->
+  <g transform="translate(460, 560)">
+    <ellipse cx="0" cy="4" rx="48" ry="9" fill="rgba(47,42,37,0.12)" />
+    <path d="M 0 -92 L -18 -46 L -26 0 L -36 0 M 0 -92 L 18 -46 L 26 0 L 36 0 M 0 -92 L 0 -164" stroke="#2F2A25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M 0 -160 L -32 -124 L -10 -108 M 0 -160 L 32 -124 L 10 -108" stroke="#2F2A25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <circle cx="0" cy="-210" r="42" fill="#FAF7F0" stroke="#2F2A25" stroke-width="5" />
+    <circle cx="-11" cy="-214" r="3.8" fill="#2F2A25" />
+    <circle cx="11" cy="-214" r="3.8" fill="#2F2A25" />
+    <path d="M -18 -226 L -7 -229 M 7 -229 L 18 -226" stroke="#2F2A25" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M -7 -191 Q 0 -197 7 -191" fill="none" stroke="#2F2A25" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M 30 -230 C 35 -220 38 -214 35 -208 C 33 -204 27 -204 26 -208 C 25 -214 28 -221 30 -230 Z" fill="#D4E0E8" stroke="#4D6170" stroke-width="2" />
+    <text x="0" y="48" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#2F2A25">Hero (Lose Streak)</text>
+  </g>
+
+  <!-- 3. HRD (Wire Glasses + Tie) -->
+  <g transform="translate(740, 560)">
+    <ellipse cx="0" cy="4" rx="48" ry="9" fill="rgba(47,42,37,0.12)" />
+    <path d="M 0 -92 L -20 -46 L -30 0 L -42 0 M 0 -92 L 20 -46 L 30 0 L 42 0 M 0 -92 L 0 -164" stroke="#2F2A25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M 0 -154 L -6 -124 L 0 -116 L 6 -124 Z" fill="#6E8596" stroke="#2F2A25" stroke-width="2.5" />
+    <path d="M 0 -160 L -32 -124 L -16 -92 M 0 -160 L 32 -124 L 18 -94" stroke="#2F2A25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <circle cx="0" cy="-210" r="42" fill="#FAF7F0" stroke="#2F2A25" stroke-width="5" />
+    <circle cx="-11" cy="-214" r="3.6" fill="#2F2A25" />
+    <circle cx="11" cy="-214" r="3.6" fill="#2F2A25" />
+    <circle cx="-11" cy="-214" r="9.5" fill="none" stroke="#2F2A25" stroke-width="2.2" />
+    <circle cx="11" cy="-214" r="9.5" fill="none" stroke="#2F2A25" stroke-width="2.2" />
+    <line x1="-1.5" y1="-214" x2="1.5" y2="-214" stroke="#2F2A25" stroke-width="2.2" />
+    <line x1="-6" y1="-194" x2="6" y2="-194" stroke="#2F2A25" stroke-width="3.2" stroke-linecap="round" />
+    <text x="0" y="48" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#2F2A25">HRD (Kacamata + Dasi)</text>
+  </g>
+
+  <!-- 4. Direksi Mythical Glory (Paper Crown + Mustard Tie) -->
+  <g transform="translate(1020, 560)">
+    <ellipse cx="0" cy="4" rx="48" ry="9" fill="rgba(47,42,37,0.12)" />
+    <path d="M 0 -92 L -20 -46 L -30 0 L -42 0 M 0 -92 L 20 -46 L 30 0 L 42 0 M 0 -92 L 0 -164" stroke="#2F2A25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M 0 -154 L -6 -124 L 0 -116 L 6 -124 Z" fill="#CFA14B" stroke="#2F2A25" stroke-width="2.5" />
+    <path d="M 0 -160 L -28 -120 L -18 -90 M 0 -160 L 34 -128 L 52 -136" stroke="#2F2A25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <circle cx="0" cy="-210" r="42" fill="#FAF7F0" stroke="#2F2A25" stroke-width="5" />
+    <path d="M -18 -254 L -20 -272 L -8 -261 L 0 -276 L 8 -261 L 20 -272 L 18 -254 Z" fill="#CFA14B" stroke="#2F2A25" stroke-width="2.8" />
+    <circle cx="-11" cy="-214" r="3.6" fill="#2F2A25" />
+    <circle cx="11" cy="-214" r="3.6" fill="#2F2A25" />
+    <path d="M -6 -194 Q 2 -190 9 -198" fill="none" stroke="#2F2A25" stroke-width="3.2" stroke-linecap="round" />
+    <text x="0" y="48" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#2F2A25">Direksi (Mythical Immortal 100+)</text>
+  </g>
+</svg>

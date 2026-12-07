@@ -98,7 +98,7 @@ export const KineticSubtitle: React.FC<Props> = ({
               flexWrap: 'nowrap',
               justifyContent: 'center',
               alignItems: 'center',
-              columnGap: isVertical9x16 ? 18 : 14,
+              columnGap: isVertical9x16 ? 20 : 22,
             }}
           >
             {lineWords.map((rawWord, idx) => {

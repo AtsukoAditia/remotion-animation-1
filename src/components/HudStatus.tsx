@@ -60,13 +60,15 @@ export const HudStatus: React.FC<Props> = ({
   if (!enabled) return null;
 
   const isCozyMode = hudMode === 'cozy_ecosystem';
-  const isSnowMode = !isCozyMode && (hudMode === 'snow_survival' || isSnowHud(rawHud));
+  const isJumpPhysicsMode = hudMode === 'jump_physics';
+  const isCompactTopPillHud = isCozyMode || isJumpPhysicsMode;
+  const isSnowMode = !isCompactTopPillHud && (hudMode === 'snow_survival' || isSnowHud(rawHud));
   const snowHud = isSnowHud(rawHud) ? rawHud : null;
 
-  const isWapresMode = !isCozyMode && !isSnowMode && (hudMode === 'wapres_status' || isWapresHud(rawHud));
+  const isWapresMode = !isCompactTopPillHud && !isSnowMode && (hudMode === 'wapres_status' || isWapresHud(rawHud));
   const wapresHud: WapresHudState | null = isWapresHud(rawHud) ? rawHud : null;
 
-  const isXRayCuanMode = !isSnowMode && !isWapresMode && (hudMode === 'xray_cuan' || isXRayCuanHud(rawHud));
+  const isXRayCuanMode = !isCompactTopPillHud && !isSnowMode && !isWapresMode && (hudMode === 'xray_cuan' || isXRayCuanHud(rawHud));
   const xrayHud: XRayCuanHudState | null = isXRayCuanHud(rawHud) ? rawHud : null;
   const xraySuspicion = xrayHud
     ? computeXRaySuspicion(xrayHud, frame, sceneDurationInFrames)
@@ -85,9 +87,9 @@ export const HudStatus: React.FC<Props> = ({
 
   const pop = spring({ frame, fps, config: { damping: 13, stiffness: 190 } });
   const isLastManMode =
-    !isCozyMode && !isSnowMode && !isWapresMode && !isXRayCuanMode && (hudMode === 'last_man' || hud.mode === 'last_man');
-  const isTimeStopMode = !isCozyMode && !isSnowMode && !isWapresMode && !isXRayCuanMode && !isLastManMode && (hudMode === 'timestop' || hud.mode === 'timestop');
-  const isInflationMode = !isCozyMode && !isSnowMode && !isWapresMode && !isXRayCuanMode && !isLastManMode && (hudMode === 'inflation' || hud.mode === 'inflation');
+    !isCompactTopPillHud && !isSnowMode && !isWapresMode && !isXRayCuanMode && (hudMode === 'last_man' || hud.mode === 'last_man');
+  const isTimeStopMode = !isCompactTopPillHud && !isSnowMode && !isWapresMode && !isXRayCuanMode && !isLastManMode && (hudMode === 'timestop' || hud.mode === 'timestop');
+  const isInflationMode = !isCompactTopPillHud && !isSnowMode && !isWapresMode && !isXRayCuanMode && !isLastManMode && (hudMode === 'inflation' || hud.mode === 'inflation');
   const infStatus = inflationHud?.status ?? 'normal';
   const infSaldo = inflationHud?.saldo ?? 'Rp10.000.000.000';
   const infNoodlePrice = inflationHud?.noodlePrice ?? 'Rp3.500';
@@ -161,7 +163,7 @@ export const HudStatus: React.FC<Props> = ({
     ? 1
     : 0;
 
-  if (isCozyMode && snowHud) {
+  if (isCompactTopPillHud && snowHud) {
     const badgeAccent =
       snowHud.status_level === 'gold'
         ? '#FBBF24'
@@ -172,6 +174,13 @@ export const HudStatus: React.FC<Props> = ({
         : '#38BDF8';
     const isDanger = snowHud.status_level === 'danger';
     const dangerPulse = isDanger ? 0.65 + 0.35 * Math.abs(Math.sin(frame * 0.22)) : 1;
+
+    const pillGlassBg = isJumpPhysicsMode
+      ? 'linear-gradient(135deg, rgba(15, 23, 42, 0.80), rgba(30, 58, 138, 0.72))'
+      : 'linear-gradient(135deg, rgba(41, 31, 24, 0.78), rgba(28, 25, 23, 0.76))';
+    const pillGlassBorder = isJumpPhysicsMode
+      ? 'rgba(254, 240, 138, 0.42)'
+      : 'rgba(255, 251, 235, 0.35)';
 
     const fCard = snowHud.floating_card;
     const appearFrame = fCard?.enabled ? Math.round((fCard.appear_at_sec ?? 0) * fps) : 999999;
@@ -188,7 +197,9 @@ export const HudStatus: React.FC<Props> = ({
       fCardTone === 'danger'
         ? 'linear-gradient(135deg, rgba(153, 27, 27, 0.92), rgba(69, 10, 10, 0.92))'
         : fCardTone === 'gold'
-        ? 'linear-gradient(135deg, rgba(180, 83, 9, 0.92), rgba(120, 53, 15, 0.92))'
+        ? isJumpPhysicsMode
+          ? 'linear-gradient(135deg, rgba(217, 119, 6, 0.94), rgba(146, 64, 14, 0.94))'
+          : 'linear-gradient(135deg, rgba(180, 83, 9, 0.92), rgba(120, 53, 15, 0.92))'
         : 'linear-gradient(135deg, rgba(217, 119, 6, 0.90), rgba(146, 64, 14, 0.90))';
     const fCardBorder =
       fCardTone === 'danger'
@@ -207,7 +218,7 @@ export const HudStatus: React.FC<Props> = ({
           zIndex: 40,
         }}
       >
-        {/* Top-Left Cozy Storybook Context Pill */}
+        {/* Top-Left Context Pill */}
         <div
           style={{
             position: 'absolute',
@@ -216,9 +227,9 @@ export const HudStatus: React.FC<Props> = ({
             maxWidth: '49%',
             padding: '10px 18px',
             borderRadius: 16,
-            background: 'linear-gradient(135deg, rgba(41, 31, 24, 0.78), rgba(28, 25, 23, 0.76))',
+            background: pillGlassBg,
             backdropFilter: 'blur(10px)',
-            border: '2px solid rgba(255, 251, 235, 0.35)',
+            border: `2px solid ${pillGlassBorder}`,
             color: '#FFFBEB',
             fontSize: 18,
             fontWeight: 800,
@@ -234,7 +245,7 @@ export const HudStatus: React.FC<Props> = ({
           {snowHud.top_left}
         </div>
 
-        {/* Top-Right Ecosystem Status Pill */}
+        {/* Top-Right Dynamic Status Pill */}
         <div
           style={{
             position: 'absolute',
@@ -247,9 +258,9 @@ export const HudStatus: React.FC<Props> = ({
             borderRadius: 16,
             background: isDanger
               ? 'linear-gradient(135deg, rgba(69, 10, 10, 0.84), rgba(28, 25, 23, 0.82))'
-              : 'linear-gradient(135deg, rgba(41, 31, 24, 0.78), rgba(28, 25, 23, 0.76))',
+              : pillGlassBg,
             backdropFilter: 'blur(10px)',
-            border: `2px solid rgba(255, 251, 235, 0.35)`,
+            border: `2px solid ${pillGlassBorder}`,
             boxShadow: isDanger
               ? `0 8px 24px rgba(239, 68, 68, ${0.38 * dangerPulse})`
               : '0 8px 22px rgba(28, 25, 23, 0.30)',

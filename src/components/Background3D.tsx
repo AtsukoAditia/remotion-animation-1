@@ -14,6 +14,7 @@ import { renderXRayStoryBackground } from './backgrounds/XRayStoryBackgrounds';
 import { renderWapresGhibliBackground } from './backgrounds/WapresGhibliBackgrounds';
 import { renderGhibliSeriesBackground } from './backgrounds/ghibli';
 import { renderSaljuIndonesiaBackground } from './backgrounds/ghibli/SaljuIndonesiaBackgrounds';
+import { renderLompatJawaBackground } from './backgrounds/ghibli/LompatJawaBackgrounds';
 import { renderKucingBackground } from './backgrounds/cozy/KucingHilangBackgrounds';
 
 interface Background3DProps {
@@ -51,6 +52,9 @@ export const Background3D: React.FC<Background3DProps> = ({
 
   const saljuBg = renderSaljuIndonesiaBackground(type, props);
   if (saljuBg !== null) return <>{saljuBg}</>;
+
+  const lompatJawaBg = renderLompatJawaBackground(type, props);
+  if (lompatJawaBg !== null) return <>{lompatJawaBg}</>;
 
   const kucingBg = renderKucingBackground(type, { ...props, figuransNode });
   if (kucingBg !== null) return <>{kucingBg}</>;

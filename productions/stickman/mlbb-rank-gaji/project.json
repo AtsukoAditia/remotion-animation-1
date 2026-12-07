@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "schema": "stickman-director-b2-v1",
+  "id": "Stickman-MlbbRankGaji",
+  "slug": "mlbb-rank-gaji",
+  "style": "B2",
+  "styleName": "B2-Colorful Hand-Drawn",
+  "ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 114.5,
+  "durationInFrames": 3435,
+  "executionMode": "local_remotion_b2_handdrawn",
+  "characterPolicy": {
+    "pureStickmanNew": true,
+    "usesLegacyPresets": false,
+    "assetDirectory": "productions/stickman/mlbb-rank-gaji/assets/",
+    "characterComponent": "productions/stickman/mlbb-rank-gaji/assets/PureStickmanB2.tsx",
+    "castReferenceSvg": "productions/stickman/mlbb-rank-gaji/assets/stickman_cast_b2.svg"
+  },
+  "portrait": {
+    "safe_area": { "left": 0.06, "right": 0.12, "top": 0.08, "bottom": 0.18 },
+    "captionTreatment": {
+      "font": "NotoSans (B2NotoSans 500)",
+      "headingFont": "Caveat (B2Caveat 700)",
+      "labelColor": "#F7F3E9",
+      "textColor": "#2F2A25",
+      "singleLine": true,
+      "sizePx1080": 52
+    }
+  },
+  "voice": {
+    "provider": "edge-tts",
+    "voice": "id-ID-ArdiNeural",
+    "rate": "+8%",
+    "gap": 0.38,
+    "path": "audio/vo.wav",
+    "wordsPath": "audio/vo.words.json",
+    "lineWordsPath": "audio/words_new.json",
+    "durationSec": 111.52,
+    "wordCount": 299
+  },
+  "music": {
+    "id": "bgm-easy-lemon",
+    "title": "Easy Lemon",
+    "author": "Kevin MacLeod",
+    "license": "CC-BY-4.0",
+    "path": "audio/bgm_easy_lemon.wav",
+    "creditsPath": "audio/library/CREDITS.md"
+  },
+  "ambience": {
+    "path": "audio/ambience_room_warm.wav",
+    "gain": 0.25
+  },
+  "captionsPath": "audio/subtitles.json",
+  "shots": [
+    {
+      "id": "01_hook_cv_rank",
+      "startSec": 0.0,
+      "endSec": 7.6,
+      "setting": "Dawn study desk with open window and coffee mug",
+      "viewpoint": "Medium front-three-quarter view",
+      "purpose": "Hook premise: MLBB rank dictates job title and salary",
+      "portraitIntent": "Stickman holding phone on left, rank-to-salary diagram on right, kept cleanly above safe caption band"
+    },
+    {
+      "id": "02_piramida_kasta_gaji",
+      "startSec": 7.6,
+      "endSec": 28.9,
+      "setting": "Warm paper explanatory diagram & job portal UI",
+      "viewpoint": "Clean 2D infographic plane with small bottom reaction stickman",
+      "purpose": "Show job portal tier swap and ascending Warrior -> Elite -> Master -> Grandmaster -> Epic -> Legend -> Mythical -> Mythical Honor -> Mythical Glory cards",
+      "portraitIntent": "Stacked vertical pastel tier cards centered inside safe margins with bottom copy machine gag"
+    },
+    {
+      "id": "03_interview_hrd_epical",
+      "startSec": 28.9,
+      "endSec": 38.85,
+      "setting": "Muted sage HRD interview office with oak table",
+      "viewpoint": "Side profile across desk between applicant and bespectacled HRD",
+      "purpose": "HRD ignores classic questions and inspects Win Rate & MVP",
+      "portraitIntent": "Two seated stickmen flank oak table while Win Rate & MVP cards rise into upper-center negative space"
+    },
+    {
+      "id": "04_dark_system_ditolak",
+      "startSec": 38.85,
+      "endSec": 50.25,
+      "setting": "Overhead closeup of HRD wooden desk, match history phone & CV",
+      "viewpoint": "High-angle desk closeup with tiny worried stickman inset",
+      "purpose": "8 consecutive dark-system losses trigger wooden DITOLAK stamp",
+      "portraitIntent": "Phone match history left, CV paper right, stamp descends clearly from upper right"
+    },
+    {
+      "id": "05_rapat_direksi_immortal",
+      "startSec": 50.25,
+      "endSec": 63.8,
+      "setting": "Top-floor executive boardroom overlooking pastel city",
+      "viewpoint": "Wide table framing with presentation board above",
+      "purpose": "Mythical Immortal (100+ points) outweighs top-campus degrees, and richest person holds 5000+ points",
+      "portraitIntent": "Presentation easel and 5000+ trophy card sit in upper half while crowned executives sit cleanly above caption zone"
+    },
+    {
+      "id": "06_budaya_kantor_joki",
+      "startSec": 63.8,
+      "endSec": 75.6,
+      "setting": "Office pantry coffee corner & bulletin board",
+      "viewpoint": "Medium group view around round cafe table + right corkboard",
+      "purpose": "Lunch break becomes team push-rank and rank-boosting replaces fake diplomas",
+      "portraitIntent": "Three leaning stickmen around center table, JASA JOKI flyer visible on upper-right board"
+    },
+    {
+      "id: "07_reset_season_panik",
+      "startSec": 75.6,
+      "endSec": 87.15,
+      "setting": "Early-morning bedroom with twin-bell alarm clock & calendar",
+      "viewpoint": "Side bedroom view",
+      "purpose": "Quarterly season reset drops manager back to Epic overnight",
+      "portraitIntent": "Demotion arrow card sits cleanly in upper right above sleeping/waking stickman"
+    },
+    {
+      "id": "08_plot_twist_realita",
+      "startSec": 87.15,
+      "endSec": 97.55,
+      "setting": "Split pastel comparison diagram on warm paper",
+      "viewpoint": "Stacked top/bottom contrast cards",
+      "purpose": "Fanny pro fails accounting while beanbag gamer out-earns diligent intern",
+      "portraitIntent": "Vertical two-card stack optimized natively for 9:16 phone viewing"
+    },
+    {
+      "id": "09_outro_cta_rank",
+      "startSec": 97.55,
+      "endSec": 113.0,
+      "setting": "Open warm paper closing stage with work-vs-star balance & rank podium",
+      "viewpoint": "Clean medium shot with inviting camera gesture",
+      "purpose": "Contrast real hard work and invite viewers to comment their current rank job",
+      "portraitIntent": "Stickman left, interactive comment card right, clear breathing space above ivory caption"
+    }
+  ]
+}

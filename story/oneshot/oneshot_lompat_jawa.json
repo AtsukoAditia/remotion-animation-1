@@ -1,0 +1,468 @@
+{
+  "story_id": "oneshot_lompat_jawa",
+  "title": "280 Juta Orang Lompat Bareng! Jawa Geser ke Australia?",
+  "brand_handle": "@ANDAIKANMISALNYA",
+  "format": "one-shot",
+  "visual_style": "A8_ghibli",
+  "hud_mode": "jump_physics",
+  "resolution": { "width": 1080, "height": 1920 },
+  "fps": 30,
+  "total_duration_sec": 112.0,
+  "transition_gap_sec": 0.35,
+  "default_voice": "id-ID-ArdiNeural",
+  "chapters": [
+    { "chapter_id": 1, "title": "Hook & Aba-Aba Nasional", "start_sec": 0.0, "end_sec": 16.5, "bgm_mood": "ghibli_playful_march" },
+    { "chapter_id": 2, "title": "Logika Ngawur & Lompatan Bersejarah", "start_sec": 16.5, "end_sec": 46.5, "bgm_mood": "ghibli_epic_whimsical" },
+    { "chapter_id": 3, "title": "Tamparan Fisika & Encok Massal", "start_sec": 46.5, "end_sec": 92.5, "bgm_mood": "deadpan_bass_to_comedy_chaos" },
+    { "chapter_id": 4, "title": "Konklusi & CTA Debat", "start_sec": 92.5, "end_sec": 112.0, "bgm_mood": "ghibli_warm_golden_resolve" }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01_hook_lompat_jawa",
+      "chapter": 1,
+      "duration_sec": 6.5,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "EKSPERIMEN NASIONAL · @ANDAIKANMISALNYA",
+        "top_right": "16.00 WIB · 280 JUTA",
+        "status_level": "gold",
+        "floating_card": { "enabled": true, "appear_at_sec": 3.2, "label": "TARGET: GESER PULAU JAWA", "tone": "gold" }
+      },
+      "camera": { "type": "spring_punch_in", "zoom_from": 1.0, "zoom_to": 1.26, "pan_x": [0, 0], "pan_y": [0, -14], "handheld_shake": 0.15 },
+      "environment_layers": {
+        "background": "ghibli_late_afternoon_sky_cumulus_java_map_silhouette",
+        "midground": "town_square_clock_1559_chalk_line_arrow_to_australia",
+        "foreground": "rubber_flipflops_edge_drifting_leaves",
+        "lighting": "warm_afternoon_golden_sunlight"
+      },
+      "props": ["town_clock_1559", "chalk_arrow_australia", "rubber_flipflops"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk",
+        "gesture": "warmup_stretch_point",
+        "position": { "x": 540, "y": 1180, "scale": 1.06, "facing": "front" }
+      },
+      "elevenlabs": {
+        "text": "Andaikan misalnya... dua ratus delapan puluh juta orang Indonesia lompat barengan jam empat sore — apakah Pulau Jawa bakal geser ke sebelah Australia?",
+        "emotion_cue": "Penasaran, santai tapi memancing rasa ingin tahu",
+        "stability": 0.36,
+        "similarity_boost": 0.80,
+        "style": 0.62,
+        "speed": 0.93
+      },
+      "subtitles": [
+        { "start_sec": 0.1, "end_sec": 2.4, "text": "280 JUTA ORANG INDONESIA LOMPAT BARENGAN", "highlight": ["LOMPAT BARENGAN"] },
+        { "start_sec": 2.5, "end_sec": 4.4, "text": "JAM EMPAT SORE PULAU JAWA GESER", "highlight": ["PULAU JAWA GESER"] },
+        { "start_sec": 4.5, "end_sec": 6.2, "text": "KE SEBELAH AUSTRALIA?", "highlight": ["AUSTRALIA?"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.1, "cue": "whistle_short", "volume": 0.55 },
+        { "at_sec": 3.2, "cue": "pop", "volume": 0.65 }
+      ]
+    },
+    {
+      "scene_id": "s02_aba_aba_nasional",
+      "chapter": 1,
+      "duration_sec": 10.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "SABANG — MERAUKE · @ANDAIKANMISALNYA",
+        "top_right": "COUNTDOWN: 00:10",
+        "status_level": "warning",
+        "floating_card": { "enabled": false }
+      },
+      "camera": { "type": "sweeping_pan_push_in", "zoom_from": 1.0, "zoom_to": 1.16, "pan_x": [40, -35], "pan_y": [0, 8], "handheld_shake": 0.08 },
+      "environment_layers": {
+        "background": "ghibli_indonesian_city_village_sunset_orange_blue_sky",
+        "midground": "mosque_toa_sound_rings_stopped_toll_road_bakso_cart_phone_countdown",
+        "foreground": "overhead_power_lines_fluttering_pennants_blur",
+        "lighting": "vibrant_late_afternoon_sunlight"
+      },
+      "props": ["toa_speaker_sound_rings", "stopped_highway_cars", "gerobak_bakso_off", "phone_screen_countdown_10"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Bayangin ada aba-aba nasional serentak... dari Sabang sampai Merauke. Jalan tol berhenti, tukang bakso matiin kompor, dan semua toa gang bunyi kompak jelang jam empat.",
+        "emotion_cue": "Storytelling santai, ekspresif, jenaka",
+        "stability": 0.38,
+        "similarity_boost": 0.80,
+        "style": 0.58,
+        "speed": 0.92
+      },
+      "subtitles": [
+        { "start_sec": 0.3, "end_sec": 3.4, "text": "ABA-ABA NASIONAL SABANG SAMPAI MERAUKE", "highlight": ["SABANG SAMPAI MERAUKE"] },
+        { "start_sec": 3.5, "end_sec": 6.5, "text": "JALAN TOL BERHENTI KOMPOR DIMATIIN", "highlight": ["KOMPOR DIMATIIN"] },
+        { "start_sec": 6.6, "end_sec": 9.6, "text": "TOA GANG BUNYI JAM EMPAT SORE", "highlight": ["JAM EMPAT SORE"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.3, "cue": "toa_beep_static", "volume": 0.6 },
+        { "at_sec": 5.5, "cue": "clock_tick_fast", "volume": 0.55 }
+      ]
+    },
+    {
+      "scene_id": "s03_jongkok_lompat",
+      "chapter": 2,
+      "duration_sec": 10.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "EKSEKUSI · @ANDAIKANMISALNYA",
+        "top_right": "16:00:00 WIB · LOMPAT!",
+        "status_level": "gold",
+        "floating_card": { "enabled": true, "appear_at_sec": 7.4, "label": "LOMPAT SERENTAK!", "tone": "gold" }
+      },
+      "camera": { "type": "tighten_then_upward_whip", "zoom_from": 1.0, "zoom_to": 1.2, "pan_x": [0, 0], "pan_y": [15, -45], "handheld_shake": 0.35 },
+      "environment_layers": {
+        "background": "ghibli_crowded_square_silhouettes_squatting_towering_clouds",
+        "midground": "asphalt_ground_lined_flipflops_anime_speed_lines_on_jump",
+        "foreground": "bending_grass_wind_burst",
+        "lighting": "bright_energetic_afternoon_rim"
+      },
+      "props": ["crowd_silhouettes_squat", "lined_flipflops_shoes", "vertical_speed_lines"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "focused_to_happy",
+        "gesture": "squat_ready_then_jump_high",
+        "position": { "x": 540, "y": 1220, "scale": 1.06, "facing": "front" }
+      },
+      "elevenlabs": {
+        "text": "Tepat jam empat sore, satu negara langsung jongkok barengan. Lutut udah bunyi tipis... satuu... dua... TIGAAA!!!!",
+        "emotion_cue": "Menahan napas lalu teriak lantang penuh tenaga",
+        "stability": 0.24,
+        "similarity_boost": 0.80,
+        "style": 0.85,
+        "speed": 0.92
+      },
+      "subtitles": [
+        { "start_sec": 0.3, "end_sec": 3.4, "text": "SATU NEGARA LANGSUNG JONGKOK BARENGAN", "highlight": ["JONGKOK BARENGAN"] },
+        { "start_sec": 3.5, "end_sec": 6.4, "text": "LUTUT UDAH BUNYI TIPIS...", "highlight": ["BUNYI TIPIS..."] },
+        { "start_sec": 6.5, "end_sec": 9.6, "text": "SATUU... DUA... TIGAAA!!!!", "highlight": ["TIGAAA!!!!"] }
+      ],
+      "sfx": [
+        { "at_sec": 3.8, "cue": "knee_creak", "volume": 0.6 },
+        { "at_sec": 7.4, "cue": "jump_whoosh_massive", "volume": 0.85 }
+      ]
+    },
+    {
+      "scene_id": "s04_skala_16juta_ton",
+      "chapter": 2,
+      "duration_sec": 10.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "MOMENTUM MASSAL · @ANDAIKANMISALNYA",
+        "top_right": "MASSA: 16,8 JUTA TON",
+        "status_level": "gold",
+        "floating_card": { "enabled": true, "appear_at_sec": 4.5, "label": "MELAYANG 0,5 METER SERENTAK", "tone": "gold" }
+      },
+      "camera": { "type": "aerial_drop_impact", "zoom_from": 1.0, "zoom_to": 1.22, "pan_x": [0, 0], "pan_y": [-25, 30], "handheld_shake": 0.5 },
+      "environment_layers": {
+        "background": "ghibli_aerial_indonesia_emerald_islands_turquoise_sea",
+        "midground": "glowing_crowd_dots_lifted_golden_downward_force_arrows_16_8m_tons",
+        "foreground": "fast_passing_cloud_layer_blur",
+        "lighting": "epic_high_altitude_sunlight"
+      },
+      "props": ["aerial_java_map", "golden_force_vector_arrows", "shockwave_ring"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Dari atas awan... dua ratus delapan puluh juta warga melayang setengah meter bersamaan. Total bebannya, enam belas koma delapan juta ton meluncur menghantam tanah!",
+        "emotion_cue": "Takjub, skala epik, artikulasi angka jelas dan santai",
+        "stability": 0.40,
+        "similarity_boost": 0.80,
+        "style": 0.56,
+        "speed": 0.91
+      },
+      "subtitles": [
+        { "start_sec": 0.3, "end_sec": 3.5, "text": "280 JUTA WARGA MELAYANG SERENTAK", "highlight": ["MELAYANG SERENTAK"] },
+        { "start_sec": 3.6, "end_sec": 6.8, "text": "TOTAL BEBANNYA 16,8 JUTA TON", "highlight": ["16,8 JUTA TON"] },
+        { "start_sec": 6.9, "end_sec": 9.6, "text": "MELUNCUR MENGHANTAM TANAH!", "highlight": ["TANAH!"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.2, "cue": "whoosh_aerial", "volume": 0.6 },
+        { "at_sec": 7.6, "cue": "massive_thud_echo", "volume": 0.9 }
+      ]
+    },
+    {
+      "scene_id": "s05_halu_kanguru",
+      "chapter": 2,
+      "duration_sec": 10.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "EKSPEKTASI NGAWUR · @ANDAIKANMISALNYA",
+        "top_right": "VISA: GRATIS!",
+        "status_level": "gold",
+        "floating_card": { "enabled": false }
+      },
+      "camera": { "type": "playful_lateral_pan", "zoom_from": 1.02, "zoom_to": 1.12, "pan_x": [-25, 25], "pan_y": [0, 0], "handheld_shake": 0.06 },
+      "environment_layers": {
+        "background": "ghibli_pastel_dream_java_surfing_to_australia_opera_house",
+        "midground": "sunny_meadow_friendly_ghibli_kangaroo_coffee_sign_sydney_5km",
+        "foreground": "dreamy_sparkles_soft_clouds",
+        "lighting": "whimsical_pastel_vacation_sunlight"
+      },
+      "props": ["ghibli_kangaroo_with_coffee", "wooden_sign_sydney_5km_visa_free", "iced_coffee_cup"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "happy",
+        "gesture": "chill_sunglasses_coffee_cheers",
+        "position": { "x": 450, "y": 1190, "scale": 1.04, "facing": "right" }
+      },
+      "elevenlabs": {
+        "text": "Ekspektasi ngawurnya jelas... orbit bumi geser, Pulau Jawa meluncur ke selatan, dan besok pagi kita udah bisa ngopi bareng kanguru di Australia, tanpa urus visa!",
+        "emotion_cue": "Santai halu, nada kocak dan playful",
+        "stability": 0.35,
+        "similarity_boost": 0.80,
+        "style": 0.64,
+        "speed": 0.91
+      },
+      "subtitles": [
+        { "start_sec": 0.3, "end_sec": 3.2, "text": "EKSPEKTASI NGAWURNYA: ORBIT BUMI GESER", "highlight": ["ORBIT BUMI GESER"] },
+        { "start_sec": 3.3, "end_sec": 6.6, "text": "BESOK PAGI NGOPI BARENG KANGURU", "highlight": ["BARENG KANGURU"] },
+        { "start_sec": 6.7, "end_sec": 9.6, "text": "KE AUSTRALIA TANPA URUS VISA!", "highlight": ["TANPA URUS VISA!"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.2, "cue": "sparkle_dream", "volume": 0.6 },
+        { "at_sec": 6.4, "cue": "chime_happy", "volume": 0.55 }
+      ]
+    },
+    {
+      "scene_id": "s06_tamparan_massa_bumi",
+      "chapter": 3,
+      "duration_sec": 11.5,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "TAMPARAN FISIKA · @ANDAIKANMISALNYA",
+        "top_right": "GESER: < 1 ATOM",
+        "status_level": "danger",
+        "floating_card": { "enabled": true, "appear_at_sec": 2.4, "label": "BUMI NGGAK KEGELITIK!", "tone": "danger" }
+      },
+      "camera": { "type": "smash_cut_slow_zoom", "zoom_from": 1.0, "zoom_to": 1.2, "pan_x": [0, 15], "pan_y": [0, 0], "handheld_shake": 0.12 },
+      "environment_layers": {
+        "background": "painterly_deep_space_navy_purple_soft_stars",
+        "midground": "giant_cosmic_scale_earth_5_97e24kg_vs_microscopic_dot_280m_humans_magnifier",
+        "foreground": "subtle_astronomy_grid_light_motes",
+        "lighting": "crisp_cosmic_blue_and_amber_highlight"
+      },
+      "props": ["cosmic_balance_scale", "earth_planet_mass_label", "magnifying_glass_atom_shift"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Faktanya... bumi bahkan nggak kegelitik sedikit pun! Massa seluruh manusia itu nggak ada apa-apanya dibanding massa bumi — dorongan kita cuma geser planet ini... lebih kecil dari satu atom.",
+        "emotion_cue": "Deadpan sarkas, santai, melambat di fakta akhir",
+        "stability": 0.42,
+        "similarity_boost": 0.80,
+        "style": 0.54,
+        "speed": 0.89
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.5, "text": "FAKTANYA BUMI BAHKAN NGGAK KEGELITIK!", "highlight": ["NGGAK KEGELITIK!"] },
+        { "start_sec": 3.6, "end_sec": 7.2, "text": "MASSA MANUSIA TAK SEBANDING BUMI", "highlight": ["SEBANDING BUMI"] },
+        { "start_sec": 7.3, "end_sec": 11.1, "text": "GESERNYA LEBIH KECIL DARI SATU ATOM", "highlight": ["DARI SATU ATOM"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.0, "cue": "record_scratch", "volume": 0.75 },
+        { "at_sec": 7.4, "cue": "tiny_boop", "volume": 0.6 }
+      ]
+    },
+    {
+      "scene_id": "s07_lempeng_sunda_warteg",
+      "chapter": 3,
+      "duration_sec": 11.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "REALITA GEOLOGI · @ANDAIKANMISALNYA",
+        "top_right": "GESER JAWA: 0 MM",
+        "status_level": "warning",
+        "floating_card": { "enabled": false }
+      },
+      "camera": { "type": "continuous_tilt_down_vibrate", "zoom_from": 1.0, "zoom_to": 1.18, "pan_x": [0, 0], "pan_y": [-40, 40], "handheld_shake": 0.2 },
+      "environment_layers": {
+        "background": "ghibli_geological_cross_section_java_on_solid_sunda_plate",
+        "midground": "wooden_warteg_table_black_coffee_glass_tiny_ripple_rings",
+        "foreground": "plastic_kerupuk_jar_edge_blur",
+        "lighting": "warm_illustrated_daylight_cozy_warteg"
+      },
+      "props": ["sunda_plate_bedrock_diagram", "warteg_coffee_glass_ripples", "kerupuk_jar"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Begitu kaki mendarat, bumi langsung balik ke posisi nol. Pulau Jawa yang nempel di Lempeng Sunda bergeming total... cuma gelas kopi di warteg aja yang bergetar tipis.",
+        "emotion_cue": "Jelas, santai, anti-klimaks lucu",
+        "stability": 0.42,
+        "similarity_boost": 0.80,
+        "style": 0.52,
+        "speed": 0.90
+      },
+      "subtitles": [
+        { "start_sec": 0.3, "end_sec": 3.4, "text": "BEGITU MENDARAT BUMI BALIK POSISI NOL", "highlight": ["BALIK POSISI NOL"] },
+        { "start_sec": 3.5, "end_sec": 7.2, "text": "LEMPENG SUNDA BERGEMING TOTAL", "highlight": ["BERGEMING TOTAL"] },
+        { "start_sec": 7.3, "end_sec": 10.6, "text": "CUMA GELAS KOPI BERGETAR TIPIS", "highlight": ["BERGETAR TIPIS"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.5, "cue": "low_rumble_tiny", "volume": 0.5 },
+        { "at_sec": 7.5, "cue": "glass_clink_soft", "volume": 0.6 }
+      ]
+    },
+    {
+      "scene_id": "s08_encok_berjamaah",
+      "chapter": 3,
+      "duration_sec": 11.5,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "DAMPAK NYATA #1 · @ANDAIKANMISALNYA",
+        "top_right": "ENCOK: 280 JUTA",
+        "status_level": "danger",
+        "floating_card": { "enabled": true, "appear_at_sec": 6.5, "label": "ENCOK BERJAMAAH!", "tone": "danger" }
+      },
+      "camera": { "type": "quick_zoom_in_comedy_shake", "zoom_from": 1.0, "zoom_to": 1.24, "pan_x": [0, 0], "pan_y": [0, -10], "handheld_shake": 0.35 },
+      "environment_layers": {
+        "background": "ghibli_town_square_crowd_hunched_holding_backs",
+        "midground": "comic_pain_sparks_red_yellow_dust_puffs_ground",
+        "foreground": "settling_asphalt_dust_blur",
+        "lighting": "warm_afternoon_with_comedy_red_accent"
+      },
+      "props": ["comic_backpain_sparks", "crowd_holding_backs", "ground_landing_dust"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "panic",
+        "gesture": "hold_lower_back_wince",
+        "position": { "x": 540, "y": 1200, "scale": 1.08, "facing": "front" }
+      },
+      "elevenlabs": {
+        "text": "Jadi apa dampak paling nyatanya? Tepat satu detik setelah mendarat... dua ratus delapan puluh juta orang langsung meringis megang pinggang — encok dan keseleo berjamaah se-Indonesia!",
+        "emotion_cue": "Kocak menohok, ekspresif di punchline",
+        "stability": 0.33,
+        "similarity_boost": 0.80,
+        "style": 0.68,
+        "speed": 0.92
+      },
+      "subtitles": [
+        { "start_sec": 0.3, "end_sec": 3.5, "text": "SATU DETIK SETELAH MENDARAT...", "highlight": ["MENDARAT..."] },
+        { "start_sec": 3.6, "end_sec": 7.4, "text": "280 JUTA ORANG MEGANG PINGGANG", "highlight": ["MEGANG PINGGANG"] },
+        { "start_sec": 7.5, "end_sec": 11.1, "text": "ENCOK & KESELEO BERJAMAAH!", "highlight": ["BERJAMAAH!"] }
+      ],
+      "sfx": [
+        { "at_sec": 3.8, "cue": "bone_crack_comedy", "volume": 0.75 },
+        { "at_sec": 7.6, "cue": "pop", "volume": 0.65 }
+      ]
+    },
+    {
+      "scene_id": "s09_sandal_jepit_koyo",
+      "chapter": 3,
+      "duration_sec": 12.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "DAMPAK NYATA #2 · @ANDAIKANMISALNYA",
+        "top_right": "STOK KOYO: 0%",
+        "status_level": "warning",
+        "floating_card": { "enabled": true, "appear_at_sec": 3.2, "label": "SANDAL JEPIT KETUKER MASSAL", "tone": "warning" }
+      },
+      "camera": { "type": "whip_pan_to_zoom", "zoom_from": 1.0, "zoom_to": 1.18, "pan_x": [-50, 40], "pan_y": [0, 0], "handheld_shake": 0.2 },
+      "environment_layers": {
+        "background": "ghibli_square_and_local_warung_sunset",
+        "midground": "sea_of_mismatched_rubber_flipflops_empty_koyo_cabe_rack_massage_queue_999",
+        "foreground": "single_left_flipflop_falling_across_frame",
+        "lighting": "warm_chaotic_late_afternoon"
+      },
+      "props": ["mismatched_flipflops_pile", "empty_koyo_cabe_shelf_sold_out", "massage_queue_board_999"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Lebih kacau lagi... jutaan sandal jepit copot di udara dan mendarat ketuker semua. Sore itu juga, stok koyo cabe, minyak urut, sampai tukang pijat langsung ludes antre sampai besok!",
+        "emotion_cue": "Ekspresif, lucu, relate lokal tapi tetap santai",
+        "stability": 0.35,
+        "similarity_boost": 0.80,
+        "style": 0.64,
+        "speed": 0.92
+      },
+      "subtitles": [
+        { "start_sec": 0.3, "end_sec": 3.9, "text": "JUTAAN SANDAL JEPIT KETUKER SEMUA", "highlight": ["KETUKER SEMUA"] },
+        { "start_sec": 4.0, "end_sec": 7.6, "text": "STOK KOYO CABE & MINYAK URUT", "highlight": ["& MINYAK URUT"] },
+        { "start_sec": 7.7, "end_sec": 11.6, "text": "LANGSUNG LUDES ANTRE SAMPAI BESOK!", "highlight": ["ANTRE SAMPAI BESOK!"] }
+      ],
+      "sfx": [
+        { "at_sec": 1.2, "cue": "flipflop_slap_rain", "volume": 0.65 },
+        { "at_sec": 7.5, "cue": "stamp_sold_out", "volume": 0.75 }
+      ]
+    },
+    {
+      "scene_id": "s10_konklusi_izin_sakit",
+      "chapter": 4,
+      "duration_sec": 10.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "HASIL AKHIR · @ANDAIKANMISALNYA",
+        "top_right": "GESER: 0 MM · IZIN SAKIT",
+        "status_level": "normal",
+        "floating_card": { "enabled": false }
+      },
+      "camera": { "type": "slow_pull_out", "zoom_from": 1.12, "zoom_to": 1.0, "pan_x": [0, 0], "pan_y": [0, 0], "handheld_shake": 0.05 },
+      "environment_layers": {
+        "background": "ghibli_golden_sunset_map_indonesia_calm_ocean",
+        "midground": "locked_distance_ruler_1500km_stacking_chat_bubbles_sick_leave_42",
+        "foreground": "soft_drifting_golden_sunset_clouds",
+        "lighting": "warm_ironic_golden_hour"
+      },
+      "props": ["locked_distance_ruler_1500km", "chat_notif_sick_leave_stack"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Kesimpulannya... Pulau Jawa nggak maju satu milimeter pun ke Australia. Yang geser cuma ruas tulang pinggang, sama jadwal kerja yang besok mendadak izin sakit massal.",
+        "emotion_cue": "Santai menampar, tempo rapi dan tenang",
+        "stability": 0.44,
+        "similarity_boost": 0.80,
+        "style": 0.50,
+        "speed": 0.90
+      },
+      "subtitles": [
+        { "start_sec": 0.3, "end_sec": 3.5, "text": "PULAU JAWA NGGAK MAJU SATU MILIMETER PUN", "highlight": ["SATU MILIMETER PUN"] },
+        { "start_sec": 3.6, "end_sec": 6.6, "text": "YANG GESER CUMA TULANG PINGGANG", "highlight": ["TULANG PINGGANG"] },
+        { "start_sec": 6.7, "end_sec": 9.6, "text": "BESOK MENDADAK IZIN SAKIT MASSAL", "highlight": ["IZIN SAKIT MASSAL"] }
+      ],
+      "sfx": [
+        { "at_sec": 6.2, "cue": "notif_pop_triple", "volume": 0.6 }
+      ]
+    },
+    {
+      "scene_id": "s11_outro_cta_tetangga",
+      "chapter": 4,
+      "duration_sec": 9.5,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "@ANDAIKANMISALNYA",
+        "top_right": "PILIH TETANGGA!",
+        "status_level": "gold",
+        "floating_card": { "enabled": true, "appear_at_sec": 2.6, "label": "AUSTRALIA · JEPANG · EROPA?", "tone": "gold" }
+      },
+      "camera": { "type": "gentle_pull_out", "zoom_from": 1.08, "zoom_to": 1.0, "pan_x": [0, 0], "pan_y": [0, 0], "handheld_shake": 0.05 },
+      "environment_layers": {
+        "background": "ghibli_sunset_hill_three_floating_destination_icons_kangaroo_fuji_eiffel",
+        "midground": "wooden_hill_fence_warm_breeze",
+        "foreground": "swaying_green_grass_sunset_leaves",
+        "lighting": "warm_golden_hour_ghibli_rim"
+      },
+      "props": ["floating_icon_australia", "floating_icon_japan_fuji", "floating_icon_europe_eiffel", "small_koyo_patch_prop"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk",
+        "gesture": "point_camera_hold_back_comedy",
+        "position": { "x": 540, "y": 1185, "scale": 1.05, "facing": "front" }
+      },
+      "elevenlabs": {
+        "text": "Tapi serius nih... kalaupun beneran bisa digeser, Pulau Jawa mending ditempel di sebelah Australia, Jepang, atau Eropa? Tulis pilihan lu di komentar!",
+        "emotion_cue": "Ramah, hangat, santai mancing debat seru",
+        "stability": 0.42,
+        "similarity_boost": 0.82,
+        "style": 0.56,
+        "speed": 0.91
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.0, "text": "KALAUPUN BENERAN BISA DIGESER", "highlight": ["BISA DIGESER"] },
+        { "start_sec": 3.1, "end_sec": 6.4, "text": "TEMPEL KE AUSTRALIA, JEPANG, ATAU EROPA?", "highlight": ["JEPANG, ATAU EROPA?"] },
+        { "start_sec": 6.5, "end_sec": 9.2, "text": "TULIS PILIHAN LU DI KOMENTAR!", "highlight": ["DI KOMENTAR!"] }
+      ],
+      "sfx": [
+        { "at_sec": 2.6, "cue": "pop", "volume": 0.65 },
+        { "at_sec": 8.4, "cue": "ding_soft", "volume": 0.55 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="600" viewBox="0 0 1280 600">
+  <rect width="1280" height="600" fill="#F2ECE0" />
+  <text x="640" y="54" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#2F2A25">
+    B2-Colorful Hand-Drawn · Urutan Lengkap 10 Rank MLBB &amp; Label Ivory
+  </text>
+
+  <!-- Row 1: Warrior -> Elite -> Master -> Grandmaster -> Epic -->
+  <g transform="translate(130, 150)">
+    <path d="M -28 -26 L 0 -38 L 28 -26 L 24 14 L 0 36 L -24 14 Z" fill="#D5B091" stroke="#2F2A25" stroke-width="3" />
+    <text x="0" y="68" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#2F2A25">1. Warrior</text>
+  </g>
+  <g transform="translate(385, 150)">
+    <path d="M -28 -26 L 0 -38 L 28 -26 L 24 14 L 0 36 L -24 14 Z" fill="#C9D0CE" stroke="#2F2A25" stroke-width="3" />
+    <text x="0" y="68" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#2F2A25">2. Elite</text>
+  </g>
+  <g transform="translate(640, 150)">
+    <path d="M -28 -26 L 0 -38 L 28 -26 L 24 14 L 0 36 L -24 14 Z" fill="#E8CF96" stroke="#2F2A25" stroke-width="3" />
+    <text x="0" y="68" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#2F2A25">3. Master</text>
+  </g>
+  <g transform="translate(895, 150)">
+    <path d="M -28 -26 L 0 -38 L 28 -26 L 24 14 L 0 36 L -24 14 Z" fill="#B6D2DA" stroke="#2F2A25" stroke-width="3" />
+    <text x="0" y="68" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#2F2A25">4. Grandmaster</text>
+  </g>
+  <g transform="translate(1150, 150)">
+    <path d="M -28 -26 L 0 -38 L 28 -26 L 24 14 L 0 36 L -24 14 Z" fill="#C5D8C6" stroke="#2F2A25" stroke-width="3" />
+    <text x="0" y="68" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#2F2A25">5. Epic</text>
+  </g>
+
+  <!-- Row 2: Legend -> Mythical -> Mythical Honor -> Mythical Glory -> Mythical Immortal (100+) -->
+  <g transform="translate(130, 320)">
+    <path d="M -28 -26 L 0 -38 L 28 -26 L 24 14 L 0 36 L -24 14 Z" fill="#F0D594" stroke="#2F2A25" stroke-width="3" />
+    <text x="0" y="68" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#2F2A25">6. Legend</text>
+  </g>
+  <g transform="translate(385, 320)">
+    <path d="M -28 -26 L 0 -38 L 28 -26 L 24 14 L 0 36 L -24 14 Z" fill="#E6C5D0" stroke="#2F2A25" stroke-width="3" />
+    <text x="0" y="68" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#2F2A25">7. Mythical</text>
+  </g>
+  <g transform="translate(640, 320)">
+    <path d="M -28 -26 L 0 -38 L 28 -26 L 24 14 L 0 36 L -24 14 Z" fill="#D5CBE0" stroke="#2F2A25" stroke-width="3" />
+    <text x="0" y="68" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#2F2A25">8. Mythical Honor</text>
+  </g>
+  <g transform="translate(895, 320)">
+    <path d="M -28 -26 L 0 -38 L 28 -26 L 24 14 L 0 36 L -24 14 Z" fill="#E7BDB8" stroke="#2F2A25" stroke-width="3" />
+    <text x="0" y="68" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#2F2A25">9. Mythical Glory</text>
+  </g>
+  <g transform="translate(1150, 320)">
+    <path d="M -28 -26 L 0 -38 L 28 -26 L 24 14 L 0 36 L -24 14 Z" fill="#F5DF97" stroke="#A66F20" stroke-width="3.5" />
+    <text x="0" y="68" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#C46845">10. Mythical Immortal (100+)</text>
+  </g>
+
+  <!-- Ivory Caption Label Reference -->
+  <g transform="translate(640, 495)">
+    <rect x="-270" y="-42" width="540" height="84" rx="18" fill="#F7F3E9" stroke="#DDD4C3" stroke-width="2" />
+    <text x="0" y="10" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="500" fill="#2F2A25">
+      Andaikan misalnya jabatan kerja
+    </text>
+  </g>
+</svg>

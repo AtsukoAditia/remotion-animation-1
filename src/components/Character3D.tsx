@@ -114,6 +114,14 @@ interface PoseKinematics {
   bodyLean: number;
 }
 
+function computeSquatJumpState(pose: CharacterPose, beatProgress: number) {
+  const isSquatJumpPose = pose === 'squat_ready_then_jump_high';
+  const isJumpAirborne = isSquatJumpPose && beatProgress >= 0.7;
+  const squatProgress = isSquatJumpPose ? Math.min(1, beatProgress / 0.24) : 0;
+  const jumpAirProgress = isJumpAirborne ? Math.min(1, (beatProgress - 0.7) / 0.18) : 0;
+  return { isSquatJumpPose, isJumpAirborne, squatProgress, jumpAirProgress };
+}
+
 const computePoseKinematics = (
   p: CharacterPose,
   frame: number,
@@ -134,6 +142,11 @@ const computePoseKinematics = (
     (p === 'walk_cane' && hasMoveTarget) ||
     (p === 'cautious_retreat' && hasMoveTarget);
 
+  const { isJumpAirborne, squatProgress, jumpAirProgress } = computeSquatJumpState(
+    p,
+    beatProgress
+  );
+
   let leftLegRot = isMoving
     ? walkCycle * (p === 'rush_dress' ? 28 : p === 'hold_handrail' || p === 'walk_cane' ? 11 : 20)
     : 0;
@@ -143,6 +156,20 @@ const computePoseKinematics = (
   if (p === 'relax_luxury') {
     leftLegRot = -52;
     rightLegRot = -60;
+  } else if (p === 'warmup_stretch_point') {
+    leftLegRot = 9;
+    rightLegRot = -9;
+  } else if (p === 'squat_ready_then_jump_high') {
+    if (isJumpAirborne) {
+      leftLegRot = 18 * jumpAirProgress;
+      rightLegRot = -18 * jumpAirProgress;
+    } else {
+      leftLegRot = 18 * squatProgress;
+      rightLegRot = -18 * squatProgress;
+    }
+  } else if (p === 'hold_lower_back_wince') {
+    leftLegRot = 11;
+    rightLegRot = -11;
   } else if (p === 'cautious_retreat' && !isMoving) {
     leftLegRot = -14;
     rightLegRot = 16;
@@ -535,6 +562,40 @@ const computePoseKinematics = (
     leftForearmRot = -48;
     rightArmRot = interpolate(pBlend, [0, 1], [-34, -84]);
     rightForearmRot = interpolate(pBlend, [0, 1], [-56, -12]);
+  } else if (p === 'warmup_stretch_point') {
+    leftArmRot = 146 + Math.sin(frame * 0.2) * 5;
+    leftForearmRot = -42;
+    rightArmRot = -84 + Math.sin(frame * 0.14) * 3;
+    rightForearmRot = -10;
+  } else if (p === 'squat_ready_then_jump_high') {
+    if (isJumpAirborne) {
+      leftArmRot = interpolate(jumpAirProgress, [0, 1], [-18, 152]);
+      leftForearmRot = interpolate(jumpAirProgress, [0, 1], [42, 12]);
+      rightArmRot = interpolate(jumpAirProgress, [0, 1], [18, -152]);
+      rightForearmRot = interpolate(jumpAirProgress, [0, 1], [-42, -12]);
+    } else {
+      const creakShake = beatProgress >= 0.36 ? Math.sin(frame * 1.9) * 2.5 : 0;
+      leftArmRot = -18 * squatProgress + creakShake;
+      leftForearmRot = 42 * squatProgress;
+      rightArmRot = 18 * squatProgress - creakShake;
+      rightForearmRot = -42 * squatProgress;
+    }
+  } else if (p === 'chill_sunglasses_coffee_cheers') {
+    leftArmRot = 16;
+    leftForearmRot = -22;
+    rightArmRot = -76 + Math.sin(frame * 0.14) * 5;
+    rightForearmRot = -44;
+  } else if (p === 'hold_lower_back_wince') {
+    const wince = Math.sin(frame * 0.65) * 3;
+    leftArmRot = 36 + wince;
+    leftForearmRot = -108;
+    rightArmRot = -36 - wince;
+    rightForearmRot = 108;
+  } else if (p === 'point_camera_hold_back_comedy') {
+    leftArmRot = 36 + Math.sin(frame * 0.2) * 2.5;
+    leftForearmRot = -108;
+    rightArmRot = -84 + Math.sin(frame * 0.16) * 3;
+    rightForearmRot = -12;
   }
 
   const bedTilt = p === 'wake_shock_bed' ? interpolate(wakeSpring, [0, 1], [-72, 2]) : 0;
@@ -581,6 +642,18 @@ const computePoseKinematics = (
       ? 7.5
       : p === 'hold_cup'
       ? 2.0
+      : p === 'warmup_stretch_point'
+      ? -3.5 + Math.sin(frame * 0.16) * 2.2
+      : p === 'squat_ready_then_jump_high'
+      ? isJumpAirborne
+        ? -4.5
+        : 15 * squatProgress
+      : p === 'chill_sunglasses_coffee_cheers'
+      ? -5.0
+      : p === 'hold_lower_back_wince'
+      ? 14.0
+      : p === 'point_camera_hold_back_comedy'
+      ? 4.5
       : bedTilt + Math.sin(frame * 0.05) * 1.0;
 
   return {
@@ -836,6 +909,13 @@ export const Character3D: React.FC<Character3DProps> = ({
       : pose === 'write_journal' || pose === 'sit_journals'
       ? 28
       : 0;
+  const { isSquatJumpPose, isJumpAirborne, squatProgress, jumpAirProgress } =
+    computeSquatJumpState(pose, beatProgress);
+  const squatJumpY = isSquatJumpPose
+    ? isJumpAirborne
+      ? -280 * Math.sin(jumpAirProgress * Math.PI * 0.62)
+      : 66 * squatProgress + (beatProgress >= 0.36 ? Math.sin(frame * 1.9) * 2.4 : 0)
+    : 0;
   const crouchOffsetY =
     pose === 'cautious_retreat'
       ? 18
@@ -849,7 +929,21 @@ export const Character3D: React.FC<Character3DProps> = ({
       ? 18
       : pose === 'ride_bike'
       ? 26
+      : pose === 'hold_lower_back_wince'
+      ? 24
+      : pose === 'squat_ready_then_jump_high'
+      ? squatJumpY
       : 0;
+
+  const frontLegScaleY = isBedWake
+    ? 0.72
+    : isSquatJumpPose
+    ? isJumpAirborne
+      ? 1 - 0.16 * jumpAirProgress
+      : 1 - 0.30 * squatProgress
+    : pose === 'hold_lower_back_wince'
+    ? 0.88
+    : 1;
 
   const totalY =
     baseY + entranceY + walkBob + talkBounce + breathe * 2.2 + panicTremorY + bedOffsetY + relaxOffsetY + crouchOffsetY;
@@ -1132,7 +1226,7 @@ export const Character3D: React.FC<Character3DProps> = ({
           </g>
         )}
 
-        {hasGlasses && (
+        {hasGlasses && pose !== 'chill_sunglasses_coffee_cheers' && (
           <g stroke="#1E293B" strokeWidth="4.2" fill="rgba(224,242,254,0.22)">
             <rect x="-50" y="-25" width="42" height="32" rx="10" />
             <rect x="8" y="-25" width="42" height="32" rx="10" />
@@ -1140,6 +1234,24 @@ export const Character3D: React.FC<Character3DProps> = ({
             {/* Specular lens glint */}
             <line x1="-43" y1="-19" x2="-31" y2="-5" stroke="#FFFFFF" strokeWidth="2.4" opacity="0.55" strokeLinecap="round" />
             <line x1="15" y1="-19" x2="27" y2="-5" stroke="#FFFFFF" strokeWidth="2.4" opacity="0.55" strokeLinecap="round" />
+          </g>
+        )}
+
+        {pose === 'chill_sunglasses_coffee_cheers' && (
+          <g>
+            <rect x="-52" y="-26" width="45" height="30" rx="9" fill="#0F172A" stroke="#1E293B" strokeWidth="4" />
+            <rect x="7" y="-26" width="45" height="30" rx="9" fill="#0F172A" stroke="#1E293B" strokeWidth="4" />
+            <line x1="-7" y1="-12" x2="7" y2="-12" stroke="#0F172A" strokeWidth="5" />
+            <line x1="-44" y1="-20" x2="-28" y2="-4" stroke="#FFFFFF" strokeWidth="3.5" opacity="0.72" strokeLinecap="round" />
+            <line x1="15" y1="-20" x2="31" y2="-4" stroke="#FFFFFF" strokeWidth="3.5" opacity="0.72" strokeLinecap="round" />
+          </g>
+        )}
+
+        {/* Comedy Koyo Cabe Patch on Lower Cheek/Jaw for Backpain Scenes */}
+        {(pose === 'hold_lower_back_wince' || pose === 'point_camera_hold_back_comedy') && (
+          <g transform="translate(36, 26) rotate(-14)">
+            <rect x="-13" y="-8" width="26" height="16" rx="4" fill="#FFFBEB" stroke="#DC2626" strokeWidth="2" />
+            <circle cx="0" cy="0" r="3" fill="#DC2626" />
           </g>
         )}
 
@@ -1549,7 +1661,7 @@ export const Character3D: React.FC<Character3DProps> = ({
               : undefined
           }
         >
-          <g transform={`translate(-34, 152) rotate(${leftLegRot}) scale(1, ${isBedWake ? 0.72 : 1})`}>
+          <g transform={`translate(-34, 152) rotate(${leftLegRot}) scale(1, ${frontLegScaleY})`}>
             {isShorts ? (
               <>
                 <rect x="-24" y="0" width="46" height="84" rx="14" fill={pantsFill} />
@@ -1596,7 +1708,7 @@ export const Character3D: React.FC<Character3DProps> = ({
             )}
           </g>
 
-          <g transform={`translate(34, 152) rotate(${rightLegRot}) scale(1, ${isBedWake ? 0.72 : 1})`}>
+          <g transform={`translate(34, 152) rotate(${rightLegRot}) scale(1, ${frontLegScaleY})`}>
             {isShorts ? (
               <>
                 <rect x="-22" y="0" width="46" height="84" rx="14" fill={pantsFill} />
@@ -2457,6 +2569,14 @@ export const Character3D: React.FC<Character3DProps> = ({
 
                 {pose === 'hold_cup' && renderWarmCupProp(-rightArmRot - rightForearmRot)}
 
+                {pose === 'chill_sunglasses_coffee_cheers' && (
+                  <g transform={`translate(0, 74) rotate(${-rightArmRot - rightForearmRot})`}>
+                    <polygon points="-13,-22 13,-22 10,16 -10,16" fill="#D97706" stroke="#78350F" strokeWidth="2.5" />
+                    <ellipse cx="0" cy="-22" rx="14" ry="4" fill="#FFFBEB" stroke="#78350F" strokeWidth="2" />
+                    <line x1="3" y1="-36" x2="-2" y2="-10" stroke="#EF4444" strokeWidth="3.5" strokeLinecap="round" />
+                  </g>
+                )}
+
                 {pose === 'phone_rich' && renderPhoneRichProp()}
 
                 {pose === 'throw_lanyard' && renderThrowLanyardProp()}
@@ -2487,7 +2607,9 @@ export const Character3D: React.FC<Character3DProps> = ({
                   </g>
                 )}
 
-                {pose === 'point_camera' && (
+                {(pose === 'point_camera' ||
+                  pose === 'warmup_stretch_point' ||
+                  pose === 'point_camera_hold_back_comedy') && (
                   <g transform={`translate(-4, 78) rotate(${-rightArmRot - rightForearmRot})`}>
                     <circle cx="0" cy="0" r="16" fill={`url(#${gSkin})`} stroke={resolvedSkinShadow} strokeWidth="2.5" />
                     <circle cx="0" cy="0" r="7" fill={resolvedSkinLight} />
@@ -2735,6 +2857,18 @@ export const Character3D: React.FC<Character3DProps> = ({
         ? beatProgress >= 0.48
           ? -82
           : -28
+        : pose === 'warmup_stretch_point'
+        ? -82
+        : pose === 'squat_ready_then_jump_high'
+        ? isJumpAirborne
+          ? -148
+          : 18 * squatProgress
+        : pose === 'chill_sunglasses_coffee_cheers'
+        ? -74 + Math.sin(frame * 0.14) * 5
+        : pose === 'hold_lower_back_wince'
+        ? 34
+        : pose === 'point_camera_hold_back_comedy'
+        ? -84
         : 4;
 
     const sideForearmRot =
@@ -2810,6 +2944,16 @@ export const Character3D: React.FC<Character3DProps> = ({
         ? beatProgress >= 0.48
           ? -12
           : -48
+        : pose === 'warmup_stretch_point' || pose === 'point_camera_hold_back_comedy'
+        ? -12
+        : pose === 'squat_ready_then_jump_high'
+        ? isJumpAirborne
+          ? -14
+          : -44
+        : pose === 'chill_sunglasses_coffee_cheers'
+        ? -42
+        : pose === 'hold_lower_back_wince'
+        ? -106
         : -8;
 
     const wheelSpin = (frame * 16) % 360;
@@ -3065,6 +3209,14 @@ export const Character3D: React.FC<Character3DProps> = ({
               <line x1="20" y1="6" x2="72" y2="112" stroke="#D97706" strokeWidth="10" strokeLinecap="round" />
             </g>
           )}
+          {(pose === 'hold_lower_back_wince' || pose === 'point_camera_hold_back_comedy') && (
+            <g transform="translate(-38, 108) rotate(-8)">
+              <rect x="-14" y="-10" width="28" height="20" rx="4" fill="#FFFBEB" stroke="#DC2626" strokeWidth="2.5" />
+              <text x="0" y="3" fill="#DC2626" fontSize="8" fontWeight="900" textAnchor="middle">
+                KOYO
+              </text>
+            </g>
+          )}
           <rect x="-44" y="134" width="90" height="20" rx="8" fill={cuffShadowColor} opacity="0.35" />
 
           <g transform={`translate(${4 + elderFactor * 4}, ${-88 + elderFactor * 6}) rotate(${headTilt})`}>
@@ -3121,10 +3273,17 @@ export const Character3D: React.FC<Character3DProps> = ({
               </g>
             )}
             {/* Side Profile Reading Glasses */}
-            {hasGlasses && (
+            {hasGlasses && pose !== 'chill_sunglasses_coffee_cheers' && (
               <g stroke="#1E293B" strokeWidth="3.8" fill="rgba(224,242,254,0.22)">
                 <rect x="20" y="-23" width="22" height="26" rx="7" />
                 <line x1="-6" y1="-8" x2="20" y2="-10" />
+              </g>
+            )}
+            {pose === 'chill_sunglasses_coffee_cheers' && (
+              <g>
+                <rect x="18" y="-24" width="25" height="26" rx="7" fill="#0F172A" stroke="#1E293B" strokeWidth="3.5" />
+                <line x1="-6" y1="-10" x2="18" y2="-12" stroke="#0F172A" strokeWidth="5" strokeLinecap="round" />
+                <line x1="23" y1="-18" x2="34" y2="-4" stroke="#FFFFFF" strokeWidth="3" opacity="0.72" strokeLinecap="round" />
               </g>
             )}
             <path
@@ -3284,6 +3443,13 @@ export const Character3D: React.FC<Character3DProps> = ({
                     </g>
                   )}
                   {pose === 'hold_cup' && renderWarmCupProp(-sideArmRot - sideForearmRot - bodyLean)}
+                  {pose === 'chill_sunglasses_coffee_cheers' && (
+                    <g transform={`translate(14, 72) rotate(${-sideArmRot - sideForearmRot - bodyLean})`}>
+                      <polygon points="-13,-22 13,-22 10,16 -10,16" fill="#D97706" stroke="#78350F" strokeWidth="2.5" />
+                      <ellipse cx="0" cy="-22" rx="14" ry="4" fill="#FFFBEB" stroke="#78350F" strokeWidth="2" />
+                      <line x1="3" y1="-36" x2="-2" y2="-10" stroke="#EF4444" strokeWidth="3.5" strokeLinecap="round" />
+                    </g>
+                  )}
                   {pose === 'cautious_retreat' && (
                     <g transform="translate(10, 74) rotate(32)">
                       <rect x="-6" y="-135" width="12" height="175" rx="5" fill="#78350F" stroke="#451A03" strokeWidth="2.5" />
@@ -3595,9 +3761,15 @@ export const Character3D: React.FC<Character3DProps> = ({
           <ellipse
             cx="0"
             cy={pose === 'ride_bike' ? 330 : 352 - crouchOffsetY - walkBob * 0.5}
-            rx={pose === 'ride_bike' ? 132 : 78 - Math.abs(walkBob) * 0.8}
+            rx={
+              pose === 'ride_bike'
+                ? 132
+                : isJumpAirborne
+                ? Math.max(36, 78 - Math.abs(squatJumpY) * 0.16)
+                : 78 - Math.abs(walkBob) * 0.8
+            }
             ry="18"
-            fill="rgba(0,0,0,0.34)"
+            fill={isJumpAirborne ? 'rgba(0,0,0,0.20)' : 'rgba(0,0,0,0.34)'}
           />
         )}
 

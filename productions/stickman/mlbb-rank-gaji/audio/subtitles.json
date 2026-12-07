@@ -1,0 +1,716 @@
+[
+  {
+    "id": "cue-001",
+    "startSec": 0.0,
+    "endSec": 0.96,
+    "line": 0,
+    "text": "Andaikan misalnya"
+  },
+  {
+    "id": "cue-002",
+    "startSec": 0.975,
+    "endSec": 2.446,
+    "line": 0,
+    "text": "jabatan dan lowongan kerja"
+  },
+  {
+    "id": "cue-003",
+    "startSec": 2.461,
+    "endSec": 3.166,
+    "line": 0,
+    "text": "itu ditentukan"
+  },
+  {
+    "id": "cue-004",
+    "startSec": 3.181,
+    "endSec": 4.792,
+    "line": 0,
+    "text": "dari rank Mobile Legends kamu,"
+  },
+  {
+    "id": "cue-005",
+    "startSec": 4.807,
+    "endSec": 6.162,
+    "line": 0,
+    "text": "makin tinggi poin ranknya,"
+  },
+  {
+    "id": "cue-006",
+    "startSec": 6.177,
+    "endSec": 7.849,
+    "line": 0,
+    "text": "makin tebal juga gajinya."
+  },
+  {
+    "id": "cue-007",
+    "startSec": 8.089,
+    "endSec": 9.339,
+    "line": 1,
+    "text": "Bayangin pagi-pagi"
+  },
+  {
+    "id": "cue-008",
+    "startSec": 9.354,
+    "endSec": 10.326,
+    "line": 1,
+    "text": "kamu buka situs"
+  },
+  {
+    "id": "cue-009",
+    "startSec": 10.341,
+    "endSec": 11.267,
+    "line": 1,
+    "text": "lowongan kerja,"
+  },
+  {
+    "id": "cue-010",
+    "startSec": 11.282,
+    "endSec": 12.497,
+    "line": 1,
+    "text": "tapi syarat pengalaman"
+  },
+  {
+    "id": "cue-011",
+    "startSec": 12.512,
+    "endSec": 14.134,
+    "line": 1,
+    "text": "diganti jadi syarat tier."
+  },
+  {
+    "id": "cue-012",
+    "startSec": 14.149,
+    "endSec": 15.412,
+    "line": 1,
+    "text": "Warrior sampai Elite"
+  },
+  {
+    "id": "cue-013",
+    "startSec": 15.427,
+    "endSec": 16.503,
+    "line": 1,
+    "text": "cuma lolos jadi"
+  },
+  {
+    "id": "cue-014",
+    "startSec": 16.518,
+    "endSec": 17.935,
+    "line": 1,
+    "text": "anak magang fotokopi."
+  },
+  {
+    "id": "cue-015",
+    "startSec": 18.175,
+    "endSec": 18.88,
+    "line": 2,
+    "text": "Master mentok"
+  },
+  {
+    "id": "cue-016",
+    "startSec": 18.895,
+    "endSec": 19.681,
+    "line": 2,
+    "text": "di staf admin,"
+  },
+  {
+    "id": "cue-017",
+    "startSec": 19.696,
+    "endSec": 20.679,
+    "line": 2,
+    "text": "Grandmaster udah bisa"
+  },
+  {
+    "id": "cue-018",
+    "startSec": 20.694,
+    "endSec": 21.759,
+    "line": 2,
+    "text": "pegang supervisor,"
+  },
+  {
+    "id": "cue-019",
+    "startSec": 21.774,
+    "endSec": 22.839,
+    "line": 2,
+    "text": "Epic sampai Legend"
+  },
+  {
+    "id": "cue-020",
+    "startSec": 22.854,
+    "endSec": 24.069,
+    "line": 2,
+    "text": "dipanggil manajer muda,"
+  },
+  {
+    "id": "cue-021",
+    "startSec": 24.084,
+    "endSec": 25.138,
+    "line": 2,
+    "text": "sedangkan Mythical,"
+  },
+  {
+    "id": "cue-022",
+    "startSec": 25.153,
+    "endSec": 25.927,
+    "line": 2,
+    "text": "Mythical Honor,"
+  },
+  {
+    "id": "cue-023",
+    "startSec": 25.942,
+    "endSec": 27.193,
+    "line": 2,
+    "text": "sampai Mythical Glory"
+  },
+  {
+    "id": "cue-024",
+    "startSec": 27.208,
+    "endSec": 28.307,
+    "line": 2,
+    "text": "langsung duduk di kursi"
+  },
+  {
+    "id": "cue-025",
+    "startSec": 28.322,
+    "endSec": 29.368,
+    "line": 2,
+    "text": "kepala divisi."
+  },
+  {
+    "id": "cue-026",
+    "startSec": 29.608,
+    "endSec": 30.499,
+    "line": 3,
+    "text": "Pas interview kerja"
+  },
+  {
+    "id": "cue-027",
+    "startSec": 30.514,
+    "endSec": 31.102,
+    "line": 3,
+    "text": "di kantor,"
+  },
+  {
+    "id": "cue-028",
+    "startSec": 31.117,
+    "endSec": 32.159,
+    "line": 3,
+    "text": "HRD nggak nanya"
+  },
+  {
+    "id": "cue-029",
+    "startSec": 32.174,
+    "endSec": 33.355,
+    "line": 3,
+    "text": "kelebihan dan kekurangan"
+  },
+  {
+    "id": "cue-030",
+    "startSec": 33.37,
+    "endSec": 33.982,
+    "line": 3,
+    "text": "kamu lagi."
+  },
+  {
+    "id": "cue-031",
+    "startSec": 33.997,
+    "endSec": 34.98,
+    "line": 3,
+    "text": "Mereka langsung minta"
+  },
+  {
+    "id": "cue-032",
+    "startSec": 34.995,
+    "endSec": 35.967,
+    "line": 3,
+    "text": "cek profil akun,"
+  },
+  {
+    "id": "cue-033",
+    "startSec": 35.982,
+    "endSec": 36.826,
+    "line": 3,
+    "text": "win rate hero,"
+  },
+  {
+    "id": "cue-034",
+    "startSec": 36.841,
+    "endSec": 38.479,
+    "line": 3,
+    "text": "sampai jumlah MVP."
+  },
+  {
+    "id": "cue-035",
+    "startSec": 38.718,
+    "endSec": 39.423,
+    "line": 4,
+    "text": "Masalahnya,"
+  },
+  {
+    "id": "cue-036",
+    "startSec": 39.438,
+    "endSec": 40.479,
+    "line": 4,
+    "text": "gimana kalau semalam"
+  },
+  {
+    "id": "cue-037",
+    "startSec": 40.494,
+    "endSec": 41.292,
+    "line": 4,
+    "text": "sebelum interview"
+  },
+  {
+    "id": "cue-038",
+    "startSec": 41.307,
+    "endSec": 42.372,
+    "line": 4,
+    "text": "kamu kena lose streak"
+  },
+  {
+    "id": "cue-039",
+    "startSec": 42.387,
+    "endSec": 43.103,
+    "line": 4,
+    "text": "delapan kali"
+  },
+  {
+    "id": "cue-040",
+    "startSec": 43.118,
+    "endSec": 44.113,
+    "line": 4,
+    "text": "gara-gara dapet tim"
+  },
+  {
+    "id": "cue-041",
+    "startSec": 44.128,
+    "endSec": 44.798,
+    "line": 4,
+    "text": "dark system?"
+  },
+  {
+    "id": "cue-042",
+    "startSec": 44.813,
+    "endSec": 45.994,
+    "line": 4,
+    "text": "Begitu riwayat merahnya"
+  },
+  {
+    "id": "cue-043",
+    "startSec": 46.009,
+    "endSec": 46.656,
+    "line": 4,
+    "text": "kelihatan,"
+  },
+  {
+    "id": "cue-044",
+    "startSec": 46.671,
+    "endSec": 47.782,
+    "line": 4,
+    "text": "lamaran kamu langsung"
+  },
+  {
+    "id": "cue-045",
+    "startSec": 47.797,
+    "endSec": 48.537,
+    "line": 4,
+    "text": "dicap ditolak"
+  },
+  {
+    "id": "cue-046",
+    "startSec": 48.552,
+    "endSec": 49.678,
+    "line": 4,
+    "text": "tanpa kompromi."
+  },
+  {
+    "id": "cue-047",
+    "startSec": 49.919,
+    "endSec": 50.856,
+    "line": 5,
+    "text": "Sementara di lantai"
+  },
+  {
+    "id": "cue-048",
+    "startSec": 50.871,
+    "endSec": 51.529,
+    "line": 5,
+    "text": "paling atas,"
+  },
+  {
+    "id": "cue-049",
+    "startSec": 51.544,
+    "endSec": 52.69,
+    "line": 5,
+    "text": "ruang rapat direksi"
+  },
+  {
+    "id": "cue-050",
+    "startSec": 52.705,
+    "endSec": 53.851,
+    "line": 5,
+    "text": "bukan diisi lulusan"
+  },
+  {
+    "id": "cue-051",
+    "startSec": 53.866,
+    "endSec": 54.769,
+    "line": 5,
+    "text": "kampus ternama,"
+  },
+  {
+    "id": "cue-052",
+    "startSec": 54.784,
+    "endSec": 55.906,
+    "line": 5,
+    "text": "melainkan para sepuh"
+  },
+  {
+    "id": "cue-053",
+    "startSec": 55.921,
+    "endSec": 56.696,
+    "line": 5,
+    "text": "rank tertinggi"
+  },
+  {
+    "id": "cue-054",
+    "startSec": 56.711,
+    "endSec": 57.729,
+    "line": 5,
+    "text": "Mythical Immortal"
+  },
+  {
+    "id": "cue-055",
+    "startSec": 57.744,
+    "endSec": 59.355,
+    "line": 5,
+    "text": "dengan poin minimal seratus"
+  },
+  {
+    "id": "cue-056",
+    "startSec": 59.37,
+    "endSec": 60.829,
+    "line": 5,
+    "text": "yang gajinya puluhan juta."
+  },
+  {
+    "id": "cue-057",
+    "startSec": 60.844,
+    "endSec": 61.885,
+    "line": 5,
+    "text": "Bahkan orang terkaya"
+  },
+  {
+    "id": "cue-058",
+    "startSec": 61.9,
+    "endSec": 62.385,
+    "line": 5,
+    "text": "di dunia"
+  },
+  {
+    "id": "cue-059",
+    "startSec": 62.4,
+    "endSec": 63.232,
+    "line": 5,
+    "text": "punya lebih dari"
+  },
+  {
+    "id": "cue-060",
+    "startSec": 63.247,
+    "endSec": 64.409,
+    "line": 5,
+    "text": "lima ribu poin."
+  },
+  {
+    "id": "cue-061",
+    "startSec": 64.649,
+    "endSec": 66.12,
+    "line": 6,
+    "text": "Otomatis budaya nongkrong"
+  },
+  {
+    "id": "cue-062",
+    "startSec": 66.135,
+    "endSec": 67.06,
+    "line": 6,
+    "text": "di kantor juga"
+  },
+  {
+    "id": "cue-063",
+    "startSec": 67.075,
+    "endSec": 68.059,
+    "line": 6,
+    "text": "berubah total."
+  },
+  {
+    "id": "cue-064",
+    "startSec": 68.074,
+    "endSec": 69.046,
+    "line": 6,
+    "text": "Jam makan siang"
+  },
+  {
+    "id": "cue-065",
+    "startSec": 69.061,
+    "endSec": 70.044,
+    "line": 6,
+    "text": "bukan bahas proyek,"
+  },
+  {
+    "id": "cue-066",
+    "startSec": 70.059,
+    "endSec": 71.182,
+    "line": 6,
+    "text": "tapi mabar satu tim"
+  },
+  {
+    "id": "cue-067",
+    "startSec": 71.197,
+    "endSec": 72.575,
+    "line": 6,
+    "text": "biar bintang nggak turun."
+  },
+  {
+    "id": "cue-068",
+    "startSec": 72.59,
+    "endSec": 73.968,
+    "line": 6,
+    "text": "Bahkan jasa joki rank"
+  },
+  {
+    "id": "cue-069",
+    "startSec": 73.983,
+    "endSec": 75.199,
+    "line": 6,
+    "text": "bisa setara pabrik"
+  },
+  {
+    "id": "cue-070",
+    "startSec": 75.214,
+    "endSec": 76.353,
+    "line": 6,
+    "text": "ijazah palsu."
+  },
+  {
+    "id": "cue-071",
+    "startSec": 76.592,
+    "endSec": 78.086,
+    "line": 7,
+    "text": "Tapi ada satu mimpi buruk"
+  },
+  {
+    "id": "cue-072",
+    "startSec": 78.101,
+    "endSec": 79.305,
+    "line": 7,
+    "text": "yang bikin semua pekerja"
+  },
+  {
+    "id": "cue-073",
+    "startSec": 79.32,
+    "endSec": 81.175,
+    "line": 7,
+    "text": "panik tiap tiga bulan sekali:"
+  },
+  {
+    "id": "cue-074",
+    "startSec": 81.19,
+    "endSec": 82.08,
+    "line": 7,
+    "text": "reset season."
+  },
+  {
+    "id": "cue-075",
+    "startSec": 82.095,
+    "endSec": 83.044,
+    "line": 7,
+    "text": "Baru kemarin kamu"
+  },
+  {
+    "id": "cue-076",
+    "startSec": 83.059,
+    "endSec": 84.356,
+    "line": 7,
+    "text": "nikmatin gaji manajer,"
+  },
+  {
+    "id": "cue-077",
+    "startSec": 84.371,
+    "endSec": 85.493,
+    "line": 7,
+    "text": "eh besok paginya"
+  },
+  {
+    "id": "cue-078",
+    "startSec": 85.508,
+    "endSec": 86.248,
+    "line": 7,
+    "text": "bangun tidur"
+  },
+  {
+    "id": "cue-079",
+    "startSec": 86.263,
+    "endSec": 87.397,
+    "line": 7,
+    "text": "pangkat semua orang"
+  },
+  {
+    "id": "cue-080",
+    "startSec": 87.412,
+    "endSec": 88.106,
+    "line": 7,
+    "text": "langsung turun"
+  },
+  {
+    "id": "cue-081",
+    "startSec": 88.121,
+    "endSec": 89.178,
+    "line": 7,
+    "text": "balik ke Epic."
+  },
+  {
+    "id": "cue-082",
+    "startSec": 89.418,
+    "endSec": 90.738,
+    "line": 8,
+    "text": "Kalau beneran kayak gitu,"
+  },
+  {
+    "id": "cue-083",
+    "startSec": 90.753,
+    "endSec": 91.829,
+    "line": 8,
+    "text": "kantor bakal penuh"
+  },
+  {
+    "id": "cue-084",
+    "startSec": 91.844,
+    "endSec": 93.072,
+    "line": 8,
+    "text": "orang jago main Fanny"
+  },
+  {
+    "id": "cue-085",
+    "startSec": 93.087,
+    "endSec": 94.024,
+    "line": 8,
+    "text": "tapi bingung bikin"
+  },
+  {
+    "id": "cue-086",
+    "startSec": 94.039,
+    "endSec": 94.953,
+    "line": 8,
+    "text": "laporan keuangan."
+  },
+  {
+    "id": "cue-087",
+    "startSec": 94.968,
+    "endSec": 96.497,
+    "line": 8,
+    "text": "Dan anak magang paling rajin"
+  },
+  {
+    "id": "cue-088",
+    "startSec": 96.512,
+    "endSec": 97.681,
+    "line": 8,
+    "text": "tetap kalah gaji"
+  },
+  {
+    "id": "cue-089",
+    "startSec": 97.696,
+    "endSec": 99.086,
+    "line": 8,
+    "text": "sama yang jago push rank"
+  },
+  {
+    "id": "cue-090",
+    "startSec": 99.101,
+    "endSec": 100.239,
+    "line": 8,
+    "text": "sambil rebahan."
+  },
+  {
+    "id": "cue-091",
+    "startSec": 100.479,
+    "endSec": 101.729,
+    "line": 9,
+    "text": "Untungnya di dunia nyata"
+  },
+  {
+    "id": "cue-092",
+    "startSec": 101.744,
+    "endSec": 103.041,
+    "line": 9,
+    "text": "kerja keras nggak diukur"
+  },
+  {
+    "id": "cue-093",
+    "startSec": 103.056,
+    "endSec": 104.202,
+    "line": 9,
+    "text": "dari jumlah bintang"
+  },
+  {
+    "id": "cue-094",
+    "startSec": 104.217,
+    "endSec": 105.027,
+    "line": 9,
+    "text": "di layar hape."
+  },
+  {
+    "id": "cue-095",
+    "startSec": 105.042,
+    "endSec": 106.083,
+    "line": 9,
+    "text": "Tapi jujur aja,"
+  },
+  {
+    "id": "cue-096",
+    "startSec": 106.098,
+    "endSec": 107.453,
+    "line": 9,
+    "text": "kalau aturan ini berlaku"
+  },
+  {
+    "id": "cue-097",
+    "startSec": 107.468,
+    "endSec": 108.069,
+    "line": 9,
+    "text": "hari ini,"
+  },
+  {
+    "id": "cue-098",
+    "startSec": 108.084,
+    "endSec": 109.334,
+    "line": 9,
+    "text": "dengan rank terakhir kamu"
+  },
+  {
+    "id": "cue-099",
+    "startSec": 109.349,
+    "endSec": 109.81,
+    "line": 9,
+    "text": "sekarang,"
+  },
+  {
+    "id": "cue-100",
+    "startSec": 109.825,
+    "endSec": 110.89,
+    "line": 9,
+    "text": "kira-kira kamu dapat"
+  },
+  {
+    "id": "cue-101",
+    "startSec": 110.905,
+    "endSec": 111.702,
+    "line": 9,
+    "text": "jabatan apa?"
+  },
+  {
+    "id": "cue-102",
+    "startSec": 111.717,
+    "endSec": 113.6,
+    "line": 9,
+    "text": "Tulis di kolom komentar."
+  }
+]

@@ -100,7 +100,12 @@ export type CharacterPose =
   | 'hold_phone_selfie_then_shiver_hug'
   | 'wrapped_in_blanket_check_dead_phone'
   | 'twist_frozen_faucet_frustrated'
-  | 'sling_backpack_point_camera';
+  | 'sling_backpack_point_camera'
+  | 'warmup_stretch_point'
+  | 'squat_ready_then_jump_high'
+  | 'chill_sunglasses_coffee_cheers'
+  | 'hold_lower_back_wince'
+  | 'point_camera_hold_back_comedy';
 
 export type CharacterOutfit =
   | 'sleepwear'
@@ -504,6 +509,7 @@ export interface WapresHudState {
 }
 
 export type CozyEcosystemHudSpec = SnowHudSpec;
+export type JumpPhysicsHudSpec = SnowHudSpec;
 
 export type HudMode =
   | 'default'
@@ -514,6 +520,7 @@ export type HudMode =
   | 'wapres_status'
   | 'snow_survival'
   | 'cozy_ecosystem'
+  | 'jump_physics'
   | 'last_man';
 
 export type AnyHudState = HudState | XRayCuanHudState | WapresHudState | SnowHudSpec;
@@ -605,7 +612,12 @@ export type ParticlePreset =
   | 'electric_sparks_smoke'
   | 'twilight_rain'
   | 'birds_and_petals'
-  | 'toxic_mist_haze';
+  | 'toxic_mist_haze'
+  | 'sound_rings_toa'
+  | 'vertical_jump_lines'
+  | 'dream_sparkles'
+  | 'comedy_pain_sparks'
+  | 'falling_flipflops';
 
 export type SceneTransitionType = 'slide' | 'fade' | 'wipe' | 'blackout' | 'shock_cut';
 
@@ -698,6 +710,7 @@ export interface TimelineData {
   total_duration_sec?: number;
   transition_gap_sec?: number;
   hudMode?: HudMode;
+  hud_mode?: HudMode | string;
   defaultVoice?: string;
   pacing?: string;
   fps: number;

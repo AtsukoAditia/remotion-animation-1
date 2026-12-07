@@ -732,11 +732,16 @@ const SingleScene: React.FC<{
     if (emotion.includes('panic_to_worried')) {
       return beatProgress >= 0.45 ? 'worried' : 'panic';
     }
+    if (emotion.includes('focused_to_happy')) {
+      return beatProgress >= 0.7 ? 'happy' : 'worried';
+    }
     if (emotion === 'shock' || emotion === 'smirk' || emotion === 'worried' || emotion === 'panic' || emotion === 'happy' || emotion === 'disgusted') {
       return emotion;
     }
     return 'neutral';
   };
+  const jumpSceneKey = scene.scene_id ?? scene.id;
+  const isJumpPhysicsLandscape = hudMode === 'jump_physics';
   const rawSceneChars: CharacterSpec[] = isNoCharacterMode
     ? []
     : scene.characters && scene.characters.length > 0
@@ -750,9 +755,18 @@ const SingleScene: React.FC<{
             artStyle: scene.character.art_style ?? 'ghibli_cel',
             mood: mapSnowMood(scene.character.emotion),
             pose: (scene.character.gesture ?? 'idle') as CharacterPose,
-            x: 960,
-            y: 660,
-            scale: 0.92,
+            x:
+              isJumpPhysicsLandscape && scene.character.position?.x !== undefined
+                ? 960 + (scene.character.position.x - 540) * 0.68
+                : 960,
+            y:
+              isJumpPhysicsLandscape && scene.character.position?.y !== undefined
+                ? 540 + (scene.character.position.y - 960) * 0.6
+                : 660,
+            scale:
+              isJumpPhysicsLandscape && scene.character.position?.scale !== undefined
+                ? Math.min(0.88, scene.character.position.scale * 0.72)
+                : 0.92,
             facing: scene.character.position?.facing ?? 'front',
           },
         ]
@@ -1109,7 +1123,21 @@ const SingleScene: React.FC<{
           preset={
             scene.particles ??
             (hudMode === 'cozy_ecosystem'
-              ? getKucingSceneAtmosphere(scene.scene_id ?? scene.id).primaryParticle
+              ? getKucingSceneAtmosphere(jumpSceneKey).primaryParticle
+              : hudMode === 'jump_physics'
+              ? jumpSceneKey === 's02_aba_aba_nasional'
+                ? 'sound_rings_toa'
+                : jumpSceneKey === 's03_jongkok_lompat'
+                ? beatProgress >= 0.7
+                  ? 'vertical_jump_lines'
+                  : undefined
+                : jumpSceneKey === 's05_halu_kanguru'
+                ? 'dream_sparkles'
+                : jumpSceneKey === 's08_encok_berjamaah'
+                ? 'comedy_pain_sparks'
+                : jumpSceneKey === 's09_sandal_jepit_koyo'
+                ? 'falling_flipflops'
+                : undefined
               : undefined)
           }
           beatIdx={beatIdx}

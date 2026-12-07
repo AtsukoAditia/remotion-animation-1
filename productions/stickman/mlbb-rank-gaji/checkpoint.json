@@ -1,0 +1,16 @@
+{
+  "project": "mlbb-rank-gaji",
+  "compositionId": "Stickman-MlbbRankGaji",
+  "skill": "directing-stickman-videos",
+  "engine": "Code Engine B",
+  "style": "B2-Colorful Hand-Drawn",
+  "ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "durationSec": 114.5,
+  "durationInFrames": 3435,
+  "pureStickmanOnly": true,
+  "legacyPresetsUsed": false,
+  "stage": "ready_for_remotion_studio_preview",
+  "nextStep": "Inspect Stickman-MlbbRankGaji in Remotion Studio (`npm run dev`), then render final video via `npm run render:stickman -- Stickman-MlbbRankGaji stickman-videos/mlbb-rank-gaji/mlbb_rank_gaji_9x16.mp4`."
+}

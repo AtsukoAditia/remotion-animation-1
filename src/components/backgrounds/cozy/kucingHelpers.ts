@@ -163,23 +163,31 @@ function sanitizeWordStream(rawWords: WordStamp[]): SanitizedWord[] {
  * Splits a natural spoken clause into balanced 2-5 word screens while avoiding
  * stranding short glue prepositions/conjunctions at the end of a screen.
  */
-function splitClauseBalanced(clause: SanitizedWord[]): SanitizedWord[][] {
-  if (clause.length <= 5) return [clause];
+function splitClauseBalanced(
+  clause: SanitizedWord[],
+  maxWordsPerCue = 5
+): SanitizedWord[][] {
+  if (clause.length <= maxWordsPerCue) return [clause];
 
-  // Choose balanced screen counts (prefer 3-4 words per cue cleanly)
-  const targetSize = clause.length <= 8 ? Math.ceil(clause.length / 2) : 4;
+  const targetSize =
+    maxWordsPerCue <= 4
+      ? Math.min(3, maxWordsPerCue)
+      : clause.length <= 8
+      ? Math.ceil(clause.length / 2)
+      : 4;
   const result: SanitizedWord[][] = [];
   let cursor = 0;
 
   while (cursor < clause.length) {
     const remaining = clause.length - cursor;
-    if (remaining <= 5) {
+    if (remaining <= maxWordsPerCue) {
       result.push(clause.slice(cursor));
       break;
     }
 
     let take = Math.min(targetSize, remaining - 2);
-    if (remaining === 6) take = 3;
+    if (remaining === 5 && maxWordsPerCue === 4) take = 3;
+    else if (remaining === 6) take = 3;
     else if (remaining === 7) take = 3;
     else if (remaining === 8) take = 4;
 
@@ -187,7 +195,7 @@ function splitClauseBalanced(clause: SanitizedWord[]): SanitizedWord[][] {
     if (NO_DANGLING_TAIL.has(tailTok)) {
       if (take > 2) {
         take -= 1;
-      } else if (remaining - (take + 1) >= 2 && take + 1 <= 5) {
+      } else if (remaining - (take + 1) >= 2 && take + 1 <= maxWordsPerCue) {
         take += 1;
       }
     }
@@ -206,7 +214,8 @@ function splitClauseBalanced(clause: SanitizedWord[]): SanitizedWord[][] {
 export function alignCozySubtitlesToWords(
   subtitles: SnowSubtitleCue[] | undefined,
   scene: SceneItem,
-  fps = 30
+  fps = 30,
+  maxWordsPerCue = 5
 ): SnowSubtitleCue[] | undefined {
   const dlg = scene.dialogues[0];
   if (!dlg || !dlg.words || dlg.words.length === 0) return subtitles;
@@ -243,8 +252,10 @@ export function alignCozySubtitlesToWords(
     }
   }
 
-  // Step 2: Balance any long clause (>5 words) into crisp readable screens
-  const chunks: SanitizedWord[][] = mergedClauses.flatMap(splitClauseBalanced);
+  // Step 2: Balance any long clause into crisp readable screens
+  const chunks: SanitizedWord[][] = mergedClauses.flatMap((cl) =>
+    splitClauseBalanced(cl, maxWordsPerCue)
+  );
   const maxSceneSec = scene.durationInFrames / fps;
 
   return chunks.map((chunk, idx) => {

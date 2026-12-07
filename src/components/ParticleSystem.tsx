@@ -108,6 +108,16 @@ export const ParticleSystem: React.FC<{
       ? 32
       : preset === 'toxic_mist_haze'
       ? 16
+      : preset === 'sound_rings_toa'
+      ? 10
+      : preset === 'vertical_jump_lines'
+      ? 28
+      : preset === 'dream_sparkles'
+      ? 30
+      : preset === 'comedy_pain_sparks'
+      ? 18
+      : preset === 'falling_flipflops'
+      ? 14
       : preset === 'water_rush'
       ? 52
       : preset === 'meltwater_splash'
@@ -170,6 +180,106 @@ export const ParticleSystem: React.FC<{
             const r1 = seededRandom(i * 11 + 1);
             const r2 = seededRandom(i * 11 + 2);
             const r3 = seededRandom(i * 11 + 3);
+
+            if (preset === 'sound_rings_toa') {
+              const isRight = i % 2 === 1;
+              const ox = isRight ? width * 0.82 : width * 0.18;
+              const oy = height * 0.27;
+              const cyc = ((frame * 2.4 + i * 16) % 72) / 72;
+              const rad = 22 + cyc * 240;
+              return (
+                <circle
+                  key={i}
+                  cx={ox}
+                  cy={oy}
+                  r={rad}
+                  fill="none"
+                  stroke={i % 3 === 0 ? '#FEF08A' : '#38BDF8'}
+                  strokeWidth={5 - cyc * 3}
+                  strokeDasharray="18 12"
+                  opacity={(1 - cyc) * 0.65}
+                />
+              );
+            }
+
+            if (preset === 'vertical_jump_lines') {
+              const x = r1 * width;
+              const cyc = ((frame * (24 + r2 * 18) + r3 * height) % (height + 320)) - 160;
+              const len = 110 + r3 * 220;
+              return (
+                <line
+                  key={i}
+                  x1={x}
+                  y1={cyc}
+                  x2={x}
+                  y2={cyc + len}
+                  stroke={i % 3 === 0 ? '#FEF08A' : '#FFFFFF'}
+                  strokeWidth={2.5 + r2 * 4}
+                  strokeLinecap="round"
+                  opacity={0.28 + r3 * 0.44}
+                />
+              );
+            }
+
+            if (preset === 'dream_sparkles') {
+              const x = r1 * width + Math.sin(frame * 0.04 + i) * 26;
+              const y = ((r2 * height - frame * (0.8 + r3 * 1.1) + height) % (height + 80)) - 40;
+              const tw = 0.3 + 0.7 * Math.abs(Math.sin(frame * 0.09 + i * 1.3));
+              const sz = 7 + r3 * 11;
+              const fill = i % 3 === 0 ? '#FEF08A' : i % 3 === 1 ? '#FBCFE8' : '#BAE6FD';
+              return (
+                <path
+                  key={i}
+                  d={`M ${x} ${y - sz} L ${x + sz * 0.28} ${y - sz * 0.28} L ${x + sz} ${y} L ${x + sz * 0.28} ${y + sz * 0.28} L ${x} ${y + sz} L ${x - sz * 0.28} ${y + sz * 0.28} L ${x - sz} ${y} L ${x - sz * 0.28} ${y - sz * 0.28} Z`}
+                  fill={fill}
+                  opacity={tw * 0.85}
+                />
+              );
+            }
+
+            if (preset === 'comedy_pain_sparks') {
+              const ang = (i / Math.max(1, count)) * Math.PI * 2 + frame * 0.03;
+              const pulse = ((frame * 1.8 + i * 9) % 40) / 40;
+              const ox = width * 0.5 + Math.cos(ang) * (95 + pulse * 140);
+              const oy = height * 0.58 + Math.sin(ang) * (75 + pulse * 110);
+              const isBolt = i % 2 === 0;
+              return isBolt ? (
+                <polygon
+                  key={i}
+                  points="-8,-14 6,-2 -2,2 10,14 -8,3 0,-2"
+                  fill={i % 4 === 0 ? '#EF4444' : '#FACC15'}
+                  stroke="#1C1917"
+                  strokeWidth="1.5"
+                  opacity={(1 - pulse) * 0.88}
+                  transform={`translate(${ox}, ${oy}) rotate(${(ang * 180) / Math.PI}) scale(${0.8 + r3 * 0.6})`}
+                />
+              ) : (
+                <circle
+                  key={i}
+                  cx={ox}
+                  cy={oy}
+                  r={4 + r2 * 6}
+                  fill="#FB923C"
+                  opacity={(1 - pulse) * 0.72}
+                />
+              );
+            }
+
+            if (preset === 'falling_flipflops') {
+              const x =
+                ((r1 * width + Math.sin(frame * 0.045 + i * 1.9) * 38) % (width + 80)) - 40;
+              const y = ((frame * (3.8 + r2 * 3.4) + r3 * height) % (height + 160)) - 80;
+              const rot = (frame * (2.6 + r3 * 3.2) + i * 48) % 360;
+              const sole = ['#0EA5E9', '#EF4444', '#22C55E', '#FACC15'][i % 4];
+              const sc = 0.75 + r3 * 0.45;
+              return (
+                <g key={i} transform={`translate(${x}, ${y}) rotate(${rot}) scale(${sc})`} opacity={0.86}>
+                  <ellipse cx="0" cy="0" rx="14" ry="30" fill={sole} stroke="#1E293B" strokeWidth="2.5" />
+                  <path d="M -9 4 Q 0 -16 9 4" fill="none" stroke="#FFFFFF" strokeWidth="4.5" strokeLinecap="round" />
+                  <line x1="0" y1="-12" x2="0" y2="-18" stroke="#FFFFFF" strokeWidth="4" strokeLinecap="round" />
+                </g>
+              );
+            }
 
             if (preset === 'cozy_dust_and_fur') {
               const isFur = i % 4 === 0;

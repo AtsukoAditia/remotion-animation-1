@@ -71,6 +71,54 @@ export function computeDynamicCamera(
   } else if (camType === 'low_angle_tracking_shake') {
     eased = Easing.inOut(Easing.quad)(progress);
     tiltDeg = Math.sin(frame * 0.14) * 0.45;
+  } else if (camType === 'spring_punch_in') {
+    eased = interpolate(progress, [0, 0.22, 1], [0, 0.78, 1], {
+      easing: Easing.out(Easing.cubic),
+    });
+  } else if (camType === 'sweeping_pan_push_in') {
+    eased = Easing.inOut(Easing.cubic)(progress);
+  } else if (camType === 'tighten_then_upward_whip') {
+    eased =
+      progress < 0.7
+        ? interpolate(progress, [0, 0.7], [0, 0.25], { easing: Easing.inOut(Easing.ease) })
+        : interpolate(progress, [0.7, 0.85, 1], [0.25, 0.94, 1], {
+            easing: Easing.out(Easing.exp),
+          });
+  } else if (camType === 'aerial_drop_impact') {
+    eased =
+      progress < 0.72
+        ? interpolate(progress, [0, 0.72], [0, 0.35], { easing: Easing.inOut(Easing.sin) })
+        : interpolate(progress, [0.72, 0.84, 1], [0.35, 0.96, 1], {
+            easing: Easing.out(Easing.cubic),
+          });
+    if (progress >= 0.75 && progress <= 0.88) {
+      tiltDeg = Math.sin(frame * 2.8) * 1.1;
+    }
+  } else if (camType === 'playful_lateral_pan' || camType === 'slow_pull_out') {
+    eased = Easing.inOut(Easing.sin)(progress);
+  } else if (camType === 'smash_cut_slow_zoom') {
+    eased =
+      progress < 0.08
+        ? interpolate(progress, [0, 0.08], [0, 0.36], { easing: Easing.out(Easing.quad) })
+        : interpolate(progress, [0.08, 1], [0.36, 1], { easing: Easing.linear });
+  } else if (camType === 'continuous_tilt_down_vibrate') {
+    eased = interpolate(progress, [0, 0.74, 1], [0, 0.88, 1], {
+      easing: Easing.inOut(Easing.quad),
+    });
+    if (progress >= 0.68 && progress <= 0.86) {
+      tiltDeg = Math.sin(frame * 2.1) * 0.55;
+    }
+  } else if (camType === 'quick_zoom_in_comedy_shake') {
+    eased = interpolate(progress, [0, 0.35, 1], [0, 0.82, 1], {
+      easing: Easing.out(Easing.cubic),
+    });
+    if (progress >= 0.34 && progress <= 0.58) {
+      tiltDeg = Math.sin(frame * 2.9) * 1.4;
+    }
+  } else if (camType === 'whip_pan_to_zoom') {
+    eased = interpolate(progress, [0, 0.38, 1], [0, 0.84, 1], {
+      easing: Easing.out(Easing.exp),
+    });
   } else {
     eased = Easing.inOut(Easing.ease)(progress);
   }
