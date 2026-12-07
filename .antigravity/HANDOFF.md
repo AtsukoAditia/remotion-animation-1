@@ -11,11 +11,12 @@
      - Komponen: `src/components/characters/AditReusableRig.tsx` (membungkus `src/components/Character3D.tsx` + `story/characters.json`).
      - Aset Master: `public/assets/characters/adit_master/` (`character_master.json`, `adit_ghibli_cel_turnaround.svg`, `adit_neutral_master.svg`).
      - Terintegrasi ke komposisi **`CharacterShowcase`** (`src/MainVideo.tsx` & `src/Root.tsx`) dengan prop `artStyle`: `"ghibli_cel"` | `"3d_wannabe"` | `"neutral"` dan `lightingPreset`.
-  2. **Proyek Aktif (`productions/stickman/pulau-negara/` — Style A8: Studio Ghibli):**
-     - Komposisi Remotion: **`Stickman-PulauNegara`** (`1080×1920`, `30 fps`, `2505 frames` / `83.50 detik`).
-     - Source: `src/components/StickmanPulauNegara.tsx` + `src/components/pulauNegara/` (`ghibliPalette.ts`, `GhibliAtmosphere.tsx`, `GhibliCaptions.tsx`, `PulauNegaraScenes1to4.tsx`, `PulauNegaraScenes5to8.tsx`).
-     - Audio VO (`vo.wav` = `82.232s`, `242` kata, `id-ID-ArdiNeural` `--rate +16% --gap 0.08`) & BGM/SFX coastal Ghibli (`build_ghibli_audio.py`).
-     - **Status:** Sudah siap preview di `npm run dev`. **BELUM di-render final** ke `stickman-videos/pulau-negara/pulau_negara_9x16.mp4` (menunggu review owner di MacBook).
+  2. **Proyek Aktif & Terbaru di `main`:**
+     - **`productions/stickman/mlbb-rank-gaji/` (Style B2 — `Stickman-MlbbRankGaji`):** Stickman B2 Paper World, audio library + ElevenLabs VO (`build_elevenlabs_vo.py` / `prepare_b2_audio.py`).
+     - **`story/oneshot/oneshot_lompat_jawa.json` (`OneShotLompatJawa9x16`):** OneShot 9:16 Ghibli style + `WargaCrowd`.
+     - **`story/oneshot/oneshot_kucing_hilang.json` (`OneShotKucing9x16`):** OneShot 9:16 Cozy style (`src/components/backgrounds/cozy/`).
+     - **`story/oneshot/oneshot_salju_indonesia.json` (`OneShotSalju9x16`), `oneshot_wapres.json` (`OneShotWapresFull9x16`), `oneshot_tembus_pandang.json` (`OneShotXRayFull9x16`), `story/pria_sendiri_didunia/` (`cowo_sendiri_part1..4`).**
+     - **`productions/stickman/pulau-negara/` (Style A8 — `Stickman-PulauNegara`):** `1080×1920`, `30 fps`, `2505 frames` / `83.50 detik`, audio VO & BGM/SFX coastal Ghibli (`build_ghibli_audio.py`).
 
 ## 2. Langkah Sinkronisasi Pertama di Mesin Baru (MacBook / Windows)
 Jalankan 1 perintah ini setelah `git pull origin main`:
