@@ -1,0 +1,2819 @@
+{
+  "seriesTitle": "Dewa Belok Kiri! Dunia Cuma Bisa Belok Kanan",
+  "partLabel": "@ANDAIKANMISALNYA",
+  "ctaText": null,
+  "brandHandle": "@ANDAIKANMISALNYA",
+  "hudMode": "aura_leftturn",
+  "pacing": null,
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultCharacter": "mc_adit",
+  "totalDurationInFrames": 3001,
+  "totalDurationSec": 100.03,
+  "scenes": [
+    {
+      "scene_id": "s01_hook_belok_kiri_mitos",
+      "chapter": 1,
+      "duration_sec": 7.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "ATURAN SEMESTA · @ANDAIKANMISALNYA",
+        "top_right": "BELOK KIRI: 0% · AURA: -9999",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "warning",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.4,
+          "label": "BELOK KIRI = MITOS!",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "snap_zoom_on_keyword",
+        "zoom_from": 1.0,
+        "zoom_to": 1.32,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          -16
+        ],
+        "handheld_shake": 0.45
+      },
+      "environment_layers": {
+        "background": "ghibli_city_crossroads_afternoon_right_only_signs_everywhere",
+        "midground": "cracking_blue_right_turn_sign_purple_gold_foot_aura_glow",
+        "foreground": "drifting_city_dust_purple_sparks",
+        "lighting": "bright_ghibli_afternoon_with_purple_gold_aura_rim"
+      },
+      "props": [
+        "right_only_road_signs",
+        "cracking_sign_turn_left_purple",
+        "purple_gold_foot_aura"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk",
+        "gesture": "turn_head_glowing_left_foot",
+        "aura_foot": true,
+        "sunglasses": false,
+        "position": {
+          "x": 540,
+          "y": 1190,
+          "scale": 1.06,
+          "facing": "front"
+        }
+      },
+      "elevenlabs": {
+        "text": "Andaikan misalnya di dunia ini belok kiri itu mitos — tapi bocah miskin umur dua puluh tiba-tiba belok kiri di depan satu kota!",
+        "emotion_cue": "Cepat, hype, bass drop",
+        "stability": 0.42,
+        "similarity_boost": 0.78,
+        "style": 0.48,
+        "speed": 1.06
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.1,
+          "end_sec": 2.4,
+          "text": "DI DUNIA INI BELOK KIRI ITU MITOS",
+          "highlight": [
+            "BELOK KIRI"
+          ]
+        },
+        {
+          "start_sec": 2.5,
+          "end_sec": 4.7,
+          "text": "BOCAH MISKIN UMUR 20 TIBA-TIBA",
+          "highlight": [
+            "UMUR 20"
+          ]
+        },
+        {
+          "start_sec": 4.8,
+          "end_sec": 6.8,
+          "text": "BELOK KIRI DI DEPAN SATU KOTA!",
+          "highlight": [
+            "BELOK KIRI"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.1,
+          "cue": "whoosh_fast",
+          "volume": 0.6
+        },
+        {
+          "at_sec": 4.8,
+          "cue": "bass_drop_aura",
+          "volume": 0.9
+        }
+      ],
+      "id": "s01_hook_belok_kiri_mitos",
+      "durationInFrames": 245,
+      "dialogues": [
+        {
+          "text": "Andaikan misalnya di dunia ini belok kiri itu mitos — tapi bocah miskin umur dua puluh tiba-tiba belok kiri di depan satu kota!",
+          "tts_engine": "elevenlabs",
+          "rate": "+6%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.42,
+            "similarity_boost": 0.78,
+            "style": 0.48,
+            "speed": 1.06,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "whoosh_fast",
+              "delayFrames": 0,
+              "volume": 0.6
+            },
+            {
+              "file": "bass_drop_aura",
+              "delayFrames": 140,
+              "volume": 0.9
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_belok_kiri/oneshot_belok_kiri_s01_hook_belok_kiri_mitos_line_01.mp3",
+          "audioVolume": 0.963,
+          "startFrame": 4,
+          "durationInFrames": 222,
+          "durationSec": 7.314,
+          "words": [
+            {
+              "text": "Andaikan",
+              "startSec": 0.0,
+              "endSec": 0.511
+            },
+            {
+              "text": "misalnya",
+              "startSec": 0.569,
+              "endSec": 0.998
+            },
+            {
+              "text": "di",
+              "startSec": 1.045,
+              "endSec": 1.103
+            },
+            {
+              "text": "dunia",
+              "startSec": 1.149,
+              "endSec": 1.416
+            },
+            {
+              "text": "ini",
+              "startSec": 1.486,
+              "endSec": 1.683
+            },
+            {
+              "text": "belok",
+              "startSec": 1.753,
+              "endSec": 2.043
+            },
+            {
+              "text": "kiri",
+              "startSec": 2.078,
+              "endSec": 2.264
+            },
+            {
+              "text": "itu",
+              "startSec": 2.31,
+              "endSec": 2.496
+            },
+            {
+              "text": "mitos",
+              "startSec": 2.554,
+              "endSec": 2.856
+            },
+            {
+              "text": "—",
+              "startSec": 2.891,
+              "endSec": 2.937
+            },
+            {
+              "text": "tapi",
+              "startSec": 2.961,
+              "endSec": 3.262
+            },
+            {
+              "text": "bocah",
+              "startSec": 3.32,
+              "endSec": 3.622
+            },
+            {
+              "text": "miskin",
+              "startSec": 3.669,
+              "endSec": 3.959
+            },
+            {
+              "text": "umur",
+              "startSec": 4.029,
+              "endSec": 4.214
+            },
+            {
+              "text": "dua",
+              "startSec": 4.261,
+              "endSec": 4.447
+            },
+            {
+              "text": "puluh",
+              "startSec": 4.493,
+              "endSec": 4.737
+            },
+            {
+              "text": "tiba-tiba",
+              "startSec": 4.783,
+              "endSec": 5.352
+            },
+            {
+              "text": "belok",
+              "startSec": 5.41,
+              "endSec": 5.712
+            },
+            {
+              "text": "kiri",
+              "startSec": 5.747,
+              "endSec": 5.979
+            },
+            {
+              "text": "di",
+              "startSec": 6.014,
+              "endSec": 6.084
+            },
+            {
+              "text": "depan",
+              "startSec": 6.142,
+              "endSec": 6.444
+            },
+            {
+              "text": "satu",
+              "startSec": 6.502,
+              "endSec": 6.757
+            },
+            {
+              "text": "kota!",
+              "startSec": 6.815,
+              "endSec": 7.245
+            }
+          ]
+        }
+      ],
+      "background": "cracking_blue_right_turn_sign_purple_gold_foot_aura_glow",
+      "bgm": "ghibli_quirky_to_phonk_pulse",
+      "snowHud": {
+        "top_left": "ATURAN SEMESTA · @ANDAIKANMISALNYA",
+        "top_right": "BELOK KIRI: 0% · AURA: -9999",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "warning",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.4,
+          "label": "BELOK KIRI = MITOS!",
+          "tone": "gold"
+        }
+      }
+    },
+    {
+      "scene_id": "s02_dunia_right_only_lore",
+      "chapter": 1,
+      "duration_sec": 9.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "HUKUM ALAM · @ANDAIKANMISALNYA",
+        "top_right": "MUTER 270° · RIGHT ONLY",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "normal",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 5.5,
+          "label": "100 THN LALU: DEWA JALUR KIRI",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "clockwise_orbit_to_mural",
+        "zoom_from": 1.0,
+        "zoom_to": 1.18,
+        "pan_x": [
+          -30,
+          30
+        ],
+        "pan_y": [
+          0,
+          -15
+        ],
+        "handheld_shake": 0.12
+      },
+      "environment_layers": {
+        "background": "ghibli_topdown_flyover_traffic_spiraling_right_270_deg",
+        "midground": "cars_bikes_looping_right_three_times_transition_golden_ancient_mural_left_god",
+        "foreground": "spinning_right_arrows_overlay_dust",
+        "lighting": "sunny_chaotic_traffic_to_golden_mythic_glow"
+      },
+      "props": [
+        "looping_traffic_arrows_270",
+        "narrow_alley_wall_crash",
+        "ancient_mural_dewa_belok_kiri"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Aturan semesta dikunci mutlak: semua orang cuma bisa belok kanan. Mau ke kiri? Wajib muter dua ratus tujuh puluh derajat — belok kanan tiga kali sampai pusing. Terakhir ada yang bisa belok kiri seratus tahun lalu, dianggap dewa mitologi.",
+        "emotion_cue": "Cepat informatif, dramatis",
+        "stability": 0.46,
+        "similarity_boost": 0.78,
+        "style": 0.42,
+        "speed": 1.05
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 2.8,
+          "text": "SEMUA ORANG CUMA BISA BELOK KANAN",
+          "highlight": [
+            "BELOK KANAN"
+          ]
+        },
+        {
+          "start_sec": 2.9,
+          "end_sec": 5.8,
+          "text": "WAJIB MUTER 270 DERAJAT SAMPAI PUSING",
+          "highlight": [
+            "MUTER 270 DERAJAT"
+          ]
+        },
+        {
+          "start_sec": 5.9,
+          "end_sec": 8.7,
+          "text": "DEWA BELOK KIRI 100 TAHUN LALU",
+          "highlight": [
+            "DEWA BELOK KIRI"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.3,
+          "cue": "car_horn_chaos",
+          "volume": 0.55
+        },
+        {
+          "at_sec": 5.8,
+          "cue": "mystic_chime",
+          "volume": 0.65
+        }
+      ],
+      "id": "s02_dunia_right_only_lore",
+      "durationInFrames": 448,
+      "dialogues": [
+        {
+          "text": "Aturan semesta dikunci mutlak: semua orang cuma bisa belok kanan. Mau ke kiri? Wajib muter dua ratus tujuh puluh derajat — belok kanan tiga kali sampai pusing. Terakhir ada yang bisa belok kiri seratus tahun lalu, dianggap dewa mitologi.",
+          "tts_engine": "elevenlabs",
+          "rate": "+5%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.46,
+            "similarity_boost": 0.78,
+            "style": 0.42,
+            "speed": 1.05,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "car_horn_chaos",
+              "delayFrames": 5,
+              "volume": 0.55
+            },
+            {
+              "file": "mystic_chime",
+              "delayFrames": 170,
+              "volume": 0.65
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_belok_kiri/oneshot_belok_kiri_s02_dunia_right_only_lore_line_01.mp3",
+          "audioVolume": 0.912,
+          "startFrame": 4,
+          "durationInFrames": 425,
+          "durationSec": 14.08,
+          "words": [
+            {
+              "text": "Aturan",
+              "startSec": 0.0,
+              "endSec": 0.441
+            },
+            {
+              "text": "semesta",
+              "startSec": 0.499,
+              "endSec": 0.894
+            },
+            {
+              "text": "dikunci",
+              "startSec": 0.952,
+              "endSec": 1.44
+            },
+            {
+              "text": "mutlak:",
+              "startSec": 1.498,
+              "endSec": 1.916
+            },
+            {
+              "text": "semua",
+              "startSec": 1.974,
+              "endSec": 2.241
+            },
+            {
+              "text": "orang",
+              "startSec": 2.299,
+              "endSec": 2.554
+            },
+            {
+              "text": "cuma",
+              "startSec": 2.601,
+              "endSec": 2.798
+            },
+            {
+              "text": "bisa",
+              "startSec": 2.833,
+              "endSec": 3.042
+            },
+            {
+              "text": "belok",
+              "startSec": 3.088,
+              "endSec": 3.367
+            },
+            {
+              "text": "kanan.",
+              "startSec": 3.39,
+              "endSec": 3.738
+            },
+            {
+              "text": "Mau",
+              "startSec": 3.785,
+              "endSec": 4.017
+            },
+            {
+              "text": "ke",
+              "startSec": 4.075,
+              "endSec": 4.168
+            },
+            {
+              "text": "kiri?",
+              "startSec": 4.226,
+              "endSec": 4.609
+            },
+            {
+              "text": "Wajib",
+              "startSec": 4.667,
+              "endSec": 5.108
+            },
+            {
+              "text": "muter",
+              "startSec": 5.178,
+              "endSec": 5.503
+            },
+            {
+              "text": "dua",
+              "startSec": 5.573,
+              "endSec": 5.793
+            },
+            {
+              "text": "ratus",
+              "startSec": 5.851,
+              "endSec": 6.142
+            },
+            {
+              "text": "tujuh",
+              "startSec": 6.2,
+              "endSec": 6.548
+            },
+            {
+              "text": "puluh",
+              "startSec": 6.583,
+              "endSec": 6.873
+            },
+            {
+              "text": "derajat",
+              "startSec": 6.931,
+              "endSec": 7.407
+            },
+            {
+              "text": "—",
+              "startSec": 7.43,
+              "endSec": 7.488
+            },
+            {
+              "text": "belok",
+              "startSec": 7.535,
+              "endSec": 7.848
+            },
+            {
+              "text": "kanan",
+              "startSec": 7.872,
+              "endSec": 8.173
+            },
+            {
+              "text": "tiga",
+              "startSec": 8.22,
+              "endSec": 8.464
+            },
+            {
+              "text": "kali",
+              "startSec": 8.51,
+              "endSec": 8.742
+            },
+            {
+              "text": "sampai",
+              "startSec": 8.789,
+              "endSec": 9.125
+            },
+            {
+              "text": "pusing.",
+              "startSec": 9.172,
+              "endSec": 9.636
+            },
+            {
+              "text": "Terakhir",
+              "startSec": 9.659,
+              "endSec": 10.077
+            },
+            {
+              "text": "ada",
+              "startSec": 10.147,
+              "endSec": 10.321
+            },
+            {
+              "text": "yang",
+              "startSec": 10.368,
+              "endSec": 10.495
+            },
+            {
+              "text": "bisa",
+              "startSec": 10.53,
+              "endSec": 10.728
+            },
+            {
+              "text": "belok",
+              "startSec": 10.786,
+              "endSec": 11.064
+            },
+            {
+              "text": "kiri",
+              "startSec": 11.088,
+              "endSec": 11.32
+            },
+            {
+              "text": "seratus",
+              "startSec": 11.366,
+              "endSec": 11.738
+            },
+            {
+              "text": "tahun",
+              "startSec": 11.796,
+              "endSec": 12.04
+            },
+            {
+              "text": "lalu,",
+              "startSec": 12.098,
+              "endSec": 12.434
+            },
+            {
+              "text": "dianggap",
+              "startSec": 12.469,
+              "endSec": 12.968
+            },
+            {
+              "text": "dewa",
+              "startSec": 13.038,
+              "endSec": 13.27
+            },
+            {
+              "text": "mitologi.",
+              "startSec": 13.317,
+              "endSec": 14.025
+            }
+          ]
+        }
+      ],
+      "background": "cars_bikes_looping_right_three_times_transition_golden_ancient_mural_left_god",
+      "bgm": "ghibli_quirky_to_phonk_pulse",
+      "snowHud": {
+        "top_left": "HUKUM ALAM · @ANDAIKANMISALNYA",
+        "top_right": "MUTER 270° · RIGHT ONLY",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "normal",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 5.5,
+          "label": "100 THN LALU: DEWA JALUR KIRI",
+          "tone": "gold"
+        }
+      }
+    },
+    {
+      "scene_id": "s03_kontrakan_bocor_aura_minus",
+      "chapter": 2,
+      "duration_sec": 9.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "UMUR 20 · @ANDAIKANMISALNYA",
+        "top_right": "AURA: -9999 · MISKIN",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": false
+        }
+      },
+      "camera": {
+        "type": "slow_comedic_push_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.16,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          -8
+        ],
+        "handheld_shake": 0.08
+      },
+      "environment_layers": {
+        "background": "ghibli_cramped_damp_rented_room_leaking_ceiling_bucket",
+        "midground": "wooden_table_leftover_instant_noodle_broth_empty_wallet_long_receipt_phone_0mb",
+        "foreground": "dripping_ceiling_water_drops",
+        "lighting": "dim_warm_bulb_comic_gloom"
+      },
+      "props": [
+        "leaking_water_bucket",
+        "leftover_noodle_bowl",
+        "long_minimarket_receipt",
+        "phone_zero_quota"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "worried",
+        "gesture": "open_empty_wallet_receipt_falls",
+        "aura_foot": false,
+        "sunglasses": false,
+        "position": {
+          "x": 540,
+          "y": 1190,
+          "scale": 1.05,
+          "facing": "front"
+        }
+      },
+      "elevenlabs": {
+        "text": "Sementara itu, lu cuma bocah umur dua puluh di kontrakan bocor. Makan mi instan kuah sisa, kuota habis, isi dompet cuma struk minimarket. Aura lu resmi minus sembilan ribu sembilan ratus sembilan puluh sembilan.",
+        "emotion_cue": "Deadpan kasihan, sarkas santai",
+        "stability": 0.48,
+        "similarity_boost": 0.78,
+        "style": 0.4,
+        "speed": 1.04
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 3.0,
+          "text": "UMUR 20 DI KONTRAKAN BOCOR",
+          "highlight": [
+            "KONTRAKAN BOCOR"
+          ]
+        },
+        {
+          "start_sec": 3.1,
+          "end_sec": 5.8,
+          "text": "MI KUAH SISA · DOMPET STRUK DOANG",
+          "highlight": [
+            "STRUK DOANG"
+          ]
+        },
+        {
+          "start_sec": 5.9,
+          "end_sec": 8.7,
+          "text": "AURA LU RESMI MINUS 9999!",
+          "highlight": [
+            "MINUS 9999!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.5,
+          "cue": "water_drip_bucket",
+          "volume": 0.55
+        },
+        {
+          "at_sec": 6.2,
+          "cue": "sad_trombone_tiny",
+          "volume": 0.65
+        }
+      ],
+      "id": "s03_kontrakan_bocor_aura_minus",
+      "durationInFrames": 374,
+      "dialogues": [
+        {
+          "text": "Sementara itu, lu cuma bocah umur dua puluh di kontrakan bocor. Makan mi instan kuah sisa, kuota habis, isi dompet cuma struk minimarket. Aura lu resmi minus sembilan ribu sembilan ratus sembilan puluh sembilan.",
+          "tts_engine": "elevenlabs",
+          "rate": "+4%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.48,
+            "similarity_boost": 0.78,
+            "style": 0.4,
+            "speed": 1.04,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "water_drip_bucket",
+              "delayFrames": 11,
+              "volume": 0.55
+            },
+            {
+              "file": "sad_trombone_tiny",
+              "delayFrames": 182,
+              "volume": 0.65
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_belok_kiri/oneshot_belok_kiri_s03_kontrakan_bocor_aura_minus_line_01.mp3",
+          "audioVolume": 0.964,
+          "startFrame": 4,
+          "durationInFrames": 351,
+          "durationSec": 11.624,
+          "words": [
+            {
+              "text": "Sementara",
+              "startSec": 0.0,
+              "endSec": 0.418
+            },
+            {
+              "text": "itu,",
+              "startSec": 0.476,
+              "endSec": 0.778
+            },
+            {
+              "text": "lu",
+              "startSec": 0.813,
+              "endSec": 0.929
+            },
+            {
+              "text": "cuma",
+              "startSec": 0.975,
+              "endSec": 1.184
+            },
+            {
+              "text": "bocah",
+              "startSec": 1.231,
+              "endSec": 1.533
+            },
+            {
+              "text": "umur",
+              "startSec": 1.591,
+              "endSec": 1.788
+            },
+            {
+              "text": "dua",
+              "startSec": 1.834,
+              "endSec": 2.009
+            },
+            {
+              "text": "puluh",
+              "startSec": 2.067,
+              "endSec": 2.334
+            },
+            {
+              "text": "di",
+              "startSec": 2.392,
+              "endSec": 2.496
+            },
+            {
+              "text": "kontrakan",
+              "startSec": 2.554,
+              "endSec": 3.146
+            },
+            {
+              "text": "bocor.",
+              "startSec": 3.204,
+              "endSec": 3.611
+            },
+            {
+              "text": "Makan",
+              "startSec": 3.657,
+              "endSec": 3.947
+            },
+            {
+              "text": "mi",
+              "startSec": 3.982,
+              "endSec": 4.029
+            },
+            {
+              "text": "instan",
+              "startSec": 4.075,
+              "endSec": 4.354
+            },
+            {
+              "text": "kuah",
+              "startSec": 4.412,
+              "endSec": 4.621
+            },
+            {
+              "text": "sisa,",
+              "startSec": 4.667,
+              "endSec": 5.12
+            },
+            {
+              "text": "kuota",
+              "startSec": 5.155,
+              "endSec": 5.503
+            },
+            {
+              "text": "habis,",
+              "startSec": 5.55,
+              "endSec": 5.921
+            },
+            {
+              "text": "isi",
+              "startSec": 5.968,
+              "endSec": 6.165
+            },
+            {
+              "text": "dompet",
+              "startSec": 6.223,
+              "endSec": 6.606
+            },
+            {
+              "text": "cuma",
+              "startSec": 6.641,
+              "endSec": 6.873
+            },
+            {
+              "text": "struk",
+              "startSec": 6.908,
+              "endSec": 7.163
+            },
+            {
+              "text": "minimarket.",
+              "startSec": 7.221,
+              "endSec": 7.779
+            },
+            {
+              "text": "Aura",
+              "startSec": 7.825,
+              "endSec": 8.104
+            },
+            {
+              "text": "lu",
+              "startSec": 8.162,
+              "endSec": 8.255
+            },
+            {
+              "text": "resmi",
+              "startSec": 8.301,
+              "endSec": 8.557
+            },
+            {
+              "text": "minus",
+              "startSec": 8.603,
+              "endSec": 8.858
+            },
+            {
+              "text": "sembilan",
+              "startSec": 8.928,
+              "endSec": 9.311
+            },
+            {
+              "text": "ribu",
+              "startSec": 9.381,
+              "endSec": 9.613
+            },
+            {
+              "text": "sembilan",
+              "startSec": 9.648,
+              "endSec": 9.985
+            },
+            {
+              "text": "ratus",
+              "startSec": 10.043,
+              "endSec": 10.379
+            },
+            {
+              "text": "sembilan",
+              "startSec": 10.437,
+              "endSec": 10.786
+            },
+            {
+              "text": "puluh",
+              "startSec": 10.832,
+              "endSec": 11.006
+            },
+            {
+              "text": "sembilan.",
+              "startSec": 11.029,
+              "endSec": 11.564
+            }
+          ]
+        }
+      ],
+      "background": "wooden_table_leftover_instant_noodle_broth_empty_wallet_long_receipt_phone_0mb",
+      "bgm": "comic_sad_to_tension_riser",
+      "snowHud": {
+        "top_left": "UMUR 20 · @ANDAIKANMISALNYA",
+        "top_right": "AURA: -9999 · MISKIN",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "scene_id": "s04_gang_buntu_motor_ngebut",
+      "chapter": 2,
+      "duration_sec": 9.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "GANG BUNTU · @ANDAIKANMISALNYA",
+        "top_right": "KANAN: MENTOK TEMBOK",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 5.4,
+          "label": "KIRI: JALUR TERLARANG!",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "shaky_whip_pan_tension",
+        "zoom_from": 1.02,
+        "zoom_to": 1.24,
+        "pan_x": [
+          30,
+          -30
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.5
+      },
+      "environment_layers": {
+        "background": "ghibli_narrow_jakarta_alley_sunset_brick_wall_right_forbidden_lane_left",
+        "midground": "oncoming_speeding_ojol_motorbike_bright_headlight_right_wall_mentok_sign",
+        "foreground": "flying_alley_dust_headlight_glare",
+        "lighting": "tense_sunset_with_blinding_headlight_beam"
+      },
+      "props": [
+        "speeding_motorbike_headlight",
+        "concrete_wall_mentok_right",
+        "glowing_forbidden_left_lane"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "panic",
+        "gesture": "cornered_glance_right_left",
+        "aura_foot": false,
+        "sunglasses": false,
+        "position": {
+          "x": 540,
+          "y": 1200,
+          "scale": 1.05,
+          "facing": "front"
+        }
+      },
+      "elevenlabs": {
+        "text": "Sampai sore itu di gang sempit, ada motor ugal-ugalan ngebut lurus ke arah lu! Mau menghindar ke kanan? Mentok tembok beton! Di kiri cuma ada jalur terlarang yang mustahil dilewatin manusia.",
+        "emotion_cue": "Tegang cepat, urgensi tinggi",
+        "stability": 0.4,
+        "similarity_boost": 0.78,
+        "style": 0.48,
+        "speed": 1.07
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 3.0,
+          "text": "MOTOR UGAL-UGALAN NGEBUT KE LU!",
+          "highlight": [
+            "MOTOR UGAL-UGALAN"
+          ]
+        },
+        {
+          "start_sec": 3.1,
+          "end_sec": 5.4,
+          "text": "KANAN MENTOK TEMBOK BETON!",
+          "highlight": [
+            "MENTOK TEMBOK"
+          ]
+        },
+        {
+          "start_sec": 5.5,
+          "end_sec": 8.7,
+          "text": "KIRI CUMA ADA JALUR TERLARANG",
+          "highlight": [
+            "JALUR TERLARANG"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.4,
+          "cue": "motor_rev_close",
+          "volume": 0.75
+        },
+        {
+          "at_sec": 4.5,
+          "cue": "heartbeat_fast",
+          "volume": 0.7
+        }
+      ],
+      "id": "s04_gang_buntu_motor_ngebut",
+      "durationInFrames": 344,
+      "dialogues": [
+        {
+          "text": "Sampai sore itu di gang sempit, ada motor ugal-ugalan ngebut lurus ke arah lu! Mau menghindar ke kanan? Mentok tembok beton! Di kiri cuma ada jalur terlarang yang mustahil dilewatin manusia.",
+          "tts_engine": "elevenlabs",
+          "rate": "+7%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.4,
+            "similarity_boost": 0.78,
+            "style": 0.48,
+            "speed": 1.07,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "motor_rev_close",
+              "delayFrames": 8,
+              "volume": 0.75
+            },
+            {
+              "file": "heartbeat_fast",
+              "delayFrames": 131,
+              "volume": 0.7
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_belok_kiri/oneshot_belok_kiri_s04_gang_buntu_motor_ngebut_line_01.mp3",
+          "audioVolume": 0.938,
+          "startFrame": 4,
+          "durationInFrames": 321,
+          "durationSec": 10.606,
+          "words": [
+            {
+              "text": "Sampai",
+              "startSec": 0.0,
+              "endSec": 0.43
+            },
+            {
+              "text": "sore",
+              "startSec": 0.464,
+              "endSec": 0.72
+            },
+            {
+              "text": "itu",
+              "startSec": 0.778,
+              "endSec": 0.964
+            },
+            {
+              "text": "di",
+              "startSec": 1.01,
+              "endSec": 1.08
+            },
+            {
+              "text": "gang",
+              "startSec": 1.138,
+              "endSec": 1.3
+            },
+            {
+              "text": "sempit,",
+              "startSec": 1.358,
+              "endSec": 1.718
+            },
+            {
+              "text": "ada",
+              "startSec": 1.753,
+              "endSec": 1.962
+            },
+            {
+              "text": "motor",
+              "startSec": 2.009,
+              "endSec": 2.299
+            },
+            {
+              "text": "ugal-ugalan",
+              "startSec": 2.357,
+              "endSec": 3.007
+            },
+            {
+              "text": "ngebut",
+              "startSec": 3.03,
+              "endSec": 3.344
+            },
+            {
+              "text": "lurus",
+              "startSec": 3.402,
+              "endSec": 3.669
+            },
+            {
+              "text": "ke",
+              "startSec": 3.738,
+              "endSec": 3.785
+            },
+            {
+              "text": "arah",
+              "startSec": 3.843,
+              "endSec": 4.122
+            },
+            {
+              "text": "lu!",
+              "startSec": 4.191,
+              "endSec": 4.435
+            },
+            {
+              "text": "Mau",
+              "startSec": 4.493,
+              "endSec": 4.679
+            },
+            {
+              "text": "menghindar",
+              "startSec": 4.714,
+              "endSec": 5.155
+            },
+            {
+              "text": "ke",
+              "startSec": 5.213,
+              "endSec": 5.283
+            },
+            {
+              "text": "kanan?",
+              "startSec": 5.329,
+              "endSec": 5.735
+            },
+            {
+              "text": "Mentok",
+              "startSec": 5.805,
+              "endSec": 6.13
+            },
+            {
+              "text": "tembok",
+              "startSec": 6.177,
+              "endSec": 6.478
+            },
+            {
+              "text": "beton!",
+              "startSec": 6.536,
+              "endSec": 6.92
+            },
+            {
+              "text": "Di",
+              "startSec": 6.989,
+              "endSec": 7.105
+            },
+            {
+              "text": "kiri",
+              "startSec": 7.14,
+              "endSec": 7.384
+            },
+            {
+              "text": "cuma",
+              "startSec": 7.454,
+              "endSec": 7.709
+            },
+            {
+              "text": "ada",
+              "startSec": 7.744,
+              "endSec": 7.906
+            },
+            {
+              "text": "jalur",
+              "startSec": 7.964,
+              "endSec": 8.22
+            },
+            {
+              "text": "terlarang",
+              "startSec": 8.278,
+              "endSec": 8.696
+            },
+            {
+              "text": "yang",
+              "startSec": 8.754,
+              "endSec": 8.882
+            },
+            {
+              "text": "mustahil",
+              "startSec": 8.905,
+              "endSec": 9.358
+            },
+            {
+              "text": "dilewatin",
+              "startSec": 9.416,
+              "endSec": 9.903
+            },
+            {
+              "text": "manusia.",
+              "startSec": 9.95,
+              "endSec": 10.542
+            }
+          ]
+        }
+      ],
+      "background": "oncoming_speeding_ojol_motorbike_bright_headlight_right_wall_mentok_sign",
+      "bgm": "comic_sad_to_tension_riser",
+      "snowHud": {
+        "top_left": "GANG BUNTU · @ANDAIKANMISALNYA",
+        "top_right": "KANAN: MENTOK TEMBOK",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 5.4,
+          "label": "KIRI: JALUR TERLARANG!",
+          "tone": "danger"
+        }
+      }
+    },
+    {
+      "scene_id": "s05_klimaks_kaki_gacor_aura",
+      "chapter": 3,
+      "duration_sec": 10.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "BUG SISTEM SEMESTA · @ANDAIKANMISALNYA",
+        "top_right": "BELOK KIRI: 100% · AURA: +999K",
+        "aura_value": "+999999",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.2,
+          "label": "DEWA BELOK KIRI TERDETEKSI!",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "crash_zoom_impact_shake",
+        "zoom_from": 1.0,
+        "zoom_to": 1.38,
+        "pan_x": [
+          0,
+          -24
+        ],
+        "pan_y": [
+          20,
+          -25
+        ],
+        "handheld_shake": 0.75
+      },
+      "environment_layers": {
+        "background": "ghibli_alley_frozen_time_anime_speed_lines_purple_gold_shockwave",
+        "midground": "neon_90_degree_left_angle_asphalt_frozen_ojol_shocked_bystanders",
+        "foreground": "exploding_purple_gold_aura_flames_dropping_sunglasses",
+        "lighting": "dramatic_purple_gold_aura_explosion"
+      },
+      "props": [
+        "neon_90deg_left_arc",
+        "frozen_bystanders_silhouettes",
+        "dropping_cool_sunglasses",
+        "foot_aura_explosion"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk",
+        "gesture": "lean_left_90deg_kick_aura_sunglasses_drop",
+        "aura_foot": true,
+        "sunglasses": true,
+        "position": {
+          "x": 500,
+          "y": 1185,
+          "scale": 1.1,
+          "facing": "left"
+        }
+      },
+      "elevenlabs": {
+        "text": "Di sepersekian detik... kaki lu tiba-tiba berkhianat! Kaki gacor lu nendang ke kiri dan belok mulus sembilan puluh derajat! Bug sistem semesta aktif — satu gang langsung freeze!",
+        "emotion_cue": "Slow-mo lalu meledak epik",
+        "stability": 0.38,
+        "similarity_boost": 0.78,
+        "style": 0.55,
+        "speed": 1.06
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 3.0,
+          "text": "KAKI LU TIBA-TIBA BERKHIANAT!",
+          "highlight": [
+            "BERKHIANAT!"
+          ]
+        },
+        {
+          "start_sec": 3.1,
+          "end_sec": 6.4,
+          "text": "KAKI GACOR BELOK KIRI 90 DERAJAT!",
+          "highlight": [
+            "BELOK KIRI 90°!"
+          ]
+        },
+        {
+          "start_sec": 6.5,
+          "end_sec": 9.6,
+          "text": "BUG SISTEM SEMESTA · SATU GANG FREEZE!",
+          "highlight": [
+            "BUG SISTEM SEMESTA"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 2.9,
+          "cue": "swoosh_anime",
+          "volume": 0.8
+        },
+        {
+          "at_sec": 3.4,
+          "cue": "bass_boosted_drop",
+          "volume": 0.95
+        },
+        {
+          "at_sec": 6.5,
+          "cue": "glass_shatter_aura",
+          "volume": 0.75
+        }
+      ],
+      "id": "s05_klimaks_kaki_gacor_aura",
+      "durationInFrames": 319,
+      "dialogues": [
+        {
+          "text": "Di sepersekian detik... kaki lu tiba-tiba berkhianat! Kaki gacor lu nendang ke kiri dan belok mulus sembilan puluh derajat! Bug sistem semesta aktif — satu gang langsung freeze!",
+          "tts_engine": "elevenlabs",
+          "rate": "+6%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.38,
+            "similarity_boost": 0.78,
+            "style": 0.55,
+            "speed": 1.06,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "swoosh_anime",
+              "delayFrames": 83,
+              "volume": 0.8
+            },
+            {
+              "file": "bass_boosted_drop",
+              "delayFrames": 98,
+              "volume": 0.95
+            },
+            {
+              "file": "glass_shatter_aura",
+              "delayFrames": 191,
+              "volume": 0.75
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_belok_kiri/oneshot_belok_kiri_s05_klimaks_kaki_gacor_aura_line_01.mp3",
+          "audioVolume": 0.76,
+          "startFrame": 4,
+          "durationInFrames": 296,
+          "durationSec": 9.77,
+          "words": [
+            {
+              "text": "Di",
+              "startSec": 0.0,
+              "endSec": 0.151
+            },
+            {
+              "text": "sepersekian",
+              "startSec": 0.209,
+              "endSec": 0.859
+            },
+            {
+              "text": "detik...",
+              "startSec": 0.917,
+              "endSec": 1.3
+            },
+            {
+              "text": "kaki",
+              "startSec": 1.347,
+              "endSec": 1.637
+            },
+            {
+              "text": "lu",
+              "startSec": 1.695,
+              "endSec": 1.776
+            },
+            {
+              "text": "tiba-tiba",
+              "startSec": 1.823,
+              "endSec": 2.229
+            },
+            {
+              "text": "berkhianat!",
+              "startSec": 2.276,
+              "endSec": 2.937
+            },
+            {
+              "text": "Kaki",
+              "startSec": 2.984,
+              "endSec": 3.274
+            },
+            {
+              "text": "gacor",
+              "startSec": 3.332,
+              "endSec": 3.669
+            },
+            {
+              "text": "lu",
+              "startSec": 3.727,
+              "endSec": 3.808
+            },
+            {
+              "text": "nendang",
+              "startSec": 3.866,
+              "endSec": 4.18
+            },
+            {
+              "text": "ke",
+              "startSec": 4.214,
+              "endSec": 4.284
+            },
+            {
+              "text": "kiri",
+              "startSec": 4.319,
+              "endSec": 4.551
+            },
+            {
+              "text": "dan",
+              "startSec": 4.598,
+              "endSec": 4.725
+            },
+            {
+              "text": "belok",
+              "startSec": 4.795,
+              "endSec": 5.085
+            },
+            {
+              "text": "mulus",
+              "startSec": 5.143,
+              "endSec": 5.387
+            },
+            {
+              "text": "sembilan",
+              "startSec": 5.41,
+              "endSec": 5.805
+            },
+            {
+              "text": "puluh",
+              "startSec": 5.851,
+              "endSec": 6.084
+            },
+            {
+              "text": "derajat!",
+              "startSec": 6.118,
+              "endSec": 6.583
+            },
+            {
+              "text": "Bug",
+              "startSec": 6.641,
+              "endSec": 6.792
+            },
+            {
+              "text": "sistem",
+              "startSec": 6.838,
+              "endSec": 7.117
+            },
+            {
+              "text": "semesta",
+              "startSec": 7.163,
+              "endSec": 7.477
+            },
+            {
+              "text": "aktif",
+              "startSec": 7.558,
+              "endSec": 7.918
+            },
+            {
+              "text": "—",
+              "startSec": 7.988,
+              "endSec": 8.034
+            },
+            {
+              "text": "satu",
+              "startSec": 8.081,
+              "endSec": 8.371
+            },
+            {
+              "text": "gang",
+              "startSec": 8.44,
+              "endSec": 8.626
+            },
+            {
+              "text": "langsung",
+              "startSec": 8.673,
+              "endSec": 9.033
+            },
+            {
+              "text": "freeze!",
+              "startSec": 9.102,
+              "endSec": 9.706
+            }
+          ]
+        }
+      ],
+      "background": "neon_90_degree_left_angle_asphalt_frozen_ojol_shocked_bystanders",
+      "bgm": "bass_boosted_aura_hype",
+      "snowHud": {
+        "top_left": "BUG SISTEM SEMESTA · @ANDAIKANMISALNYA",
+        "top_right": "BELOK KIRI: 100% · AURA: +999K",
+        "aura_value": "+999999",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.2,
+          "label": "DEWA BELOK KIRI TERDETEKSI!",
+          "tone": "gold"
+        }
+      }
+    },
+    {
+      "scene_id": "s06_alphard_muter_muter",
+      "chapter": 3,
+      "duration_sec": 10.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "ESOK PAGINYA · @ANDAIKANMISALNYA",
+        "top_right": "ALPHARD MUTER 270°",
+        "aura_value": "+999999",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": false
+        }
+      },
+      "camera": {
+        "type": "wide_comedic_pan",
+        "zoom_from": 1.0,
+        "zoom_to": 1.15,
+        "pan_x": [
+          -40,
+          35
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.15
+      },
+      "environment_layers": {
+        "background": "ghibli_morning_street_outside_cramped_kontrakan_red_carpet",
+        "midground": "three_glossy_black_alphards_looping_right_three_times_tire_smoke_sirens",
+        "foreground": "glowing_270_loop_arrows_on_asphalt",
+        "lighting": "bright_sunny_vip_morning_glint"
+      },
+      "props": [
+        "black_alphard_convoy_3",
+        "looping_270_tire_marks",
+        "unrolling_red_carpet"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Besok paginya hidup lu berubah total. Lu dijemput iring-iringan Alphard pejabat — yang terpaksa muter kanan tiga kali dulu keliling bundaran cuma buat berhenti di depan kontrakan lu.",
+        "emotion_cue": "Kocak, narasi satir cepat",
+        "stability": 0.45,
+        "similarity_boost": 0.78,
+        "style": 0.45,
+        "speed": 1.05
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 3.2,
+          "text": "DIJEMPUT IRING-IRINGAN ALPHARD PEJABAT",
+          "highlight": [
+            "ALPHARD PEJABAT"
+          ]
+        },
+        {
+          "start_sec": 3.3,
+          "end_sec": 6.8,
+          "text": "TERPAKSA MUTER KANAN TIGA KALI DULU",
+          "highlight": [
+            "MUTER KANAN TIGA KALI"
+          ]
+        },
+        {
+          "start_sec": 6.9,
+          "end_sec": 9.6,
+          "text": "CUMA BUAT BERHENTI DI KONTRAKAN LU",
+          "highlight": [
+            "DI KONTRAKAN LU"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 1.2,
+          "cue": "tire_turn_loop",
+          "volume": 0.6
+        },
+        {
+          "at_sec": 7.0,
+          "cue": "red_carpet_whoosh",
+          "volume": 0.65
+        }
+      ],
+      "id": "s06_alphard_muter_muter",
+      "durationInFrames": 323,
+      "dialogues": [
+        {
+          "text": "Besok paginya hidup lu berubah total. Lu dijemput iring-iringan Alphard pejabat — yang terpaksa muter kanan tiga kali dulu keliling bundaran cuma buat berhenti di depan kontrakan lu.",
+          "tts_engine": "elevenlabs",
+          "rate": "+5%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.45,
+            "similarity_boost": 0.78,
+            "style": 0.45,
+            "speed": 1.05,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "tire_turn_loop",
+              "delayFrames": 32,
+              "volume": 0.6
+            },
+            {
+              "file": "red_carpet_whoosh",
+              "delayFrames": 206,
+              "volume": 0.65
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_belok_kiri/oneshot_belok_kiri_s06_alphard_muter_muter_line_01.mp3",
+          "audioVolume": 0.883,
+          "startFrame": 4,
+          "durationInFrames": 300,
+          "durationSec": 9.9,
+          "words": [
+            {
+              "text": "Besok",
+              "startSec": 0.0,
+              "endSec": 0.372
+            },
+            {
+              "text": "paginya",
+              "startSec": 0.406,
+              "endSec": 0.836
+            },
+            {
+              "text": "hidup",
+              "startSec": 0.882,
+              "endSec": 1.149
+            },
+            {
+              "text": "lu",
+              "startSec": 1.207,
+              "endSec": 1.289
+            },
+            {
+              "text": "berubah",
+              "startSec": 1.324,
+              "endSec": 1.649
+            },
+            {
+              "text": "total.",
+              "startSec": 1.707,
+              "endSec": 2.067
+            },
+            {
+              "text": "Lu",
+              "startSec": 2.125,
+              "endSec": 2.287
+            },
+            {
+              "text": "dijemput",
+              "startSec": 2.334,
+              "endSec": 2.786
+            },
+            {
+              "text": "iring-iringan",
+              "startSec": 2.844,
+              "endSec": 3.425
+            },
+            {
+              "text": "Alphard",
+              "startSec": 3.506,
+              "endSec": 3.913
+            },
+            {
+              "text": "pejabat",
+              "startSec": 3.947,
+              "endSec": 4.423
+            },
+            {
+              "text": "—",
+              "startSec": 4.458,
+              "endSec": 4.516
+            },
+            {
+              "text": "yang",
+              "startSec": 4.574,
+              "endSec": 4.737
+            },
+            {
+              "text": "terpaksa",
+              "startSec": 4.772,
+              "endSec": 5.178
+            },
+            {
+              "text": "muter",
+              "startSec": 5.224,
+              "endSec": 5.457
+            },
+            {
+              "text": "kanan",
+              "startSec": 5.515,
+              "endSec": 5.782
+            },
+            {
+              "text": "tiga",
+              "startSec": 5.851,
+              "endSec": 6.118
+            },
+            {
+              "text": "kali",
+              "startSec": 6.153,
+              "endSec": 6.385
+            },
+            {
+              "text": "dulu",
+              "startSec": 6.432,
+              "endSec": 6.653
+            },
+            {
+              "text": "keliling",
+              "startSec": 6.699,
+              "endSec": 7.059
+            },
+            {
+              "text": "bundaran",
+              "startSec": 7.105,
+              "endSec": 7.57
+            },
+            {
+              "text": "cuma",
+              "startSec": 7.628,
+              "endSec": 7.86
+            },
+            {
+              "text": "buat",
+              "startSec": 7.895,
+              "endSec": 8.115
+            },
+            {
+              "text": "berhenti",
+              "startSec": 8.162,
+              "endSec": 8.533
+            },
+            {
+              "text": "di",
+              "startSec": 8.58,
+              "endSec": 8.638
+            },
+            {
+              "text": "depan",
+              "startSec": 8.684,
+              "endSec": 8.951
+            },
+            {
+              "text": "kontrakan",
+              "startSec": 9.021,
+              "endSec": 9.485
+            },
+            {
+              "text": "lu.",
+              "startSec": 9.555,
+              "endSec": 9.845
+            }
+          ]
+        }
+      ],
+      "background": "three_glossy_black_alphards_looping_right_three_times_tire_smoke_sirens",
+      "bgm": "bass_boosted_aura_hype",
+      "snowHud": {
+        "top_left": "ESOK PAGINYA · @ANDAIKANMISALNYA",
+        "top_right": "ALPHARD MUTER 270°",
+        "aura_value": "+999999",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "scene_id": "s07_aura_farming_sepatu_soldout",
+      "chapter": 3,
+      "duration_sec": 11.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "AURA FARMING · @ANDAIKANMISALNYA",
+        "top_right": "AURA: ∞ (DEWA)",
+        "aura_value": "∞",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.0,
+          "label": "AURA!! · LEFT-TURN SOLD OUT!",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "snap_zoom_on_keyword",
+        "zoom_from": 1.0,
+        "zoom_to": 1.28,
+        "pan_x": [
+          -15,
+          15
+        ],
+        "pan_y": [
+          0,
+          -15
+        ],
+        "handheld_shake": 0.4
+      },
+      "environment_layers": {
+        "background": "ghibli_bundaran_hi_crossroads_giant_billboard_left_turn_shoes_sold_out_10m",
+        "midground": "crowd_holding_glowing_phones_floating_text_aura_kaki_gacor",
+        "foreground": "camera_flash_bursts_purple_gold_confetti",
+        "lighting": "vibrant_superstar_stage_sunlight_and_flash"
+      },
+      "props": [
+        "billboard_left_turn_edition_sold_out",
+        "crowd_phones_recording",
+        "floating_aura_scream_bubbles"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk",
+        "gesture": "casual_left_step_aura_farming",
+        "aura_foot": true,
+        "sunglasses": true,
+        "position": {
+          "x": 540,
+          "y": 1185,
+          "scale": 1.08,
+          "facing": "left"
+        }
+      },
+      "elevenlabs": {
+        "text": "Lu nggak perlu kerja lagi. Cuma disuruh berdiri di perempatan, terus belok kiri sekali — satu kota langsung teriak 'AURA!!' sambil rekam pakai hape. Merek sepatu edisi jalur kiri langsung sold out miliaran!",
+        "emotion_cue": "Hype brain rot, penuh penekanan",
+        "stability": 0.4,
+        "similarity_boost": 0.78,
+        "style": 0.52,
+        "speed": 1.06
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 3.4,
+          "text": "BERDIRI DI PEREMPATAN · BELOK KIRI SEKALI",
+          "highlight": [
+            "BELOK KIRI SEKALI"
+          ]
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 6.8,
+          "text": "SATU KOTA TERIAK AURA!! SAMBIL REKAM",
+          "highlight": [
+            "TERIAK AURA!!"
+          ]
+        },
+        {
+          "start_sec": 6.9,
+          "end_sec": 10.6,
+          "text": "SEPATU JALUR KIRI SOLD OUT MILIARAN!",
+          "highlight": [
+            "SOLD OUT MILIARAN!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 2.4,
+          "cue": "bass_drop_aura",
+          "volume": 0.85
+        },
+        {
+          "at_sec": 4.0,
+          "cue": "camera_flash_burst",
+          "volume": 0.7
+        },
+        {
+          "at_sec": 7.6,
+          "cue": "cash_ding",
+          "volume": 0.75
+        }
+      ],
+      "id": "s07_aura_farming_sepatu_soldout",
+      "durationInFrames": 380,
+      "dialogues": [
+        {
+          "text": "Lu nggak perlu kerja lagi. Cuma disuruh berdiri di perempatan, terus belok kiri sekali — satu kota langsung teriak 'AURA!!' sambil rekam pakai hape. Merek sepatu edisi jalur kiri langsung sold out miliaran!",
+          "tts_engine": "elevenlabs",
+          "rate": "+6%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.4,
+            "similarity_boost": 0.78,
+            "style": 0.52,
+            "speed": 1.06,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "bass_drop_aura",
+              "delayFrames": 68,
+              "volume": 0.85
+            },
+            {
+              "file": "camera_flash_burst",
+              "delayFrames": 116,
+              "volume": 0.7
+            },
+            {
+              "file": "cash_ding",
+              "delayFrames": 224,
+              "volume": 0.75
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_belok_kiri/oneshot_belok_kiri_s07_aura_farming_sepatu_soldout_line_01.mp3",
+          "audioVolume": 0.916,
+          "startFrame": 4,
+          "durationInFrames": 357,
+          "durationSec": 11.807,
+          "words": [
+            {
+              "text": "Lu",
+              "startSec": 0.0,
+              "endSec": 0.139
+            },
+            {
+              "text": "nggak",
+              "startSec": 0.174,
+              "endSec": 0.36
+            },
+            {
+              "text": "perlu",
+              "startSec": 0.383,
+              "endSec": 0.604
+            },
+            {
+              "text": "kerja",
+              "startSec": 0.639,
+              "endSec": 0.929
+            },
+            {
+              "text": "lagi.",
+              "startSec": 0.987,
+              "endSec": 1.347
+            },
+            {
+              "text": "Cuma",
+              "startSec": 1.37,
+              "endSec": 1.614
+            },
+            {
+              "text": "disuruh",
+              "startSec": 1.649,
+              "endSec": 1.95
+            },
+            {
+              "text": "berdiri",
+              "startSec": 1.974,
+              "endSec": 2.322
+            },
+            {
+              "text": "di",
+              "startSec": 2.357,
+              "endSec": 2.415
+            },
+            {
+              "text": "perempatan,",
+              "startSec": 2.473,
+              "endSec": 3.1
+            },
+            {
+              "text": "terus",
+              "startSec": 3.17,
+              "endSec": 3.367
+            },
+            {
+              "text": "belok",
+              "startSec": 3.425,
+              "endSec": 3.669
+            },
+            {
+              "text": "kiri",
+              "startSec": 3.704,
+              "endSec": 3.889
+            },
+            {
+              "text": "sekali",
+              "startSec": 3.936,
+              "endSec": 4.342
+            },
+            {
+              "text": "—",
+              "startSec": 4.365,
+              "endSec": 4.412
+            },
+            {
+              "text": "satu",
+              "startSec": 4.458,
+              "endSec": 4.69
+            },
+            {
+              "text": "kota",
+              "startSec": 4.725,
+              "endSec": 4.923
+            },
+            {
+              "text": "langsung",
+              "startSec": 4.969,
+              "endSec": 5.283
+            },
+            {
+              "text": "teriak",
+              "startSec": 5.317,
+              "endSec": 5.642
+            },
+            {
+              "text": "'AURA!!'",
+              "startSec": 5.689,
+              "endSec": 6.56
+            },
+            {
+              "text": "sambil",
+              "startSec": 6.618,
+              "endSec": 6.943
+            },
+            {
+              "text": "rekam",
+              "startSec": 7.012,
+              "endSec": 7.256
+            },
+            {
+              "text": "pakai",
+              "startSec": 7.303,
+              "endSec": 7.558
+            },
+            {
+              "text": "hape.",
+              "startSec": 7.605,
+              "endSec": 7.999
+            },
+            {
+              "text": "Merek",
+              "startSec": 8.092,
+              "endSec": 8.382
+            },
+            {
+              "text": "sepatu",
+              "startSec": 8.429,
+              "endSec": 8.754
+            },
+            {
+              "text": "edisi",
+              "startSec": 8.812,
+              "endSec": 9.114
+            },
+            {
+              "text": "jalur",
+              "startSec": 9.183,
+              "endSec": 9.439
+            },
+            {
+              "text": "kiri",
+              "startSec": 9.497,
+              "endSec": 9.764
+            },
+            {
+              "text": "langsung",
+              "startSec": 9.857,
+              "endSec": 10.333
+            },
+            {
+              "text": "sold",
+              "startSec": 10.391,
+              "endSec": 10.658
+            },
+            {
+              "text": "out",
+              "startSec": 10.739,
+              "endSec": 10.913
+            },
+            {
+              "text": "miliaran!",
+              "startSec": 10.983,
+              "endSec": 11.749
+            }
+          ]
+        }
+      ],
+      "background": "crowd_holding_glowing_phones_floating_text_aura_kaki_gacor",
+      "bgm": "bass_boosted_aura_hype",
+      "snowHud": {
+        "top_left": "AURA FARMING · @ANDAIKANMISALNYA",
+        "top_right": "AURA: ∞ (DEWA)",
+        "aura_value": "∞",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.0,
+          "label": "AURA!! · LEFT-TURN SOLD OUT!",
+          "tone": "gold"
+        }
+      }
+    },
+    {
+      "scene_id": "s08_twist_kanan_terkunci_muter_benua",
+      "chapter": 4,
+      "duration_sec": 10.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "TWIST RECEH · @ANDAIKANMISALNYA",
+        "top_right": "BELOK KANAN: 0% · LOCKED",
+        "aura_value": "+999999",
+        "left_turn_pct": 100,
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 5.5,
+          "label": "MUTER SATU BENUA!",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "bounce_then_globe_zoom_out",
+        "zoom_from": 1.15,
+        "zoom_to": 1.0,
+        "pan_x": [
+          20,
+          -20
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.25
+      },
+      "environment_layers": {
+        "background": "ghibli_luxury_house_gate_on_right_zoom_out_to_world_map_left_loop",
+        "midground": "red_invisible_barrier_right_locked_purple_path_circling_entire_continent",
+        "foreground": "spinning_compass_confusion_lines",
+        "lighting": "bright_comedy_daylight_red_lock_accent"
+      },
+      "props": [
+        "red_barrier_right_locked",
+        "world_map_purple_left_orbit_line",
+        "luxury_home_gate_right"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "shock",
+        "gesture": "bounce_off_right_barrier_confused",
+        "aura_foot": true,
+        "sunglasses": true,
+        "position": {
+          "x": 460,
+          "y": 1190,
+          "scale": 1.02,
+          "facing": "right"
+        }
+      },
+      "elevenlabs": {
+        "text": "Tapi masalah baru muncul: kaki lu sekarang kekunci permanen, nggak bisa belok kanan lagi! Mau pulang ke rumah yang posisinya di kanan, lu malah terpaksa belok kiri terus sampai muter satu benua!",
+        "emotion_cue": "Plot twist komedi menohok",
+        "stability": 0.44,
+        "similarity_boost": 0.78,
+        "style": 0.46,
+        "speed": 1.05
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 3.8,
+          "text": "KAKI KEKUNCI · NGGAK BISA BELOK KANAN!",
+          "highlight": [
+            "NGGAK BISA BELOK KANAN!"
+          ]
+        },
+        {
+          "start_sec": 3.9,
+          "end_sec": 6.8,
+          "text": "RUMAH DI KANAN · MALAH BELOK KIRI TERUS",
+          "highlight": [
+            "BELOK KIRI TERUS"
+          ]
+        },
+        {
+          "start_sec": 6.9,
+          "end_sec": 9.6,
+          "text": "SAMPAI MUTER SATU BENUA!",
+          "highlight": [
+            "MUTER SATU BENUA!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.1,
+          "cue": "record_scratch",
+          "volume": 0.75
+        },
+        {
+          "at_sec": 2.4,
+          "cue": "boing_barrier",
+          "volume": 0.7
+        },
+        {
+          "at_sec": 6.6,
+          "cue": "whoosh_globe",
+          "volume": 0.75
+        }
+      ],
+      "id": "s08_twist_kanan_terkunci_muter_benua",
+      "durationInFrames": 359,
+      "dialogues": [
+        {
+          "text": "Tapi masalah baru muncul: kaki lu sekarang kekunci permanen, nggak bisa belok kanan lagi! Mau pulang ke rumah yang posisinya di kanan, lu malah terpaksa belok kiri terus sampai muter satu benua!",
+          "tts_engine": "elevenlabs",
+          "rate": "+5%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.44,
+            "similarity_boost": 0.78,
+            "style": 0.46,
+            "speed": 1.05,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "record_scratch",
+              "delayFrames": 0,
+              "volume": 0.75
+            },
+            {
+              "file": "boing_barrier",
+              "delayFrames": 68,
+              "volume": 0.7
+            },
+            {
+              "file": "whoosh_globe",
+              "delayFrames": 194,
+              "volume": 0.75
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_belok_kiri/oneshot_belok_kiri_s08_twist_kanan_terkunci_muter_benua_line_01.mp3",
+          "audioVolume": 0.885,
+          "startFrame": 4,
+          "durationInFrames": 336,
+          "durationSec": 11.128,
+          "words": [
+            {
+              "text": "Tapi",
+              "startSec": 0.0,
+              "endSec": 0.302
+            },
+            {
+              "text": "masalah",
+              "startSec": 0.36,
+              "endSec": 0.778
+            },
+            {
+              "text": "baru",
+              "startSec": 0.848,
+              "endSec": 1.149
+            },
+            {
+              "text": "muncul:",
+              "startSec": 1.207,
+              "endSec": 1.707
+            },
+            {
+              "text": "kaki",
+              "startSec": 1.753,
+              "endSec": 2.067
+            },
+            {
+              "text": "lu",
+              "startSec": 2.125,
+              "endSec": 2.241
+            },
+            {
+              "text": "sekarang",
+              "startSec": 2.287,
+              "endSec": 2.659
+            },
+            {
+              "text": "kekunci",
+              "startSec": 2.694,
+              "endSec": 3.065
+            },
+            {
+              "text": "permanen,",
+              "startSec": 3.111,
+              "endSec": 3.634
+            },
+            {
+              "text": "nggak",
+              "startSec": 3.669,
+              "endSec": 3.866
+            },
+            {
+              "text": "bisa",
+              "startSec": 3.901,
+              "endSec": 4.098
+            },
+            {
+              "text": "belok",
+              "startSec": 4.145,
+              "endSec": 4.412
+            },
+            {
+              "text": "kanan",
+              "startSec": 4.435,
+              "endSec": 4.714
+            },
+            {
+              "text": "lagi!",
+              "startSec": 4.772,
+              "endSec": 5.201
+            },
+            {
+              "text": "Mau",
+              "startSec": 5.248,
+              "endSec": 5.468
+            },
+            {
+              "text": "pulang",
+              "startSec": 5.503,
+              "endSec": 5.77
+            },
+            {
+              "text": "ke",
+              "startSec": 5.805,
+              "endSec": 5.863
+            },
+            {
+              "text": "rumah",
+              "startSec": 5.898,
+              "endSec": 6.165
+            },
+            {
+              "text": "yang",
+              "startSec": 6.235,
+              "endSec": 6.351
+            },
+            {
+              "text": "posisinya",
+              "startSec": 6.397,
+              "endSec": 6.908
+            },
+            {
+              "text": "di",
+              "startSec": 6.954,
+              "endSec": 7.036
+            },
+            {
+              "text": "kanan,",
+              "startSec": 7.082,
+              "endSec": 7.5
+            },
+            {
+              "text": "lu",
+              "startSec": 7.616,
+              "endSec": 7.732
+            },
+            {
+              "text": "malah",
+              "startSec": 7.79,
+              "endSec": 7.988
+            },
+            {
+              "text": "terpaksa",
+              "startSec": 8.022,
+              "endSec": 8.429
+            },
+            {
+              "text": "belok",
+              "startSec": 8.475,
+              "endSec": 8.742
+            },
+            {
+              "text": "kiri",
+              "startSec": 8.766,
+              "endSec": 9.056
+            },
+            {
+              "text": "terus",
+              "startSec": 9.137,
+              "endSec": 9.358
+            },
+            {
+              "text": "sampai",
+              "startSec": 9.381,
+              "endSec": 9.729
+            },
+            {
+              "text": "muter",
+              "startSec": 9.776,
+              "endSec": 10.124
+            },
+            {
+              "text": "satu",
+              "startSec": 10.205,
+              "endSec": 10.484
+            },
+            {
+              "text": "benua!",
+              "startSec": 10.542,
+              "endSec": 11.053
+            }
+          ]
+        }
+      ],
+      "background": "red_invisible_barrier_right_locked_purple_path_circling_entire_continent",
+      "bgm": "comedy_drop_to_warm_outro",
+      "snowHud": {
+        "top_left": "TWIST RECEH · @ANDAIKANMISALNYA",
+        "top_right": "BELOK KANAN: 0% · LOCKED",
+        "aura_value": "+999999",
+        "left_turn_pct": 100,
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 5.5,
+          "label": "MUTER SATU BENUA!",
+          "tone": "danger"
+        }
+      }
+    },
+    {
+      "scene_id": "s09_outro_cta_jalur_kiri",
+      "chapter": 4,
+      "duration_sec": 9.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "@ANDAIKANMISALNYA",
+        "top_right": "DEWA JALUR KIRI",
+        "aura_value": "∞",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.0,
+          "label": "POTONG JALUR KE MANA?",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "steady_pull_out",
+        "zoom_from": 1.1,
+        "zoom_to": 1.0,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.05
+      },
+      "environment_layers": {
+        "background": "ghibli_golden_sunset_hill_glowing_left_turn_arrow_sign",
+        "midground": "warm_breeze_grass_purple_gold_foot_sparkle",
+        "foreground": "drifting_golden_leaves_soft_blur",
+        "lighting": "warm_golden_hour_ghibli_with_purple_gold_aura"
+      },
+      "props": [
+        "glowing_left_arrow_sign",
+        "subtle_purple_foot_sparkles"
+      ],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk",
+        "gesture": "lower_sunglasses_point_camera",
+        "aura_foot": true,
+        "sunglasses": true,
+        "position": {
+          "x": 540,
+          "y": 1185,
+          "scale": 1.06,
+          "facing": "front"
+        }
+      },
+      "elevenlabs": {
+        "text": "Dari makan mi kuah sisa jadi dewa yang nyasar muter dunia. Kalau lu tiba-tiba bisa belok kiri, tempat pertama yang bakal lu potong jalurnya ke mana? Komen!",
+        "emotion_cue": "Santai asyik, mancing komen",
+        "stability": 0.46,
+        "similarity_boost": 0.8,
+        "style": 0.44,
+        "speed": 1.04
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 3.0,
+          "text": "DARI MI KUAH SISA JADI DEWA NYASAR",
+          "highlight": [
+            "DEWA NYASAR"
+          ]
+        },
+        {
+          "start_sec": 3.1,
+          "end_sec": 6.4,
+          "text": "KALAU BISA BELOK KIRI · POTONG JALUR KE MANA?",
+          "highlight": [
+            "BELOK KIRI"
+          ]
+        },
+        {
+          "start_sec": 6.5,
+          "end_sec": 8.7,
+          "text": "TULIS DI KOMENTAR!",
+          "highlight": [
+            "KOMENTAR!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 3.0,
+          "cue": "pop",
+          "volume": 0.65
+        },
+        {
+          "at_sec": 8.0,
+          "cue": "bass_outro_clean",
+          "volume": 0.7
+        }
+      ],
+      "id": "s09_outro_cta_jalur_kiri",
+      "durationInFrames": 289,
+      "dialogues": [
+        {
+          "text": "Dari makan mi kuah sisa jadi dewa yang nyasar muter dunia. Kalau lu tiba-tiba bisa belok kiri, tempat pertama yang bakal lu potong jalurnya ke mana? Komen!",
+          "tts_engine": "elevenlabs",
+          "rate": "+4%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.46,
+            "similarity_boost": 0.8,
+            "style": 0.44,
+            "speed": 1.04,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "pop",
+              "delayFrames": 86,
+              "volume": 0.65
+            },
+            {
+              "file": "bass_outro_clean",
+              "delayFrames": 236,
+              "volume": 0.7
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_belok_kiri/oneshot_belok_kiri_s09_outro_cta_jalur_kiri_line_01.mp3",
+          "audioVolume": 0.946,
+          "startFrame": 4,
+          "durationInFrames": 271,
+          "durationSec": 8.934,
+          "words": [
+            {
+              "text": "Dari",
+              "startSec": 0.0,
+              "endSec": 0.279
+            },
+            {
+              "text": "makan",
+              "startSec": 0.337,
+              "endSec": 0.569
+            },
+            {
+              "text": "mi",
+              "startSec": 0.615,
+              "endSec": 0.685
+            },
+            {
+              "text": "kuah",
+              "startSec": 0.72,
+              "endSec": 0.929
+            },
+            {
+              "text": "sisa",
+              "startSec": 0.975,
+              "endSec": 1.242
+            },
+            {
+              "text": "jadi",
+              "startSec": 1.312,
+              "endSec": 1.521
+            },
+            {
+              "text": "dewa",
+              "startSec": 1.579,
+              "endSec": 1.811
+            },
+            {
+              "text": "yang",
+              "startSec": 1.858,
+              "endSec": 1.974
+            },
+            {
+              "text": "nyasar",
+              "startSec": 2.009,
+              "endSec": 2.403
+            },
+            {
+              "text": "muter",
+              "startSec": 2.45,
+              "endSec": 2.694
+            },
+            {
+              "text": "dunia.",
+              "startSec": 2.752,
+              "endSec": 3.111
+            },
+            {
+              "text": "Kalau",
+              "startSec": 3.146,
+              "endSec": 3.413
+            },
+            {
+              "text": "lu",
+              "startSec": 3.46,
+              "endSec": 3.553
+            },
+            {
+              "text": "tiba-tiba",
+              "startSec": 3.599,
+              "endSec": 4.005
+            },
+            {
+              "text": "bisa",
+              "startSec": 4.052,
+              "endSec": 4.261
+            },
+            {
+              "text": "belok",
+              "startSec": 4.307,
+              "endSec": 4.598
+            },
+            {
+              "text": "kiri,",
+              "startSec": 4.632,
+              "endSec": 4.957
+            },
+            {
+              "text": "tempat",
+              "startSec": 5.004,
+              "endSec": 5.283
+            },
+            {
+              "text": "pertama",
+              "startSec": 5.329,
+              "endSec": 5.666
+            },
+            {
+              "text": "yang",
+              "startSec": 5.7,
+              "endSec": 5.817
+            },
+            {
+              "text": "bakal",
+              "startSec": 5.851,
+              "endSec": 6.118
+            },
+            {
+              "text": "lu",
+              "startSec": 6.153,
+              "endSec": 6.246
+            },
+            {
+              "text": "potong",
+              "startSec": 6.293,
+              "endSec": 6.687
+            },
+            {
+              "text": "jalurnya",
+              "startSec": 6.757,
+              "endSec": 7.303
+            },
+            {
+              "text": "ke",
+              "startSec": 7.361,
+              "endSec": 7.454
+            },
+            {
+              "text": "mana?",
+              "startSec": 7.512,
+              "endSec": 7.872
+            },
+            {
+              "text": "Komen!",
+              "startSec": 7.906,
+              "endSec": 8.87
+            }
+          ]
+        }
+      ],
+      "background": "warm_breeze_grass_purple_gold_foot_sparkle",
+      "bgm": "comedy_drop_to_warm_outro",
+      "snowHud": {
+        "top_left": "@ANDAIKANMISALNYA",
+        "top_right": "DEWA JALUR KIRI",
+        "aura_value": "∞",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.0,
+          "label": "POTONG JALUR KE MANA?",
+          "tone": "gold"
+        }
+      }
+    }
+  ],
+  "story_id": "oneshot_belok_kiri",
+  "title": "Dewa Belok Kiri! Dunia Cuma Bisa Belok Kanan",
+  "brand_handle": "@ANDAIKANMISALNYA",
+  "format": "one-shot",
+  "visual_style": "A8_ghibli_brainrot",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "total_duration_sec": 84.0,
+  "transition_gap_sec": 0.3,
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "title": "Hook & Dunia Right-Only",
+      "start_sec": 0.0,
+      "end_sec": 16.0,
+      "bgm_mood": "ghibli_quirky_to_phonk_pulse"
+    },
+    {
+      "chapter_id": 2,
+      "title": "Titik Terendah & Gang Buntu",
+      "start_sec": 16.0,
+      "end_sec": 34.0,
+      "bgm_mood": "comic_sad_to_tension_riser"
+    },
+    {
+      "chapter_id": 3,
+      "title": "Klimaks Kaki Gacor & Aura Farming",
+      "start_sec": 34.0,
+      "end_sec": 65.0,
+      "bgm_mood": "bass_boosted_aura_hype"
+    },
+    {
+      "chapter_id": 4,
+      "title": "Twist Receh & CTA",
+      "start_sec": 65.0,
+      "end_sec": 84.0,
+      "bgm_mood": "comedy_drop_to_warm_outro"
+    }
+  ]
+}

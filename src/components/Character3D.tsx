@@ -18,6 +18,27 @@ interface Character3DProps {
   frozen?: boolean;
   freezeFrame?: number;
   hideGroundShadow?: boolean;
+  auraFoot?: boolean;
+  sunglasses?: boolean;
+}
+
+function renderLeftFootAura(frame: number, x: number, y: number) {
+  const pulse = 0.85 + 0.2 * Math.sin(frame * 0.45);
+  return (
+    <g transform={`translate(${x}, ${y}) scale(${pulse})`}>
+      <ellipse cx="0" cy="0" rx="54" ry="20" fill="rgba(168, 85, 247, 0.35)" stroke="#FACC15" strokeWidth="2.5" />
+      <path
+        d="M -38 4 Q -46 -32 -18 -54 Q -4 -30 4 -62 Q 22 -32 38 -42 Q 46 -12 34 8 Z"
+        fill="rgba(168, 85, 247, 0.65)"
+        stroke="#C084FC"
+        strokeWidth="2.5"
+      />
+      <path
+        d="M -22 6 Q -24 -18 -8 -34 Q 2 -14 14 -36 Q 24 -14 20 8 Z"
+        fill="rgba(250, 204, 21, 0.82)"
+      />
+    </g>
+  );
 }
 
 const parseHexRgb = (hex: string): [number, number, number] => {
@@ -159,6 +180,18 @@ const computePoseKinematics = (
   } else if (p === 'warmup_stretch_point') {
     leftLegRot = 9;
     rightLegRot = -9;
+  } else if (p === 'turn_head_glowing_left_foot') {
+    leftLegRot = 12;
+    rightLegRot = -4;
+  } else if (p === 'lean_left_90deg_kick_aura_sunglasses_drop') {
+    leftLegRot = 62;
+    rightLegRot = -18;
+  } else if (p === 'casual_left_step_aura_farming') {
+    leftLegRot = 26 + Math.sin(frame * 0.14) * 5;
+    rightLegRot = -14;
+  } else if (p === 'bounce_off_right_barrier_confused') {
+    leftLegRot = -18;
+    rightLegRot = 20;
   } else if (p === 'squat_ready_then_jump_high') {
     if (isJumpAirborne) {
       leftLegRot = 18 * jumpAirProgress;
@@ -596,6 +629,43 @@ const computePoseKinematics = (
     leftForearmRot = -108;
     rightArmRot = -84 + Math.sin(frame * 0.16) * 3;
     rightForearmRot = -12;
+  } else if (p === 'turn_head_glowing_left_foot') {
+    leftArmRot = 18;
+    leftForearmRot = -24;
+    rightArmRot = -22;
+    rightForearmRot = 26;
+  } else if (p === 'open_empty_wallet_receipt_falls') {
+    leftArmRot = 42;
+    leftForearmRot = -76;
+    rightArmRot = -42;
+    rightForearmRot = 76;
+  } else if (p === 'cornered_glance_right_left') {
+    const panicShake = Math.sin(frame * 0.85) * 4;
+    leftArmRot = 54 + panicShake;
+    leftForearmRot = -96;
+    rightArmRot = -54 - panicShake;
+    rightForearmRot = 96;
+  } else if (p === 'lean_left_90deg_kick_aura_sunglasses_drop') {
+    leftArmRot = 74;
+    leftForearmRot = -28;
+    rightArmRot = -106;
+    rightForearmRot = -16;
+  } else if (p === 'casual_left_step_aura_farming') {
+    leftArmRot = 16;
+    leftForearmRot = -46;
+    rightArmRot = -22;
+    rightForearmRot = 58;
+  } else if (p === 'bounce_off_right_barrier_confused') {
+    const recoil = Math.sin(frame * 0.45) * 6;
+    leftArmRot = 48 + recoil;
+    leftForearmRot = -72;
+    rightArmRot = -98 - recoil;
+    rightForearmRot = -24;
+  } else if (p === 'lower_sunglasses_point_camera') {
+    leftArmRot = 80;
+    leftForearmRot = -126;
+    rightArmRot = -84 + Math.sin(frame * 0.16) * 3;
+    rightForearmRot = -12;
   }
 
   const bedTilt = p === 'wake_shock_bed' ? interpolate(wakeSpring, [0, 1], [-72, 2]) : 0;
@@ -654,6 +724,18 @@ const computePoseKinematics = (
       ? 14.0
       : p === 'point_camera_hold_back_comedy'
       ? 4.5
+      : p === 'turn_head_glowing_left_foot' || p === 'casual_left_step_aura_farming'
+      ? -4.5
+      : p === 'open_empty_wallet_receipt_falls'
+      ? 6.5
+      : p === 'cornered_glance_right_left'
+      ? 4.0 + Math.sin(frame * 0.4) * 2.0
+      : p === 'lean_left_90deg_kick_aura_sunglasses_drop'
+      ? -20.0
+      : p === 'bounce_off_right_barrier_confused'
+      ? -12.0 + Math.sin(frame * 0.35) * 3.0
+      : p === 'lower_sunglasses_point_camera'
+      ? 3.0
       : bedTilt + Math.sin(frame * 0.05) * 1.0;
 
   return {
@@ -690,6 +772,8 @@ export const Character3D: React.FC<Character3DProps> = ({
   frozen = false,
   freezeFrame = 0,
   hideGroundShadow = false,
+  auraFoot = false,
+  sunglasses = false,
 }) => {
   const rawFrame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -951,8 +1035,16 @@ export const Character3D: React.FC<Character3DProps> = ({
   const scale = (actor.scale ?? 1) * entranceScale;
 
   // Secondary motion: head tilt, hair bounce, drawstring sway, look sweep
-  const lookAroundSweep = pose === 'look_around' ? Math.sin(effectiveTalkFrame * 0.14) : 0;
-  const effectiveLookX = pose === 'look_around' ? lookAroundSweep * 0.85 : actor.lookX ?? 0;
+  const lookAroundSweep =
+    pose === 'look_around'
+      ? Math.sin(effectiveTalkFrame * 0.14)
+      : pose === 'cornered_glance_right_left'
+      ? Math.sin(effectiveTalkFrame * 0.24)
+      : 0;
+  const effectiveLookX =
+    pose === 'look_around' || pose === 'cornered_glance_right_left'
+      ? lookAroundSweep * 0.9
+      : actor.lookX ?? 0;
   const effectiveLookY = actor.lookY ?? 0;
 
   const headTilt =
@@ -994,6 +1086,26 @@ export const Character3D: React.FC<Character3DProps> = ({
   // Gaze tracking
   const gx = effectiveLookX * 5.6;
   const gy = effectiveLookY * 3.8;
+
+  const showSunglasses =
+    Boolean(sunglasses) ||
+    pose === 'chill_sunglasses_coffee_cheers' ||
+    pose === 'lower_sunglasses_point_camera';
+  const sunglassesDropProg =
+    pose === 'lean_left_90deg_kick_aura_sunglasses_drop'
+      ? spring({
+          frame: Math.max(0, frame - Math.round(fps * 0.85)),
+          fps,
+          config: { damping: 12, stiffness: 210 },
+        })
+      : 1;
+  const sunglassesOffsetY =
+    pose === 'lower_sunglasses_point_camera'
+      ? 11
+      : pose === 'lean_left_90deg_kick_aura_sunglasses_drop'
+      ? interpolate(sunglassesDropProg, [0, 1], [-58, 0])
+      : 0;
+  const sunglassesTilt = pose === 'lower_sunglasses_point_camera' ? -6 : 0;
 
   // Smoothly interpolated kinematics between prevPose -> pose
   const targetKin = computePoseKinematics(
@@ -1226,7 +1338,7 @@ export const Character3D: React.FC<Character3DProps> = ({
           </g>
         )}
 
-        {hasGlasses && pose !== 'chill_sunglasses_coffee_cheers' && (
+        {hasGlasses && !showSunglasses && (
           <g stroke="#1E293B" strokeWidth="4.2" fill="rgba(224,242,254,0.22)">
             <rect x="-50" y="-25" width="42" height="32" rx="10" />
             <rect x="8" y="-25" width="42" height="32" rx="10" />
@@ -1237,8 +1349,8 @@ export const Character3D: React.FC<Character3DProps> = ({
           </g>
         )}
 
-        {pose === 'chill_sunglasses_coffee_cheers' && (
-          <g>
+        {showSunglasses && (
+          <g transform={`translate(0, ${sunglassesOffsetY}) rotate(${sunglassesTilt})`}>
             <rect x="-52" y="-26" width="45" height="30" rx="9" fill="#0F172A" stroke="#1E293B" strokeWidth="4" />
             <rect x="7" y="-26" width="45" height="30" rx="9" fill="#0F172A" stroke="#1E293B" strokeWidth="4" />
             <line x1="-7" y1="-12" x2="7" y2="-12" stroke="#0F172A" strokeWidth="5" />
@@ -1706,6 +1818,7 @@ export const Character3D: React.FC<Character3DProps> = ({
                 )}
               </>
             )}
+            {auraFoot && renderLeftFootAura(frame, -2, 184)}
           </g>
 
           <g transform={`translate(34, 152) rotate(${rightLegRot}) scale(1, ${frontLegScaleY})`}>
@@ -2609,10 +2722,24 @@ export const Character3D: React.FC<Character3DProps> = ({
 
                 {(pose === 'point_camera' ||
                   pose === 'warmup_stretch_point' ||
-                  pose === 'point_camera_hold_back_comedy') && (
+                  pose === 'point_camera_hold_back_comedy' ||
+                  pose === 'lower_sunglasses_point_camera') && (
                   <g transform={`translate(-4, 78) rotate(${-rightArmRot - rightForearmRot})`}>
                     <circle cx="0" cy="0" r="16" fill={`url(#${gSkin})`} stroke={resolvedSkinShadow} strokeWidth="2.5" />
                     <circle cx="0" cy="0" r="7" fill={resolvedSkinLight} />
+                  </g>
+                )}
+
+                {pose === 'open_empty_wallet_receipt_falls' && (
+                  <g transform={`translate(-34, 68) rotate(${-rightArmRot - rightForearmRot})`}>
+                    <path d="M -32 -14 L 0 -6 L 32 -14 L 30 16 L 0 22 L -30 16 Z" fill="#451A03" stroke="#1E293B" strokeWidth="2.5" />
+                    <path d="M -28 -8 L 0 -1 L 28 -8" stroke="#78350F" strokeWidth="2.5" fill="none" />
+                    <g transform={`translate(4, ${18 + ((frame * 1.8) % 68)}) rotate(${Math.sin(frame * 0.25) * 14})`}>
+                      <rect x="-12" y="0" width="24" height="58" rx="2" fill="#FFFBEB" stroke="#CBD5E1" strokeWidth="1.5" />
+                      <line x1="-7" y1="12" x2="7" y2="12" stroke="#94A3B8" strokeWidth="2" />
+                      <line x1="-7" y1="22" x2="5" y2="22" stroke="#94A3B8" strokeWidth="2" />
+                      <line x1="-7" y1="32" x2="7" y2="32" stroke="#94A3B8" strokeWidth="2" />
+                    </g>
                   </g>
                 )}
 
@@ -2867,8 +2994,14 @@ export const Character3D: React.FC<Character3DProps> = ({
         ? -74 + Math.sin(frame * 0.14) * 5
         : pose === 'hold_lower_back_wince'
         ? 34
-        : pose === 'point_camera_hold_back_comedy'
+        : pose === 'point_camera_hold_back_comedy' || pose === 'lower_sunglasses_point_camera'
         ? -84
+        : pose === 'lean_left_90deg_kick_aura_sunglasses_drop'
+        ? 68
+        : pose === 'casual_left_step_aura_farming'
+        ? -18
+        : pose === 'bounce_off_right_barrier_confused'
+        ? -96
         : 4;
 
     const sideForearmRot =
@@ -2944,8 +3077,15 @@ export const Character3D: React.FC<Character3DProps> = ({
         ? beatProgress >= 0.48
           ? -12
           : -48
-        : pose === 'warmup_stretch_point' || pose === 'point_camera_hold_back_comedy'
+        : pose === 'warmup_stretch_point' ||
+          pose === 'point_camera_hold_back_comedy' ||
+          pose === 'lower_sunglasses_point_camera'
         ? -12
+        : pose === 'lean_left_90deg_kick_aura_sunglasses_drop' ||
+          pose === 'bounce_off_right_barrier_confused'
+        ? -24
+        : pose === 'casual_left_step_aura_farming'
+        ? -48
         : pose === 'squat_ready_then_jump_high'
         ? isJumpAirborne
           ? -14
@@ -3143,6 +3283,7 @@ export const Character3D: React.FC<Character3DProps> = ({
                   <rect x="-24" y={pose === 'ride_bike' ? 138 : 194} width="70" height="5" rx="2" fill="#1F2937" />
                 </>
               )}
+              {auraFoot && renderLeftFootAura(frame, 12, 184)}
             </g>
           </>
         )}
@@ -3273,14 +3414,14 @@ export const Character3D: React.FC<Character3DProps> = ({
               </g>
             )}
             {/* Side Profile Reading Glasses */}
-            {hasGlasses && pose !== 'chill_sunglasses_coffee_cheers' && (
+            {hasGlasses && !showSunglasses && (
               <g stroke="#1E293B" strokeWidth="3.8" fill="rgba(224,242,254,0.22)">
                 <rect x="20" y="-23" width="22" height="26" rx="7" />
                 <line x1="-6" y1="-8" x2="20" y2="-10" />
               </g>
             )}
-            {pose === 'chill_sunglasses_coffee_cheers' && (
-              <g>
+            {showSunglasses && (
+              <g transform={`translate(0, ${sunglassesOffsetY}) rotate(${sunglassesTilt})`}>
                 <rect x="18" y="-24" width="25" height="26" rx="7" fill="#0F172A" stroke="#1E293B" strokeWidth="3.5" />
                 <line x1="-6" y1="-10" x2="18" y2="-12" stroke="#0F172A" strokeWidth="5" strokeLinecap="round" />
                 <line x1="23" y1="-18" x2="34" y2="-4" stroke="#FFFFFF" strokeWidth="3" opacity="0.72" strokeLinecap="round" />

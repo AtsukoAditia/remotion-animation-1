@@ -50,6 +50,8 @@ export interface AditReusableRigProps {
   freezeFrame?: number;
   rimColor?: string;
   showGroundShadow?: boolean;
+  auraFoot?: boolean;
+  sunglasses?: boolean;
 }
 
 function parseHex(hex: string): [number, number, number] {
@@ -137,6 +139,8 @@ export const AditReusableRig: React.FC<AditReusableRigProps> = ({
   freezeFrame = 0,
   rimColor,
   showGroundShadow = true,
+  auraFoot = false,
+  sunglasses = false,
 }) => {
   const baseAppearance = appearance ?? characters[characterId] ?? characters.mc_adit;
   const isSunset = lightingPreset === 'sunset_rim';
@@ -166,6 +170,8 @@ export const AditReusableRig: React.FC<AditReusableRigProps> = ({
         frozen={frozen}
         freezeFrame={freezeFrame}
         hideGroundShadow={!showGroundShadow}
+        auraFoot={auraFoot}
+        sunglasses={sunglasses}
       />
     );
   }
@@ -269,6 +275,8 @@ export const AditReusableRig: React.FC<AditReusableRigProps> = ({
           frozen={frozen}
           freezeFrame={freezeFrame}
           hideGroundShadow={true}
+          auraFoot={auraFoot}
+          sunglasses={sunglasses}
         />
       </g>
     </g>

@@ -105,7 +105,14 @@ export type CharacterPose =
   | 'squat_ready_then_jump_high'
   | 'chill_sunglasses_coffee_cheers'
   | 'hold_lower_back_wince'
-  | 'point_camera_hold_back_comedy';
+  | 'point_camera_hold_back_comedy'
+  | 'turn_head_glowing_left_foot'
+  | 'open_empty_wallet_receipt_falls'
+  | 'cornered_glance_right_left'
+  | 'lean_left_90deg_kick_aura_sunglasses_drop'
+  | 'casual_left_step_aura_farming'
+  | 'bounce_off_right_barrier_confused'
+  | 'lower_sunglasses_point_camera';
 
 export type CharacterOutfit =
   | 'sleepwear'
@@ -291,6 +298,8 @@ export interface SnowHudSpec {
   top_right: string;
   status_level: 'normal' | 'warning' | 'danger' | 'gold';
   temp_c?: number;
+  aura_value?: string;
+  left_turn_pct?: number;
   floating_card?: SnowFloatingCardSpec;
 }
 
@@ -329,6 +338,8 @@ export interface SnowCharacterSpec {
   art_style?: CharacterArtStyle;
   emotion?: string;
   gesture?: CharacterPose | string;
+  aura_foot?: boolean;
+  sunglasses?: boolean;
   position?: {
     x: number;
     y: number;
@@ -510,6 +521,7 @@ export interface WapresHudState {
 
 export type CozyEcosystemHudSpec = SnowHudSpec;
 export type JumpPhysicsHudSpec = SnowHudSpec;
+export type AuraLeftTurnHudSpec = SnowHudSpec;
 
 export type HudMode =
   | 'default'
@@ -521,6 +533,7 @@ export type HudMode =
   | 'snow_survival'
   | 'cozy_ecosystem'
   | 'jump_physics'
+  | 'aura_leftturn'
   | 'last_man';
 
 export type AnyHudState = HudState | XRayCuanHudState | WapresHudState | SnowHudSpec;
@@ -617,7 +630,10 @@ export type ParticlePreset =
   | 'vertical_jump_lines'
   | 'dream_sparkles'
   | 'comedy_pain_sparks'
-  | 'falling_flipflops';
+  | 'falling_flipflops'
+  | 'purple_gold_aura_flames'
+  | 'anime_speed_lines'
+  | 'camera_flashes_aura';
 
 export type SceneTransitionType = 'slide' | 'fade' | 'wipe' | 'blackout' | 'shock_cut';
 

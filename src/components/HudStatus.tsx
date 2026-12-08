@@ -61,7 +61,8 @@ export const HudStatus: React.FC<Props> = ({
 
   const isCozyMode = hudMode === 'cozy_ecosystem';
   const isJumpPhysicsMode = hudMode === 'jump_physics';
-  const isCompactTopPillHud = isCozyMode || isJumpPhysicsMode;
+  const isAuraLeftTurnMode = hudMode === 'aura_leftturn';
+  const isCompactTopPillHud = isCozyMode || isJumpPhysicsMode || isAuraLeftTurnMode;
   const isSnowMode = !isCompactTopPillHud && (hudMode === 'snow_survival' || isSnowHud(rawHud));
   const snowHud = isSnowHud(rawHud) ? rawHud : null;
 
@@ -175,10 +176,15 @@ export const HudStatus: React.FC<Props> = ({
     const isDanger = snowHud.status_level === 'danger';
     const dangerPulse = isDanger ? 0.65 + 0.35 * Math.abs(Math.sin(frame * 0.22)) : 1;
 
-    const pillGlassBg = isJumpPhysicsMode
+    const isAuraNeon = isAuraLeftTurnMode && snowHud.status_level === 'gold';
+    const pillGlassBg = isAuraNeon
+      ? 'linear-gradient(135deg, rgba(88, 28, 135, 0.88), rgba(146, 64, 14, 0.84))'
+      : isJumpPhysicsMode || isAuraLeftTurnMode
       ? 'linear-gradient(135deg, rgba(15, 23, 42, 0.80), rgba(30, 58, 138, 0.72))'
       : 'linear-gradient(135deg, rgba(41, 31, 24, 0.78), rgba(28, 25, 23, 0.76))';
-    const pillGlassBorder = isJumpPhysicsMode
+    const pillGlassBorder = isAuraNeon
+      ? 'rgba(216, 180, 254, 0.82)'
+      : isJumpPhysicsMode || isAuraLeftTurnMode
       ? 'rgba(254, 240, 138, 0.42)'
       : 'rgba(255, 251, 235, 0.35)';
 
@@ -197,7 +203,9 @@ export const HudStatus: React.FC<Props> = ({
       fCardTone === 'danger'
         ? 'linear-gradient(135deg, rgba(153, 27, 27, 0.92), rgba(69, 10, 10, 0.92))'
         : fCardTone === 'gold'
-        ? isJumpPhysicsMode
+        ? isAuraLeftTurnMode
+          ? 'linear-gradient(135deg, rgba(126, 34, 206, 0.94), rgba(180, 83, 9, 0.94))'
+          : isJumpPhysicsMode
           ? 'linear-gradient(135deg, rgba(217, 119, 6, 0.94), rgba(146, 64, 14, 0.94))'
           : 'linear-gradient(135deg, rgba(180, 83, 9, 0.92), rgba(120, 53, 15, 0.92))'
         : 'linear-gradient(135deg, rgba(217, 119, 6, 0.90), rgba(146, 64, 14, 0.90))';
@@ -205,8 +213,16 @@ export const HudStatus: React.FC<Props> = ({
       fCardTone === 'danger'
         ? '#FCA5A5'
         : fCardTone === 'gold'
-        ? '#FEF08A'
+        ? isAuraLeftTurnMode
+          ? '#E9D5FF'
+          : '#FEF08A'
         : '#FDE68A';
+
+    const leftTurnPct = snowHud.left_turn_pct ?? 0;
+    const rawAuraStr = snowHud.aura_value ?? '-9999';
+    const isAuraActive = rawAuraStr === '∞' || rawAuraStr.startsWith('+');
+    const auraDisplay =
+      rawAuraStr === '+999999' ? '+999K' : rawAuraStr;
 
     return (
       <div
@@ -245,50 +261,106 @@ export const HudStatus: React.FC<Props> = ({
           {snowHud.top_left}
         </div>
 
-        {/* Top-Right Dynamic Status Pill */}
-        <div
-          style={{
-            position: 'absolute',
-            top: 48,
-            right: 32,
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: 10,
-            padding: '10px 18px',
-            borderRadius: 16,
-            background: isDanger
-              ? 'linear-gradient(135deg, rgba(69, 10, 10, 0.84), rgba(28, 25, 23, 0.82))'
-              : pillGlassBg,
-            backdropFilter: 'blur(10px)',
-            border: `2px solid ${pillGlassBorder}`,
-            boxShadow: isDanger
-              ? `0 8px 24px rgba(239, 68, 68, ${0.38 * dangerPulse})`
-              : '0 8px 22px rgba(28, 25, 23, 0.30)',
-            opacity: isDanger ? 0.88 + 0.12 * dangerPulse : 1,
-            transform: `scale(${pop})`,
-            transformOrigin: 'top right',
-          }}
-        >
-          <span
+        {/* Top-Right Dynamic Status Pill (or Dual Belok Kiri + Aura Meter) */}
+        {isAuraLeftTurnMode ? (
+          <div
             style={{
-              width: 11,
-              height: 11,
-              borderRadius: 999,
-              backgroundColor: badgeAccent,
-              boxShadow: `0 0 10px ${badgeAccent}`,
-            }}
-          />
-          <span
-            style={{
-              color: badgeAccent,
-              fontSize: 18,
-              fontWeight: 900,
-              letterSpacing: 0.6,
+              position: 'absolute',
+              top: 48,
+              right: 32,
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 8,
+              transform: `scale(${pop})`,
+              transformOrigin: 'top right',
             }}
           >
-            {snowHud.top_right}
-          </span>
-        </div>
+            <div
+              style={{
+                padding: '9px 14px',
+                borderRadius: 14,
+                background:
+                  leftTurnPct > 0
+                    ? 'linear-gradient(135deg, rgba(21, 128, 61, 0.88), rgba(15, 23, 42, 0.84))'
+                    : 'linear-gradient(135deg, rgba(30, 41, 59, 0.84), rgba(15, 23, 42, 0.86))',
+                backdropFilter: 'blur(10px)',
+                border: `2px solid ${leftTurnPct > 0 ? '#4ADE80' : 'rgba(148, 163, 184, 0.42)'}`,
+                color: leftTurnPct > 0 ? '#86EFAC' : '#CBD5E1',
+                fontSize: 16,
+                fontWeight: 900,
+                letterSpacing: 0.5,
+                whiteSpace: 'nowrap',
+              }}
+            >
+              BELOK KIRI: {leftTurnPct}%
+            </div>
+            <div
+              style={{
+                padding: '9px 15px',
+                borderRadius: 14,
+                background: isAuraActive
+                  ? 'linear-gradient(135deg, rgba(126, 34, 206, 0.94), rgba(180, 83, 9, 0.88))'
+                  : 'linear-gradient(135deg, rgba(69, 10, 10, 0.86), rgba(28, 25, 23, 0.86))',
+                backdropFilter: 'blur(10px)',
+                border: `2px solid ${isAuraActive ? '#E879F9' : 'rgba(248, 113, 113, 0.52)'}`,
+                boxShadow: isAuraActive
+                  ? '0 0 22px rgba(168, 85, 247, 0.65), 0 0 10px rgba(250, 204, 21, 0.5)'
+                  : '0 6px 18px rgba(0, 0, 0, 0.35)',
+                color: isAuraActive ? '#FEF08A' : '#FCA5A5',
+                fontSize: 16,
+                fontWeight: 900,
+                letterSpacing: 0.6,
+                whiteSpace: 'nowrap',
+              }}
+            >
+              AURA: {auraDisplay}
+            </div>
+          </div>
+        ) : (
+          <div
+            style={{
+              position: 'absolute',
+              top: 48,
+              right: 32,
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 10,
+              padding: '10px 18px',
+              borderRadius: 16,
+              background: isDanger
+                ? 'linear-gradient(135deg, rgba(69, 10, 10, 0.84), rgba(28, 25, 23, 0.82))'
+                : pillGlassBg,
+              backdropFilter: 'blur(10px)',
+              border: `2px solid ${pillGlassBorder}`,
+              boxShadow: isDanger
+                ? `0 8px 24px rgba(239, 68, 68, ${0.38 * dangerPulse})`
+                : '0 8px 22px rgba(28, 25, 23, 0.30)',
+              opacity: isDanger ? 0.88 + 0.12 * dangerPulse : 1,
+              transform: `scale(${pop})`,
+              transformOrigin: 'top right',
+            }}
+          >
+            <span
+              style={{
+                width: 11,
+                height: 11,
+                borderRadius: 999,
+                backgroundColor: badgeAccent,
+                boxShadow: `0 0 10px ${badgeAccent}`,
+              }}
+            />
+            <span
+              style={{
+                color: badgeAccent,
+                fontSize: 18,
+                fontWeight: 900,
+                letterSpacing: 0.6,
+              }}
+            >
+              {snowHud.top_right}
+            </span>
+          </div>
+        )}
 
         {/* Top-Center Floating Storybook Info Card */}
         {showFloatingCard && fCard?.label && (

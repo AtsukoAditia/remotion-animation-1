@@ -2355,7 +2355,296 @@ def generate_all_sfx():
             gwgr[idx] += 0.125 * (0.75 * math.sin(2 * math.pi * freq * dt) + 0.20 * math.sin(2 * math.pi * freq * 2.0 * dt) * math.exp(-dt * 1.1)) * env
     write_wav(SFX_OUT / "ghibli_warm_golden_resolve.wav", [max(-0.9, min(0.9, x)) for x in gwgr])
 
-    print(f"      -> 127 file SFX & BGM selesai di {SFX_OUT}")
+    # 128-146. Brain Rot Aura FX & Phonk-Ghibli BGM (oneshot_belok_kiri)
+    # 128. whoosh_fast.wav (0.45s: snappy sharp directional whip)
+    dur = 0.45
+    n = int(SAMPLE_RATE * dur)
+    rng_wf = random.Random(128)
+    wf = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env = math.sin(math.pi * min(1.0, t / dur)) ** 1.4
+        noise = rng_wf.uniform(-1.0, 1.0)
+        tone = math.sin(2 * math.pi * (420.0 + 980.0 * math.sin(math.pi * t / dur)) * t)
+        wf.append(max(-0.9, min(0.9, 0.55 * env * (0.65 * noise + 0.35 * tone))))
+    write_wav(SFX_OUT / "whoosh_fast.wav", wf)
+
+    # 129. bass_drop_aura.wav (0.85s: punchy 55Hz sub-bass drop + light harmonic saturation)
+    dur = 0.85
+    n = int(SAMPLE_RATE * dur)
+    bda = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env = min(1.0, t / 0.008) * math.exp(-t * 3.2)
+        freq = 110.0 * math.exp(-t * 14.0) + 55.0
+        raw_sig = 0.9 * math.sin(2 * math.pi * freq * t) + 0.35 * math.sin(2 * math.pi * freq * 2.0 * t)
+        sat = math.tanh(raw_sig * 1.45)
+        bda.append(max(-0.92, min(0.92, 0.82 * env * sat)))
+    write_wav(SFX_OUT / "bass_drop_aura.wav", bda)
+
+    # 130. car_horn_chaos.wav (1.1s: chaotic urban Indonesian traffic klakson bursts)
+    dur = 1.1
+    n = int(SAMPLE_RATE * dur)
+    chc = [0.0] * n
+    for h_st, h_dur, f1, f2 in ((0.02, 0.22, 415.0, 523.0), (0.32, 0.14, 494.0, 622.0), (0.54, 0.38, 392.0, 493.88)):
+        st_i = int(h_st * SAMPLE_RATE)
+        for j in range(int(h_dur * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.01) * min(1.0, max(0.0, (h_dur - dt) / 0.02))
+            chc[idx] += 0.35 * (math.sin(2 * math.pi * f1 * dt) + 0.8 * math.sin(2 * math.pi * f2 * dt)) * env
+    write_wav(SFX_OUT / "car_horn_chaos.wav", [max(-0.9, min(0.9, x)) for x in chc])
+
+    # 131. mystic_chime.wav (1.2s: shimmering mythic legend harp/bell chord)
+    dur = 1.2
+    n = int(SAMPLE_RATE * dur)
+    mc_buf = [0.0] * n
+    for c_i, freq in enumerate((523.25, 659.25, 783.99, 1046.50, 1318.51)):
+        st_i = int(c_i * 0.09 * SAMPLE_RATE)
+        for j in range(int(0.85 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.008) * math.exp(-dt * 3.8)
+            mc_buf[idx] += 0.22 * (math.sin(2 * math.pi * freq * dt) + 0.3 * math.sin(2 * math.pi * freq * 2.0 * dt)) * env
+    write_wav(SFX_OUT / "mystic_chime.wav", [max(-0.9, min(0.9, x)) for x in mc_buf])
+
+    # 132. water_drip_bucket.wav (0.9s: echoing kontrakan bucket water plinks)
+    dur = 0.9
+    n = int(SAMPLE_RATE * dur)
+    wdb = [0.0] * n
+    for d_st, f0 in ((0.05, 880.0), (0.48, 960.0)):
+        st_i = int(d_st * SAMPLE_RATE)
+        for j in range(int(0.22 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.002) * math.exp(-dt * 22.0)
+            freq = f0 + 480.0 * min(1.0, dt / 0.05)
+            wdb[idx] += 0.48 * math.sin(2 * math.pi * freq * dt) * env
+    write_wav(SFX_OUT / "water_drip_bucket.wav", [max(-0.9, min(0.9, x)) for x in wdb])
+
+    # 133. sad_trombone_tiny.wav (1.05s: comedic descending wah-wah-wah)
+    dur = 1.05
+    n = int(SAMPLE_RATE * dur)
+    stt = [0.0] * n
+    for st, nd, f0, f1 in ((0.02, 0.22, 311.13, 305.0), (0.27, 0.22, 293.66, 288.0), (0.52, 0.48, 277.18, 238.0)):
+        st_i = int(st * SAMPLE_RATE)
+        for j in range(int(nd * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            p_n = dt / nd
+            f_cur = f0 + (f1 - f0) * p_n + 4.5 * math.sin(2 * math.pi * 6.0 * dt)
+            env = min(1.0, dt / 0.015) * min(1.0, max(0.0, (nd - dt) / 0.04))
+            stt[idx] += 0.36 * math.tanh(1.5 * math.sin(2 * math.pi * f_cur * dt)) * env
+    write_wav(SFX_OUT / "sad_trombone_tiny.wav", [max(-0.9, min(0.9, x)) for x in stt])
+
+    # 134. motor_rev_close.wav (1.2s: fast Doppler motorcycle engine rev rushing closer)
+    dur = 1.2
+    n = int(SAMPLE_RATE * dur)
+    rng_mr = random.Random(134)
+    mrc = []
+    phase = 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        p_t = t / dur
+        rpm_hz = 75.0 + 135.0 * (p_t ** 1.3)
+        phase += 2 * math.pi * rpm_hz / SAMPLE_RATE
+        env = math.sin(math.pi * p_t) ** 0.8
+        buzz = math.tanh(1.8 * math.sin(phase) + 0.55 * math.sin(2.0 * phase)) + 0.14 * rng_mr.uniform(-1.0, 1.0)
+        mrc.append(max(-0.9, min(0.9, 0.52 * env * buzz)))
+    write_wav(SFX_OUT / "motor_rev_close.wav", mrc)
+
+    # 135. swoosh_anime.wav (0.48s: dramatic anime time-freeze whip + treble shimmer)
+    dur = 0.48
+    n = int(SAMPLE_RATE * dur)
+    rng_sa = random.Random(135)
+    sa = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env = min(1.0, t / 0.015) * math.exp(-t * 6.8)
+        sweep = math.sin(2 * math.pi * (1400.0 * math.exp(-t * 4.5) + 220.0) * t)
+        sa.append(max(-0.9, min(0.9, 0.62 * env * (0.65 * sweep + 0.35 * rng_sa.uniform(-1.0, 1.0)))))
+    write_wav(SFX_OUT / "swoosh_anime.wav", sa)
+
+    # 136. bass_boosted_drop.wav (1.1s: brain-rot phonk distorted sub-bass slam + metallic ping)
+    dur = 1.1
+    n = int(SAMPLE_RATE * dur)
+    bbd = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env = min(1.0, t / 0.005) * math.exp(-t * 2.7)
+        freq = 150.0 * math.exp(-t * 18.0) + 48.0
+        sub = math.tanh(2.2 * math.sin(2 * math.pi * freq * t))
+        cowbell = 0.25 * math.sin(2 * math.pi * 560.0 * t) * math.exp(-t * 9.0)
+        bbd.append(max(-0.94, min(0.94, 0.78 * env * sub + cowbell)))
+    write_wav(SFX_OUT / "bass_boosted_drop.wav", bbd)
+
+    # 137. glass_shatter_aura.wav (0.65s: crisp crystalline freeze-break shatter)
+    dur = 0.65
+    n = int(SAMPLE_RATE * dur)
+    rng_gsa = random.Random(137)
+    gsa = [0.0] * n
+    for shard in range(18):
+        st_i = int(rng_gsa.uniform(0.0, 0.22) * SAMPLE_RATE)
+        sf = rng_gsa.uniform(1850.0, 4800.0)
+        for j in range(int(0.11 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = math.exp(-dt * 38.0)
+            gsa[idx] += 0.28 * (math.sin(2 * math.pi * sf * dt) + 0.6 * rng_gsa.uniform(-1.0, 1.0)) * env
+    write_wav(SFX_OUT / "glass_shatter_aura.wav", [max(-0.9, min(0.9, x)) for x in gsa])
+
+    # 138. tire_turn_loop.wav (1.2s: stylized circling SUV tire screech & engine hum)
+    dur = 1.2
+    n = int(SAMPLE_RATE * dur)
+    rng_ttl = random.Random(138)
+    ttl = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env = 0.5 + 0.4 * math.sin(2 * math.pi * 2.5 * t)
+        squeal = math.sin(2 * math.pi * (880.0 + 70.0 * math.sin(2 * math.pi * 3.0 * t)) * t)
+        ttl.append(max(-0.9, min(0.9, 0.34 * env * (0.65 * squeal + 0.35 * rng_ttl.uniform(-1.0, 1.0)))))
+    write_wav(SFX_OUT / "tire_turn_loop.wav", ttl)
+
+    # 139. red_carpet_whoosh.wav (0.55s: smooth velvet VIP rollout whoosh + sparkle)
+    dur = 0.55
+    n = int(SAMPLE_RATE * dur)
+    rng_rcw = random.Random(139)
+    rcw = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env = math.sin(math.pi * min(1.0, t / dur))
+        rcw.append(max(-0.9, min(0.9, 0.45 * env * (0.55 * rng_rcw.uniform(-1.0, 1.0) + 0.45 * math.sin(2 * math.pi * 660.0 * t)))))
+    write_wav(SFX_OUT / "red_carpet_whoosh.wav", rcw)
+
+    # 140. camera_flash_burst.wav (0.72s: rapid paparazzi DSLR shutter & capacitor whine bursts)
+    dur = 0.72
+    n = int(SAMPLE_RATE * dur)
+    rng_cfb = random.Random(140)
+    cfb = [0.0] * n
+    for f_st in (0.02, 0.19, 0.36, 0.52):
+        st_i = int(f_st * SAMPLE_RATE)
+        for j in range(int(0.065 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.002) * math.exp(-dt * 42.0)
+            cfb[idx] += 0.52 * (0.5 * rng_cfb.uniform(-1.0, 1.0) + 0.5 * math.sin(2 * math.pi * 2900.0 * dt)) * env
+    write_wav(SFX_OUT / "camera_flash_burst.wav", [max(-0.9, min(0.9, x)) for x in cfb])
+
+    # 141. boing_barrier.wav (0.55s: cartoon elastic bounce off invisible right wall)
+    dur = 0.55
+    n = int(SAMPLE_RATE * dur)
+    bb_buf = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env = min(1.0, t / 0.005) * math.exp(-t * 5.2)
+        freq = 220.0 + 180.0 * math.sin(2 * math.pi * 12.0 * t) * math.exp(-t * 2.5)
+        bb_buf.append(max(-0.9, min(0.9, 0.62 * env * math.sin(2 * math.pi * freq * t))))
+    write_wav(SFX_OUT / "boing_barrier.wav", bb_buf)
+
+    # 142. whoosh_globe.wav (0.85s: sweeping cosmic zoom-out whoosh across continents)
+    dur = 0.85
+    n = int(SAMPLE_RATE * dur)
+    rng_wg = random.Random(142)
+    wg = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env = math.sin(math.pi * min(1.0, t / dur)) ** 1.1
+        f_sub = 160.0 - 90.0 * (t / dur)
+        wg.append(max(-0.9, min(0.9, 0.55 * env * (0.65 * math.sin(2 * math.pi * f_sub * t) + 0.35 * rng_wg.uniform(-1.0, 1.0)))))
+    write_wav(SFX_OUT / "whoosh_globe.wav", wg)
+
+    # 143. bass_outro_clean.wav (0.9s: clean punchy sub-bass resolve sting)
+    dur = 0.9
+    n = int(SAMPLE_RATE * dur)
+    boc = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env = min(1.0, t / 0.01) * math.exp(-t * 3.8)
+        boc.append(max(-0.9, min(0.9, 0.68 * env * (math.sin(2 * math.pi * 65.41 * t) + 0.35 * math.sin(2 * math.pi * 196.0 * t)))))
+    write_wav(SFX_OUT / "bass_outro_clean.wav", boc)
+
+    # 144. ghibli_quirky_to_phonk_pulse.wav (12s: quirky pizzicato meets light cowbell/bass pulse)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    gqp = [0.0] * n
+    for beat_i in range(24):
+        st_i = int(beat_i * 0.5 * SAMPLE_RATE)
+        b_f = [130.81, 130.81, 155.56, 174.61][beat_i % 4]
+        for j in range(int(0.38 * SAMPLE_RATE)):
+            idx = (st_i + j) % n
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.008) * math.exp(-dt * 7.5)
+            gqp[idx] += 0.14 * math.sin(2 * math.pi * b_f * dt) * env
+        cb_f = [523.25, 622.25, 698.46, 587.33][beat_i % 4]
+        if beat_i % 2 == 1:
+            for j in range(int(0.16 * SAMPLE_RATE)):
+                idx = (st_i + j) % n
+                dt = j / SAMPLE_RATE
+                env = min(1.0, dt / 0.004) * math.exp(-dt * 14.0)
+                gqp[idx] += 0.075 * math.sin(2 * math.pi * cb_f * dt) * env
+    write_wav(SFX_OUT / "ghibli_quirky_to_phonk_pulse.wav", [max(-0.9, min(0.9, x)) for x in gqp])
+
+    # 145. comic_sad_to_tension_riser.wav (12s: dry plucked minor bass + ticking tension hi-hat)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    cstr = [0.0] * n
+    for beat_i in range(24):
+        st_i = int(beat_i * 0.5 * SAMPLE_RATE)
+        f_sad = [146.83, 138.59, 130.81, 110.0][beat_i % 4]
+        for j in range(int(0.42 * SAMPLE_RATE)):
+            idx = (st_i + j) % n
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.01) * math.exp(-dt * 5.2)
+            cstr[idx] += 0.13 * math.sin(2 * math.pi * f_sad * dt) * env
+    write_wav(SFX_OUT / "comic_sad_to_tension_riser.wav", [max(-0.9, min(0.9, x)) for x in cstr])
+
+    # 146. bass_boosted_aura_hype.wav (12s: driving brain-rot phonk cowbell & punchy sub-bass groove)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    bbah = [0.0] * n
+    for step_i in range(48):
+        st_i = int(step_i * 0.25 * SAMPLE_RATE)
+        if step_i % 2 == 0:
+            sub_f = 65.41 if (step_i // 4) % 2 == 0 else 58.27
+            for j in range(int(0.32 * SAMPLE_RATE)):
+                idx = (st_i + j) % n
+                dt = j / SAMPLE_RATE
+                env = min(1.0, dt / 0.005) * math.exp(-dt * 6.8)
+                bbah[idx] += 0.16 * math.tanh(1.5 * math.sin(2 * math.pi * sub_f * dt)) * env
+        cow_mel = (523.25, 587.33, 622.25, 523.25, 698.46, 622.25, 587.33, 493.88)[step_i % 8]
+        for j in range(int(0.12 * SAMPLE_RATE)):
+            idx = (st_i + j) % n
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.003) * math.exp(-dt * 16.0)
+            bbah[idx] += 0.08 * math.sin(2 * math.pi * cow_mel * dt) * env
+    write_wav(SFX_OUT / "bass_boosted_aura_hype.wav", [max(-0.9, min(0.9, x)) for x in bbah])
+
+    # 147. comedy_drop_to_warm_outro.wav (12s: light bouncy pluck warming into sunset Ghibli chords)
+    dur = 12.0
+    n = int(SAMPLE_RATE * dur)
+    cdwo = [0.0] * n
+    for idx_n, freq in enumerate((261.63, 329.63, 392.00, 493.88, 220.00, 261.63, 329.63, 440.00, 174.61, 261.63, 349.23, 392.00, 196.00, 293.66, 392.00, 523.25)):
+        st_i = int(idx_n * 0.75 * SAMPLE_RATE)
+        for j in range(int(1.6 * SAMPLE_RATE)):
+            idx = (st_i + j) % n
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.02) * math.exp(-dt * 1.4)
+            cdwo[idx] += 0.12 * (0.75 * math.sin(2 * math.pi * freq * dt) + 0.25 * math.sin(2 * math.pi * freq * 2.0 * dt)) * env
+    write_wav(SFX_OUT / "comedy_drop_to_warm_outro.wav", [max(-0.9, min(0.9, x)) for x in cdwo])
+
+    print(f"      -> 147 file SFX & BGM selesai di {SFX_OUT}")
 
 
 def _pure_python_mp3_duration(path: Path) -> float:
@@ -2845,6 +3134,8 @@ async def build_all_audio(
             resolved_hud_mode = "cozy_ecosystem"
         elif story.get("story_id") == "oneshot_lompat_jawa":
             resolved_hud_mode = "jump_physics"
+        elif story.get("story_id") == "oneshot_belok_kiri":
+            resolved_hud_mode = "aura_leftturn"
 
     payload = {
         "seriesTitle": story.get("seriesTitle") or story.get("title") or key,
@@ -2956,7 +3247,7 @@ def build_story(story_arg: str, ignore_missing: bool = False, tts_mode: str = "a
     else:
         skip_legacy_sync = (
             story_path.stem.startswith("cowo_sendiri")
-            or story_path.stem in ("oneshot_wapres", "oneshot_salju_indonesia", "oneshot_kucing_hilang", "oneshot_lompat_jawa")
+            or story_path.stem in ("oneshot_wapres", "oneshot_salju_indonesia", "oneshot_kucing_hilang", "oneshot_lompat_jawa", "oneshot_belok_kiri")
         )
         asyncio.run(
             build_all_audio(

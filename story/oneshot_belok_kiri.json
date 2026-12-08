@@ -1,0 +1,440 @@
+{
+  "story_id": "oneshot_belok_kiri",
+  "title": "Dewa Belok Kiri! Dunia Cuma Bisa Belok Kanan",
+  "brand_handle": "@ANDAIKANMISALNYA",
+  "format": "one-shot",
+  "visual_style": "A8_ghibli_brainrot",
+  "hud_mode": "aura_leftturn",
+  "resolution": { "width": 1080, "height": 1920 },
+  "fps": 30,
+  "total_duration_sec": 84.0,
+  "transition_gap_sec": 0.3,
+  "default_voice": "id-ID-ArdiNeural",
+  "chapters": [
+    { "chapter_id": 1, "title": "Hook & Dunia Right-Only", "start_sec": 0.0, "end_sec": 16.0, "bgm_mood": "ghibli_quirky_to_phonk_pulse" },
+    { "chapter_id": 2, "title": "Titik Terendah & Gang Buntu", "start_sec": 16.0, "end_sec": 34.0, "bgm_mood": "comic_sad_to_tension_riser" },
+    { "chapter_id": 3, "title": "Klimaks Kaki Gacor & Aura Farming", "start_sec": 34.0, "end_sec": 65.0, "bgm_mood": "bass_boosted_aura_hype" },
+    { "chapter_id": 4, "title": "Twist Receh & CTA", "start_sec": 65.0, "end_sec": 84.0, "bgm_mood": "comedy_drop_to_warm_outro" }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01_hook_belok_kiri_mitos",
+      "chapter": 1,
+      "duration_sec": 7.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "ATURAN SEMESTA · @ANDAIKANMISALNYA",
+        "top_right": "BELOK KIRI: 0% · AURA: -9999",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "warning",
+        "floating_card": { "enabled": true, "appear_at_sec": 3.4, "label": "BELOK KIRI = MITOS!", "tone": "gold" }
+      },
+      "camera": { "type": "snap_zoom_on_keyword", "zoom_from": 1.0, "zoom_to": 1.32, "pan_x": [0, 0], "pan_y": [0, -16], "handheld_shake": 0.45 },
+      "environment_layers": {
+        "background": "ghibli_city_crossroads_afternoon_right_only_signs_everywhere",
+        "midground": "cracking_blue_right_turn_sign_purple_gold_foot_aura_glow",
+        "foreground": "drifting_city_dust_purple_sparks",
+        "lighting": "bright_ghibli_afternoon_with_purple_gold_aura_rim"
+      },
+      "props": ["right_only_road_signs", "cracking_sign_turn_left_purple", "purple_gold_foot_aura"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk",
+        "gesture": "turn_head_glowing_left_foot",
+        "aura_foot": true,
+        "sunglasses": false,
+        "position": { "x": 540, "y": 1190, "scale": 1.06, "facing": "front" }
+      },
+      "elevenlabs": {
+        "text": "Andaikan misalnya di dunia ini belok kiri itu mitos — tapi bocah miskin umur dua puluh tiba-tiba belok kiri di depan satu kota!",
+        "emotion_cue": "Cepat, hype, bass drop",
+        "stability": 0.42,
+        "similarity_boost": 0.78,
+        "style": 0.48,
+        "speed": 1.06
+      },
+      "subtitles": [
+        { "start_sec": 0.1, "end_sec": 2.4, "text": "DI DUNIA INI BELOK KIRI ITU MITOS", "highlight": ["BELOK KIRI"] },
+        { "start_sec": 2.5, "end_sec": 4.7, "text": "BOCAH MISKIN UMUR 20 TIBA-TIBA", "highlight": ["UMUR 20"] },
+        { "start_sec": 4.8, "end_sec": 6.8, "text": "BELOK KIRI DI DEPAN SATU KOTA!", "highlight": ["BELOK KIRI"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.1, "cue": "whoosh_fast", "volume": 0.6 },
+        { "at_sec": 4.8, "cue": "bass_drop_aura", "volume": 0.9 }
+      ]
+    },
+    {
+      "scene_id": "s02_dunia_right_only_lore",
+      "chapter": 1,
+      "duration_sec": 9.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "HUKUM ALAM · @ANDAIKANMISALNYA",
+        "top_right": "MUTER 270° · RIGHT ONLY",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "normal",
+        "floating_card": { "enabled": true, "appear_at_sec": 5.5, "label": "100 THN LALU: DEWA JALUR KIRI", "tone": "gold" }
+      },
+      "camera": { "type": "clockwise_orbit_to_mural", "zoom_from": 1.0, "zoom_to": 1.18, "pan_x": [-30, 30], "pan_y": [0, -15], "handheld_shake": 0.12 },
+      "environment_layers": {
+        "background": "ghibli_topdown_flyover_traffic_spiraling_right_270_deg",
+        "midground": "cars_bikes_looping_right_three_times_transition_golden_ancient_mural_left_god",
+        "foreground": "spinning_right_arrows_overlay_dust",
+        "lighting": "sunny_chaotic_traffic_to_golden_mythic_glow"
+      },
+      "props": ["looping_traffic_arrows_270", "narrow_alley_wall_crash", "ancient_mural_dewa_belok_kiri"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Aturan semesta dikunci mutlak: semua orang cuma bisa belok kanan. Mau ke kiri? Wajib muter dua ratus tujuh puluh derajat — belok kanan tiga kali sampai pusing. Terakhir ada yang bisa belok kiri seratus tahun lalu, dianggap dewa mitologi.",
+        "emotion_cue": "Cepat informatif, dramatis",
+        "stability": 0.46,
+        "similarity_boost": 0.78,
+        "style": 0.42,
+        "speed": 1.05
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 2.8, "text": "SEMUA ORANG CUMA BISA BELOK KANAN", "highlight": ["BELOK KANAN"] },
+        { "start_sec": 2.9, "end_sec": 5.8, "text": "WAJIB MUTER 270 DERAJAT SAMPAI PUSING", "highlight": ["MUTER 270 DERAJAT"] },
+        { "start_sec": 5.9, "end_sec": 8.7, "text": "DEWA BELOK KIRI 100 TAHUN LALU", "highlight": ["DEWA BELOK KIRI"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.3, "cue": "car_horn_chaos", "volume": 0.55 },
+        { "at_sec": 5.8, "cue": "mystic_chime", "volume": 0.65 }
+      ]
+    },
+    {
+      "scene_id": "s03_kontrakan_bocor_aura_minus",
+      "chapter": 2,
+      "duration_sec": 9.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "UMUR 20 · @ANDAIKANMISALNYA",
+        "top_right": "AURA: -9999 · MISKIN",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "danger",
+        "floating_card": { "enabled": false }
+      },
+      "camera": { "type": "slow_comedic_push_in", "zoom_from": 1.0, "zoom_to": 1.16, "pan_x": [0, 0], "pan_y": [0, -8], "handheld_shake": 0.08 },
+      "environment_layers": {
+        "background": "ghibli_cramped_damp_rented_room_leaking_ceiling_bucket",
+        "midground": "wooden_table_leftover_instant_noodle_broth_empty_wallet_long_receipt_phone_0mb",
+        "foreground": "dripping_ceiling_water_drops",
+        "lighting": "dim_warm_bulb_comic_gloom"
+      },
+      "props": ["leaking_water_bucket", "leftover_noodle_bowl", "long_minimarket_receipt", "phone_zero_quota"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "worried",
+        "gesture": "open_empty_wallet_receipt_falls",
+        "aura_foot": false,
+        "sunglasses": false,
+        "position": { "x": 540, "y": 1190, "scale": 1.05, "facing": "front" }
+      },
+      "elevenlabs": {
+        "text": "Sementara itu, lu cuma bocah umur dua puluh di kontrakan bocor. Makan mi instan kuah sisa, kuota habis, isi dompet cuma struk minimarket. Aura lu resmi minus sembilan ribu sembilan ratus sembilan puluh sembilan.",
+        "emotion_cue": "Deadpan kasihan, sarkas santai",
+        "stability": 0.48,
+        "similarity_boost": 0.78,
+        "style": 0.40,
+        "speed": 1.04
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.0, "text": "UMUR 20 DI KONTRAKAN BOCOR", "highlight": ["KONTRAKAN BOCOR"] },
+        { "start_sec": 3.1, "end_sec": 5.8, "text": "MI KUAH SISA · DOMPET STRUK DOANG", "highlight": ["STRUK DOANG"] },
+        { "start_sec": 5.9, "end_sec": 8.7, "text": "AURA LU RESMI MINUS 9999!", "highlight": ["MINUS 9999!"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.5, "cue": "water_drip_bucket", "volume": 0.55 },
+        { "at_sec": 6.2, "cue": "sad_trombone_tiny", "volume": 0.65 }
+      ]
+    },
+    {
+      "scene_id": "s04_gang_buntu_motor_ngebut",
+      "chapter": 2,
+      "duration_sec": 9.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "GANG BUNTU · @ANDAIKANMISALNYA",
+        "top_right": "KANAN: MENTOK TEMBOK",
+        "aura_value": "-9999",
+        "left_turn_pct": 0,
+        "status_level": "danger",
+        "floating_card": { "enabled": true, "appear_at_sec": 5.4, "label": "KIRI: JALUR TERLARANG!", "tone": "danger" }
+      },
+      "camera": { "type": "shaky_whip_pan_tension", "zoom_from": 1.02, "zoom_to": 1.24, "pan_x": [30, -30], "pan_y": [0, 0], "handheld_shake": 0.5 },
+      "environment_layers": {
+        "background": "ghibli_narrow_jakarta_alley_sunset_brick_wall_right_forbidden_lane_left",
+        "midground": "oncoming_speeding_ojol_motorbike_bright_headlight_right_wall_mentok_sign",
+        "foreground": "flying_alley_dust_headlight_glare",
+        "lighting": "tense_sunset_with_blinding_headlight_beam"
+      },
+      "props": ["speeding_motorbike_headlight", "concrete_wall_mentok_right", "glowing_forbidden_left_lane"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "panic",
+        "gesture": "cornered_glance_right_left",
+        "aura_foot": false,
+        "sunglasses": false,
+        "position": { "x": 540, "y": 1200, "scale": 1.05, "facing": "front" }
+      },
+      "elevenlabs": {
+        "text": "Sampai sore itu di gang sempit, ada motor ugal-ugalan ngebut lurus ke arah lu! Mau menghindar ke kanan? Mentok tembok beton! Di kiri cuma ada jalur terlarang yang mustahil dilewatin manusia.",
+        "emotion_cue": "Tegang cepat, urgensi tinggi",
+        "stability": 0.40,
+        "similarity_boost": 0.78,
+        "style": 0.48,
+        "speed": 1.07
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.0, "text": "MOTOR UGAL-UGALAN NGEBUT KE LU!", "highlight": ["MOTOR UGAL-UGALAN"] },
+        { "start_sec": 3.1, "end_sec": 5.4, "text": "KANAN MENTOK TEMBOK BETON!", "highlight": ["MENTOK TEMBOK"] },
+        { "start_sec": 5.5, "end_sec": 8.7, "text": "KIRI CUMA ADA JALUR TERLARANG", "highlight": ["JALUR TERLARANG"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.4, "cue": "motor_rev_close", "volume": 0.75 },
+        { "at_sec": 4.5, "cue": "heartbeat_fast", "volume": 0.7 }
+      ]
+    },
+    {
+      "scene_id": "s05_klimaks_kaki_gacor_aura",
+      "chapter": 3,
+      "duration_sec": 10.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "BUG SISTEM SEMESTA · @ANDAIKANMISALNYA",
+        "top_right": "BELOK KIRI: 100% · AURA: +999K",
+        "aura_value": "+999999",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": { "enabled": true, "appear_at_sec": 4.2, "label": "DEWA BELOK KIRI TERDETEKSI!", "tone": "gold" }
+      },
+      "camera": { "type": "crash_zoom_impact_shake", "zoom_from": 1.0, "zoom_to": 1.38, "pan_x": [0, -24], "pan_y": [20, -25], "handheld_shake": 0.75 },
+      "environment_layers": {
+        "background": "ghibli_alley_frozen_time_anime_speed_lines_purple_gold_shockwave",
+        "midground": "neon_90_degree_left_angle_asphalt_frozen_ojol_shocked_bystanders",
+        "foreground": "exploding_purple_gold_aura_flames_dropping_sunglasses",
+        "lighting": "dramatic_purple_gold_aura_explosion"
+      },
+      "props": ["neon_90deg_left_arc", "frozen_bystanders_silhouettes", "dropping_cool_sunglasses", "foot_aura_explosion"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk",
+        "gesture": "lean_left_90deg_kick_aura_sunglasses_drop",
+        "aura_foot": true,
+        "sunglasses": true,
+        "position": { "x": 500, "y": 1185, "scale": 1.1, "facing": "left" }
+      },
+      "elevenlabs": {
+        "text": "Di sepersekian detik... kaki lu tiba-tiba berkhianat! Kaki gacor lu nendang ke kiri dan belok mulus sembilan puluh derajat! Bug sistem semesta aktif — satu gang langsung freeze!",
+        "emotion_cue": "Slow-mo lalu meledak epik",
+        "stability": 0.38,
+        "similarity_boost": 0.78,
+        "style": 0.55,
+        "speed": 1.06
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.0, "text": "KAKI LU TIBA-TIBA BERKHIANAT!", "highlight": ["BERKHIANAT!"] },
+        { "start_sec": 3.1, "end_sec": 6.4, "text": "KAKI GACOR BELOK KIRI 90 DERAJAT!", "highlight": ["BELOK KIRI 90°!"] },
+        { "start_sec": 6.5, "end_sec": 9.6, "text": "BUG SISTEM SEMESTA · SATU GANG FREEZE!", "highlight": ["BUG SISTEM SEMESTA"] }
+      ],
+      "sfx": [
+        { "at_sec": 2.9, "cue": "swoosh_anime", "volume": 0.8 },
+        { "at_sec": 3.4, "cue": "bass_boosted_drop", "volume": 0.95 },
+        { "at_sec": 6.5, "cue": "glass_shatter_aura", "volume": 0.75 }
+      ]
+    },
+    {
+      "scene_id": "s06_alphard_muter_muter",
+      "chapter": 3,
+      "duration_sec": 10.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "ESOK PAGINYA · @ANDAIKANMISALNYA",
+        "top_right": "ALPHARD MUTER 270°",
+        "aura_value": "+999999",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": { "enabled": false }
+      },
+      "camera": { "type": "wide_comedic_pan", "zoom_from": 1.0, "zoom_to": 1.15, "pan_x": [-40, 35], "pan_y": [0, 0], "handheld_shake": 0.15 },
+      "environment_layers": {
+        "background": "ghibli_morning_street_outside_cramped_kontrakan_red_carpet",
+        "midground": "three_glossy_black_alphards_looping_right_three_times_tire_smoke_sirens",
+        "foreground": "glowing_270_loop_arrows_on_asphalt",
+        "lighting": "bright_sunny_vip_morning_glint"
+      },
+      "props": ["black_alphard_convoy_3", "looping_270_tire_marks", "unrolling_red_carpet"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Besok paginya hidup lu berubah total. Lu dijemput iring-iringan Alphard pejabat — yang terpaksa muter kanan tiga kali dulu keliling bundaran cuma buat berhenti di depan kontrakan lu.",
+        "emotion_cue": "Kocak, narasi satir cepat",
+        "stability": 0.45,
+        "similarity_boost": 0.78,
+        "style": 0.45,
+        "speed": 1.05
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.2, "text": "DIJEMPUT IRING-IRINGAN ALPHARD PEJABAT", "highlight": ["ALPHARD PEJABAT"] },
+        { "start_sec": 3.3, "end_sec": 6.8, "text": "TERPAKSA MUTER KANAN TIGA KALI DULU", "highlight": ["MUTER KANAN TIGA KALI"] },
+        { "start_sec": 6.9, "end_sec": 9.6, "text": "CUMA BUAT BERHENTI DI KONTRAKAN LU", "highlight": ["DI KONTRAKAN LU"] }
+      ],
+      "sfx": [
+        { "at_sec": 1.2, "cue": "tire_turn_loop", "volume": 0.6 },
+        { "at_sec": 7.0, "cue": "red_carpet_whoosh", "volume": 0.65 }
+      ]
+    },
+    {
+      "scene_id": "s07_aura_farming_sepatu_soldout",
+      "chapter": 3,
+      "duration_sec": 11.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "AURA FARMING · @ANDAIKANMISALNYA",
+        "top_right": "AURA: ∞ (DEWA)",
+        "aura_value": "∞",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": { "enabled": true, "appear_at_sec": 4.0, "label": "AURA!! · LEFT-TURN SOLD OUT!", "tone": "gold" }
+      },
+      "camera": { "type": "snap_zoom_on_keyword", "zoom_from": 1.0, "zoom_to": 1.28, "pan_x": [-15, 15], "pan_y": [0, -15], "handheld_shake": 0.4 },
+      "environment_layers": {
+        "background": "ghibli_bundaran_hi_crossroads_giant_billboard_left_turn_shoes_sold_out_10m",
+        "midground": "crowd_holding_glowing_phones_floating_text_aura_kaki_gacor",
+        "foreground": "camera_flash_bursts_purple_gold_confetti",
+        "lighting": "vibrant_superstar_stage_sunlight_and_flash"
+      },
+      "props": ["billboard_left_turn_edition_sold_out", "crowd_phones_recording", "floating_aura_scream_bubbles"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk",
+        "gesture": "casual_left_step_aura_farming",
+        "aura_foot": true,
+        "sunglasses": true,
+        "position": { "x": 540, "y": 1185, "scale": 1.08, "facing": "left" }
+      },
+      "elevenlabs": {
+        "text": "Lu nggak perlu kerja lagi. Cuma disuruh berdiri di perempatan, terus belok kiri sekali — satu kota langsung teriak 'AURA!!' sambil rekam pakai hape. Merek sepatu edisi jalur kiri langsung sold out miliaran!",
+        "emotion_cue": "Hype brain rot, penuh penekanan",
+        "stability": 0.40,
+        "similarity_boost": 0.78,
+        "style": 0.52,
+        "speed": 1.06
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.4, "text": "BERDIRI DI PEREMPATAN · BELOK KIRI SEKALI", "highlight": ["BELOK KIRI SEKALI"] },
+        { "start_sec": 3.5, "end_sec": 6.8, "text": "SATU KOTA TERIAK AURA!! SAMBIL REKAM", "highlight": ["TERIAK AURA!!"] },
+        { "start_sec": 6.9, "end_sec": 10.6, "text": "SEPATU JALUR KIRI SOLD OUT MILIARAN!", "highlight": ["SOLD OUT MILIARAN!"] }
+      ],
+      "sfx": [
+        { "at_sec": 2.4, "cue": "bass_drop_aura", "volume": 0.85 },
+        { "at_sec": 4.0, "cue": "camera_flash_burst", "volume": 0.7 },
+        { "at_sec": 7.6, "cue": "cash_ding", "volume": 0.75 }
+      ]
+    },
+    {
+      "scene_id": "s08_twist_kanan_terkunci_muter_benua",
+      "chapter": 4,
+      "duration_sec": 10.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "TWIST RECEH · @ANDAIKANMISALNYA",
+        "top_right": "BELOK KANAN: 0% · LOCKED",
+        "aura_value": "+999999",
+        "left_turn_pct": 100,
+        "status_level": "danger",
+        "floating_card": { "enabled": true, "appear_at_sec": 5.5, "label": "MUTER SATU BENUA!", "tone": "danger" }
+      },
+      "camera": { "type": "bounce_then_globe_zoom_out", "zoom_from": 1.15, "zoom_to": 1.0, "pan_x": [20, -20], "pan_y": [0, 0], "handheld_shake": 0.25 },
+      "environment_layers": {
+        "background": "ghibli_luxury_house_gate_on_right_zoom_out_to_world_map_left_loop",
+        "midground": "red_invisible_barrier_right_locked_purple_path_circling_entire_continent",
+        "foreground": "spinning_compass_confusion_lines",
+        "lighting": "bright_comedy_daylight_red_lock_accent"
+      },
+      "props": ["red_barrier_right_locked", "world_map_purple_left_orbit_line", "luxury_home_gate_right"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "shock",
+        "gesture": "bounce_off_right_barrier_confused",
+        "aura_foot": true,
+        "sunglasses": true,
+        "position": { "x": 460, "y": 1190, "scale": 1.02, "facing": "right" }
+      },
+      "elevenlabs": {
+        "text": "Tapi masalah baru muncul: kaki lu sekarang kekunci permanen, nggak bisa belok kanan lagi! Mau pulang ke rumah yang posisinya di kanan, lu malah terpaksa belok kiri terus sampai muter satu benua!",
+        "emotion_cue": "Plot twist komedi menohok",
+        "stability": 0.44,
+        "similarity_boost": 0.78,
+        "style": 0.46,
+        "speed": 1.05
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.8, "text": "KAKI KEKUNCI · NGGAK BISA BELOK KANAN!", "highlight": ["NGGAK BISA BELOK KANAN!"] },
+        { "start_sec": 3.9, "end_sec": 6.8, "text": "RUMAH DI KANAN · MALAH BELOK KIRI TERUS", "highlight": ["BELOK KIRI TERUS"] },
+        { "start_sec": 6.9, "end_sec": 9.6, "text": "SAMPAI MUTER SATU BENUA!", "highlight": ["MUTER SATU BENUA!"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.1, "cue": "record_scratch", "volume": 0.75 },
+        { "at_sec": 2.4, "cue": "boing_barrier", "volume": 0.7 },
+        { "at_sec": 6.6, "cue": "whoosh_globe", "volume": 0.75 }
+      ]
+    },
+    {
+      "scene_id": "s09_outro_cta_jalur_kiri",
+      "chapter": 4,
+      "duration_sec": 9.0,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "@ANDAIKANMISALNYA",
+        "top_right": "DEWA JALUR KIRI",
+        "aura_value": "∞",
+        "left_turn_pct": 100,
+        "status_level": "gold",
+        "floating_card": { "enabled": true, "appear_at_sec": 3.0, "label": "POTONG JALUR KE MANA?", "tone": "gold" }
+      },
+      "camera": { "type": "steady_pull_out", "zoom_from": 1.1, "zoom_to": 1.0, "pan_x": [0, 0], "pan_y": [0, 0], "handheld_shake": 0.05 },
+      "environment_layers": {
+        "background": "ghibli_golden_sunset_hill_glowing_left_turn_arrow_sign",
+        "midground": "warm_breeze_grass_purple_gold_foot_sparkle",
+        "foreground": "drifting_golden_leaves_soft_blur",
+        "lighting": "warm_golden_hour_ghibli_with_purple_gold_aura"
+      },
+      "props": ["glowing_left_arrow_sign", "subtle_purple_foot_sparkles"],
+      "character": {
+        "preset_id": "mc_adit",
+        "art_style": "ghibli_cel",
+        "emotion": "smirk",
+        "gesture": "lower_sunglasses_point_camera",
+        "aura_foot": true,
+        "sunglasses": true,
+        "position": { "x": 540, "y": 1185, "scale": 1.06, "facing": "front" }
+      },
+      "elevenlabs": {
+        "text": "Dari makan mi kuah sisa jadi dewa yang nyasar muter dunia. Kalau lu tiba-tiba bisa belok kiri, tempat pertama yang bakal lu potong jalurnya ke mana? Komen!",
+        "emotion_cue": "Santai asyik, mancing komen",
+        "stability": 0.46,
+        "similarity_boost": 0.80,
+        "style": 0.44,
+        "speed": 1.04
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.0, "text": "DARI MI KUAH SISA JADI DEWA NYASAR", "highlight": ["DEWA NYASAR"] },
+        { "start_sec": 3.1, "end_sec": 6.4, "text": "KALAU BISA BELOK KIRI · POTONG JALUR KE MANA?", "highlight": ["BELOK KIRI"] },
+        { "start_sec": 6.5, "end_sec": 8.7, "text": "TULIS DI KOMENTAR!", "highlight": ["KOMENTAR!"] }
+      ],
+      "sfx": [
+        { "at_sec": 3.0, "cue": "pop", "volume": 0.65 },
+        { "at_sec": 8.0, "cue": "bass_outro_clean", "volume": 0.7 }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,50 @@
-import { Easing, interpolate } from 'remotion';
-import { CameraSpec } from '../types';
+import { Easing, interpolate, spring } from 'remotion';
+import { CameraSpec, SnowSubtitleCue } from '../types';
 
 export interface ResolvedCameraTransform {
   zoom: number;
   camX: number;
   camY: number;
   tiltDeg: number;
+}
+
+export interface KeywordImpactResult {
+  extraZoom: number;
+  extraShakeX: number;
+  extraShakeY: number;
+}
+
+/**
+ * Adds a punchy 8-frame +0.06 spring micro-zoom and gentle tremor whenever
+ * an active subtitle screen contains a high-impact trigger phrase (e.g. "BELOK KIRI").
+ */
+export function computeKeywordImpactZoom(
+  subtitles: SnowSubtitleCue[] | undefined,
+  frame: number,
+  fps: number,
+  keyword = 'BELOK KIRI'
+): KeywordImpactResult {
+  if (!subtitles || subtitles.length === 0) {
+    return { extraZoom: 0, extraShakeX: 0, extraShakeY: 0 };
+  }
+  const sec = (frame + 0.35) / fps;
+  const activeCue = subtitles.find((c) => sec >= c.start_sec && sec <= c.end_sec);
+  if (!activeCue || !activeCue.text.toUpperCase().includes(keyword.toUpperCase())) {
+    return { extraZoom: 0, extraShakeX: 0, extraShakeY: 0 };
+  }
+  const cueStartFrame = Math.floor(activeCue.start_sec * fps);
+  const localF = Math.max(0, frame - cueStartFrame);
+  const punch = spring({
+    frame: Math.min(localF, 8),
+    fps,
+    config: { damping: 11, stiffness: 260 },
+  });
+  const decay = Math.max(0, 1 - localF / 18);
+  return {
+    extraZoom: 0.06 * punch,
+    extraShakeX: Math.sin(frame * 2.4) * 3.5 * decay,
+    extraShakeY: Math.cos(frame * 2.9) * 2.8 * decay,
+  };
 }
 
 /**
@@ -119,6 +158,40 @@ export function computeDynamicCamera(
     eased = interpolate(progress, [0, 0.38, 1], [0, 0.84, 1], {
       easing: Easing.out(Easing.exp),
     });
+  } else if (camType === 'snap_zoom_on_keyword') {
+    eased = interpolate(progress, [0, 0.28, 0.65, 1], [0, 0.32, 0.92, 1], {
+      easing: Easing.out(Easing.cubic),
+    });
+  } else if (camType === 'clockwise_orbit_to_mural' || camType === 'wide_comedic_pan') {
+    eased = Easing.inOut(Easing.sin)(progress);
+  } else if (camType === 'slow_comedic_push_in') {
+    eased = Easing.out(Easing.quad)(progress);
+  } else if (camType === 'shaky_whip_pan_tension') {
+    eased = interpolate(progress, [0, 0.45, 0.68, 1], [0, 0.38, 0.88, 1], {
+      easing: Easing.inOut(Easing.cubic),
+    });
+    if (progress >= 0.4 && progress <= 0.85) {
+      tiltDeg = Math.sin(frame * 1.8) * 1.15;
+    }
+  } else if (camType === 'crash_zoom_impact_shake') {
+    eased =
+      progress < 0.3
+        ? interpolate(progress, [0, 0.3], [0, 0.14], { easing: Easing.inOut(Easing.sin) })
+        : interpolate(progress, [0.3, 0.44, 1], [0.14, 0.96, 1], {
+            easing: Easing.out(Easing.exp),
+          });
+    if (progress >= 0.31 && progress <= 0.52) {
+      tiltDeg = Math.sin(frame * 3.1) * 1.8;
+    }
+  } else if (camType === 'bounce_then_globe_zoom_out') {
+    eased =
+      progress < 0.35
+        ? interpolate(progress, [0, 0.22, 0.35], [0, 0.12, 0.05], {
+            easing: Easing.out(Easing.cubic),
+          })
+        : interpolate(progress, [0.35, 1], [0.05, 1], {
+            easing: Easing.inOut(Easing.cubic),
+          });
   } else {
     eased = Easing.inOut(Easing.ease)(progress);
   }

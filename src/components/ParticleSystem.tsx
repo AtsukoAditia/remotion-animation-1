@@ -118,6 +118,12 @@ export const ParticleSystem: React.FC<{
       ? 18
       : preset === 'falling_flipflops'
       ? 14
+      : preset === 'purple_gold_aura_flames'
+      ? 26
+      : preset === 'anime_speed_lines'
+      ? 32
+      : preset === 'camera_flashes_aura'
+      ? 14
       : preset === 'water_rush'
       ? 52
       : preset === 'meltwater_splash'
@@ -180,6 +186,99 @@ export const ParticleSystem: React.FC<{
             const r1 = seededRandom(i * 11 + 1);
             const r2 = seededRandom(i * 11 + 2);
             const r3 = seededRandom(i * 11 + 3);
+
+            if (preset === 'purple_gold_aura_flames') {
+              const x = width * (0.28 + r1 * 0.44) + Math.sin(frame * 0.14 + i) * 28;
+              const cyc = ((frame * (2.6 + r2 * 2.2) + r3 * 220) % 420) / 420;
+              const y = height * 0.84 - cyc * (height * 0.34);
+              const sz = (14 + r3 * 20) * (1 - cyc * 0.55);
+              const isPurple = i % 2 === 0;
+              return (
+                <path
+                  key={i}
+                  d={`M ${x} ${y - sz * 1.4} Q ${x + sz} ${y} ${x} ${y + sz * 0.7} Q ${x - sz} ${y} ${x} ${y - sz * 1.4} Z`}
+                  fill={isPurple ? '#A855F7' : '#FACC15'}
+                  opacity={(1 - cyc) * 0.78}
+                  filter="url(#particle_soft_blur)"
+                />
+              );
+            }
+
+            if (preset === 'anime_speed_lines') {
+              const ang = (i / Math.max(1, count)) * Math.PI * 2 + (r1 - 0.5) * 0.08;
+              const pulse = ((frame * 2.2 + i * 7) % 24) / 24;
+              const rInner = Math.min(width, height) * (0.28 + r2 * 0.12);
+              const rOuter = Math.max(width, height) * 0.72;
+              const cx = width * 0.5;
+              const cy = height * 0.52;
+              return (
+                <line
+                  key={i}
+                  x1={cx + Math.cos(ang) * rInner}
+                  y1={cy + Math.sin(ang) * rInner}
+                  x2={cx + Math.cos(ang) * rOuter}
+                  y2={cy + Math.sin(ang) * rOuter}
+                  stroke={i % 4 === 0 ? '#FACC15' : i % 4 === 1 ? '#C084FC' : '#FFFFFF'}
+                  strokeWidth={2.5 + r3 * 5}
+                  strokeLinecap="round"
+                  opacity={0.22 + (1 - pulse) * 0.48}
+                />
+              );
+            }
+
+            if (preset === 'camera_flashes_aura') {
+              const isBubble = i < 4;
+              if (isBubble) {
+                const bx = width * (i % 2 === 0 ? 0.18 + r1 * 0.14 : 0.68 + r1 * 0.14);
+                const cyc = ((frame * 1.6 + i * 28) % 120) / 120;
+                const by = height * 0.62 - cyc * 240;
+                const label = i % 2 === 0 ? 'AURA!!' : 'KAKI GACOR!';
+                return (
+                  <g
+                    key={i}
+                    transform={`translate(${bx}, ${by}) rotate(${(r2 - 0.5) * 14})`}
+                    opacity={Math.sin(cyc * Math.PI) * 0.92}
+                  >
+                    <rect
+                      x="-74"
+                      y="-20"
+                      width="148"
+                      height="38"
+                      rx="19"
+                      fill="#1E1B4B"
+                      stroke="#FACC15"
+                      strokeWidth="3"
+                    />
+                    <text
+                      x="0"
+                      y="6"
+                      fill="#FACC15"
+                      fontSize="18"
+                      fontWeight="900"
+                      textAnchor="middle"
+                      fontFamily="sans-serif"
+                    >
+                      {label}
+                    </text>
+                  </g>
+                );
+              }
+              const fx = width * (0.08 + r1 * 0.84);
+              const fy = height * (0.34 + r2 * 0.48);
+              const flashPhase = ((frame + i * 11) % 28) / 28;
+              const flashAlpha = flashPhase < 0.25 ? (0.25 - flashPhase) * 3.6 : 0;
+              return (
+                <circle
+                  key={i}
+                  cx={fx}
+                  cy={fy}
+                  r={18 + r3 * 26}
+                  fill="#FFFFFF"
+                  opacity={flashAlpha}
+                  filter="url(#particle_soft_blur)"
+                />
+              );
+            }
 
             if (preset === 'sound_rings_toa') {
               const isRight = i % 2 === 1;

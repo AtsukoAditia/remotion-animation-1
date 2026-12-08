@@ -60,7 +60,10 @@ import {
 import { KucingFiguransLayer } from './components/backgrounds/cozy/KucingFiguransLayer';
 import { TimelapseCounter } from './components/TimelapseCounter';
 import { ResolvedXRayActor, XRayOverlay } from './components/XRayOverlay';
-import { computeDynamicCamera } from './utils/dynamicCamera';
+import {
+  computeDynamicCamera,
+  computeKeywordImpactZoom,
+} from './utils/dynamicCamera';
 
 const defaultTimeline = timelineRaw as unknown as TimelineData;
 const characters = charactersRaw as unknown as Record<string, CharacterAppearance>;
@@ -408,10 +411,16 @@ const SingleScene: React.FC<{
   const presetCam = hasPresetCamera
     ? computeDynamicCamera(scene.camera, frame, scene.durationInFrames)
     : null;
+  const keywordZoom =
+    hudMode === 'aura_leftturn'
+      ? computeKeywordImpactZoom(scene.subtitles, frame, fps, 'BELOK KIRI')
+      : { extraZoom: 0, extraShakeX: 0, extraShakeY: 0 };
 
-  const zoom = presetCam
-    ? presetCam.zoom
-    : interpolate(cutBlend, [0, 1], [prevFinal.zoom, targetZoom]);
+  const zoom =
+    (presetCam
+      ? presetCam.zoom
+      : interpolate(cutBlend, [0, 1], [prevFinal.zoom, targetZoom])) +
+    keywordZoom.extraZoom;
   const panX = interpolate(cutBlend, [0, 1], [prevFinal.panX, targetPanX]);
   const panY = interpolate(cutBlend, [0, 1], [prevFinal.panY, targetPanY]);
   const tiltDeg = presetCam
@@ -426,8 +435,8 @@ const SingleScene: React.FC<{
   const shakeX = activeShakePow > 0 ? Math.sin(frame * 2.4) * activeShakePow * shakeDecay : 0;
   const shakeY = activeShakePow > 0 ? Math.cos(frame * 2.9) * activeShakePow * 0.8 * shakeDecay : 0;
 
-  const camX = presetCam ? presetCam.camX : panX + handheldX + shakeX;
-  const camY = presetCam ? presetCam.camY : panY + handheldY + shakeY;
+  const camX = (presetCam ? presetCam.camX : panX + handheldX + shakeX) + keywordZoom.extraShakeX;
+  const camY = (presetCam ? presetCam.camY : panY + handheldY + shakeY) + keywordZoom.extraShakeY;
 
   // Apply mid-beat actor changes with smooth spring blend progress (skipped cleanly in NO_CHARACTER / BACKGROUND_EXTRAS mode)
   const isNoCharacterMode =
@@ -741,7 +750,14 @@ const SingleScene: React.FC<{
     return 'neutral';
   };
   const jumpSceneKey = scene.scene_id ?? scene.id;
-  const isJumpPhysicsLandscape = hudMode === 'jump_physics';
+  const isScaledPortraitLandscape =
+    hudMode === 'jump_physics' || hudMode === 'aura_leftturn';
+  const charAuraFoot = Boolean(
+    scene.character && 'preset_id' in scene.character && scene.character.aura_foot
+  );
+  const charSunglasses = Boolean(
+    scene.character && 'preset_id' in scene.character && scene.character.sunglasses
+  );
   const rawSceneChars: CharacterSpec[] = isNoCharacterMode
     ? []
     : scene.characters && scene.characters.length > 0
@@ -756,15 +772,15 @@ const SingleScene: React.FC<{
             mood: mapSnowMood(scene.character.emotion),
             pose: (scene.character.gesture ?? 'idle') as CharacterPose,
             x:
-              isJumpPhysicsLandscape && scene.character.position?.x !== undefined
+              isScaledPortraitLandscape && scene.character.position?.x !== undefined
                 ? 960 + (scene.character.position.x - 540) * 0.68
                 : 960,
             y:
-              isJumpPhysicsLandscape && scene.character.position?.y !== undefined
+              isScaledPortraitLandscape && scene.character.position?.y !== undefined
                 ? 540 + (scene.character.position.y - 960) * 0.6
                 : 660,
             scale:
-              isJumpPhysicsLandscape && scene.character.position?.scale !== undefined
+              isScaledPortraitLandscape && scene.character.position?.scale !== undefined
                 ? Math.min(0.88, scene.character.position.scale * 0.72)
                 : 0.92,
             facing: scene.character.position?.facing ?? 'front',
@@ -1138,6 +1154,16 @@ const SingleScene: React.FC<{
                 : jumpSceneKey === 's09_sandal_jepit_koyo'
                 ? 'falling_flipflops'
                 : undefined
+              : hudMode === 'aura_leftturn'
+              ? jumpSceneKey === 's01_hook_belok_kiri_mitos'
+                ? 'purple_gold_aura_flames'
+                : jumpSceneKey === 's05_klimaks_kaki_gacor_aura'
+                ? 'anime_speed_lines'
+                : jumpSceneKey === 's07_aura_farming_sepatu_soldout'
+                ? 'camera_flashes_aura'
+                : jumpSceneKey === 's09_outro_cta_jalur_kiri'
+                ? 'sparkles'
+                : undefined
               : undefined)
           }
           beatIdx={beatIdx}
@@ -1251,6 +1277,8 @@ const SingleScene: React.FC<{
                         : scene.lighting?.rimColor ?? undefined
                     }
                     uid={`${uidPrefix}${scene.id}_${ch.uidSuffix}`}
+                    auraFoot={charAuraFoot}
+                    sunglasses={charSunglasses}
                   />
                 ))
               : resolvedActor && (
