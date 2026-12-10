@@ -12,6 +12,10 @@
      - Aset Master: `public/assets/characters/adit_master/` (`character_master.json`, `adit_ghibli_cel_turnaround.svg`, `adit_neutral_master.svg`).
      - Terintegrasi ke komposisi **`CharacterShowcase`** (`src/MainVideo.tsx` & `src/Root.tsx`) dengan prop `artStyle`: `"ghibli_cel"` | `"3d_wannabe"` | `"neutral"` dan `lightingPreset`.
   2. **Proyek Aktif & Terbaru di `main`:**
+     - **`story/oneshot_belok_kiri.json` (`OneShotBelokKiri9x16`):** OneShot 9:16 Ghibli style (`src/components/OneShotBelokKiri9x16.tsx`, `BelokKiriBackgrounds.tsx`). Rebuild audio/timeline: `npm run build:belokkiri` (atau `:draft`).
+     - **`story/oneshot/oneshot_berhentiin_waktu_10menit.json` (`OneShotBerhentiinWaktu`):** OneShot 9:16 Ghibli + Three.js (`src/components/OneShotBerhentiinWaktu.tsx`, `src/components/three_ghibli/`). Rebuild audio/timeline: `node scripts/run_py.mjs scripts/build_berhentiin_waktu_assets.py`.
+     - **`story/oneshot_powerbank_loop.json` (`OneShotPowerbank9x16`):** OneShot 9:16 Ghibli + `DualPowerbankRig` (`src/components/OneShotPowerbank9x16.tsx`, `src/components/props/DualPowerbankRig.tsx`). Rebuild audio/timeline: `npm run build:powerbank` (atau `:draft`).
+     - **`productions/stickman/mlbb-role-dunia/` (Style B2 — `Stickman-MlbbRoleDunia`):** Stickman B2 Paper World, audio library + ElevenLabs VO (`prepare_role_audio.py`, `build_role_timeline.py`).
      - **`productions/stickman/mlbb-rank-gaji/` (Style B2 — `Stickman-MlbbRankGaji`):** Stickman B2 Paper World, audio library + ElevenLabs VO (`build_elevenlabs_vo.py` / `prepare_b2_audio.py`).
      - **`story/oneshot/oneshot_lompat_jawa.json` (`OneShotLompatJawa9x16`):** OneShot 9:16 Ghibli style + `WargaCrowd`.
      - **`story/oneshot/oneshot_kucing_hilang.json` (`OneShotKucing9x16`):** OneShot 9:16 Cozy style (`src/components/backgrounds/cozy/`).

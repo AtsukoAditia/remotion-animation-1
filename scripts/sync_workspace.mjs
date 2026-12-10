@@ -104,6 +104,22 @@ for (const file of fs.readdirSync(pulauAudioDir)) {
 }
 console.log('[4/5] Preview audio Pulau Negara tersinkron ke public/previews/stickman/pulau-negara/.');
 
+// 4b. Sinkronkan preview audio untuk produksi stickman lainnya (mlbb-rank-gaji, mlbb-role-dunia)
+for (const stickName of ['mlbb-rank-gaji', 'mlbb-role-dunia']) {
+  const prodDir = path.join(ROOT, 'productions', 'stickman', stickName);
+  const audioDir = path.join(prodDir, 'audio');
+  const previewDir = path.join(ROOT, 'public', 'previews', 'stickman', stickName);
+  if (!fs.existsSync(audioDir)) continue;
+  fs.mkdirSync(previewDir, { recursive: true });
+  for (const file of fs.readdirSync(audioDir)) {
+    const srcPath = path.join(audioDir, file);
+    if (fs.statSync(srcPath).isFile() && (file.endsWith('.wav') || file.endsWith('.mp3') || file.endsWith('.json'))) {
+      fs.copyFileSync(srcPath, path.join(previewDir, file));
+    }
+  }
+  console.log(`[4/5] Preview audio ${stickName} tersinkron ke public/previews/stickman/${stickName}/.`);
+}
+
 // 5. TypeScript check
 console.log('[5/5] Menjalankan npm run typecheck...');
 run('npm', ['run', 'typecheck']);
