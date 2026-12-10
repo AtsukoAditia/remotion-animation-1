@@ -1,0 +1,1013 @@
+{
+  "story_id": "oneshot_mlbb_role_dunia",
+  "title": "Andaikan Role Mobile Legends Jadi Sistem Dunia!",
+  "brand_handle": "@ANDAIKANMISALNYA",
+  "format": "one-shot",
+  "visual_style": "B2_colorful_hand_drawn",
+  "engine": "code_engine_b_stickman",
+  "hud_mode": "mlbb_role_tier",
+  "asset_policy": {
+    "pure_stickman_only": true,
+    "allow_legacy_assets": false,
+    "allow_character_showcase_preset": false,
+    "asset_root": "productions/stickman/mlbb-role-dunia/assets"
+  },
+  "audio_master": {
+    "source": "elevenlabs_pregenerated_mp3",
+    "file_path": "productions/stickman/mlbb-role-dunia/audio/elevenlabs_vo.mp3",
+    "sync_from_audio_master": true,
+    "strip_autotags_from_subtitles": true,
+    "do_not_regenerate_tts": true,
+    "actual_duration_sec": 104.359125,
+    "whisper_whisper_note": "Aligned from ffprobe + 20ms RMS acoustic speech bursts (0 API calls)"
+  },
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "fps": 30,
+  "estimated_duration_sec": 105.0,
+  "transition_gap_sec": 0.25,
+  "palette_b2": {
+    "paper_bg": "#FAF5E8",
+    "ink_line": "#1C2541",
+    "accent_gold": "#F4B942",
+    "accent_emerald": "#2E9E5B",
+    "accent_coral": "#E64833",
+    "accent_sky": "#4A90E2",
+    "accent_purple": "#7B61FF"
+  },
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "title": "Hook & Sistem Peradaban Role",
+      "start_sec": 0.0,
+      "end_sec": 18.0,
+      "bgm_mood": "playful_handdrawn_plucked_curious"
+    },
+    {
+      "chapter_id": 2,
+      "title": "Roamer & Jungler: Tulang Punggung & Eksekutor",
+      "start_sec": 18.0,
+      "end_sec": 52.0,
+      "bgm_mood": "upbeat_heroic_marimba_percussion"
+    },
+    {
+      "chapter_id": 3,
+      "title": "Marksman, EXP & Mid: Panggung Kebanggaan Squad",
+      "start_sec": 52.0,
+      "end_sec": 84.0,
+      "bgm_mood": "rising_confident_brass_to_warm_groove"
+    },
+    {
+      "chapter_id": 4,
+      "title": "Konklusi Kebanggaan Role & CTA",
+      "start_sec": 84.0,
+      "end_sec": 104.0,
+      "bgm_mood": "warm_whisper_to_bright_outro_pop"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01_hook_sistem_dunia",
+      "chapter": 1,
+      "start_sec": 0.0,
+      "end_sec": 20.3,
+      "duration_sec": 20.3,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "SISTEM ROLE · @ANDAIKANMISALNYA",
+        "top_right": "SKALA: KANTOR → DUNIA",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 7.5,
+          "label": "ROAMER PALING DICARI!",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "snap_zoom_then_world_pullout",
+        "zoom_from": 1.0,
+        "zoom_to": 1.24,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          -14
+        ],
+        "handheld_shake": 0.25
+      },
+      "environment_layers": {
+        "background": "b2_warm_ivory_paper_world_map_sketch_pastel_continents",
+        "midground": "b2_office_cubicles_morphing_into_capitol_and_globe_gears",
+        "foreground": "b2_floating_five_role_badges_ink_doodles",
+        "lighting": "warm_handdrawn_paper_pastel_highlight"
+      },
+      "props": [
+        "cracked_defeat_screen_doodle",
+        "office_division_desks",
+        "handdrawn_world_globe_gears",
+        "glowing_roamer_badge"
+      ],
+      "character": {
+        "asset_id": "stickman_b2_narrator_roamer",
+        "art_style": "pure_stickman_b2_ink",
+        "emotion": "shock_to_smirk",
+        "gesture": "hold_world_map_point_roamer_badge",
+        "position": {
+          "x": 540,
+          "y": 1220,
+          "scale": 1.06,
+          "facing": "front"
+        }
+      },
+      "voiceover_segment": {
+        "transcript": "Salah pilih role di game bisa bikin tim kalah telak. Tapi, andaikan misalnya role di Mobile Legends jadi sistem pembagian peran di kantor, satu negara, sampai seluruh dunia, anak roamer bakal jadi orang paling dicari. Bayangin, bukan cuma urusan bagi meja divisi lagi, tapi seluruh roda peradaban jalan berdasarkan role lu.",
+        "delivery_note": "Energetik di awal, ada tawa kecil di 'Bayangin'"
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.16,
+          "end_sec": 1.421,
+          "text": "Salah pilih role di game",
+          "highlight": [
+            "role"
+          ]
+        },
+        {
+          "start_sec": 1.421,
+          "end_sec": 2.84,
+          "text": "bisa bikin tim kalah telak.",
+          "highlight": [
+            "kalah telak."
+          ]
+        },
+        {
+          "start_sec": 3.36,
+          "end_sec": 5.002,
+          "text": "Tapi, andaikan misalnya",
+          "highlight": [
+            "andaikan"
+          ]
+        },
+        {
+          "start_sec": 5.002,
+          "end_sec": 7.143,
+          "text": "role ML jadi sistem di kantor,",
+          "highlight": [
+            "sistem di kantor,"
+          ]
+        },
+        {
+          "start_sec": 7.143,
+          "end_sec": 8.0,
+          "text": "satu negara,",
+          "highlight": [
+            "satu negara,"
+          ]
+        },
+        {
+          "start_sec": 8.26,
+          "end_sec": 10.46,
+          "text": "sampai seluruh dunia,",
+          "highlight": [
+            "seluruh dunia,"
+          ]
+        },
+        {
+          "start_sec": 10.86,
+          "end_sec": 13.02,
+          "text": "anak roamer paling dicari.",
+          "highlight": [
+            "roamer",
+            "dicari."
+          ]
+        },
+        {
+          "start_sec": 14.64,
+          "end_sec": 16.58,
+          "text": "Bayangin, bukan cuma bagi meja,",
+          "highlight": [
+            "Bayangin,"
+          ]
+        },
+        {
+          "start_sec": 16.94,
+          "end_sec": 18.55,
+          "text": "tapi seluruh roda peradaban",
+          "highlight": [
+            "roda peradaban"
+          ]
+        },
+        {
+          "start_sec": 18.55,
+          "end_sec": 20.1,
+          "text": "jalan berdasarkan role lu.",
+          "highlight": [
+            "role lu."
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.1,
+          "cue": "pop",
+          "volume": 0.65
+        },
+        {
+          "at_sec": 9.1,
+          "cue": "ding_gold",
+          "volume": 0.75
+        },
+        {
+          "at_sec": 13.0,
+          "cue": "whoosh_paper",
+          "volume": 0.55
+        }
+      ],
+      "start_frame": 0,
+      "duration_in_frames": 609
+    },
+    {
+      "scene_id": "s02_roamer_penyelamat_dunia",
+      "chapter": 2,
+      "start_sec": 20.3,
+      "end_sec": 39.18,
+      "duration_sec": 18.88,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "ROLE #1 · ROAMER",
+        "top_right": "HR → DIPLOMAT KRISIS",
+        "status_level": "emerald",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 12.5,
+          "label": "TANPA ROAMER = BUTA MAP!",
+          "tone": "danger"
+        }
+      },
+      "camera": {
+        "type": "tracking_pan_left_to_right",
+        "zoom_from": 1.0,
+        "zoom_to": 1.18,
+        "pan_x": [
+          -40,
+          40
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.18
+      },
+      "environment_layers": {
+        "background": "b2_split_office_floor_to_united_nations_crisis_hall",
+        "midground": "b2_glowing_minimap_radar_shield_barriers_chaotic_blind_team_fog",
+        "foreground": "b2_flying_sticky_notes_first_aid_kit_diplomat_briefcase",
+        "lighting": "warm_emerald_shield_glow_on_ivory_paper"
+      },
+      "props": [
+        "hr_support_lanyard",
+        "glowing_handdrawn_shield",
+        "diplomat_briefcase_crisis_radar",
+        "dark_fog_blind_map_panel"
+      ],
+      "character": {
+        "asset_id": "stickman_b2_roamer",
+        "art_style": "pure_stickman_b2_ink",
+        "emotion": "confident_heroic",
+        "gesture": "dash_between_desks_then_raise_shield",
+        "position": {
+          "x": 540,
+          "y": 1220,
+          "scale": 1.08,
+          "facing": "right"
+        }
+      },
+      "voiceover_segment": {
+        "transcript": "Pertama, roamer. Di level kantor, dia jadi HR sekaligus support yang muter ke semua divisi nutupin masalah. Di level negara dan dunia? Roamer jadi kepala krisis, diplomat penyelamat, dan pengawal utama yang bikin semua pihak tetap aman. Tanpa roamer, tim auto buta map dan berantakan.",
+        "delivery_note": "Tegas lalu tawa ringan sebelum 'Tanpa roamer'"
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.22,
+          "end_sec": 1.34,
+          "text": "Pertama, roamer.",
+          "highlight": [
+            "roamer."
+          ]
+        },
+        {
+          "start_sec": 1.9,
+          "end_sec": 4.035,
+          "text": "Di kantor jadi HR & support",
+          "highlight": [
+            "HR & support"
+          ]
+        },
+        {
+          "start_sec": 4.035,
+          "end_sec": 5.695,
+          "text": "muter ke semua divisi",
+          "highlight": [
+            "semua divisi"
+          ]
+        },
+        {
+          "start_sec": 5.695,
+          "end_sec": 6.96,
+          "text": "nutupin masalah.",
+          "highlight": [
+            "nutupin masalah."
+          ]
+        },
+        {
+          "start_sec": 7.52,
+          "end_sec": 8.62,
+          "text": "Di level negara dan dunia?",
+          "highlight": [
+            "negara dan dunia?"
+          ]
+        },
+        {
+          "start_sec": 9.16,
+          "end_sec": 11.68,
+          "text": "Jadi kepala krisis & diplomat,",
+          "highlight": [
+            "kepala krisis",
+            "diplomat,"
+          ]
+        },
+        {
+          "start_sec": 11.98,
+          "end_sec": 13.511,
+          "text": "pengawal utama yang bikin",
+          "highlight": [
+            "pengawal utama"
+          ]
+        },
+        {
+          "start_sec": 13.511,
+          "end_sec": 14.92,
+          "text": "semua pihak tetap aman.",
+          "highlight": [
+            "tetap aman."
+          ]
+        },
+        {
+          "start_sec": 15.76,
+          "end_sec": 16.623,
+          "text": "Tanpa roamer,",
+          "highlight": [
+            "Tanpa roamer,"
+          ]
+        },
+        {
+          "start_sec": 16.623,
+          "end_sec": 18.68,
+          "text": "tim auto buta map & berantakan.",
+          "highlight": [
+            "buta map"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.2,
+          "cue": "whoosh_fast",
+          "volume": 0.6
+        },
+        {
+          "at_sec": 6.5,
+          "cue": "shield_chime",
+          "volume": 0.7
+        },
+        {
+          "at_sec": 13.5,
+          "cue": "record_scratch_soft",
+          "volume": 0.65
+        }
+      ],
+      "start_frame": 609,
+      "duration_in_frames": 566
+    },
+    {
+      "scene_id": "s03_jungler_eksekutor_objektif",
+      "chapter": 2,
+      "start_sec": 39.18,
+      "end_sec": 54.72,
+      "duration_sec": 15.54,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "ROLE #2 · JUNGLER",
+        "top_right": "PM → PENGENDALI KRUSIAL",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 9.8,
+          "label": "RETRIBUTION: TARGET SECURED!",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "push_in_timer_impact",
+        "zoom_from": 1.0,
+        "zoom_to": 1.26,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          10,
+          -16
+        ],
+        "handheld_shake": 0.3
+      },
+      "environment_layers": {
+        "background": "b2_project_war_room_to_global_command_center",
+        "midground": "b2_giant_countdown_stopwatch_target_board_golden_lightning_strike",
+        "foreground": "b2_flying_deadline_calendars_sparks",
+        "lighting": "crisp_amber_gold_focus_beam"
+      },
+      "props": [
+        "giant_stopwatch_00_01",
+        "project_deadline_board",
+        "golden_retribution_lightning_stamp",
+        "rival_hand_reaching_blocked"
+      ],
+      "character": {
+        "asset_id": "stickman_b2_jungler",
+        "art_style": "pure_stickman_b2_ink",
+        "emotion": "focused_smirk",
+        "gesture": "tap_stopwatch_slam_target_stamp",
+        "position": {
+          "x": 540,
+          "y": 1220,
+          "scale": 1.08,
+          "facing": "front"
+        }
+      },
+      "voiceover_segment": {
+        "transcript": "Lanjut ke jungler. Di kantor dia jadi project manager paling tegas yang nge-secure target sebelum deadline disambar orang. Di skala global, jungler adalah pemegang kendali momen krusial. Pas objektif besar dipertaruhkan, dialah yang menentukan arah kemenangan.",
+        "delivery_note": "Tegas, ritme cepat dan percaya diri"
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 1.16,
+          "text": "Lanjut ke jungler.",
+          "highlight": [
+            "jungler."
+          ]
+        },
+        {
+          "start_sec": 1.62,
+          "end_sec": 3.572,
+          "text": "Di kantor jadi PM paling tegas",
+          "highlight": [
+            "PM paling tegas"
+          ]
+        },
+        {
+          "start_sec": 3.572,
+          "end_sec": 5.198,
+          "text": "nge-secure target sebelum",
+          "highlight": [
+            "nge-secure target"
+          ]
+        },
+        {
+          "start_sec": 5.198,
+          "end_sec": 6.76,
+          "text": "deadline disambar orang.",
+          "highlight": [
+            "deadline"
+          ]
+        },
+        {
+          "start_sec": 7.26,
+          "end_sec": 9.295,
+          "text": "Di skala global, jungler pegang",
+          "highlight": [
+            "skala global,"
+          ]
+        },
+        {
+          "start_sec": 9.295,
+          "end_sec": 10.74,
+          "text": "kendali momen krusial.",
+          "highlight": [
+            "momen krusial."
+          ]
+        },
+        {
+          "start_sec": 11.12,
+          "end_sec": 13.274,
+          "text": "Pas objektif besar dipertaruhkan,",
+          "highlight": [
+            "objektif besar"
+          ]
+        },
+        {
+          "start_sec": 13.274,
+          "end_sec": 14.84,
+          "text": "penentu arah kemenangan!",
+          "highlight": [
+            "arah kemenangan!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.2,
+          "cue": "whoosh_paper",
+          "volume": 0.55
+        },
+        {
+          "at_sec": 4.2,
+          "cue": "clock_tick_fast",
+          "volume": 0.6
+        },
+        {
+          "at_sec": 10.8,
+          "cue": "impact_stamp_gold",
+          "volume": 0.85
+        }
+      ],
+      "start_frame": 1175,
+      "duration_in_frames": 467
+    },
+    {
+      "scene_id": "s04_marksman_late_game_stage",
+      "chapter": 3,
+      "start_sec": 54.72,
+      "end_sec": 71.25,
+      "duration_sec": 16.53,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "ROLE #3 · MARKSMAN",
+        "top_right": "EARLY: KALEM → LATE: MVP",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 9.5,
+          "label": "LATE GAME = PENENTU DUNIA!",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "split_to_dramatic_spotlight_zoom",
+        "zoom_from": 1.0,
+        "zoom_to": 1.24,
+        "pan_x": [
+          -24,
+          24
+        ],
+        "pan_y": [
+          0,
+          -12
+        ],
+        "handheld_shake": 0.22
+      },
+      "environment_layers": {
+        "background": "b2_quiet_corner_research_desk_to_world_spotlight_stage",
+        "midground": "b2_blueprint_notes_transforming_into_golden_arrow_beams_trophy",
+        "foreground": "b2_confetti_doodles_spotlight_rays",
+        "lighting": "soft_cool_pastel_shifting_to_bright_gold_spotlight"
+      },
+      "props": [
+        "research_stack_and_coffee",
+        "protecting_roamer_silhouette",
+        "glowing_marksman_crosshair_badge",
+        "world_stage_spotlight"
+      ],
+      "character": {
+        "asset_id": "stickman_b2_marksman",
+        "art_style": "pure_stickman_b2_ink",
+        "emotion": "calm_to_triumphant_smirk",
+        "gesture": "take_notes_quietly_then_step_forward_aim_spotlight",
+        "position": {
+          "x": 540,
+          "y": 1220,
+          "scale": 1.08,
+          "facing": "front"
+        }
+      },
+      "voiceover_segment": {
+        "transcript": "Nah, marksman nih yang sering bikin kaget. Di awal kelihatan kalem dan butuh perlindungan. Persis kayak tim riset atau negosiasi yang pelan-pelan nyusun kekuatan. Tapi begitu masuk fase akhir, marksman maju ke garis depan dan jadi penentu kemenangan terbesar di panggung dunia.",
+        "delivery_note": "Santai di awal, naik semangat pas masuk fase akhir"
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.22,
+          "end_sec": 2.5,
+          "text": "Nah, marksman sering bikin kaget.",
+          "highlight": [
+            "marksman",
+            "kaget."
+          ]
+        },
+        {
+          "start_sec": 3.0,
+          "end_sec": 5.32,
+          "text": "Di awal kalem & butuh kawalan.",
+          "highlight": [
+            "butuh kawalan."
+          ]
+        },
+        {
+          "start_sec": 5.78,
+          "end_sec": 7.675,
+          "text": "Kayak tim riset & negosiasi",
+          "highlight": [
+            "tim riset"
+          ]
+        },
+        {
+          "start_sec": 7.675,
+          "end_sec": 9.64,
+          "text": "pelan-pelan nyusun kekuatan.",
+          "highlight": [
+            "nyusun kekuatan."
+          ]
+        },
+        {
+          "start_sec": 10.22,
+          "end_sec": 11.82,
+          "text": "Begitu masuk fase akhir,",
+          "highlight": [
+            "fase akhir,"
+          ]
+        },
+        {
+          "start_sec": 12.12,
+          "end_sec": 14.335,
+          "text": "marksman maju ke garis depan,",
+          "highlight": [
+            "garis depan,"
+          ]
+        },
+        {
+          "start_sec": 14.335,
+          "end_sec": 16.32,
+          "text": "penentu di panggung dunia!",
+          "highlight": [
+            "panggung dunia!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.3,
+          "cue": "pop",
+          "volume": 0.55
+        },
+        {
+          "at_sec": 9.2,
+          "cue": "spotlight_swell",
+          "volume": 0.75
+        },
+        {
+          "at_sec": 12.5,
+          "cue": "cash_ding",
+          "volume": 0.75
+        }
+      ],
+      "start_frame": 1642,
+      "duration_in_frames": 496
+    },
+    {
+      "scene_id": "s05_exp_dan_mid_laner",
+      "chapter": 3,
+      "start_sec": 71.25,
+      "end_sec": 88.1,
+      "duration_sec": 16.85,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "ROLE #4 & #5 · EXP & MID",
+        "top_right": "BENTENG & PENGATUR RITME",
+        "status_level": "normal",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 7.8,
+          "label": "BENTENG KOKOH × ROTASI GLOBAL",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "split_panel_pan_switch",
+        "zoom_from": 1.02,
+        "zoom_to": 1.16,
+        "pan_x": [
+          -35,
+          35
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.16
+      },
+      "environment_layers": {
+        "background": "b2_split_fortress_wall_left_and_radar_network_map_right",
+        "midground": "b2_heavy_pressure_boulders_blocked_and_glowing_purple_rotation_arrows",
+        "foreground": "b2_crisp_center_divider_ink_line",
+        "lighting": "warm_terracotta_left_and_pastel_violet_right"
+      },
+      "props": [
+        "stone_fortress_wall_unbroken",
+        "heavy_pressure_arrows_bouncing",
+        "inter_region_radio_tower_waves",
+        "glowing_rotation_routes"
+      ],
+      "character": {
+        "asset_id": "stickman_b2_exp_and_mid_duo",
+        "art_style": "pure_stickman_b2_ink",
+        "emotion": "stoic_calm_and_smart_focus",
+        "gesture": "exp_holds_fortress_wall_mid_conducts_rotation_lines",
+        "position": {
+          "x": 540,
+          "y": 1220,
+          "scale": 1.04,
+          "facing": "front"
+        }
+      },
+      "voiceover_segment": {
+        "transcript": "Jangan lupakan EXP laner dan mid laner. EXP laner berdiri sendirian di garis depan, nahan tekanan berat dan menjaga benteng tetap kokoh tanpa banyak drama. Sementara mid laner jadi pengatur ritme dan komunikasi lintas wilayah yang bikin rotasi seluruh tim tetap nyambung.",
+        "delivery_note": "Stabil, respek ke EXP laner dan Mid laner"
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.21,
+          "end_sec": 2.63,
+          "text": "Jangan lupakan EXP & Mid laner.",
+          "highlight": [
+            "EXP",
+            "Mid laner."
+          ]
+        },
+        {
+          "start_sec": 3.19,
+          "end_sec": 5.63,
+          "text": "EXP laner berdiri sendirian,",
+          "highlight": [
+            "EXP laner"
+          ]
+        },
+        {
+          "start_sec": 6.01,
+          "end_sec": 8.209,
+          "text": "jaga benteng tetap kokoh",
+          "highlight": [
+            "benteng tetap kokoh"
+          ]
+        },
+        {
+          "start_sec": 8.209,
+          "end_sec": 9.95,
+          "text": "tanpa banyak drama.",
+          "highlight": [
+            "tanpa banyak drama."
+          ]
+        },
+        {
+          "start_sec": 10.53,
+          "end_sec": 13.655,
+          "text": "Mid laner atur ritme & komunikasi",
+          "highlight": [
+            "Mid laner",
+            "ritme"
+          ]
+        },
+        {
+          "start_sec": 13.655,
+          "end_sec": 16.59,
+          "text": "biar rotasi tim tetap nyambung.",
+          "highlight": [
+            "rotasi tim"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 2.4,
+          "cue": "heavy_block_thud",
+          "volume": 0.7
+        },
+        {
+          "at_sec": 8.2,
+          "cue": "radar_ping_chime",
+          "volume": 0.65
+        }
+      ],
+      "start_frame": 2138,
+      "duration_in_frames": 505
+    },
+    {
+      "scene_id": "s06_kebanggaan_semua_role",
+      "chapter": 4,
+      "start_sec": 88.1,
+      "end_sec": 98.14,
+      "duration_sec": 10.04,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "ZERO BEBAN · @ANDAIKANMISALNYA",
+        "top_right": "5 ROLE = 1 KEBANGGAAN",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 5.0,
+          "label": "LAYAK DISOMBONGIN KE TONGKRONGAN!",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "gentle_heroic_pull_out",
+        "zoom_from": 1.18,
+        "zoom_to": 1.0,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.06
+      },
+      "environment_layers": {
+        "background": "b2_warm_golden_pastel_sky_above_handdrawn_world_horizon",
+        "midground": "b2_five_pure_stickman_squad_lineup_glowing_role_emblems",
+        "foreground": "b2_warm_ink_sparkles_floating",
+        "lighting": "warm_golden_b2_paper_glow"
+      },
+      "props": [
+        "five_glowing_role_emblems_row",
+        "world_horizon_doodle",
+        "proud_squad_sparkles"
+      ],
+      "character": {
+        "asset_id": "stickman_b2_full_squad_5",
+        "art_style": "pure_stickman_b2_ink",
+        "emotion": "proud_smirk",
+        "gesture": "five_stickmen_heroic_lineup_arms_crossed",
+        "position": {
+          "x": 540,
+          "y": 1200,
+          "scale": 1.02,
+          "facing": "front"
+        }
+      },
+      "voiceover_segment": {
+        "transcript": "Lucunya, di dunia ini, enggak ada lagi istilah role enggak berguna. Setiap role punya kebanggaan sendiri yang bikin lu layak disombongin ke temen satu tongkrongan lu.",
+        "delivery_note": "Bisik hangat di awal ('Lucunya...'), lalu naik hangat penuh kebanggaan"
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.3,
+          "end_sec": 2.02,
+          "text": "Lucunya, di dunia ini,",
+          "highlight": [
+            "Lucunya,"
+          ]
+        },
+        {
+          "start_sec": 2.36,
+          "end_sec": 4.3,
+          "text": "nggak ada role nggak berguna.",
+          "highlight": [
+            "nggak berguna."
+          ]
+        },
+        {
+          "start_sec": 4.86,
+          "end_sec": 7.189,
+          "text": "Setiap role punya kebanggaan,",
+          "highlight": [
+            "kebanggaan,"
+          ]
+        },
+        {
+          "start_sec": 7.189,
+          "end_sec": 9.84,
+          "text": "layak disombongin ke tongkrongan!",
+          "highlight": [
+            "tongkrongan!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.2,
+          "cue": "warm_swell_soft",
+          "volume": 0.55
+        },
+        {
+          "at_sec": 5.2,
+          "cue": "ding_gold",
+          "volume": 0.65
+        }
+      ],
+      "start_frame": 2643,
+      "duration_in_frames": 301
+    },
+    {
+      "scene_id": "s07_outro_cta_komen_tag",
+      "chapter": 4,
+      "start_sec": 98.14,
+      "end_sec": 105.0,
+      "duration_sec": 6.86,
+      "mode": "WITH_CHARACTER",
+      "hud": {
+        "top_left": "@ANDAIKANMISALNYA",
+        "top_right": "KOMEN & TAG TEMEN!",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 1.8,
+          "label": "NEXT KONTEN APA? KOMEN YA! 👇",
+          "tone": "gold"
+        }
+      },
+      "camera": {
+        "type": "steady_friendly_push_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.08,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.04
+      },
+      "environment_layers": {
+        "background": "b2_clean_warm_ivory_paper_soft_doodle_frame",
+        "midground": "b2_comment_bubble_and_tag_friend_icons_floating",
+        "foreground": "b2_handdrawn_confetti_edge",
+        "lighting": "clean_bright_b2_ivory"
+      },
+      "props": [
+        "handdrawn_comment_bubble_icon",
+        "tag_friend_badge_icon",
+        "mini_five_role_icons"
+      ],
+      "character": {
+        "asset_id": "stickman_b2_narrator_roamer",
+        "art_style": "pure_stickman_b2_ink",
+        "emotion": "happy_friendly",
+        "gesture": "point_camera_wave_comment_box",
+        "position": {
+          "x": 540,
+          "y": 1210,
+          "scale": 1.06,
+          "facing": "front"
+        }
+      },
+      "voiceover_segment": {
+        "transcript": "Kira-kira konten apa lagi yang harus gua buat? Komen ya, dan tag temen lu yang role-nya paling sering lu andelin.",
+        "delivery_note": "Ceria, akrab, ngajak komen & tag"
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.18,
+          "end_sec": 2.24,
+          "text": "Konten apa lagi yang gua buat?",
+          "highlight": [
+            "Konten apa lagi"
+          ]
+        },
+        {
+          "start_sec": 2.62,
+          "end_sec": 6.02,
+          "text": "Komen & tag temen andalan lu!",
+          "highlight": [
+            "Komen & tag",
+            "andalan lu!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 1.8,
+          "cue": "pop",
+          "volume": 0.65
+        },
+        {
+          "at_sec": 7.8,
+          "cue": "ding_soft",
+          "volume": 0.6
+        }
+      ],
+      "start_frame": 2944,
+      "duration_in_frames": 206
+    }
+  ],
+  "actual_audio_duration_sec": 104.359125,
+  "total_frames": 3150
+}

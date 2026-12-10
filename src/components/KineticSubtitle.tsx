@@ -56,16 +56,38 @@ export const KineticSubtitle: React.FC<Props> = ({
     if (!activeCue) return null;
 
     const cueStartFrame = Math.floor(activeCue.start_sec * fps);
+    const rawWordsUpper = activeCue.text.toUpperCase().trim().split(/\s+/);
+    const isVertical9x16 = variant === 'snow_9x16' || variant === 'cozy_9x16';
+
+    // Keep 3-5 words max per screen if a cue contains more than 5 words
+    let displayWords = rawWordsUpper;
+    let chunkOffset = 0;
+    let effectiveCueStartFrame = cueStartFrame;
+    if (isVertical9x16 && rawWordsUpper.length > 5) {
+      const numChunks = Math.ceil(rawWordsUpper.length / 4);
+      const chunkLen = Math.ceil(rawWordsUpper.length / numChunks);
+      const dur = Math.max(0.15, activeCue.end_sec - activeCue.start_sec);
+      const relProgress = Math.max(
+        0,
+        Math.min(0.999, (sceneLocalSec - activeCue.start_sec) / dur)
+      );
+      const subIdx = Math.min(numChunks - 1, Math.floor(relProgress * numChunks));
+      chunkOffset = subIdx * chunkLen;
+      displayWords = rawWordsUpper.slice(chunkOffset, chunkOffset + chunkLen);
+      effectiveCueStartFrame = Math.floor(
+        (activeCue.start_sec + (subIdx / numChunks) * dur) * fps
+      );
+    }
+
     const cuePop = spring({
-      frame: Math.max(0, frame - cueStartFrame),
+      frame: Math.max(0, frame - effectiveCueStartFrame),
       fps,
       config: { damping: 14, stiffness: 250 },
     });
 
-    const wordsUpper = activeCue.text.toUpperCase().trim().split(/\s+/);
+    const wordsUpper = displayWords;
     const highlightTokens = buildHighlightSet(activeCue.highlight || []);
     const highlightPhrases = (activeCue.highlight || []).map((p) => p.toUpperCase());
-    const isVertical9x16 = variant === 'snow_9x16' || variant === 'cozy_9x16';
     const isCozy = variant === 'cozy_9x16';
     const splitAt = wordsUpper.length > 2 ? Math.ceil(wordsUpper.length / 2) : wordsUpper.length;
     const lines = isVertical9x16
@@ -92,7 +114,7 @@ export const KineticSubtitle: React.FC<Props> = ({
       >
         {lines.map((lineWords, lineIdx) => (
           <div
-            key={`${cueStartFrame}_ln_${lineIdx}`}
+            key={`${effectiveCueStartFrame}_ln_${lineIdx}`}
             style={{
               display: 'flex',
               flexWrap: 'nowrap',
@@ -102,7 +124,7 @@ export const KineticSubtitle: React.FC<Props> = ({
             }}
           >
             {lineWords.map((rawWord, idx) => {
-              const globalWordIdx = lineIdx === 0 ? idx : splitAt + idx;
+              const globalWordIdx = chunkOffset + (lineIdx === 0 ? idx : splitAt + idx);
               const wordTiming = activeCue.words?.[globalWordIdx];
               const isSpokenNow = Boolean(
                 wordTiming &&

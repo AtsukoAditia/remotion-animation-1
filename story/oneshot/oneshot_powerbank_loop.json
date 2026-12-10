@@ -1,0 +1,295 @@
+{
+  "story_id": "oneshot_powerbank_loop",
+  "title": "Dua Powerbank Saling Ngecas! Penuh atau Meledak?",
+  "brand_handle": "@ANDAIKANMISALNYA",
+  "format": "one-shot",
+  "visual_style": "A8_ghibli_tabletop",
+  "hud_mode": "powerbank_loop",
+  "resolution": { "width": 1080, "height": 1920 },
+  "fps": 30,
+  "total_duration_sec": 64.0,
+  "transition_gap_sec": 0.3,
+  "default_voice": "id-ID-ArdiNeural",
+  "chapters": [
+    { "chapter_id": 1, "title": "Hook Kabel Silang", "start_sec": 0.0, "end_sec": 7.5, "bgm_mood": "cozy_curious_pluck" },
+    { "chapter_id": 2, "title": "Alur Ngawur Energi Abadi", "start_sec": 7.5, "end_sec": 26.0, "bgm_mood": "upbeat_whimsical_tech" },
+    { "chapter_id": 3, "title": "Overheat & Hukum Fisika", "start_sec": 26.0, "end_sec": 55.5, "bgm_mood": "deadpan_tension_to_drain" },
+    { "chapter_id": 4, "title": "CTA Grup Tongkrongan", "start_sec": 55.5, "end_sec": 64.0, "bgm_mood": "warm_playful_resolve" }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01_hook_kabel_silang",
+      "chapter": 1,
+      "duration_sec": 7.5,
+      "mode": "NO_CHARACTER",
+      "telemetry": { "pb_a_from": 50, "pb_a_to": 50, "pb_b_from": 50, "pb_b_to": 50, "temp_c_from": 28, "temp_c_to": 30 },
+      "hud": {
+        "top_left": "EKSPERIMEN MEJA · @ANDAIKANMISALNYA",
+        "top_right": "PB-A: 50% | PB-B: 50%",
+        "status_level": "gold",
+        "floating_card": { "enabled": true, "appear_at_sec": 3.5, "label": "PENUH ATAU MELEDAK?", "tone": "gold" }
+      },
+      "camera": { "type": "topdown_snap_zoom", "zoom_from": 1.0, "zoom_to": 1.24, "pan_x": [0, 0], "pan_y": [0, -10], "handheld_shake": 0.15 },
+      "environment_layers": {
+        "background": "ghibli_warm_wooden_desk_afternoon_window_light",
+        "midground": "two_powerbanks_a_b_crossed_usb_c_cables_glowing_lcd_50_pct_desk_lamp_mug",
+        "foreground": "soft_lamp_rim_drifting_dust_motes",
+        "lighting": "warm_cozy_afternoon_desk_with_cyan_lcd_glow"
+      },
+      "props": ["powerbank_a_blue_lcd", "powerbank_b_orange_lcd", "crossed_usb_c_cables", "coffee_mug_edge"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Andaikan misalnya dua powerbank saling dicolokin satu sama lain... baterainya bakal penuh barengan atau malah meledak?",
+        "emotion_cue": "Penasaran, cepat, naik nada di akhir",
+        "stability": 0.44,
+        "similarity_boost": 0.78,
+        "style": 0.46,
+        "speed": 1.05
+      },
+      "subtitles": [
+        { "start_sec": 0.1, "end_sec": 3.5, "text": "DUA POWERBANK SALING DICOLOKIN", "highlight": ["SALING DICOLOKIN"] },
+        { "start_sec": 3.6, "end_sec": 7.2, "text": "PENUH BARENGAN ATAU MALAH MELEDAK?", "highlight": ["MALAH MELEDAK?"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.6, "cue": "usb_plug_click", "volume": 0.75 },
+        { "at_sec": 1.4, "cue": "usb_plug_click", "volume": 0.75 },
+        { "at_sec": 3.5, "cue": "pop", "volume": 0.65 }
+      ]
+    },
+    {
+      "scene_id": "s02_alur_ngawur_loop",
+      "chapter": 2,
+      "duration_sec": 10.0,
+      "mode": "NO_CHARACTER",
+      "telemetry": { "pb_a_from": 50, "pb_a_to": 55, "pb_b_from": 50, "pb_b_to": 55, "temp_c_from": 30, "temp_c_to": 31 },
+      "hud": {
+        "top_left": "LOGIKA NGAWUR · @ANDAIKANMISALNYA",
+        "top_right": "ENERGI: INFINITE? ∞",
+        "status_level": "gold",
+        "floating_card": { "enabled": false }
+      },
+      "camera": { "type": "smooth_lateral_pan", "zoom_from": 1.0, "zoom_to": 1.14, "pan_x": [-25, 25], "pan_y": [0, 0], "handheld_shake": 0.06 },
+      "environment_layers": {
+        "background": "ghibli_warm_wooden_desk_45deg_depth",
+        "midground": "dual_crossed_cables_flowing_cyan_gold_pulses_glowing_infinity_symbol_green_leds",
+        "foreground": "floating_electric_sparkles_blur",
+        "lighting": "bright_optimistic_cyan_and_gold_pulse"
+      },
+      "props": ["flowing_energy_pulses_cable_1", "flowing_energy_pulses_cable_2", "glowing_infinity_hologram"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Secara logika ngawur: Powerbank A ngasih daya ke Powerbank B, di saat yang sama Powerbank B ngasih daya balik ke Powerbank A. Kalau dua-duanya saling bantu, harusnya mereka nggak bakal pernah lowbat!",
+        "emotion_cue": "Santai sok pintar, ritme cepat",
+        "stability": 0.45,
+        "similarity_boost": 0.78,
+        "style": 0.44,
+        "speed": 1.05
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.4, "text": "POWERBANK A NGASIH DAYA KE B", "highlight": ["NGASIH DAYA"] },
+        { "start_sec": 3.5, "end_sec": 6.6, "text": "POWERBANK B NGASIH BALIK KE A", "highlight": ["NGASIH BALIK"] },
+        { "start_sec": 6.7, "end_sec": 9.7, "text": "HARUSNYA NGGAK PERNAH LOWBAT!", "highlight": ["NGGAK PERNAH LOWBAT!"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.3, "cue": "whoosh_electric_loop", "volume": 0.6 },
+        { "at_sec": 6.8, "cue": "chime_happy", "volume": 0.65 }
+      ]
+    },
+    {
+      "scene_id": "s03_halu_sumber_abadi",
+      "chapter": 2,
+      "duration_sec": 8.5,
+      "mode": "NO_CHARACTER",
+      "telemetry": { "pb_a_from": 100, "pb_a_to": 100, "pb_b_from": 100, "pb_b_to": 100, "temp_c_from": 30, "temp_c_to": 30 },
+      "hud": {
+        "top_left": "EKSPEKTASI HALU · @ANDAIKANMISALNYA",
+        "top_right": "TAGIHAN PLN: Rp0!",
+        "status_level": "gold",
+        "floating_card": { "enabled": true, "appear_at_sec": 3.2, "label": "SUMBER DAYA ABADI!", "tone": "gold" }
+      },
+      "camera": { "type": "playful_pull_out", "zoom_from": 1.18, "zoom_to": 1.0, "pan_x": [0, 0], "pan_y": [0, 0], "handheld_shake": 0.05 },
+      "environment_layers": {
+        "background": "ghibli_room_wall_stopped_electric_meter_sticker_listrik_gratis",
+        "midground": "glowing_gold_powerbanks_multi_usb_hub_charging_5_phones_tablet_mini_fan",
+        "foreground": "dream_sparkles_golden_rays",
+        "lighting": "radiant_dreamy_golden_glint"
+      },
+      "props": ["multi_usb_splitter_hub", "five_charging_smartphones", "stopped_kwh_meter_gratis"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Bahkan kalau dipikir-pikir, ini bisa jadi sumber daya abadi gratis — cukup buat ngecas hape sekeluarga seumur hidup tanpa bayar tagihan listrik!",
+        "emotion_cue": "Antusias halu, nada komedi",
+        "stability": 0.44,
+        "similarity_boost": 0.78,
+        "style": 0.48,
+        "speed": 1.04
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.2, "text": "JADI SUMBER DAYA ABADI GRATIS", "highlight": ["SUMBER DAYA ABADI"] },
+        { "start_sec": 3.3, "end_sec": 6.0, "text": "NGECAS HAPE SEKELUARGA SEUMUR HIDUP", "highlight": ["HAPE SEKELUARGA"] },
+        { "start_sec": 6.1, "end_sec": 8.2, "text": "TANPA BAYAR TAGIHAN LISTRIK!", "highlight": ["TAGIHAN LISTRIK!"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.2, "cue": "sparkle_dream", "volume": 0.6 },
+        { "at_sec": 5.5, "cue": "cash_ding", "volume": 0.7 }
+      ]
+    },
+    {
+      "scene_id": "s04_lcd_glitch_zona_merah",
+      "chapter": 3,
+      "duration_sec": 10.0,
+      "mode": "NO_CHARACTER",
+      "telemetry": { "pb_a_from": 50, "pb_a_to": 46, "pb_b_from": 50, "pb_b_to": 47, "temp_c_from": 32, "temp_c_to": 58, "flicker_sequence": [50, 51, 49, 50, 48, 49, 47, 46] },
+      "hud": {
+        "top_left": "REALITA FISIKA · @ANDAIKANMISALNYA",
+        "top_right": "PB: 50→51→49% | 58°C 🔥",
+        "status_level": "danger",
+        "floating_card": { "enabled": true, "appear_at_sec": 4.8, "label": "SUHU NAIK KE ZONA MERAH!", "tone": "danger" }
+      },
+      "camera": { "type": "smash_zoom_in_shake", "zoom_from": 1.0, "zoom_to": 1.26, "pan_x": [0, 12], "pan_y": [0, 0], "handheld_shake": 0.4 },
+      "environment_layers": {
+        "background": "ghibli_desk_shifting_to_warm_red_thermal_tint",
+        "midground": "closeup_lcd_flickering_50_51_49_rising_red_thermometer_gauge_heat_haze_waves",
+        "foreground": "rising_heat_shimmer_red_warning_vignette",
+        "lighting": "normal_desk_shifting_to_hot_amber_red_glow"
+      },
+      "props": ["flickering_dual_lcd_displays", "rising_thermometer_red_zone", "heat_haze_distortion_waves"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Tapi pas beneran dicoba, layar LCD-nya malah naik-turun gelisah: lima puluh persen, lima satu, turun empat sembilan... dan tiba-tiba bodi powerbank mulai panas menyengat!",
+        "emotion_cue": "Kontras cepat, tegang penasaran",
+        "stability": 0.42,
+        "similarity_boost": 0.78,
+        "style": 0.46,
+        "speed": 1.05
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.0, "text": "LAYAR LCD NAIK-TURUN GELISAH", "highlight": ["NAIK-TURUN GELISAH"] },
+        { "start_sec": 3.1, "end_sec": 6.2, "text": "50% → 51% → TURUN 49%...", "highlight": ["50% → 51% → 49%"] },
+        { "start_sec": 6.3, "end_sec": 9.7, "text": "BODI POWERBANK PANAS MENYENGAT!", "highlight": ["PANAS MENYENGAT!"] }
+      ],
+      "sfx": [
+        { "at_sec": 0.0, "cue": "record_scratch", "volume": 0.75 },
+        { "at_sec": 2.8, "cue": "digital_blip_rapid", "volume": 0.65 },
+        { "at_sec": 6.2, "cue": "thermal_alarm_pulse", "volume": 0.75 }
+      ]
+    },
+    {
+      "scene_id": "s05_tamparan_energi_panas",
+      "chapter": 3,
+      "duration_sec": 10.5,
+      "mode": "NO_CHARACTER",
+      "telemetry": { "pb_a_from": 46, "pb_a_to": 31, "pb_b_from": 47, "pb_b_to": 31, "temp_c_from": 58, "temp_c_to": 61 },
+      "hud": {
+        "top_left": "HUKUM FISIKA · @ANDAIKANMISALNYA",
+        "top_right": "LOSS: KEBUANG JADI PANAS",
+        "status_level": "danger",
+        "floating_card": { "enabled": true, "appear_at_sec": 3.2, "label": "LISTRIK BOCOR JADI PANAS!", "tone": "danger" }
+      },
+      "camera": { "type": "cutaway_tracking_pan", "zoom_from": 1.05, "zoom_to": 1.18, "pan_x": [-35, 35], "pan_y": [0, 0], "handheld_shake": 0.15 },
+      "environment_layers": {
+        "background": "ghibli_dark_warm_blueprint_over_wooden_desk",
+        "midground": "xray_cutaway_copper_usb_cable_converter_chip_shrinking_energy_bars_escaping_red_heat_waves",
+        "foreground": "rising_orange_red_heat_particles",
+        "lighting": "warm_copper_glow_and_escaping_orange_heat_steam"
+      },
+      "props": ["copper_cable_cutaway_diagram", "converter_chip_heat_loss", "shrinking_100_to_75_energy_packets"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Faktanya, hukum fisika nggak bisa diakalin. Tiap kali listrik pindah lewat kabel dan sirkuit, selalu ada energi yang kebuang jadi panas. Nggak pernah seratus persen utuh!",
+        "emotion_cue": "Tegas menampar, informatif padat",
+        "stability": 0.46,
+        "similarity_boost": 0.78,
+        "style": 0.42,
+        "speed": 1.03
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.1, "text": "HUKUM FISIKA NGGAK BISA DIAKALIN", "highlight": ["NGGAK BISA DIAKALIN"] },
+        { "start_sec": 3.2, "end_sec": 7.2, "text": "ENERGI SELALU KEBUANG JADI PANAS", "highlight": ["KEBUANG JADI PANAS"] },
+        { "start_sec": 7.3, "end_sec": 10.1, "text": "NGGAK PERNAH 100% UTUH!", "highlight": ["100% UTUH!"] }
+      ],
+      "sfx": [
+        { "at_sec": 3.0, "cue": "sizzle_heat_soft", "volume": 0.65 },
+        { "at_sec": 7.4, "cue": "sub_thud", "volume": 0.8 }
+      ]
+    },
+    {
+      "scene_id": "s06_kompak_mati_nol",
+      "chapter": 3,
+      "duration_sec": 9.0,
+      "mode": "NO_CHARACTER",
+      "telemetry": { "pb_a_from": 31, "pb_a_to": 0, "pb_b_from": 31, "pb_b_to": 0, "temp_c_from": 61, "temp_c_to": 42 },
+      "hud": {
+        "top_left": "HASIL AKHIR · @ANDAIKANMISALNYA",
+        "top_right": "PB-A: 0% | PB-B: 0% · MATI",
+        "status_level": "danger",
+        "floating_card": { "enabled": false }
+      },
+      "camera": { "type": "slow_pull_out_dim", "zoom_from": 1.16, "zoom_to": 1.0, "pan_x": [0, 0], "pan_y": [0, 0], "handheld_shake": 0.05 },
+      "environment_layers": {
+        "background": "ghibli_desk_cooling_dim_twilight_shadow",
+        "midground": "both_powerbanks_dropping_to_0_pct_blinking_red_empty_icon_then_black_off_thin_warm_vapor",
+        "foreground": "fading_heat_vapor_dark_crossed_cables",
+        "lighting": "dimming_leds_to_flat_cool_desk_twilight"
+      },
+      "props": ["dead_powerbank_a_0pct", "dead_powerbank_b_0pct", "dark_inactive_usb_cables", "thin_fading_heat_vapor"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Jadi bukannya penuh barengan atau meledak, dua powerbank lu cuma bakal saling nguras tenaga... sampai akhirnya dua-duanya kompak turun ke nol persen dan mati barengan.",
+        "emotion_cue": "Deadpan santai, anti-klimaks lucu",
+        "stability": 0.46,
+        "similarity_boost": 0.78,
+        "style": 0.42,
+        "speed": 1.04
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.4, "text": "BUKANNYA PENUH ATAU MELEDAK", "highlight": ["PENUH ATAU MELEDAK"] },
+        { "start_sec": 3.5, "end_sec": 6.2, "text": "CUMA SALING NGURAS TENAGA...", "highlight": ["SALING NGURAS"] },
+        { "start_sec": 6.3, "end_sec": 8.7, "text": "KOMPAK TURUN 0% & MATI BARENGAN", "highlight": ["0% & MATI BARENGAN"] }
+      ],
+      "sfx": [
+        { "at_sec": 1.2, "cue": "battery_drain_descending", "volume": 0.65 },
+        { "at_sec": 6.6, "cue": "power_down_double", "volume": 0.85 }
+      ]
+    },
+    {
+      "scene_id": "s07_outro_cta_tongkrongan",
+      "chapter": 4,
+      "duration_sec": 8.5,
+      "mode": "NO_CHARACTER",
+      "telemetry": { "pb_a_from": 0, "pb_a_to": 0, "pb_b_from": 0, "pb_b_to": 0, "temp_c_from": 38, "temp_c_to": 35 },
+      "hud": {
+        "top_left": "@ANDAIKANMISALNYA",
+        "top_right": "SHARE KE GRUP!",
+        "status_level": "gold",
+        "floating_card": { "enabled": true, "appear_at_sec": 2.4, "label": "JANGAN MAU BEGO SENDIRI! 👇", "tone": "gold" }
+      },
+      "camera": { "type": "steady_subtle_zoom", "zoom_from": 1.0, "zoom_to": 1.08, "pan_x": [0, 0], "pan_y": [0, 0], "handheld_shake": 0.04 },
+      "environment_layers": {
+        "background": "ghibli_warm_desk_lamp_glow_calm_evening",
+        "midground": "two_dead_crossed_powerbanks_beside_glowing_phone_share_bubble_grup_tongkrongan",
+        "foreground": "gentle_warm_bokeh_particles",
+        "lighting": "warm_cozy_desk_lamp_highlight"
+      },
+      "props": ["dead_crossed_powerbanks", "smartphone_share_to_grup_tongkrongan"],
+      "character": null,
+      "elevenlabs": {
+        "text": "Ujung-ujungnya lu cuma bikin pemanas tangan paling mahal di rumah. Jangan mau bego sendiri — share ke grup tongkrongan lu biar nggak ada yang ikut nyoba!",
+        "emotion_cue": "Sarkas akrab, punchline penutup",
+        "stability": 0.44,
+        "similarity_boost": 0.80,
+        "style": 0.46,
+        "speed": 1.04
+      },
+      "subtitles": [
+        { "start_sec": 0.2, "end_sec": 3.4, "text": "CUMA BIKIN PEMANAS TANGAN PALING MAHAL", "highlight": ["PEMANAS TANGAN"] },
+        { "start_sec": 3.5, "end_sec": 5.8, "text": "JANGAN MAU BEGO SENDIRI —", "highlight": ["BEGO SENDIRI"] },
+        { "start_sec": 5.9, "end_sec": 8.2, "text": "SHARE KE GRUP TONGKRONGAN LU!", "highlight": ["GRUP TONGKRONGAN LU!"] }
+      ],
+      "sfx": [
+        { "at_sec": 3.5, "cue": "pop", "volume": 0.65 },
+        { "at_sec": 6.2, "cue": "notif_share_chime", "volume": 0.65 }
+      ]
+    }
+  ]
+}

@@ -440,7 +440,9 @@ const SingleScene: React.FC<{
 
   // Apply mid-beat actor changes with smooth spring blend progress (skipped cleanly in NO_CHARACTER / BACKGROUND_EXTRAS mode)
   const isNoCharacterMode =
-    scene.mode === 'NO_CHARACTER' || scene.mode === 'BACKGROUND_EXTRAS';
+    scene.mode === 'NO_CHARACTER' ||
+    scene.mode === 'BACKGROUND_EXTRAS' ||
+    scene.character === null;
   const baseActor: ActorState | undefined = isNoCharacterMode ? undefined : activeBeat.actor;
   let resolvedActor: ActorState | undefined = baseActor;
   let midBlend = 1;
@@ -751,7 +753,9 @@ const SingleScene: React.FC<{
   };
   const jumpSceneKey = scene.scene_id ?? scene.id;
   const isScaledPortraitLandscape =
-    hudMode === 'jump_physics' || hudMode === 'aura_leftturn';
+    hudMode === 'jump_physics' ||
+    hudMode === 'aura_leftturn' ||
+    hudMode === 'powerbank_loop';
   const charAuraFoot = Boolean(
     scene.character && 'preset_id' in scene.character && scene.character.aura_foot
   );
@@ -1046,6 +1050,8 @@ const SingleScene: React.FC<{
             beatProgress={beatProgress}
             frozen={worldFrozen}
             freezeFrame={worldFreezeFrame}
+            telemetry={scene.telemetry}
+            durationInFrames={scene.durationInFrames}
           />
         </svg>
       </div>
@@ -1070,6 +1076,8 @@ const SingleScene: React.FC<{
               beatProgress={beatProgress}
               frozen={worldFrozen}
               freezeFrame={worldFreezeFrame}
+              telemetry={scene.telemetry}
+              durationInFrames={scene.durationInFrames}
               figuransNode={
                 hudMode === 'cozy_ecosystem' && scene.figurans?.length ? (
                   <KucingFiguransLayer
@@ -1129,6 +1137,8 @@ const SingleScene: React.FC<{
             beatProgress={beatProgress}
             frozen={worldFrozen}
             freezeFrame={worldFreezeFrame}
+            telemetry={scene.telemetry}
+            durationInFrames={scene.durationInFrames}
           />
         </svg>
       </div>

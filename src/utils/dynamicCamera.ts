@@ -158,6 +158,70 @@ export function computeDynamicCamera(
     eased = interpolate(progress, [0, 0.38, 1], [0, 0.84, 1], {
       easing: Easing.out(Easing.exp),
     });
+  } else if (camType === 'calm_to_smash_zoom') {
+    if (progress < 0.68) {
+      eased = interpolate(progress, [0, 0.68], [0, 0.16], {
+        easing: Easing.inOut(Easing.sin),
+      });
+    } else {
+      eased = interpolate(progress, [0.68, 0.78, 1], [0.16, 0.96, 1], {
+        easing: Easing.out(Easing.exp),
+      });
+      if (progress <= 0.86) {
+        const decay = Math.max(0, 1 - (progress - 0.68) / 0.18);
+        tiltDeg = Math.sin(frame * 3.1) * 1.6 * decay;
+      }
+    }
+  } else if (camType === 'closeup_to_snap_zoom_panic') {
+    eased =
+      progress < 0.38
+        ? interpolate(progress, [0, 0.38], [0, 0.32], { easing: Easing.inOut(Easing.ease) })
+        : interpolate(progress, [0.38, 0.5, 1], [0.32, 0.94, 1], {
+            easing: Easing.out(Easing.cubic),
+          });
+  } else if (camType === 'gate_slam_wide_parallax_pan') {
+    eased = Easing.inOut(Easing.cubic)(progress);
+    if (progress <= 0.14) {
+      tiltDeg = Math.sin(frame * 2.8) * 1.1 * (1 - progress / 0.14);
+    }
+  } else if (camType === 'upbeat_lateral_tracking') {
+    eased = Easing.inOut(Easing.sin)(progress);
+    tiltDeg = Math.sin(frame * 0.25) * 0.45;
+  } else if (camType === 'low_angle_tracking_impact_shake') {
+    eased = Easing.inOut(Easing.quad)(progress);
+    tiltDeg = Math.sin(frame * 0.85) * 0.55;
+  } else if (camType === 'dolly_through_glass_to_closeup') {
+    eased = interpolate(progress, [0, 0.45, 1], [0, 0.55, 1], {
+      easing: Easing.inOut(Easing.cubic),
+    });
+  } else if (camType === 'whip_pan_and_salto_arc') {
+    eased = interpolate(progress, [0, 0.22, 1], [0, 0.68, 1], {
+      easing: Easing.out(Easing.cubic),
+    });
+  } else if (camType === 'continuous_pan_restaurant_to_pinjol') {
+    eased = Easing.inOut(Easing.sin)(progress);
+  } else if (camType === 'medium_push_in_chat_bubble') {
+    eased = Easing.out(Easing.quad)(progress);
+  } else if (camType === 'closeup_button_to_pull_out') {
+    eased = interpolate(progress, [0, 0.38, 1], [0, 0.2, 1], {
+      easing: Easing.out(Easing.cubic),
+    });
+  } else if (camType === 'crane_up_joyful_leap') {
+    eased = Easing.out(Easing.sin)(progress);
+  } else if (camType === 'tremor_closeup_to_turn') {
+    eased = Easing.inOut(Easing.quad)(progress);
+    tiltDeg = Math.sin(frame * 1.6) * 0.5;
+  } else if (camType === 'epic_pullback_then_deadpan_snap') {
+    if (progress < 0.45) {
+      eased = interpolate(progress, [0, 0.45], [0, 1], {
+        easing: Easing.inOut(Easing.cubic),
+      });
+    } else {
+      // Snap back crisp tight toward deadpan face at ~0.46 (108.5s Vine Boom) and lock still
+      eased = interpolate(progress, [0.45, 0.5, 1], [1, 0.18, 0.12], {
+        easing: Easing.out(Easing.exp),
+      });
+    }
   } else if (camType === 'snap_zoom_on_keyword') {
     eased = interpolate(progress, [0, 0.28, 0.65, 1], [0, 0.32, 0.92, 1], {
       easing: Easing.out(Easing.cubic),

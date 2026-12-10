@@ -62,7 +62,14 @@ export const HudStatus: React.FC<Props> = ({
   const isCozyMode = hudMode === 'cozy_ecosystem';
   const isJumpPhysicsMode = hudMode === 'jump_physics';
   const isAuraLeftTurnMode = hudMode === 'aura_leftturn';
-  const isCompactTopPillHud = isCozyMode || isJumpPhysicsMode || isAuraLeftTurnMode;
+  const isDebtPhysicalMode = hudMode === 'debt_physical';
+  const isPowerbankLoopMode = hudMode === 'powerbank_loop';
+  const isCompactTopPillHud =
+    isCozyMode ||
+    isJumpPhysicsMode ||
+    isAuraLeftTurnMode ||
+    isDebtPhysicalMode ||
+    isPowerbankLoopMode;
   const isSnowMode = !isCompactTopPillHud && (hudMode === 'snow_survival' || isSnowHud(rawHud));
   const snowHud = isSnowHud(rawHud) ? rawHud : null;
 
@@ -179,12 +186,12 @@ export const HudStatus: React.FC<Props> = ({
     const isAuraNeon = isAuraLeftTurnMode && snowHud.status_level === 'gold';
     const pillGlassBg = isAuraNeon
       ? 'linear-gradient(135deg, rgba(88, 28, 135, 0.88), rgba(146, 64, 14, 0.84))'
-      : isJumpPhysicsMode || isAuraLeftTurnMode
+      : isJumpPhysicsMode || isAuraLeftTurnMode || isDebtPhysicalMode || isPowerbankLoopMode
       ? 'linear-gradient(135deg, rgba(15, 23, 42, 0.80), rgba(30, 58, 138, 0.72))'
       : 'linear-gradient(135deg, rgba(41, 31, 24, 0.78), rgba(28, 25, 23, 0.76))';
     const pillGlassBorder = isAuraNeon
       ? 'rgba(216, 180, 254, 0.82)'
-      : isJumpPhysicsMode || isAuraLeftTurnMode
+      : isJumpPhysicsMode || isAuraLeftTurnMode || isDebtPhysicalMode || isPowerbankLoopMode
       ? 'rgba(254, 240, 138, 0.42)'
       : 'rgba(255, 251, 235, 0.35)';
 
@@ -205,9 +212,11 @@ export const HudStatus: React.FC<Props> = ({
         : fCardTone === 'gold'
         ? isAuraLeftTurnMode
           ? 'linear-gradient(135deg, rgba(126, 34, 206, 0.94), rgba(180, 83, 9, 0.94))'
-          : isJumpPhysicsMode
+          : isJumpPhysicsMode || isDebtPhysicalMode || isPowerbankLoopMode
           ? 'linear-gradient(135deg, rgba(217, 119, 6, 0.94), rgba(146, 64, 14, 0.94))'
           : 'linear-gradient(135deg, rgba(180, 83, 9, 0.92), rgba(120, 53, 15, 0.92))'
+        : fCardTone === 'normal'
+        ? 'linear-gradient(135deg, rgba(30, 58, 138, 0.90), rgba(15, 23, 42, 0.92))'
         : 'linear-gradient(135deg, rgba(217, 119, 6, 0.90), rgba(146, 64, 14, 0.90))';
     const fCardBorder =
       fCardTone === 'danger'
@@ -216,6 +225,8 @@ export const HudStatus: React.FC<Props> = ({
         ? isAuraLeftTurnMode
           ? '#E9D5FF'
           : '#FEF08A'
+        : fCardTone === 'normal'
+        ? '#7DD3FC'
         : '#FDE68A';
 
     const leftTurnPct = snowHud.left_turn_pct ?? 0;

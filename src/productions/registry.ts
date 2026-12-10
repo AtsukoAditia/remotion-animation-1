@@ -1,6 +1,7 @@
 import { SkillWordStamp, SubtitleCue } from '../components/SkillReelComposition';
 import pulauNegaraWords from '../../productions/stickman/pulau-negara/audio/vo.words.json';
 import mlbbRankGajiWords from '../../productions/stickman/mlbb-rank-gaji/audio/vo.words.json';
+import mlbbRoleDuniaWords from '../../productions/stickman/mlbb-role-dunia/audio/words.json';
 
 export type SkillMode = 'animation' | 'stickman';
 export type SkillRenderMode = 'video' | 'native';
@@ -89,5 +90,18 @@ export const SKILL_PRODUCTIONS: SkillProductionEntry[] = [
     audioPath: 'previews/stickman/mlbb-rank-gaji/vo.wav',
     wordsPath: 'previews/stickman/mlbb-rank-gaji/vo.words.json',
     words: mlbbRankGajiWords as SkillWordStamp[],
+  },
+  {
+    id: 'Stickman-MlbbRoleDunia',
+    slug: 'mlbb-role-dunia',
+    mode: 'stickman',
+    renderMode: 'native',
+    width: 1080,
+    height: 1920,
+    fps: 30,
+    durationInFrames: 3150,
+    audioPath: 'previews/stickman/mlbb-role-dunia/elevenlabs_vo.mp3',
+    wordsPath: 'previews/stickman/mlbb-role-dunia/words.json',
+    words: mlbbRoleDuniaWords as SkillWordStamp[],
   },
 ];

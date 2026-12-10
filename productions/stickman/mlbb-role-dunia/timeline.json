@@ -1,0 +1,1089 @@
+{
+  "schema": "oneshot-mlbb-role-dunia-timeline-v1",
+  "compositionId": "Stickman-MlbbRoleDunia",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioMasterFile": "elevenlabs_vo.mp3",
+  "audioMasterDurationSec": 104.359125,
+  "totalDurationSec": 105.0,
+  "totalDurationInFrames": 3150,
+  "whisperSectionNotes": {
+    "whisperStartSec": 88.4,
+    "whisperEndSec": 90.12,
+    "whisperPhrase": "Lucunya, di dunia ini,"
+  },
+  "scenes": [
+    {
+      "sceneId": "s01_hook_sistem_dunia",
+      "startSec": 0.0,
+      "endSec": 20.3,
+      "durationSec": 20.3,
+      "startFrame": 0,
+      "durationInFrames": 609,
+      "subtitles": [
+        {
+          "id": "cue-001",
+          "startSec": 0.16,
+          "endSec": 1.421,
+          "globalStartSec": 0.16,
+          "globalEndSec": 1.421,
+          "text": "Salah pilih role di game",
+          "highlight": [
+            "role"
+          ]
+        },
+        {
+          "id": "cue-002",
+          "startSec": 1.421,
+          "endSec": 2.84,
+          "globalStartSec": 1.421,
+          "globalEndSec": 2.84,
+          "text": "bisa bikin tim kalah telak.",
+          "highlight": [
+            "kalah telak."
+          ]
+        },
+        {
+          "id": "cue-003",
+          "startSec": 3.36,
+          "endSec": 5.002,
+          "globalStartSec": 3.36,
+          "globalEndSec": 5.002,
+          "text": "Tapi, andaikan misalnya",
+          "highlight": [
+            "andaikan"
+          ]
+        },
+        {
+          "id": "cue-004",
+          "startSec": 5.002,
+          "endSec": 7.143,
+          "globalStartSec": 5.002,
+          "globalEndSec": 7.143,
+          "text": "role ML jadi sistem di kantor,",
+          "highlight": [
+            "sistem di kantor,"
+          ]
+        },
+        {
+          "id": "cue-005",
+          "startSec": 7.143,
+          "endSec": 8.0,
+          "globalStartSec": 7.143,
+          "globalEndSec": 8.0,
+          "text": "satu negara,",
+          "highlight": [
+            "satu negara,"
+          ]
+        },
+        {
+          "id": "cue-006",
+          "startSec": 8.26,
+          "endSec": 10.46,
+          "globalStartSec": 8.26,
+          "globalEndSec": 10.46,
+          "text": "sampai seluruh dunia,",
+          "highlight": [
+            "seluruh dunia,"
+          ]
+        },
+        {
+          "id": "cue-007",
+          "startSec": 10.86,
+          "endSec": 13.02,
+          "globalStartSec": 10.86,
+          "globalEndSec": 13.02,
+          "text": "anak roamer paling dicari.",
+          "highlight": [
+            "roamer",
+            "dicari."
+          ]
+        },
+        {
+          "id": "cue-008",
+          "startSec": 14.64,
+          "endSec": 16.58,
+          "globalStartSec": 14.64,
+          "globalEndSec": 16.58,
+          "text": "Bayangin, bukan cuma bagi meja,",
+          "highlight": [
+            "Bayangin,"
+          ]
+        },
+        {
+          "id": "cue-009",
+          "startSec": 16.94,
+          "endSec": 18.55,
+          "globalStartSec": 16.94,
+          "globalEndSec": 18.55,
+          "text": "tapi seluruh roda peradaban",
+          "highlight": [
+            "roda peradaban"
+          ]
+        },
+        {
+          "id": "cue-010",
+          "startSec": 18.55,
+          "endSec": 20.1,
+          "globalStartSec": 18.55,
+          "globalEndSec": 20.1,
+          "text": "jalan berdasarkan role lu.",
+          "highlight": [
+            "role lu."
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s02_roamer_penyelamat_dunia",
+      "startSec": 20.3,
+      "endSec": 39.18,
+      "durationSec": 18.88,
+      "startFrame": 609,
+      "durationInFrames": 566,
+      "subtitles": [
+        {
+          "id": "cue-011",
+          "startSec": 0.22,
+          "endSec": 1.34,
+          "globalStartSec": 20.52,
+          "globalEndSec": 21.64,
+          "text": "Pertama, roamer.",
+          "highlight": [
+            "roamer."
+          ]
+        },
+        {
+          "id": "cue-012",
+          "startSec": 1.9,
+          "endSec": 4.035,
+          "globalStartSec": 22.2,
+          "globalEndSec": 24.335,
+          "text": "Di kantor jadi HR & support",
+          "highlight": [
+            "HR & support"
+          ]
+        },
+        {
+          "id": "cue-013",
+          "startSec": 4.035,
+          "endSec": 5.695,
+          "globalStartSec": 24.335,
+          "globalEndSec": 25.995,
+          "text": "muter ke semua divisi",
+          "highlight": [
+            "semua divisi"
+          ]
+        },
+        {
+          "id": "cue-014",
+          "startSec": 5.695,
+          "endSec": 6.96,
+          "globalStartSec": 25.995,
+          "globalEndSec": 27.26,
+          "text": "nutupin masalah.",
+          "highlight": [
+            "nutupin masalah."
+          ]
+        },
+        {
+          "id": "cue-015",
+          "startSec": 7.52,
+          "endSec": 8.62,
+          "globalStartSec": 27.82,
+          "globalEndSec": 28.92,
+          "text": "Di level negara dan dunia?",
+          "highlight": [
+            "negara dan dunia?"
+          ]
+        },
+        {
+          "id": "cue-016",
+          "startSec": 9.16,
+          "endSec": 11.68,
+          "globalStartSec": 29.46,
+          "globalEndSec": 31.98,
+          "text": "Jadi kepala krisis & diplomat,",
+          "highlight": [
+            "kepala krisis",
+            "diplomat,"
+          ]
+        },
+        {
+          "id": "cue-017",
+          "startSec": 11.98,
+          "endSec": 13.511,
+          "globalStartSec": 32.28,
+          "globalEndSec": 33.811,
+          "text": "pengawal utama yang bikin",
+          "highlight": [
+            "pengawal utama"
+          ]
+        },
+        {
+          "id": "cue-018",
+          "startSec": 13.511,
+          "endSec": 14.92,
+          "globalStartSec": 33.811,
+          "globalEndSec": 35.22,
+          "text": "semua pihak tetap aman.",
+          "highlight": [
+            "tetap aman."
+          ]
+        },
+        {
+          "id": "cue-019",
+          "startSec": 15.76,
+          "endSec": 16.623,
+          "globalStartSec": 36.06,
+          "globalEndSec": 36.923,
+          "text": "Tanpa roamer,",
+          "highlight": [
+            "Tanpa roamer,"
+          ]
+        },
+        {
+          "id": "cue-020",
+          "startSec": 16.623,
+          "endSec": 18.68,
+          "globalStartSec": 36.923,
+          "globalEndSec": 38.98,
+          "text": "tim auto buta map & berantakan.",
+          "highlight": [
+            "buta map"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s03_jungler_eksekutor_objektif",
+      "startSec": 39.18,
+      "endSec": 54.72,
+      "durationSec": 15.54,
+      "startFrame": 1175,
+      "durationInFrames": 467,
+      "subtitles": [
+        {
+          "id": "cue-021",
+          "startSec": 0.2,
+          "endSec": 1.16,
+          "globalStartSec": 39.38,
+          "globalEndSec": 40.34,
+          "text": "Lanjut ke jungler.",
+          "highlight": [
+            "jungler."
+          ]
+        },
+        {
+          "id": "cue-022",
+          "startSec": 1.62,
+          "endSec": 3.572,
+          "globalStartSec": 40.8,
+          "globalEndSec": 42.752,
+          "text": "Di kantor jadi PM paling tegas",
+          "highlight": [
+            "PM paling tegas"
+          ]
+        },
+        {
+          "id": "cue-023",
+          "startSec": 3.572,
+          "endSec": 5.198,
+          "globalStartSec": 42.752,
+          "globalEndSec": 44.378,
+          "text": "nge-secure target sebelum",
+          "highlight": [
+            "nge-secure target"
+          ]
+        },
+        {
+          "id": "cue-024",
+          "startSec": 5.198,
+          "endSec": 6.76,
+          "globalStartSec": 44.378,
+          "globalEndSec": 45.94,
+          "text": "deadline disambar orang.",
+          "highlight": [
+            "deadline"
+          ]
+        },
+        {
+          "id": "cue-025",
+          "startSec": 7.26,
+          "endSec": 9.295,
+          "globalStartSec": 46.44,
+          "globalEndSec": 48.475,
+          "text": "Di skala global, jungler pegang",
+          "highlight": [
+            "skala global,"
+          ]
+        },
+        {
+          "id": "cue-026",
+          "startSec": 9.295,
+          "endSec": 10.74,
+          "globalStartSec": 48.475,
+          "globalEndSec": 49.92,
+          "text": "kendali momen krusial.",
+          "highlight": [
+            "momen krusial."
+          ]
+        },
+        {
+          "id": "cue-027",
+          "startSec": 11.12,
+          "endSec": 13.274,
+          "globalStartSec": 50.3,
+          "globalEndSec": 52.454,
+          "text": "Pas objektif besar dipertaruhkan,",
+          "highlight": [
+            "objektif besar"
+          ]
+        },
+        {
+          "id": "cue-028",
+          "startSec": 13.274,
+          "endSec": 14.84,
+          "globalStartSec": 52.454,
+          "globalEndSec": 54.02,
+          "text": "penentu arah kemenangan!",
+          "highlight": [
+            "arah kemenangan!"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s04_marksman_late_game_stage",
+      "startSec": 54.72,
+      "endSec": 71.25,
+      "durationSec": 16.53,
+      "startFrame": 1642,
+      "durationInFrames": 496,
+      "subtitles": [
+        {
+          "id": "cue-029",
+          "startSec": 0.22,
+          "endSec": 2.5,
+          "globalStartSec": 54.94,
+          "globalEndSec": 57.22,
+          "text": "Nah, marksman sering bikin kaget.",
+          "highlight": [
+            "marksman",
+            "kaget."
+          ]
+        },
+        {
+          "id": "cue-030",
+          "startSec": 3.0,
+          "endSec": 5.32,
+          "globalStartSec": 57.72,
+          "globalEndSec": 60.04,
+          "text": "Di awal kalem & butuh kawalan.",
+          "highlight": [
+            "butuh kawalan."
+          ]
+        },
+        {
+          "id": "cue-031",
+          "startSec": 5.78,
+          "endSec": 7.675,
+          "globalStartSec": 60.5,
+          "globalEndSec": 62.395,
+          "text": "Kayak tim riset & negosiasi",
+          "highlight": [
+            "tim riset"
+          ]
+        },
+        {
+          "id": "cue-032",
+          "startSec": 7.675,
+          "endSec": 9.64,
+          "globalStartSec": 62.395,
+          "globalEndSec": 64.36,
+          "text": "pelan-pelan nyusun kekuatan.",
+          "highlight": [
+            "nyusun kekuatan."
+          ]
+        },
+        {
+          "id": "cue-033",
+          "startSec": 10.22,
+          "endSec": 11.82,
+          "globalStartSec": 64.94,
+          "globalEndSec": 66.54,
+          "text": "Begitu masuk fase akhir,",
+          "highlight": [
+            "fase akhir,"
+          ]
+        },
+        {
+          "id": "cue-034",
+          "startSec": 12.12,
+          "endSec": 14.335,
+          "globalStartSec": 66.84,
+          "globalEndSec": 69.055,
+          "text": "marksman maju ke garis depan,",
+          "highlight": [
+            "garis depan,"
+          ]
+        },
+        {
+          "id": "cue-035",
+          "startSec": 14.335,
+          "endSec": 16.32,
+          "globalStartSec": 69.055,
+          "globalEndSec": 71.04,
+          "text": "penentu di panggung dunia!",
+          "highlight": [
+            "panggung dunia!"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s05_exp_dan_mid_laner",
+      "startSec": 71.25,
+      "endSec": 88.1,
+      "durationSec": 16.85,
+      "startFrame": 2138,
+      "durationInFrames": 505,
+      "subtitles": [
+        {
+          "id": "cue-036",
+          "startSec": 0.21,
+          "endSec": 2.63,
+          "globalStartSec": 71.46,
+          "globalEndSec": 73.88,
+          "text": "Jangan lupakan EXP & Mid laner.",
+          "highlight": [
+            "EXP",
+            "Mid laner."
+          ]
+        },
+        {
+          "id": "cue-037",
+          "startSec": 3.19,
+          "endSec": 5.63,
+          "globalStartSec": 74.44,
+          "globalEndSec": 76.88,
+          "text": "EXP laner berdiri sendirian,",
+          "highlight": [
+            "EXP laner"
+          ]
+        },
+        {
+          "id": "cue-038",
+          "startSec": 6.01,
+          "endSec": 8.209,
+          "globalStartSec": 77.26,
+          "globalEndSec": 79.459,
+          "text": "jaga benteng tetap kokoh",
+          "highlight": [
+            "benteng tetap kokoh"
+          ]
+        },
+        {
+          "id": "cue-039",
+          "startSec": 8.209,
+          "endSec": 9.95,
+          "globalStartSec": 79.459,
+          "globalEndSec": 81.2,
+          "text": "tanpa banyak drama.",
+          "highlight": [
+            "tanpa banyak drama."
+          ]
+        },
+        {
+          "id": "cue-040",
+          "startSec": 10.53,
+          "endSec": 13.655,
+          "globalStartSec": 81.78,
+          "globalEndSec": 84.905,
+          "text": "Mid laner atur ritme & komunikasi",
+          "highlight": [
+            "Mid laner",
+            "ritme"
+          ]
+        },
+        {
+          "id": "cue-041",
+          "startSec": 13.655,
+          "endSec": 16.59,
+          "globalStartSec": 84.905,
+          "globalEndSec": 87.84,
+          "text": "biar rotasi tim tetap nyambung.",
+          "highlight": [
+            "rotasi tim"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s06_kebanggaan_semua_role",
+      "startSec": 88.1,
+      "endSec": 98.14,
+      "durationSec": 10.04,
+      "startFrame": 2643,
+      "durationInFrames": 301,
+      "subtitles": [
+        {
+          "id": "cue-042",
+          "startSec": 0.3,
+          "endSec": 2.02,
+          "globalStartSec": 88.4,
+          "globalEndSec": 90.12,
+          "text": "Lucunya, di dunia ini,",
+          "highlight": [
+            "Lucunya,"
+          ]
+        },
+        {
+          "id": "cue-043",
+          "startSec": 2.36,
+          "endSec": 4.3,
+          "globalStartSec": 90.46,
+          "globalEndSec": 92.4,
+          "text": "nggak ada role nggak berguna.",
+          "highlight": [
+            "nggak berguna."
+          ]
+        },
+        {
+          "id": "cue-044",
+          "startSec": 4.86,
+          "endSec": 7.189,
+          "globalStartSec": 92.96,
+          "globalEndSec": 95.289,
+          "text": "Setiap role punya kebanggaan,",
+          "highlight": [
+            "kebanggaan,"
+          ]
+        },
+        {
+          "id": "cue-045",
+          "startSec": 7.189,
+          "endSec": 9.84,
+          "globalStartSec": 95.289,
+          "globalEndSec": 97.94,
+          "text": "layak disombongin ke tongkrongan!",
+          "highlight": [
+            "tongkrongan!"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s07_outro_cta_komen_tag",
+      "startSec": 98.14,
+      "endSec": 105.0,
+      "durationSec": 6.86,
+      "startFrame": 2944,
+      "durationInFrames": 206,
+      "subtitles": [
+        {
+          "id": "cue-046",
+          "startSec": 0.18,
+          "endSec": 2.24,
+          "globalStartSec": 98.32,
+          "globalEndSec": 100.38,
+          "text": "Konten apa lagi yang gua buat?",
+          "highlight": [
+            "Konten apa lagi"
+          ]
+        },
+        {
+          "id": "cue-047",
+          "startSec": 2.62,
+          "endSec": 6.02,
+          "globalStartSec": 100.76,
+          "globalEndSec": 104.16,
+          "text": "Komen & tag temen andalan lu!",
+          "highlight": [
+            "Komen & tag",
+            "andalan lu!"
+          ]
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "id": "cue-001",
+      "sceneId": "s01_hook_sistem_dunia",
+      "startSec": 0.16,
+      "endSec": 1.421,
+      "text": "Salah pilih role di game",
+      "highlight": [
+        "role"
+      ]
+    },
+    {
+      "id": "cue-002",
+      "sceneId": "s01_hook_sistem_dunia",
+      "startSec": 1.421,
+      "endSec": 2.84,
+      "text": "bisa bikin tim kalah telak.",
+      "highlight": [
+        "kalah telak."
+      ]
+    },
+    {
+      "id": "cue-003",
+      "sceneId": "s01_hook_sistem_dunia",
+      "startSec": 3.36,
+      "endSec": 5.002,
+      "text": "Tapi, andaikan misalnya",
+      "highlight": [
+        "andaikan"
+      ]
+    },
+    {
+      "id": "cue-004",
+      "sceneId": "s01_hook_sistem_dunia",
+      "startSec": 5.002,
+      "endSec": 7.143,
+      "text": "role ML jadi sistem di kantor,",
+      "highlight": [
+        "sistem di kantor,"
+      ]
+    },
+    {
+      "id": "cue-005",
+      "sceneId": "s01_hook_sistem_dunia",
+      "startSec": 7.143,
+      "endSec": 8.0,
+      "text": "satu negara,",
+      "highlight": [
+        "satu negara,"
+      ]
+    },
+    {
+      "id": "cue-006",
+      "sceneId": "s01_hook_sistem_dunia",
+      "startSec": 8.26,
+      "endSec": 10.46,
+      "text": "sampai seluruh dunia,",
+      "highlight": [
+        "seluruh dunia,"
+      ]
+    },
+    {
+      "id": "cue-007",
+      "sceneId": "s01_hook_sistem_dunia",
+      "startSec": 10.86,
+      "endSec": 13.02,
+      "text": "anak roamer paling dicari.",
+      "highlight": [
+        "roamer",
+        "dicari."
+      ]
+    },
+    {
+      "id": "cue-008",
+      "sceneId": "s01_hook_sistem_dunia",
+      "startSec": 14.64,
+      "endSec": 16.58,
+      "text": "Bayangin, bukan cuma bagi meja,",
+      "highlight": [
+        "Bayangin,"
+      ]
+    },
+    {
+      "id": "cue-009",
+      "sceneId": "s01_hook_sistem_dunia",
+      "startSec": 16.94,
+      "endSec": 18.55,
+      "text": "tapi seluruh roda peradaban",
+      "highlight": [
+        "roda peradaban"
+      ]
+    },
+    {
+      "id": "cue-010",
+      "sceneId": "s01_hook_sistem_dunia",
+      "startSec": 18.55,
+      "endSec": 20.1,
+      "text": "jalan berdasarkan role lu.",
+      "highlight": [
+        "role lu."
+      ]
+    },
+    {
+      "id": "cue-011",
+      "sceneId": "s02_roamer_penyelamat_dunia",
+      "startSec": 20.52,
+      "endSec": 21.64,
+      "text": "Pertama, roamer.",
+      "highlight": [
+        "roamer."
+      ]
+    },
+    {
+      "id": "cue-012",
+      "sceneId": "s02_roamer_penyelamat_dunia",
+      "startSec": 22.2,
+      "endSec": 24.335,
+      "text": "Di kantor jadi HR & support",
+      "highlight": [
+        "HR & support"
+      ]
+    },
+    {
+      "id": "cue-013",
+      "sceneId": "s02_roamer_penyelamat_dunia",
+      "startSec": 24.335,
+      "endSec": 25.995,
+      "text": "muter ke semua divisi",
+      "highlight": [
+        "semua divisi"
+      ]
+    },
+    {
+      "id": "cue-014",
+      "sceneId": "s02_roamer_penyelamat_dunia",
+      "startSec": 25.995,
+      "endSec": 27.26,
+      "text": "nutupin masalah.",
+      "highlight": [
+        "nutupin masalah."
+      ]
+    },
+    {
+      "id": "cue-015",
+      "sceneId": "s02_roamer_penyelamat_dunia",
+      "startSec": 27.82,
+      "endSec": 28.92,
+      "text": "Di level negara dan dunia?",
+      "highlight": [
+        "negara dan dunia?"
+      ]
+    },
+    {
+      "id": "cue-016",
+      "sceneId": "s02_roamer_penyelamat_dunia",
+      "startSec": 29.46,
+      "endSec": 31.98,
+      "text": "Jadi kepala krisis & diplomat,",
+      "highlight": [
+        "kepala krisis",
+        "diplomat,"
+      ]
+    },
+    {
+      "id": "cue-017",
+      "sceneId": "s02_roamer_penyelamat_dunia",
+      "startSec": 32.28,
+      "endSec": 33.811,
+      "text": "pengawal utama yang bikin",
+      "highlight": [
+        "pengawal utama"
+      ]
+    },
+    {
+      "id": "cue-018",
+      "sceneId": "s02_roamer_penyelamat_dunia",
+      "startSec": 33.811,
+      "endSec": 35.22,
+      "text": "semua pihak tetap aman.",
+      "highlight": [
+        "tetap aman."
+      ]
+    },
+    {
+      "id": "cue-019",
+      "sceneId": "s02_roamer_penyelamat_dunia",
+      "startSec": 36.06,
+      "endSec": 36.923,
+      "text": "Tanpa roamer,",
+      "highlight": [
+        "Tanpa roamer,"
+      ]
+    },
+    {
+      "id": "cue-020",
+      "sceneId": "s02_roamer_penyelamat_dunia",
+      "startSec": 36.923,
+      "endSec": 38.98,
+      "text": "tim auto buta map & berantakan.",
+      "highlight": [
+        "buta map"
+      ]
+    },
+    {
+      "id": "cue-021",
+      "sceneId": "s03_jungler_eksekutor_objektif",
+      "startSec": 39.38,
+      "endSec": 40.34,
+      "text": "Lanjut ke jungler.",
+      "highlight": [
+        "jungler."
+      ]
+    },
+    {
+      "id": "cue-022",
+      "sceneId": "s03_jungler_eksekutor_objektif",
+      "startSec": 40.8,
+      "endSec": 42.752,
+      "text": "Di kantor jadi PM paling tegas",
+      "highlight": [
+        "PM paling tegas"
+      ]
+    },
+    {
+      "id": "cue-023",
+      "sceneId": "s03_jungler_eksekutor_objektif",
+      "startSec": 42.752,
+      "endSec": 44.378,
+      "text": "nge-secure target sebelum",
+      "highlight": [
+        "nge-secure target"
+      ]
+    },
+    {
+      "id": "cue-024",
+      "sceneId": "s03_jungler_eksekutor_objektif",
+      "startSec": 44.378,
+      "endSec": 45.94,
+      "text": "deadline disambar orang.",
+      "highlight": [
+        "deadline"
+      ]
+    },
+    {
+      "id": "cue-025",
+      "sceneId": "s03_jungler_eksekutor_objektif",
+      "startSec": 46.44,
+      "endSec": 48.475,
+      "text": "Di skala global, jungler pegang",
+      "highlight": [
+        "skala global,"
+      ]
+    },
+    {
+      "id": "cue-026",
+      "sceneId": "s03_jungler_eksekutor_objektif",
+      "startSec": 48.475,
+      "endSec": 49.92,
+      "text": "kendali momen krusial.",
+      "highlight": [
+        "momen krusial."
+      ]
+    },
+    {
+      "id": "cue-027",
+      "sceneId": "s03_jungler_eksekutor_objektif",
+      "startSec": 50.3,
+      "endSec": 52.454,
+      "text": "Pas objektif besar dipertaruhkan,",
+      "highlight": [
+        "objektif besar"
+      ]
+    },
+    {
+      "id": "cue-028",
+      "sceneId": "s03_jungler_eksekutor_objektif",
+      "startSec": 52.454,
+      "endSec": 54.02,
+      "text": "penentu arah kemenangan!",
+      "highlight": [
+        "arah kemenangan!"
+      ]
+    },
+    {
+      "id": "cue-029",
+      "sceneId": "s04_marksman_late_game_stage",
+      "startSec": 54.94,
+      "endSec": 57.22,
+      "text": "Nah, marksman sering bikin kaget.",
+      "highlight": [
+        "marksman",
+        "kaget."
+      ]
+    },
+    {
+      "id": "cue-030",
+      "sceneId": "s04_marksman_late_game_stage",
+      "startSec": 57.72,
+      "endSec": 60.04,
+      "text": "Di awal kalem & butuh kawalan.",
+      "highlight": [
+        "butuh kawalan."
+      ]
+    },
+    {
+      "id": "cue-031",
+      "sceneId": "s04_marksman_late_game_stage",
+      "startSec": 60.5,
+      "endSec": 62.395,
+      "text": "Kayak tim riset & negosiasi",
+      "highlight": [
+        "tim riset"
+      ]
+    },
+    {
+      "id": "cue-032",
+      "sceneId": "s04_marksman_late_game_stage",
+      "startSec": 62.395,
+      "endSec": 64.36,
+      "text": "pelan-pelan nyusun kekuatan.",
+      "highlight": [
+        "nyusun kekuatan."
+      ]
+    },
+    {
+      "id": "cue-033",
+      "sceneId": "s04_marksman_late_game_stage",
+      "startSec": 64.94,
+      "endSec": 66.54,
+      "text": "Begitu masuk fase akhir,",
+      "highlight": [
+        "fase akhir,"
+      ]
+    },
+    {
+      "id": "cue-034",
+      "sceneId": "s04_marksman_late_game_stage",
+      "startSec": 66.84,
+      "endSec": 69.055,
+      "text": "marksman maju ke garis depan,",
+      "highlight": [
+        "garis depan,"
+      ]
+    },
+    {
+      "id": "cue-035",
+      "sceneId": "s04_marksman_late_game_stage",
+      "startSec": 69.055,
+      "endSec": 71.04,
+      "text": "penentu di panggung dunia!",
+      "highlight": [
+        "panggung dunia!"
+      ]
+    },
+    {
+      "id": "cue-036",
+      "sceneId": "s05_exp_dan_mid_laner",
+      "startSec": 71.46,
+      "endSec": 73.88,
+      "text": "Jangan lupakan EXP & Mid laner.",
+      "highlight": [
+        "EXP",
+        "Mid laner."
+      ]
+    },
+    {
+      "id": "cue-037",
+      "sceneId": "s05_exp_dan_mid_laner",
+      "startSec": 74.44,
+      "endSec": 76.88,
+      "text": "EXP laner berdiri sendirian,",
+      "highlight": [
+        "EXP laner"
+      ]
+    },
+    {
+      "id": "cue-038",
+      "sceneId": "s05_exp_dan_mid_laner",
+      "startSec": 77.26,
+      "endSec": 79.459,
+      "text": "jaga benteng tetap kokoh",
+      "highlight": [
+        "benteng tetap kokoh"
+      ]
+    },
+    {
+      "id": "cue-039",
+      "sceneId": "s05_exp_dan_mid_laner",
+      "startSec": 79.459,
+      "endSec": 81.2,
+      "text": "tanpa banyak drama.",
+      "highlight": [
+        "tanpa banyak drama."
+      ]
+    },
+    {
+      "id": "cue-040",
+      "sceneId": "s05_exp_dan_mid_laner",
+      "startSec": 81.78,
+      "endSec": 84.905,
+      "text": "Mid laner atur ritme & komunikasi",
+      "highlight": [
+        "Mid laner",
+        "ritme"
+      ]
+    },
+    {
+      "id": "cue-041",
+      "sceneId": "s05_exp_dan_mid_laner",
+      "startSec": 84.905,
+      "endSec": 87.84,
+      "text": "biar rotasi tim tetap nyambung.",
+      "highlight": [
+        "rotasi tim"
+      ]
+    },
+    {
+      "id": "cue-042",
+      "sceneId": "s06_kebanggaan_semua_role",
+      "startSec": 88.4,
+      "endSec": 90.12,
+      "text": "Lucunya, di dunia ini,",
+      "highlight": [
+        "Lucunya,"
+      ]
+    },
+    {
+      "id": "cue-043",
+      "sceneId": "s06_kebanggaan_semua_role",
+      "startSec": 90.46,
+      "endSec": 92.4,
+      "text": "nggak ada role nggak berguna.",
+      "highlight": [
+        "nggak berguna."
+      ]
+    },
+    {
+      "id": "cue-044",
+      "sceneId": "s06_kebanggaan_semua_role",
+      "startSec": 92.96,
+      "endSec": 95.289,
+      "text": "Setiap role punya kebanggaan,",
+      "highlight": [
+        "kebanggaan,"
+      ]
+    },
+    {
+      "id": "cue-045",
+      "sceneId": "s06_kebanggaan_semua_role",
+      "startSec": 95.289,
+      "endSec": 97.94,
+      "text": "layak disombongin ke tongkrongan!",
+      "highlight": [
+        "tongkrongan!"
+      ]
+    },
+    {
+      "id": "cue-046",
+      "sceneId": "s07_outro_cta_komen_tag",
+      "startSec": 98.32,
+      "endSec": 100.38,
+      "text": "Konten apa lagi yang gua buat?",
+      "highlight": [
+        "Konten apa lagi"
+      ]
+    },
+    {
+      "id": "cue-047",
+      "sceneId": "s07_outro_cta_komen_tag",
+      "startSec": 100.76,
+      "endSec": 104.16,
+      "text": "Komen & tag temen andalan lu!",
+      "highlight": [
+        "Komen & tag",
+        "andalan lu!"
+      ]
+    }
+  ]
+}

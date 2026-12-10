@@ -32,6 +32,8 @@
     "build:lompat": "node scripts/run_py.mjs scripts/build_assets.py --story story/oneshot/oneshot_lompat_jawa.json --tts elevenlabs",
     "build:belokkiri:draft": "node scripts/run_py.mjs scripts/build_assets.py --story story/oneshot_belok_kiri.json --tts edge",
     "build:belokkiri": "node scripts/run_py.mjs scripts/build_assets.py --story story/oneshot_belok_kiri.json --tts elevenlabs",
+    "build:powerbank:draft": "node scripts/run_py.mjs scripts/build_assets.py --story story/oneshot_powerbank_loop.json --tts edge",
+    "build:powerbank": "node scripts/run_py.mjs scripts/build_assets.py --story story/oneshot_powerbank_loop.json --tts elevenlabs",
     "build:all": "node scripts/run_py.mjs scripts/build_assets.py --part all",
     "dev": "npx remotion studio src/index.ts",
     "watch:story": "npx nodemon --watch story/ --ext json --exec \"node scripts/run_py.mjs scripts/build_assets.py --part all\"",
@@ -76,6 +78,8 @@
     "render:lompat:youtube": "node scripts/render_production.mjs out OneShotLompatJawa16x9 oneshot_lompat_jawa youtube_16x9.mp4",
     "render:belokkiri:tiktok": "node scripts/render_production.mjs out OneShotBelokKiri9x16 oneshot_belok_kiri tiktok_9x16.mp4",
     "render:belokkiri:youtube": "node scripts/render_production.mjs out OneShotBelokKiri16x9 oneshot_belok_kiri youtube_16x9.mp4",
+    "render:powerbank:tiktok": "node scripts/render_production.mjs out OneShotPowerbank9x16 oneshot_powerbank_loop tiktok_9x16.mp4",
+    "render:powerbank:youtube": "node scripts/render_production.mjs out OneShotPowerbank16x9 oneshot_powerbank_loop youtube_16x9.mp4",
     "render:fullseries": "node scripts/render_production.mjs FullSeries-YouTube16x9 out/fullseries/youtube_16x9.mp4",
     "render:showcase": "node scripts/render_production.mjs CharacterShowcase out/showcase/character_showcase.mp4",
     "render:animation": "node scripts/render_production.mjs",
@@ -96,11 +100,15 @@
     "skill:vo:id": "node scripts/run_py.mjs .agents/kit/tts_edge_id.py"
   },
   "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "4.0.220",
+    "@remotion/three": "^4.0.220",
+    "@remotion/transitions": "4.0.220",
+    "@types/three": "^0.169.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "remotion": "4.0.220",
-    "@remotion/cli": "4.0.220",
-    "@remotion/transitions": "4.0.220",
+    "three": "^0.169.0",
     "zod": "3.23.8"
   },
   "devDependencies": {

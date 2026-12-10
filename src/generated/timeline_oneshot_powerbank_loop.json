@@ -1,0 +1,1897 @@
+{
+  "seriesTitle": "Apa Jadinya Kalo Dua Powerbank Saling Ngecas?",
+  "partLabel": "@ANDAIKANMISALNYA",
+  "ctaText": null,
+  "brandHandle": "@ANDAIKANMISALNYA",
+  "hudMode": "powerbank_loop",
+  "pacing": null,
+  "fps": 30,
+  "transitionFrames": 10,
+  "defaultCharacter": "mc_adit",
+  "totalDurationInFrames": 2003,
+  "totalDurationSec": 65.77,
+  "scenes": [
+    {
+      "scene_id": "s01_hook_kabel_silang",
+      "chapter": 1,
+      "duration_sec": 8.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "EKSPERIMEN MEJA · @ANDAIKANMISALNYA",
+        "top_right": "50% ⚡ 50% · 28°C",
+        "status_level": "normal",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.4,
+          "label": "KABEL SILANG: ON ⚡",
+          "tone": "gold"
+        }
+      },
+      "telemetry": {
+        "pb_a_from": 50,
+        "pb_a_to": 50,
+        "pb_b_from": 50,
+        "pb_b_to": 50,
+        "temp_c_from": 27,
+        "temp_c_to": 28
+      },
+      "camera": {
+        "type": "spring_punch_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.16,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          10,
+          -8
+        ],
+        "handheld_shake": 0.08
+      },
+      "environment_layers": {
+        "background": "ghibli_warm_afternoon_tabletop_window_desk_lamp",
+        "midground": "wooden_desk_coffee_mug_dual_powerbanks_crossed_usbc",
+        "foreground": "table_edge_drifting_warm_dust",
+        "lighting": "warm_afternoon_golden_sunlight"
+      },
+      "props": [
+        "dual_powerbank_rig",
+        "coffee_mug",
+        "desk_lamp"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Andaikan misalnya... kamu iseng ngambil dua powerbank yang masing-masing baterainya lima puluh persen, terus kamu colok saling ngecas?",
+        "emotion_cue": "Penasaran santai mengundang rasa ingin tahu",
+        "stability": 0.38,
+        "similarity_boost": 0.8,
+        "style": 0.55,
+        "speed": 0.96
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.04,
+          "end_sec": 1.52,
+          "text": "ANDAIKAN MISALNYA...",
+          "highlight": [
+            "ANDAIKAN"
+          ]
+        },
+        {
+          "start_sec": 1.88,
+          "end_sec": 3.7,
+          "text": "KAMU ISENG NGAMBIL DUA POWERBANK",
+          "highlight": [
+            "DUA",
+            "POWERBANK"
+          ]
+        },
+        {
+          "start_sec": 3.7,
+          "end_sec": 5.76,
+          "text": "YANG MASING-MASING BATERAINYA 50%,",
+          "highlight": [
+            "50%"
+          ]
+        },
+        {
+          "start_sec": 6.24,
+          "end_sec": 7.76,
+          "text": "TERUS KAMU COLOK SALING NGECAS?",
+          "highlight": [
+            "SALING",
+            "NGECAS?"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.5,
+          "cue": "usb_plug_click",
+          "volume": 0.8
+        },
+        {
+          "at_sec": 1.3,
+          "cue": "usb_plug_click",
+          "volume": 0.8
+        },
+        {
+          "at_sec": 1.7,
+          "cue": "electric_hum_start",
+          "volume": 0.65
+        }
+      ],
+      "id": "s01_hook_kabel_silang",
+      "durationInFrames": 247,
+      "dialogues": [
+        {
+          "text": "ANDAIKAN MISALNYA... KAMU ISENG NGAMBIL DUA POWERBANK YANG MASING-MASING BATERAINYA 50%, TERUS KAMU COLOK SALING NGECAS?",
+          "tts_engine": "elevenlabs",
+          "rate": "-4%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.38,
+            "similarity_boost": 0.8,
+            "style": 0.55,
+            "speed": 0.96,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "usb_plug_click",
+              "delayFrames": 11,
+              "volume": 0.8
+            },
+            {
+              "file": "usb_plug_click",
+              "delayFrames": 35,
+              "volume": 0.8
+            },
+            {
+              "file": "electric_hum_start",
+              "delayFrames": 47,
+              "volume": 0.65
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_powerbank_loop/s01_hook_kabel_silang.wav",
+          "audioVolume": 0.926,
+          "startFrame": 0,
+          "durationInFrames": 237,
+          "durationSec": 7.464,
+          "words": [
+            {
+              "text": "ANDAIKAN",
+              "startSec": 0.04,
+              "endSec": 0.663
+            },
+            {
+              "text": "MISALNYA...",
+              "startSec": 0.663,
+              "endSec": 1.52
+            },
+            {
+              "text": "KAMU",
+              "startSec": 1.88,
+              "endSec": 2.14
+            },
+            {
+              "text": "ISENG",
+              "startSec": 2.14,
+              "endSec": 2.465
+            },
+            {
+              "text": "NGAMBIL",
+              "startSec": 2.465,
+              "endSec": 2.92
+            },
+            {
+              "text": "DUA",
+              "startSec": 2.92,
+              "endSec": 3.115
+            },
+            {
+              "text": "POWERBANK",
+              "startSec": 3.115,
+              "endSec": 3.7
+            },
+            {
+              "text": "YANG",
+              "startSec": 3.7,
+              "endSec": 3.966
+            },
+            {
+              "text": "MASING-MASING",
+              "startSec": 3.966,
+              "endSec": 4.83
+            },
+            {
+              "text": "BATERAINYA",
+              "startSec": 4.83,
+              "endSec": 5.494
+            },
+            {
+              "text": "50%,",
+              "startSec": 5.494,
+              "endSec": 5.76
+            },
+            {
+              "text": "TERUS",
+              "startSec": 6.24,
+              "endSec": 6.521
+            },
+            {
+              "text": "KAMU",
+              "startSec": 6.521,
+              "endSec": 6.747
+            },
+            {
+              "text": "COLOK",
+              "startSec": 6.747,
+              "endSec": 7.028
+            },
+            {
+              "text": "SALING",
+              "startSec": 7.028,
+              "endSec": 7.366
+            },
+            {
+              "text": "NGECAS?",
+              "startSec": 7.366,
+              "endSec": 7.76
+            }
+          ]
+        }
+      ],
+      "background": "wooden_desk_coffee_mug_dual_powerbanks_crossed_usbc",
+      "bgm": "bgm_chill",
+      "snowHud": {
+        "top_left": "EKSPERIMEN MEJA · @ANDAIKANMISALNYA",
+        "top_right": "50% ⚡ 50% · 28°C",
+        "status_level": "normal",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.4,
+          "label": "KABEL SILANG: ON ⚡",
+          "tone": "gold"
+        }
+      },
+      "audioDurationSec": 7.9,
+      "audioFile": "generated/audio/oneshot_powerbank_loop/s01_hook_kabel_silang.wav"
+    },
+    {
+      "scene_id": "s02_alur_ngawur_loop",
+      "chapter": 1,
+      "duration_sec": 8.5,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "LOGIKA LOOP · @ANDAIKANMISALNYA",
+        "top_right": "LOOP: ∞ UNLIMITED?",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.0,
+          "label": "PERPETUAL MOTION?!",
+          "tone": "gold"
+        }
+      },
+      "telemetry": {
+        "pb_a_from": 50,
+        "pb_a_to": 52,
+        "pb_b_from": 50,
+        "pb_b_to": 52,
+        "temp_c_from": 28,
+        "temp_c_to": 33
+      },
+      "camera": {
+        "type": "sweeping_pan_push_in",
+        "zoom_from": 1.02,
+        "zoom_to": 1.2,
+        "pan_x": [
+          -24,
+          18
+        ],
+        "pan_y": [
+          0,
+          -10
+        ],
+        "handheld_shake": 0.06
+      },
+      "environment_layers": {
+        "background": "ghibli_tabletop_45deg_angle_glowing_infinity_hologram",
+        "midground": "dual_powerbanks_cyan_gold_flowing_pulses_green_leds",
+        "foreground": "glowing_electric_sparks_table_edge",
+        "lighting": "vibrant_cyan_gold_tabletop_glow"
+      },
+      "props": [
+        "infinity_hologram",
+        "glowing_usb_beads"
+      ],
+      "particles": "electric_flow_sparks",
+      "character": null,
+      "elevenlabs": {
+        "text": "Di otakmu langsung muncul logika jenius: Powerbank A ngisi Powerbank B, terus B balik ngisi A — energi muter selamanya tanpa habis!",
+        "emotion_cue": "Antusias jenaka seolah menemukan trik rahasia",
+        "stability": 0.36,
+        "similarity_boost": 0.8,
+        "style": 0.62,
+        "speed": 0.98
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.16,
+          "end_sec": 2.44,
+          "text": "DI OTAKMU LANGSUNG MUNCUL LOGIKA JENIUS:",
+          "highlight": [
+            "LOGIKA",
+            "JENIUS:"
+          ]
+        },
+        {
+          "start_sec": 2.8,
+          "end_sec": 4.64,
+          "text": "POWERBANK A NGISI POWERBANK B,",
+          "highlight": [
+            "A",
+            "NGISI",
+            "B"
+          ]
+        },
+        {
+          "start_sec": 4.92,
+          "end_sec": 6.44,
+          "text": "TERUS B BALIK NGISI A",
+          "highlight": [
+            "BALIK",
+            "NGISI",
+            "A"
+          ]
+        },
+        {
+          "start_sec": 6.88,
+          "end_sec": 9.4,
+          "text": "ENERGI MUTER SELAMANYA TANPA HABIS!",
+          "highlight": [
+            "SELAMANYA"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.3,
+          "cue": "whoosh_electric_loop",
+          "volume": 0.7
+        },
+        {
+          "at_sec": 2.7,
+          "cue": "chime_happy",
+          "volume": 0.65
+        },
+        {
+          "at_sec": 4.4,
+          "cue": "sparkle_dream",
+          "volume": 0.6
+        }
+      ],
+      "id": "s02_alur_ngawur_loop",
+      "durationInFrames": 296,
+      "dialogues": [
+        {
+          "text": "DI OTAKMU LANGSUNG MUNCUL LOGIKA JENIUS: POWERBANK A NGISI POWERBANK B, TERUS B BALIK NGISI A ENERGI MUTER SELAMANYA TANPA HABIS!",
+          "tts_engine": "elevenlabs",
+          "rate": "-2%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.36,
+            "similarity_boost": 0.8,
+            "style": 0.62,
+            "speed": 0.98,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "whoosh_electric_loop",
+              "delayFrames": 5,
+              "volume": 0.7
+            },
+            {
+              "file": "chime_happy",
+              "delayFrames": 77,
+              "volume": 0.65
+            },
+            {
+              "file": "sparkle_dream",
+              "delayFrames": 128,
+              "volume": 0.6
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_powerbank_loop/s02_alur_ngawur_loop.wav",
+          "audioVolume": 0.952,
+          "startFrame": 0,
+          "durationInFrames": 286,
+          "durationSec": 8.52,
+          "words": [
+            {
+              "text": "DI",
+              "startSec": 0.16,
+              "endSec": 0.29
+            },
+            {
+              "text": "OTAKMU",
+              "startSec": 0.29,
+              "endSec": 0.681
+            },
+            {
+              "text": "LANGSUNG",
+              "startSec": 0.681,
+              "endSec": 1.202
+            },
+            {
+              "text": "MUNCUL",
+              "startSec": 1.202,
+              "endSec": 1.593
+            },
+            {
+              "text": "LOGIKA",
+              "startSec": 1.593,
+              "endSec": 1.984
+            },
+            {
+              "text": "JENIUS:",
+              "startSec": 1.984,
+              "endSec": 2.44
+            },
+            {
+              "text": "POWERBANK",
+              "startSec": 2.8,
+              "endSec": 3.437
+            },
+            {
+              "text": "A",
+              "startSec": 3.437,
+              "endSec": 3.508
+            },
+            {
+              "text": "NGISI",
+              "startSec": 3.508,
+              "endSec": 3.862
+            },
+            {
+              "text": "POWERBANK",
+              "startSec": 3.862,
+              "endSec": 4.498
+            },
+            {
+              "text": "B,",
+              "startSec": 4.498,
+              "endSec": 4.64
+            },
+            {
+              "text": "TERUS",
+              "startSec": 4.92,
+              "endSec": 5.367
+            },
+            {
+              "text": "B",
+              "startSec": 5.367,
+              "endSec": 5.456
+            },
+            {
+              "text": "BALIK",
+              "startSec": 5.456,
+              "endSec": 5.904
+            },
+            {
+              "text": "NGISI",
+              "startSec": 5.904,
+              "endSec": 6.351
+            },
+            {
+              "text": "A",
+              "startSec": 6.351,
+              "endSec": 6.44
+            },
+            {
+              "text": "ENERGI",
+              "startSec": 6.88,
+              "endSec": 7.368
+            },
+            {
+              "text": "MUTER",
+              "startSec": 7.368,
+              "endSec": 7.774
+            },
+            {
+              "text": "SELAMANYA",
+              "startSec": 7.774,
+              "endSec": 8.506
+            },
+            {
+              "text": "TANPA",
+              "startSec": 8.506,
+              "endSec": 8.912
+            },
+            {
+              "text": "HABIS!",
+              "startSec": 8.912,
+              "endSec": 9.4
+            }
+          ]
+        }
+      ],
+      "background": "dual_powerbanks_cyan_gold_flowing_pulses_green_leds",
+      "bgm": "bgm_chill",
+      "snowHud": {
+        "top_left": "LOGIKA LOOP · @ANDAIKANMISALNYA",
+        "top_right": "LOOP: ∞ UNLIMITED?",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.0,
+          "label": "PERPETUAL MOTION?!",
+          "tone": "gold"
+        }
+      },
+      "audioDurationSec": 9.52,
+      "audioFile": "generated/audio/oneshot_powerbank_loop/s02_alur_ngawur_loop.wav"
+    },
+    {
+      "scene_id": "s03_halu_sumber_abadi",
+      "chapter": 1,
+      "duration_sec": 9.5,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "HALU GRATIS · @ANDAIKANMISALNYA",
+        "top_right": "PLN: Rp0 / BULAN?!",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.4,
+          "label": "LISTRIK GRATIS ABADI!",
+          "tone": "gold"
+        }
+      },
+      "telemetry": {
+        "pb_a_from": 52,
+        "pb_a_to": 55,
+        "pb_b_from": 52,
+        "pb_b_to": 55,
+        "temp_c_from": 33,
+        "temp_c_to": 36
+      },
+      "camera": {
+        "type": "slow_pull_out",
+        "zoom_from": 1.18,
+        "zoom_to": 1.0,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          8
+        ],
+        "handheld_shake": 0.05
+      },
+      "environment_layers": {
+        "background": "ghibli_warm_study_wall_stopped_pln_meter_listrik_gratis",
+        "midground": "multi_usb_hub_5_phones_tablet_mini_fan_powered_by_loop",
+        "foreground": "usb_cable_tangle_bokeh",
+        "lighting": "bright_dreamy_golden_sunlight"
+      },
+      "props": [
+        "multi_usb_hub",
+        "pln_meter_stopped",
+        "five_smartphones_tablet_fan"
+      ],
+      "particles": "electric_flow_sparks",
+      "character": null,
+      "elevenlabs": {
+        "text": "Halu banget... kebayang punya sumber listrik abadi gratis, semua HP dan kipas dicolok barengan, meteran PLN sampai berhenti berputar total.",
+        "emotion_cue": "Kagum bercanda penuh khayalan",
+        "stability": 0.36,
+        "similarity_boost": 0.8,
+        "style": 0.6,
+        "speed": 0.96
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.12,
+          "end_sec": 1.76,
+          "text": "HALU BANGET...",
+          "highlight": [
+            "HALU"
+          ]
+        },
+        {
+          "start_sec": 2.24,
+          "end_sec": 4.52,
+          "text": "KEBAYANG PUNYA SUMBER LISTRIK ABADI GRATIS,",
+          "highlight": [
+            "LISTRIK",
+            "ABADI",
+            "GRATIS"
+          ]
+        },
+        {
+          "start_sec": 4.88,
+          "end_sec": 7.04,
+          "text": "SEMUA HP DAN KIPAS DICOLOK BARENGAN,",
+          "highlight": [
+            "DICOLOK",
+            "BARENGAN"
+          ]
+        },
+        {
+          "start_sec": 7.56,
+          "end_sec": 10.08,
+          "text": "METERAN PLN SAMPAI BERHENTI BERPUTAR TOTAL!",
+          "highlight": [
+            "METERAN",
+            "PLN"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 1.8,
+          "cue": "cash_ding",
+          "volume": 0.72
+        },
+        {
+          "at_sec": 4.2,
+          "cue": "pop",
+          "volume": 0.65
+        }
+      ],
+      "id": "s03_halu_sumber_abadi",
+      "durationInFrames": 318,
+      "dialogues": [
+        {
+          "text": "HALU BANGET... KEBAYANG PUNYA SUMBER LISTRIK ABADI GRATIS, SEMUA HP DAN KIPAS DICOLOK BARENGAN, METERAN PLN SAMPAI BERHENTI BERPUTAR TOTAL!",
+          "tts_engine": "elevenlabs",
+          "rate": "-4%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.36,
+            "similarity_boost": 0.8,
+            "style": 0.6,
+            "speed": 0.96,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "cash_ding",
+              "delayFrames": 50,
+              "volume": 0.72
+            },
+            {
+              "file": "pop",
+              "delayFrames": 122,
+              "volume": 0.65
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_powerbank_loop/s03_halu_sumber_abadi.wav",
+          "audioVolume": 0.985,
+          "startFrame": 0,
+          "durationInFrames": 308,
+          "durationSec": 8.976,
+          "words": [
+            {
+              "text": "HALU",
+              "startSec": 0.12,
+              "endSec": 0.625
+            },
+            {
+              "text": "BANGET...",
+              "startSec": 0.625,
+              "endSec": 1.76
+            },
+            {
+              "text": "KEBAYANG",
+              "startSec": 2.24,
+              "endSec": 2.72
+            },
+            {
+              "text": "PUNYA",
+              "startSec": 2.72,
+              "endSec": 3.02
+            },
+            {
+              "text": "SUMBER",
+              "startSec": 3.02,
+              "endSec": 3.38
+            },
+            {
+              "text": "LISTRIK",
+              "startSec": 3.38,
+              "endSec": 3.8
+            },
+            {
+              "text": "ABADI",
+              "startSec": 3.8,
+              "endSec": 4.1
+            },
+            {
+              "text": "GRATIS,",
+              "startSec": 4.1,
+              "endSec": 4.52
+            },
+            {
+              "text": "SEMUA",
+              "startSec": 4.88,
+              "endSec": 5.228
+            },
+            {
+              "text": "HP",
+              "startSec": 5.228,
+              "endSec": 5.368
+            },
+            {
+              "text": "DAN",
+              "startSec": 5.368,
+              "endSec": 5.577
+            },
+            {
+              "text": "KIPAS",
+              "startSec": 5.577,
+              "endSec": 5.925
+            },
+            {
+              "text": "DICOLOK",
+              "startSec": 5.925,
+              "endSec": 6.413
+            },
+            {
+              "text": "BARENGAN,",
+              "startSec": 6.413,
+              "endSec": 7.04
+            },
+            {
+              "text": "METERAN",
+              "startSec": 7.56,
+              "endSec": 8.024
+            },
+            {
+              "text": "PLN",
+              "startSec": 8.024,
+              "endSec": 8.223
+            },
+            {
+              "text": "SAMPAI",
+              "startSec": 8.223,
+              "endSec": 8.621
+            },
+            {
+              "text": "BERHENTI",
+              "startSec": 8.621,
+              "endSec": 9.152
+            },
+            {
+              "text": "BERPUTAR",
+              "startSec": 9.152,
+              "endSec": 9.682
+            },
+            {
+              "text": "TOTAL!",
+              "startSec": 9.682,
+              "endSec": 10.08
+            }
+          ]
+        }
+      ],
+      "background": "multi_usb_hub_5_phones_tablet_mini_fan_powered_by_loop",
+      "bgm": "bgm_chill",
+      "snowHud": {
+        "top_left": "HALU GRATIS · @ANDAIKANMISALNYA",
+        "top_right": "PLN: Rp0 / BULAN?!",
+        "status_level": "gold",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.4,
+          "label": "LISTRIK GRATIS ABADI!",
+          "tone": "gold"
+        }
+      },
+      "audioDurationSec": 10.28,
+      "audioFile": "generated/audio/oneshot_powerbank_loop/s03_halu_sumber_abadi.wav"
+    },
+    {
+      "scene_id": "s04_lcd_glitch_zona_merah",
+      "chapter": 2,
+      "duration_sec": 9.5,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "REALITA FISIKA · @ANDAIKANMISALNYA",
+        "top_right": "46% · 🌡️ 58°C PANAS!",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 0.35,
+          "label": "ZONA MERAH: 58°C! 🔥",
+          "tone": "danger"
+        }
+      },
+      "telemetry": {
+        "pb_a_from": 50,
+        "pb_a_to": 46,
+        "pb_b_from": 50,
+        "pb_b_to": 46,
+        "temp_c_from": 36,
+        "temp_c_to": 58,
+        "flicker_sequence": [
+          50,
+          51,
+          49,
+          49,
+          48,
+          46
+        ]
+      },
+      "camera": {
+        "type": "smash_cut_slow_zoom",
+        "zoom_from": 1.04,
+        "zoom_to": 1.28,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          10,
+          -14
+        ],
+        "handheld_shake": 0.35
+      },
+      "environment_layers": {
+        "background": "ghibli_tabletop_red_heat_warning_tint_window",
+        "midground": "closeup_glitching_lcd_rising_thermometer_red_heat_haze",
+        "foreground": "shimmering_heat_haze_waves",
+        "lighting": "intense_crimson_amber_overheat_glow"
+      },
+      "props": [
+        "dual_powerbank_closeup",
+        "rising_thermometer_red"
+      ],
+      "particles": "heat_steam_red",
+      "character": null,
+      "elevenlabs": {
+        "text": "Eh, kenyataannya nggak gitu! Baru sebentar dicolok, layarnya panik naik turun lima satu ke empat sembilan... sementara suhunya langsung ngebut panas!",
+        "emotion_cue": "Kaget lalu cepat membongkar fakta panas",
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.65,
+        "speed": 0.98
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 2.04,
+          "text": "EH, KENYATAANNYA NGGAK GITU!",
+          "highlight": [
+            "NGGAK",
+            "GITU!"
+          ]
+        },
+        {
+          "start_sec": 2.52,
+          "end_sec": 4.2,
+          "text": "BARU SEBENTAR DICOLOK,",
+          "highlight": []
+        },
+        {
+          "start_sec": 4.2,
+          "end_sec": 6.68,
+          "text": "LAYARNYA PANIK NAIK TURUN 51 KE 49...",
+          "highlight": [
+            "51",
+            "KE",
+            "49"
+          ]
+        },
+        {
+          "start_sec": 7.12,
+          "end_sec": 9.04,
+          "text": "SEMENTARA SUHUNYA LANGSUNG NGEBUT PANAS!",
+          "highlight": [
+            "NGEBUT",
+            "PANAS!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.15,
+          "cue": "record_scratch",
+          "volume": 0.72
+        },
+        {
+          "at_sec": 1.6,
+          "cue": "digital_blip_rapid",
+          "volume": 0.75
+        },
+        {
+          "at_sec": 4.5,
+          "cue": "thermal_alarm_pulse",
+          "volume": 0.7
+        }
+      ],
+      "id": "s04_lcd_glitch_zona_merah",
+      "durationInFrames": 286,
+      "dialogues": [
+        {
+          "text": "EH, KENYATAANNYA NGGAK GITU! BARU SEBENTAR DICOLOK, LAYARNYA PANIK NAIK TURUN 51 KE 49... SEMENTARA SUHUNYA LANGSUNG NGEBUT PANAS!",
+          "tts_engine": "elevenlabs",
+          "rate": "-2%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.35,
+            "similarity_boost": 0.8,
+            "style": 0.65,
+            "speed": 0.98,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "record_scratch",
+              "delayFrames": 0,
+              "volume": 0.72
+            },
+            {
+              "file": "digital_blip_rapid",
+              "delayFrames": 44,
+              "volume": 0.75
+            },
+            {
+              "file": "thermal_alarm_pulse",
+              "delayFrames": 131,
+              "volume": 0.7
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_powerbank_loop/s04_lcd_glitch_zona_merah.wav",
+          "audioVolume": 0.918,
+          "startFrame": 0,
+          "durationInFrames": 276,
+          "durationSec": 9.216,
+          "words": [
+            {
+              "text": "EH,",
+              "startSec": 0.2,
+              "endSec": 0.421
+            },
+            {
+              "text": "KENYATAANNYA",
+              "startSec": 0.421,
+              "endSec": 1.304
+            },
+            {
+              "text": "NGGAK",
+              "startSec": 1.304,
+              "endSec": 1.672
+            },
+            {
+              "text": "GITU!",
+              "startSec": 1.672,
+              "endSec": 2.04
+            },
+            {
+              "text": "BARU",
+              "startSec": 2.52,
+              "endSec": 2.856
+            },
+            {
+              "text": "SEBENTAR",
+              "startSec": 2.856,
+              "endSec": 3.528
+            },
+            {
+              "text": "DICOLOK,",
+              "startSec": 3.528,
+              "endSec": 4.2
+            },
+            {
+              "text": "LAYARNYA",
+              "startSec": 4.2,
+              "endSec": 4.84
+            },
+            {
+              "text": "PANIK",
+              "startSec": 4.84,
+              "endSec": 5.24
+            },
+            {
+              "text": "NAIK",
+              "startSec": 5.24,
+              "endSec": 5.56
+            },
+            {
+              "text": "TURUN",
+              "startSec": 5.56,
+              "endSec": 5.96
+            },
+            {
+              "text": "51",
+              "startSec": 5.96,
+              "endSec": 6.12
+            },
+            {
+              "text": "KE",
+              "startSec": 6.12,
+              "endSec": 6.28
+            },
+            {
+              "text": "49...",
+              "startSec": 6.28,
+              "endSec": 6.68
+            },
+            {
+              "text": "SEMENTARA",
+              "startSec": 7.12,
+              "endSec": 7.6
+            },
+            {
+              "text": "SUHUNYA",
+              "startSec": 7.6,
+              "endSec": 7.973
+            },
+            {
+              "text": "LANGSUNG",
+              "startSec": 7.973,
+              "endSec": 8.4
+            },
+            {
+              "text": "NGEBUT",
+              "startSec": 8.4,
+              "endSec": 8.72
+            },
+            {
+              "text": "PANAS!",
+              "startSec": 8.72,
+              "endSec": 9.04
+            }
+          ]
+        }
+      ],
+      "background": "closeup_glitching_lcd_rising_thermometer_red_heat_haze",
+      "bgm": "ghibli_cold_piano_tension",
+      "snowHud": {
+        "top_left": "REALITA FISIKA · @ANDAIKANMISALNYA",
+        "top_right": "46% · 🌡️ 58°C PANAS!",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 0.35,
+          "label": "ZONA MERAH: 58°C! 🔥",
+          "tone": "danger"
+        }
+      },
+      "audioDurationSec": 9.2,
+      "audioFile": "generated/audio/oneshot_powerbank_loop/s04_lcd_glitch_zona_merah.wav"
+    },
+    {
+      "scene_id": "s05_tamparan_energi_panas",
+      "chapter": 2,
+      "duration_sec": 10.5,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "TERMODINAMIKA · @ANDAIKANMISALNYA",
+        "top_right": "EFF: ~75% · BOCOR PANAS",
+        "status_level": "warning",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 2.6,
+          "label": "100% → 75% → 55% HILANG!",
+          "tone": "warning"
+        }
+      },
+      "telemetry": {
+        "pb_a_from": 46,
+        "pb_a_to": 18,
+        "pb_b_from": 46,
+        "pb_b_to": 18,
+        "temp_c_from": 58,
+        "temp_c_to": 64
+      },
+      "camera": {
+        "type": "spring_punch_in",
+        "zoom_from": 1.0,
+        "zoom_to": 1.24,
+        "pan_x": [
+          -12,
+          12
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.14
+      },
+      "environment_layers": {
+        "background": "ghibli_blueprint_amber_tabletop_cutaway_background",
+        "midground": "xray_copper_wire_converter_chip_shrinking_energy_packets_heat_leak",
+        "foreground": "rising_red_heat_waves",
+        "lighting": "warm_copper_circuit_glow"
+      },
+      "props": [
+        "copper_wire_cutaway",
+        "converter_chip",
+        "shrinking_energy_bars"
+      ],
+      "particles": "heat_steam_red",
+      "character": null,
+      "elevenlabs": {
+        "text": "Hukum fisika menampar pelan! Setiap kali listrik dipindah lewat kabel dan konverter, dua puluh hingga tiga puluh persen energinya selalu bocor menguap jadi panas.",
+        "emotion_cue": "Menjelaskan sains dengan tegas tapi tetap asyik",
+        "stability": 0.42,
+        "similarity_boost": 0.8,
+        "style": 0.48,
+        "speed": 0.96
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.16,
+          "end_sec": 2.2,
+          "text": "HUKUM FISIKA MENAMPAR PELAN!",
+          "highlight": [
+            "HUKUM",
+            "FISIKA"
+          ]
+        },
+        {
+          "start_sec": 2.76,
+          "end_sec": 5.4,
+          "text": "SETIAP KALI LISTRIK DIPINDAH LEWAT KABEL DAN KONVERTER,",
+          "highlight": [
+            "KABEL",
+            "KONVERTER"
+          ]
+        },
+        {
+          "start_sec": 5.68,
+          "end_sec": 7.8,
+          "text": "20 HINGGA 30 PERSEN ENERGINYA",
+          "highlight": [
+            "20",
+            "30",
+            "PERSEN"
+          ]
+        },
+        {
+          "start_sec": 7.8,
+          "end_sec": 10.2,
+          "text": "SELALU BOCOR MENGUAP JADI PANAS.",
+          "highlight": [
+            "MENGUAP",
+            "JADI",
+            "PANAS."
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 0.25,
+          "cue": "sub_thud",
+          "volume": 0.8
+        },
+        {
+          "at_sec": 3.4,
+          "cue": "sizzle_heat_soft",
+          "volume": 0.68
+        }
+      ],
+      "id": "s05_tamparan_energi_panas",
+      "durationInFrames": 324,
+      "dialogues": [
+        {
+          "text": "HUKUM FISIKA MENAMPAR PELAN! SETIAP KALI LISTRIK DIPINDAH LEWAT KABEL DAN KONVERTER, 20 HINGGA 30 PERSEN ENERGINYA SELALU BOCOR MENGUAP JADI PANAS.",
+          "tts_engine": "elevenlabs",
+          "rate": "-4%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.42,
+            "similarity_boost": 0.8,
+            "style": 0.48,
+            "speed": 0.96,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "sub_thud",
+              "delayFrames": 4,
+              "volume": 0.8
+            },
+            {
+              "file": "sizzle_heat_soft",
+              "delayFrames": 98,
+              "volume": 0.68
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_powerbank_loop/s05_tamparan_energi_panas.wav",
+          "audioVolume": 0.941,
+          "startFrame": 0,
+          "durationInFrames": 314,
+          "durationSec": 10.2,
+          "words": [
+            {
+              "text": "HUKUM",
+              "startSec": 0.16,
+              "endSec": 0.568
+            },
+            {
+              "text": "FISIKA",
+              "startSec": 0.568,
+              "endSec": 1.058
+            },
+            {
+              "text": "MENAMPAR",
+              "startSec": 1.058,
+              "endSec": 1.71
+            },
+            {
+              "text": "PELAN!",
+              "startSec": 1.71,
+              "endSec": 2.2
+            },
+            {
+              "text": "SETIAP",
+              "startSec": 2.76,
+              "endSec": 3.09
+            },
+            {
+              "text": "KALI",
+              "startSec": 3.09,
+              "endSec": 3.31
+            },
+            {
+              "text": "LISTRIK",
+              "startSec": 3.31,
+              "endSec": 3.695
+            },
+            {
+              "text": "DIPINDAH",
+              "startSec": 3.695,
+              "endSec": 4.135
+            },
+            {
+              "text": "LEWAT",
+              "startSec": 4.135,
+              "endSec": 4.41
+            },
+            {
+              "text": "KABEL",
+              "startSec": 4.41,
+              "endSec": 4.685
+            },
+            {
+              "text": "DAN",
+              "startSec": 4.685,
+              "endSec": 4.85
+            },
+            {
+              "text": "KONVERTER,",
+              "startSec": 4.85,
+              "endSec": 5.4
+            },
+            {
+              "text": "20",
+              "startSec": 5.68,
+              "endSec": 5.85
+            },
+            {
+              "text": "HINGGA",
+              "startSec": 5.85,
+              "endSec": 6.358
+            },
+            {
+              "text": "30",
+              "startSec": 6.358,
+              "endSec": 6.528
+            },
+            {
+              "text": "PERSEN",
+              "startSec": 6.528,
+              "endSec": 7.037
+            },
+            {
+              "text": "ENERGINYA",
+              "startSec": 7.037,
+              "endSec": 7.8
+            },
+            {
+              "text": "SELALU",
+              "startSec": 7.8,
+              "endSec": 8.314
+            },
+            {
+              "text": "BOCOR",
+              "startSec": 8.314,
+              "endSec": 8.743
+            },
+            {
+              "text": "MENGUAP",
+              "startSec": 8.743,
+              "endSec": 9.343
+            },
+            {
+              "text": "JADI",
+              "startSec": 9.343,
+              "endSec": 9.686
+            },
+            {
+              "text": "PANAS.",
+              "startSec": 9.686,
+              "endSec": 10.2
+            }
+          ]
+        }
+      ],
+      "background": "xray_copper_wire_converter_chip_shrinking_energy_packets_heat_leak",
+      "bgm": "ghibli_cold_piano_tension",
+      "snowHud": {
+        "top_left": "TERMODINAMIKA · @ANDAIKANMISALNYA",
+        "top_right": "EFF: ~75% · BOCOR PANAS",
+        "status_level": "warning",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 2.6,
+          "label": "100% → 75% → 55% HILANG!",
+          "tone": "warning"
+        }
+      },
+      "audioDurationSec": 10.48,
+      "audioFile": "generated/audio/oneshot_powerbank_loop/s05_tamparan_energi_panas.wav"
+    },
+    {
+      "scene_id": "s06_kompak_mati_nol",
+      "chapter": 3,
+      "duration_sec": 9.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "ENERGI HABIS · @ANDAIKANMISALNYA",
+        "top_right": "0% 💀 0% · MATI TOTAL",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.2,
+          "label": "KOMPAK MATI 0%! 💀",
+          "tone": "danger"
+        }
+      },
+      "telemetry": {
+        "pb_a_from": 18,
+        "pb_a_to": 0,
+        "pb_b_from": 18,
+        "pb_b_to": 0,
+        "temp_c_from": 64,
+        "temp_c_to": 42
+      },
+      "camera": {
+        "type": "slow_pull_out",
+        "zoom_from": 1.22,
+        "zoom_to": 1.0,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          -10,
+          10
+        ],
+        "handheld_shake": 0.06
+      },
+      "environment_layers": {
+        "background": "ghibli_dimming_dusk_tabletop_cooling_shadow",
+        "midground": "dual_powerbanks_blinking_zero_percent_double_blackout_vapor",
+        "foreground": "fading_warm_vapor_table_foreground",
+        "lighting": "dim_dusk_cool_fade"
+      },
+      "props": [
+        "dead_dual_powerbanks",
+        "blinking_empty_battery"
+      ],
+      "particles": "fading_warm_vapor",
+      "character": null,
+      "elevenlabs": {
+        "text": "Dua powerbank saling menggerogoti diri sendiri... persentase keduanya merosot cepat sampai kompak berkedip nol persen... lalu mati total barengan dengan asap tipis.",
+        "emotion_cue": "Pelan menurun dramatis menuju keheningan",
+        "stability": 0.44,
+        "similarity_boost": 0.8,
+        "style": 0.45,
+        "speed": 0.95
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.28,
+          "end_sec": 2.72,
+          "text": "DUA POWERBANK SALING MENGGEROGOTI DIRI SENDIRI...",
+          "highlight": [
+            "SALING",
+            "MENGGEROGOTI"
+          ]
+        },
+        {
+          "start_sec": 3.2,
+          "end_sec": 5.76,
+          "text": "PERSENTASE KEDUANYA MEROSOT CEPAT",
+          "highlight": [
+            "MEROSOT",
+            "CEPAT"
+          ]
+        },
+        {
+          "start_sec": 5.96,
+          "end_sec": 7.45,
+          "text": "SAMPAI KOMPAK BERKEDIP 0%...",
+          "highlight": [
+            "0%"
+          ]
+        },
+        {
+          "start_sec": 7.52,
+          "end_sec": 9.56,
+          "text": "LALU MATI TOTAL BARENGAN DENGAN ASAP TIPIS.",
+          "highlight": [
+            "MATI",
+            "TOTAL"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 1.2,
+          "cue": "battery_drain_descending",
+          "volume": 0.72
+        },
+        {
+          "at_sec": 4.4,
+          "cue": "power_down_double",
+          "volume": 0.85
+        }
+      ],
+      "id": "s06_kompak_mati_nol",
+      "durationInFrames": 317,
+      "dialogues": [
+        {
+          "text": "DUA POWERBANK SALING MENGGEROGOTI DIRI SENDIRI... PERSENTASE KEDUANYA MEROSOT CEPAT SAMPAI KOMPAK BERKEDIP 0%... LALU MATI TOTAL BARENGAN DENGAN ASAP TIPIS.",
+          "tts_engine": "elevenlabs",
+          "rate": "-5%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.44,
+            "similarity_boost": 0.8,
+            "style": 0.45,
+            "speed": 0.95,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "battery_drain_descending",
+              "delayFrames": 32,
+              "volume": 0.72
+            },
+            {
+              "file": "power_down_double",
+              "delayFrames": 128,
+              "volume": 0.85
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_powerbank_loop/s06_kompak_mati_nol.wav",
+          "audioVolume": 0.999,
+          "startFrame": 0,
+          "durationInFrames": 307,
+          "durationSec": 8.952,
+          "words": [
+            {
+              "text": "DUA",
+              "startSec": 0.28,
+              "endSec": 0.446
+            },
+            {
+              "text": "POWERBANK",
+              "startSec": 0.446,
+              "endSec": 0.945
+            },
+            {
+              "text": "SALING",
+              "startSec": 0.945,
+              "endSec": 1.278
+            },
+            {
+              "text": "MENGGEROGOTI",
+              "startSec": 1.278,
+              "endSec": 1.944
+            },
+            {
+              "text": "DIRI",
+              "startSec": 1.944,
+              "endSec": 2.165
+            },
+            {
+              "text": "SENDIRI...",
+              "startSec": 2.165,
+              "endSec": 2.72
+            },
+            {
+              "text": "PERSENTASE",
+              "startSec": 3.2,
+              "endSec": 4.053
+            },
+            {
+              "text": "KEDUANYA",
+              "startSec": 4.053,
+              "endSec": 4.736
+            },
+            {
+              "text": "MEROSOT",
+              "startSec": 4.736,
+              "endSec": 5.333
+            },
+            {
+              "text": "CEPAT",
+              "startSec": 5.333,
+              "endSec": 5.76
+            },
+            {
+              "text": "SAMPAI",
+              "startSec": 5.96,
+              "endSec": 6.318
+            },
+            {
+              "text": "KOMPAK",
+              "startSec": 6.318,
+              "endSec": 6.675
+            },
+            {
+              "text": "BERKEDIP",
+              "startSec": 6.675,
+              "endSec": 7.152
+            },
+            {
+              "text": "0%...",
+              "startSec": 7.152,
+              "endSec": 7.45
+            },
+            {
+              "text": "LALU",
+              "startSec": 7.52,
+              "endSec": 7.741
+            },
+            {
+              "text": "MATI",
+              "startSec": 7.741,
+              "endSec": 7.961
+            },
+            {
+              "text": "TOTAL",
+              "startSec": 7.961,
+              "endSec": 8.237
+            },
+            {
+              "text": "BARENGAN",
+              "startSec": 8.237,
+              "endSec": 8.678
+            },
+            {
+              "text": "DENGAN",
+              "startSec": 8.678,
+              "endSec": 9.009
+            },
+            {
+              "text": "ASAP",
+              "startSec": 9.009,
+              "endSec": 9.229
+            },
+            {
+              "text": "TIPIS.",
+              "startSec": 9.229,
+              "endSec": 9.56
+            }
+          ]
+        }
+      ],
+      "background": "dual_powerbanks_blinking_zero_percent_double_blackout_vapor",
+      "bgm": "cozy_golden_hour_piano_resolve",
+      "snowHud": {
+        "top_left": "ENERGI HABIS · @ANDAIKANMISALNYA",
+        "top_right": "0% 💀 0% · MATI TOTAL",
+        "status_level": "danger",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 4.2,
+          "label": "KOMPAK MATI 0%! 💀",
+          "tone": "danger"
+        }
+      },
+      "audioDurationSec": 10.22,
+      "audioFile": "generated/audio/oneshot_powerbank_loop/s06_kompak_mati_nol.wav"
+    },
+    {
+      "scene_id": "s07_outro_cta_tongkrongan",
+      "chapter": 3,
+      "duration_sec": 9.0,
+      "mode": "NO_CHARACTER",
+      "hud": {
+        "top_left": "KESIMPULAN · @ANDAIKANMISALNYA",
+        "top_right": "MITOS: TERBANTAHKAN ✓",
+        "status_level": "normal",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.4,
+          "label": "SHARE KE GRUP TONGKRONGAN! 📲",
+          "tone": "gold"
+        }
+      },
+      "telemetry": {
+        "pb_a_from": 0,
+        "pb_a_to": 0,
+        "pb_b_from": 0,
+        "pb_b_to": 0,
+        "temp_c_from": 42,
+        "temp_c_to": 31
+      },
+      "camera": {
+        "type": "gentle_pull_out",
+        "zoom_from": 1.12,
+        "zoom_to": 1.0,
+        "pan_x": [
+          0,
+          0
+        ],
+        "pan_y": [
+          0,
+          0
+        ],
+        "handheld_shake": 0.04
+      },
+      "environment_layers": {
+        "background": "ghibli_warm_desk_lamp_evening_calm_room",
+        "midground": "dead_powerbanks_smartphone_share_button_grup_tongkrongan",
+        "foreground": "warm_lamp_vignette_blur",
+        "lighting": "cozy_amber_desk_lamp_resolve"
+      },
+      "props": [
+        "smartphone_share_cta",
+        "dead_powerbanks",
+        "warm_desk_lamp"
+      ],
+      "character": null,
+      "elevenlabs": {
+        "text": "Alih-alih penuh tanpa batas, keduanya cuma jadi pemanas meja mahal! Share video ini ke temanmu yang masih percaya ngecas loop!",
+        "emotion_cue": "Santai jenaka menutup dengan ajakan share",
+        "stability": 0.4,
+        "similarity_boost": 0.8,
+        "style": 0.52,
+        "speed": 0.97
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.56,
+          "end_sec": 2.52,
+          "text": "ALIH-ALIH PENUH TANPA BATAS,",
+          "highlight": []
+        },
+        {
+          "start_sec": 2.84,
+          "end_sec": 4.92,
+          "text": "KEDUANYA CUMA JADI PEMANAS MEJA MAHAL!",
+          "highlight": [
+            "PEMANAS",
+            "MEJA",
+            "MAHAL!"
+          ]
+        },
+        {
+          "start_sec": 5.2,
+          "end_sec": 8.68,
+          "text": "SHARE VIDEO INI KE TEMANMU YANG MASIH PERCAYA NGECAS BERULANG INI!",
+          "highlight": [
+            "NGECAS",
+            "BERULANG",
+            "INI!"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "at_sec": 3.5,
+          "cue": "notif_share_chime",
+          "volume": 0.78
+        },
+        {
+          "at_sec": 4.6,
+          "cue": "pop",
+          "volume": 0.65
+        }
+      ],
+      "id": "s07_outro_cta_tongkrongan",
+      "durationInFrames": 275,
+      "dialogues": [
+        {
+          "text": "ALIH-ALIH PENUH TANPA BATAS, KEDUANYA CUMA JADI PEMANAS MEJA MAHAL! SHARE VIDEO INI KE TEMANMU YANG MASIH PERCAYA NGECAS BERULANG INI!",
+          "tts_engine": "elevenlabs",
+          "rate": "-3%",
+          "pitch": "-1Hz",
+          "voiceSettings": {
+            "stability": 0.4,
+            "similarity_boost": 0.8,
+            "style": 0.52,
+            "speed": 0.97,
+            "use_speaker_boost": true
+          },
+          "sfxEvents": [
+            {
+              "file": "notif_share_chime",
+              "delayFrames": 101,
+              "volume": 0.78
+            },
+            {
+              "file": "pop",
+              "delayFrames": 134,
+              "volume": 0.65
+            }
+          ],
+          "audioFile": "generated/audio/oneshot_powerbank_loop/s07_outro_cta_tongkrongan.wav",
+          "audioVolume": 0.933,
+          "startFrame": 0,
+          "durationInFrames": 265,
+          "durationSec": 8.496,
+          "words": [
+            {
+              "text": "ALIH-ALIH",
+              "startSec": 0.56,
+              "endSec": 1.266
+            },
+            {
+              "text": "PENUH",
+              "startSec": 1.266,
+              "endSec": 1.658
+            },
+            {
+              "text": "TANPA",
+              "startSec": 1.658,
+              "endSec": 2.05
+            },
+            {
+              "text": "BATAS,",
+              "startSec": 2.05,
+              "endSec": 2.52
+            },
+            {
+              "text": "KEDUANYA",
+              "startSec": 2.84,
+              "endSec": 3.344
+            },
+            {
+              "text": "CUMA",
+              "startSec": 3.344,
+              "endSec": 3.596
+            },
+            {
+              "text": "JADI",
+              "startSec": 3.596,
+              "endSec": 3.848
+            },
+            {
+              "text": "PEMANAS",
+              "startSec": 3.848,
+              "endSec": 4.29
+            },
+            {
+              "text": "MEJA",
+              "startSec": 4.29,
+              "endSec": 4.542
+            },
+            {
+              "text": "MAHAL!",
+              "startSec": 4.542,
+              "endSec": 4.92
+            },
+            {
+              "text": "SHARE",
+              "startSec": 5.2,
+              "endSec": 5.511
+            },
+            {
+              "text": "VIDEO",
+              "startSec": 5.511,
+              "endSec": 5.821
+            },
+            {
+              "text": "INI",
+              "startSec": 5.821,
+              "endSec": 6.008
+            },
+            {
+              "text": "KE",
+              "startSec": 6.008,
+              "endSec": 6.132
+            },
+            {
+              "text": "TEMANMU",
+              "startSec": 6.132,
+              "endSec": 6.567
+            },
+            {
+              "text": "YANG",
+              "startSec": 6.567,
+              "endSec": 6.816
+            },
+            {
+              "text": "MASIH",
+              "startSec": 6.816,
+              "endSec": 7.126
+            },
+            {
+              "text": "PERCAYA",
+              "startSec": 7.126,
+              "endSec": 7.561
+            },
+            {
+              "text": "NGECAS",
+              "startSec": 7.561,
+              "endSec": 7.934
+            },
+            {
+              "text": "BERULANG",
+              "startSec": 7.934,
+              "endSec": 8.431
+            },
+            {
+              "text": "INI!",
+              "startSec": 8.431,
+              "endSec": 8.68
+            }
+          ]
+        }
+      ],
+      "background": "dead_powerbanks_smartphone_share_button_grup_tongkrongan",
+      "bgm": "cozy_golden_hour_piano_resolve",
+      "snowHud": {
+        "top_left": "KESIMPULAN · @ANDAIKANMISALNYA",
+        "top_right": "MITOS: TERBANTAHKAN ✓",
+        "status_level": "normal",
+        "floating_card": {
+          "enabled": true,
+          "appear_at_sec": 3.4,
+          "label": "SHARE KE GRUP TONGKRONGAN! 📲",
+          "tone": "gold"
+        }
+      },
+      "audioDurationSec": 8.83,
+      "audioFile": "generated/audio/oneshot_powerbank_loop/s07_outro_cta_tongkrongan.wav"
+    }
+  ],
+  "story_id": "oneshot_powerbank_loop",
+  "title": "Apa Jadinya Kalo Dua Powerbank Saling Ngecas?",
+  "brand_handle": "@ANDAIKANMISALNYA",
+  "format": "one-shot",
+  "visual_style": "A8_ghibli_tabletop",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "total_duration_sec": 64.0,
+  "transition_gap_sec": 0.35,
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "title": "Eksperimen Kabel Silang",
+      "start_sec": 0.0,
+      "end_sec": 26.0,
+      "bgm_mood": "bgm_chill"
+    },
+    {
+      "chapter_id": 2,
+      "title": "Realita Panas & Kebocoran Energi",
+      "start_sec": 26.0,
+      "end_sec": 55.0,
+      "bgm_mood": "ghibli_cold_piano_tension"
+    },
+    {
+      "chapter_id": 3,
+      "title": "Mati Total & Kesimpulan",
+      "start_sec": 55.0,
+      "end_sec": 64.0,
+      "bgm_mood": "cozy_golden_hour_piano_resolve"
+    }
+  ]
+}

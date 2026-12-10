@@ -203,6 +203,27 @@ const computePoseKinematics = (
   } else if (p === 'hold_lower_back_wince') {
     leftLegRot = 11;
     rightLegRot = -11;
+  } else if (p === 'morning_stretch_then_bed_collapse_crush') {
+    if (beatProgress >= 0.68) {
+      leftLegRot = 28;
+      rightLegRot = -28;
+    } else {
+      leftLegRot = 6;
+      rightLegRot = -6;
+    }
+  } else if (p === 'free_leap_arms_wide_open') {
+    const airborne = Math.sin(Math.min(1, beatProgress * 1.15) * Math.PI);
+    leftLegRot = 24 * airborne;
+    rightLegRot = -24 * airborne;
+  } else if (p === 'slam_gate_jawdrop_carrying_sack') {
+    leftLegRot = 16;
+    rightLegRot = -14;
+  } else if (p === 'cut_chain_scissors_bend_then_wide_eyed_freeze') {
+    leftLegRot = 14;
+    rightLegRot = -14;
+  } else if (p === 'turn_slowly_toward_alley_dread') {
+    leftLegRot = -8;
+    rightLegRot = 8;
   } else if (p === 'cautious_retreat' && !isMoving) {
     leftLegRot = -14;
     rightLegRot = 16;
@@ -666,6 +687,72 @@ const computePoseKinematics = (
     leftForearmRot = -126;
     rightArmRot = -84 + Math.sin(frame * 0.16) * 3;
     rightForearmRot = -12;
+  } else if (p === 'morning_stretch_then_bed_collapse_crush') {
+    if (beatProgress < 0.68) {
+      const stretchWave = Math.sin(frame * 0.14) * 5;
+      leftArmRot = 146 + stretchWave;
+      rightArmRot = -146 - stretchWave;
+      leftForearmRot = -12;
+      rightForearmRot = 12;
+    } else {
+      const shake = Math.sin(frame * 1.1) * 6;
+      leftArmRot = 78 + shake;
+      rightArmRot = -78 - shake;
+      leftForearmRot = 36;
+      rightForearmRot = -36;
+    }
+  } else if (p === 'cut_chain_scissors_bend_then_wide_eyed_freeze') {
+    const tremble = Math.sin(frame * 0.95) * 4;
+    if (beatProgress < 0.72) {
+      leftArmRot = 44 + tremble;
+      leftForearmRot = -92;
+      rightArmRot = -44 - tremble;
+      rightForearmRot = 92;
+    } else {
+      leftArmRot = 112;
+      leftForearmRot = 58;
+      rightArmRot = -112;
+      rightForearmRot = -58;
+    }
+  } else if (p === 'slam_gate_jawdrop_carrying_sack') {
+    leftArmRot = 68;
+    leftForearmRot = 24;
+    rightArmRot = -96;
+    rightForearmRot = -14;
+  } else if (p === 'read_phone_delighted_grin') {
+    leftArmRot = 26 + Math.sin(frame * 0.16) * 4;
+    leftForearmRot = 32;
+    rightArmRot = -56 + Math.sin(frame * 0.14) * 3;
+    rightForearmRot = -68;
+  } else if (p === 'tap_pay_chains_shatter_deep_relief') {
+    if (beatProgress < 0.44) {
+      leftArmRot = 24;
+      leftForearmRot = 48;
+      rightArmRot = -62;
+      rightForearmRot = -78;
+    } else {
+      leftArmRot = 122 + Math.sin(frame * 0.12) * 5;
+      leftForearmRot = 18;
+      rightArmRot = -122 - Math.sin(frame * 0.12) * 5;
+      rightForearmRot = -18;
+    }
+  } else if (p === 'free_leap_arms_wide_open') {
+    const wave = Math.sin(frame * 0.22) * 8;
+    leftArmRot = 142 + wave;
+    leftForearmRot = 14;
+    rightArmRot = -142 - wave;
+    rightForearmRot = -14;
+  } else if (p === 'turn_slowly_toward_alley_dread') {
+    const jitter = Math.sin(frame * 1.15) * 2.5;
+    leftArmRot = 22 + jitter;
+    leftForearmRot = 54;
+    rightArmRot = -22 - jitter;
+    rightForearmRot = -54;
+  } else if (p === 'stare_deadpan_at_camera_final_hold') {
+    leftArmRot = 10;
+    leftForearmRot = 4;
+    rightArmRot = -10;
+    rightForearmRot = -4;
   }
 
   const bedTilt = p === 'wake_shock_bed' ? interpolate(wakeSpring, [0, 1], [-72, 2]) : 0;
@@ -736,6 +823,20 @@ const computePoseKinematics = (
       ? -12.0 + Math.sin(frame * 0.35) * 3.0
       : p === 'lower_sunglasses_point_camera'
       ? 3.0
+      : p === 'morning_stretch_then_bed_collapse_crush'
+      ? beatProgress >= 0.68
+        ? -14
+        : -3
+      : p === 'cut_chain_scissors_bend_then_wide_eyed_freeze'
+      ? 9.0
+      : p === 'slam_gate_jawdrop_carrying_sack'
+      ? 11.0
+      : p === 'free_leap_arms_wide_open'
+      ? -6.5
+      : p === 'turn_slowly_toward_alley_dread'
+      ? -5.0
+      : p === 'stare_deadpan_at_camera_final_hold'
+      ? 0
       : bedTilt + Math.sin(frame * 0.05) * 1.0;
 
   return {
@@ -847,7 +948,9 @@ export const Character3D: React.FC<Character3DProps> = ({
       ? 'messy_asian'
       : appearance.hairStyle;
   const eyeBagOpacity =
-    rakaStage === 'c3_overwhelmed'
+    actor.mood === 'deadpan'
+      ? 0.42
+      : rakaStage === 'c3_overwhelmed'
       ? 0.46
       : rakaStage === 'c1_gamer'
       ? 0.24
@@ -1017,6 +1120,14 @@ export const Character3D: React.FC<Character3DProps> = ({
       ? 24
       : pose === 'squat_ready_then_jump_high'
       ? squatJumpY
+      : pose === 'morning_stretch_then_bed_collapse_crush'
+      ? beatProgress >= 0.68
+        ? 46
+        : 0
+      : pose === 'free_leap_arms_wide_open'
+      ? -112 * Math.sin(Math.min(1, beatProgress * 1.15) * Math.PI)
+      : pose === 'cut_chain_scissors_bend_then_wide_eyed_freeze'
+      ? 26
       : 0;
 
   const frontLegScaleY = isBedWake
@@ -1025,8 +1136,10 @@ export const Character3D: React.FC<Character3DProps> = ({
     ? isJumpAirborne
       ? 1 - 0.16 * jumpAirProgress
       : 1 - 0.30 * squatProgress
-    : pose === 'hold_lower_back_wince'
+    : pose === 'hold_lower_back_wince' || pose === 'cut_chain_scissors_bend_then_wide_eyed_freeze'
     ? 0.88
+    : pose === 'morning_stretch_then_bed_collapse_crush' && beatProgress >= 0.68
+    ? 0.78
     : 1;
 
   const totalY =
@@ -1179,6 +1292,8 @@ export const Character3D: React.FC<Character3DProps> = ({
   const renderFrontFace = () => {
     const eyeScaleY = isBlinking
       ? 0.08
+      : actor.mood === 'deadpan'
+      ? 0.62
       : actor.mood === 'happy'
       ? 0.85
       : actor.mood === 'shock' || actor.mood === 'panic'
@@ -1190,6 +1305,9 @@ export const Character3D: React.FC<Character3DProps> = ({
     if (isAsleepInBed) {
       leftBrow = 'M -46 -26 Q -30 -30 -14 -26';
       rightBrow = 'M 14 -26 Q 30 -30 46 -26';
+    } else if (actor.mood === 'deadpan') {
+      leftBrow = 'M -46 -21 L -14 -21';
+      rightBrow = 'M 14 -21 L 46 -21';
     } else if (actor.mood === 'shock' || actor.mood === 'panic') {
       leftBrow = 'M -46 -41 Q -30 -52 -14 -40';
       rightBrow = 'M 14 -40 Q 30 -52 46 -41';
@@ -1253,6 +1371,10 @@ export const Character3D: React.FC<Character3DProps> = ({
           return (
             <path d="M -14 34 Q 4 40 20 28" stroke="#6E3B2E" strokeWidth="4" fill="none" strokeLinecap="round" />
           );
+        case 'deadpan':
+          return (
+            <path d="M -16 35 L 16 35" stroke="#1E1715" strokeWidth="4.2" fill="none" strokeLinecap="round" />
+          );
         default:
           return (
             <path d="M -15 33 Q 0 41 15 33" stroke="#7A4535" strokeWidth="3.8" fill="none" strokeLinecap="round" />
@@ -1305,6 +1427,12 @@ export const Character3D: React.FC<Character3DProps> = ({
                 </>
               )}
               <path d="M -14.5 -3 Q 0 -18 14.5 -3" stroke="#1E1715" strokeWidth="3.6" fill="none" strokeLinecap="round" />
+              {actor.mood === 'deadpan' && !isBlinking && (
+                <>
+                  <path d="M -15 -14 H 15 V -2 H -15 Z" fill={resolvedSkinMid} />
+                  <line x1="-15" y1="-2" x2="15" y2="-2" stroke="#1E1715" strokeWidth="4" strokeLinecap="round" />
+                </>
+              )}
               {isFemale && (
                 <path
                   d={idx === 0 ? 'M -14 -4 L -19 -9 M -11 -8 L -15 -13' : 'M 14 -4 L 19 -9 M 11 -8 L 15 -13'}
@@ -2635,10 +2763,20 @@ export const Character3D: React.FC<Character3DProps> = ({
                 {(pose === 'phone_check' ||
                   pose === 'phone' ||
                   pose === 'phone_choice' ||
+                  pose === 'read_phone_delighted_grin' ||
+                  (pose === 'tap_pay_chains_shatter_deep_relief' && beatProgress < 0.44) ||
                   (pose === 'hold_phone_selfie_then_shiver_hug' && beatProgress < 0.5) ||
                   pose === 'wrapped_in_blanket_check_dead_phone') && (
                   <g>
                     {renderPhonePropFront()}
+                    {pose === 'tap_pay_chains_shatter_deep_relief' && (
+                      <g transform="translate(-8, 56) rotate(22)">
+                        <rect x="-11" y="-19" width="22" height="40" rx="3" fill="#22C55E" />
+                        <text x="0" y="3" fill="#FFFFFF" fontSize="9" fontWeight="900" textAnchor="middle">
+                          ✓
+                        </text>
+                      </g>
+                    )}
                     {pose === 'wrapped_in_blanket_check_dead_phone' && (
                       <g transform="translate(-8, 56) rotate(22)">
                         <rect x="-11" y="-19" width="22" height="40" rx="3" fill="#991B1B" />
@@ -2647,6 +2785,16 @@ export const Character3D: React.FC<Character3DProps> = ({
                         </text>
                       </g>
                     )}
+                  </g>
+                )}
+
+                {pose === 'cut_chain_scissors_bend_then_wide_eyed_freeze' && (
+                  <g transform={`translate(-14, 70) rotate(${-rightArmRot - rightForearmRot - 12})`}>
+                    {/* Bent Silver Household Scissors */}
+                    <path d="M -22 10 L 0 -2 L 16 -24" stroke="#CBD5E1" strokeWidth="7" fill="none" strokeLinecap="round" />
+                    <path d="M -8 24 L 0 -2 L 26 8" stroke="#94A3B8" strokeWidth="7" fill="none" strokeLinecap="round" />
+                    <circle cx="-24" cy="14" r="9" fill="none" stroke="#1E293B" strokeWidth="4" />
+                    <circle cx="-10" cy="28" r="9" fill="none" stroke="#1E293B" strokeWidth="4" />
                   </g>
                 )}
 
@@ -3002,6 +3150,16 @@ export const Character3D: React.FC<Character3DProps> = ({
         ? -18
         : pose === 'bounce_off_right_barrier_confused'
         ? -96
+        : pose === 'slam_gate_jawdrop_carrying_sack'
+        ? -84
+        : pose === 'read_phone_delighted_grin' || pose === 'tap_pay_chains_shatter_deep_relief'
+        ? -48
+        : pose === 'free_leap_arms_wide_open'
+        ? -142 + Math.sin(frame * 0.22) * 6
+        : pose === 'turn_slowly_toward_alley_dread'
+        ? -26
+        : pose === 'stare_deadpan_at_camera_final_hold'
+        ? 4
         : 4;
 
     const sideForearmRot =
@@ -3094,6 +3252,14 @@ export const Character3D: React.FC<Character3DProps> = ({
         ? -42
         : pose === 'hold_lower_back_wince'
         ? -106
+        : pose === 'slam_gate_jawdrop_carrying_sack'
+        ? -18
+        : pose === 'read_phone_delighted_grin' || pose === 'tap_pay_chains_shatter_deep_relief'
+        ? -64
+        : pose === 'free_leap_arms_wide_open'
+        ? -14
+        : pose === 'turn_slowly_toward_alley_dread'
+        ? -58
         : -8;
 
     const wheelSpin = (frame * 16) % 360;
@@ -3389,7 +3555,7 @@ export const Character3D: React.FC<Character3DProps> = ({
                 />
               </g>
             ) : (
-              <g transform={`translate(28, -10) scale(1, ${isBlinking ? 0.1 : 1})`}>
+              <g transform={`translate(28, -10) scale(1, ${isBlinking ? 0.1 : actor.mood === 'deadpan' ? 0.65 : 1})`}>
                 <ellipse cx="0" cy="0" rx="8" ry="13" fill="#FFFFFF" />
                 {actor.xrayEyes ? (
                   <>
@@ -3402,6 +3568,12 @@ export const Character3D: React.FC<Character3DProps> = ({
                   <>
                     <ellipse cx="3" cy={gy * 0.5} rx="5" ry="8" fill={appearance.eyeColor} />
                     <circle cx="4" cy={gy * 0.5 - 3} r="2.2" fill="#FFFFFF" />
+                  </>
+                )}
+                {actor.mood === 'deadpan' && !isBlinking && (
+                  <>
+                    <path d="M -9 -13 H 9 V -1 H -9 Z" fill={resolvedSkinMid} />
+                    <line x1="-9" y1="-1" x2="9" y2="-1" stroke="#1E1715" strokeWidth="3.5" strokeLinecap="round" />
                   </>
                 )}
               </g>
@@ -3428,7 +3600,13 @@ export const Character3D: React.FC<Character3DProps> = ({
               </g>
             )}
             <path
-              d={actor.mood === 'worried' || actor.mood === 'panic' ? 'M 18 -35 Q 30 -28 42 -32' : 'M 18 -32 Q 30 -38 42 -32'}
+              d={
+                actor.mood === 'deadpan'
+                  ? 'M 16 -24 L 44 -24'
+                  : actor.mood === 'worried' || actor.mood === 'panic'
+                  ? 'M 18 -35 Q 30 -28 42 -32'
+                  : 'M 18 -32 Q 30 -38 42 -32'
+              }
               stroke={resolvedHairBase}
               strokeWidth="6.5"
               fill="none"
@@ -3440,7 +3618,13 @@ export const Character3D: React.FC<Character3DProps> = ({
               <ellipse cx="36" cy="34" rx="7.5" ry={2.0 + mouthOpen * 6.5} fill="#4A1A1A" />
             ) : (
               <path
-                d={actor.mood === 'happy' || actor.mood === 'smirk' ? 'M 27 32 Q 36 40 44 33' : 'M 28 35 Q 38 38 44 34'}
+                d={
+                  actor.mood === 'deadpan'
+                    ? 'M 28 35 L 44 35'
+                    : actor.mood === 'happy' || actor.mood === 'smirk'
+                    ? 'M 27 32 Q 36 40 44 33'
+                    : 'M 28 35 Q 38 38 44 34'
+                }
                 stroke="#7A4535"
                 strokeWidth="3.5"
                 fill="none"
@@ -3561,6 +3745,8 @@ export const Character3D: React.FC<Character3DProps> = ({
                   {(pose === 'phone_check' ||
                     pose === 'phone' ||
                     pose === 'phone_choice' ||
+                    pose === 'read_phone_delighted_grin' ||
+                    (pose === 'tap_pay_chains_shatter_deep_relief' && beatProgress < 0.44) ||
                     (pose === 'hold_phone_selfie_then_shiver_hug' && beatProgress < 0.5) ||
                     pose === 'wrapped_in_blanket_check_dead_phone') && (
                     <g transform="translate(14, 62) rotate(18)">
@@ -3571,7 +3757,13 @@ export const Character3D: React.FC<Character3DProps> = ({
                         width="10"
                         height="36"
                         rx="2"
-                        fill={pose === 'wrapped_in_blanket_check_dead_phone' ? '#EF4444' : '#38BDF8'}
+                        fill={
+                          pose === 'wrapped_in_blanket_check_dead_phone'
+                            ? '#EF4444'
+                            : pose === 'tap_pay_chains_shatter_deep_relief'
+                            ? '#22C55E'
+                            : '#38BDF8'
+                        }
                       />
                     </g>
                   )}

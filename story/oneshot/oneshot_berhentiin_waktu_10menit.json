@@ -1,0 +1,268 @@
+{
+  "project": "A8_ghibli",
+  "channel": "@ANDAIKANMISALNYA",
+  "format": { "width": 1080, "height": 1920, "fps": 30 },
+  "total_duration_sec": 112,
+  "safe_zone": { "top": 140, "bottom": 420, "side": 90 },
+  "audio": { "bgm": "ghibli_whimsical_marimba -> tension_perc -> melancholic_piano -> warm_glockenspiel", "bgm_volume": 0.18 },
+  "chapters": [
+    {
+      "chapter": 1, "title": "Hook + Kejadian Awal", "start_sec": 0, "end_sec": 16,
+      "scenes": [
+        {
+          "scene_id": "S1", "chapter": 1, "duration_sec": 3.5, "mode": "WITH_CHARACTER",
+          "hud": { "left": "WARGA RT 07 • @ANDAIKANMISALNYA", "right": "⏱ 10:00", "center": "TUDUHAN WARGA: TUYUL" },
+          "camera": { "move": "smash_zoom_in", "from": 1.0, "to": 1.25, "shake": "handheld" },
+          "environment_layers": {
+            "background": "langit sore jingga-ungu, cumulus tebal, bukit hijau, menara masjid kecil",
+            "midground": "gang kampung RT 07, warung, 12 warga NPC menunjuk ke kamera",
+            "foreground": "jemuran buram, daun pisang",
+            "lighting": "golden hour hangat"
+          },
+          "props": ["warung", "jemuran", "daun pisang"],
+          "character": { "preset": "mc_adit", "emotion": "shocked", "gesture": "kedua tangan terangkat 'bukan gue!'", "position": { "x": 0.5, "y": 0.72 } },
+          "npcs": ["warga_x12_menunjuk"],
+          "tts": { "text": "Hari ketujuh — satu RT sepakat... gue melihara tuyul!", "emotion_cue": "Kaget, naik nada", "stability": 0.35, "similarity_boost": 0.80, "style": 0.70, "speed": 1.10 },
+          "subtitles": [ { "text": "HARI KETUJUH", "hl": "KETUJUH" }, { "text": "SATU RT SEPAKAT", "hl": "" }, { "text": "GUE MELIHARA TUYUL", "hl": "TUYUL" } ],
+          "sfx": ["whoosh_slam", "bass_hit", "crowd_gasp"]
+        },
+        {
+          "scene_id": "S2", "chapter": 1, "duration_sec": 5.5, "mode": "WITH_CHARACTER",
+          "hud": { "left": "WARGA RT 07 • @ANDAIKANMISALNYA", "right": "⏱ 10:00", "center": null },
+          "camera": { "move": "slow_push_in", "target": "telapak_tangan" },
+          "environment_layers": {
+            "background": "kamar kos pagi, jendela terang, tirai bergoyang",
+            "midground": "jam digital dinding, Adit berdiri di tengah kamar",
+            "foreground": "tumpukan baju di kursi",
+            "lighting": "pagi hangat, flashback pudar lalu menghangat"
+          },
+          "props": ["jam digital", "kursi", "tirai"],
+          "character": { "preset": "mc_adit", "emotion": "bingung_lalu_takjub", "gesture": "jentik jari, angka 10:00 menyala di telapak", "position": { "x": 0.5, "y": 0.70 } },
+          "npcs": [],
+          "tts": { "text": "Padahal kekuatan gue cuma satu — berhentiin waktu! Tapi cuma sepuluh menit, sehari.", "emotion_cue": "Penasaran, tempo cepat", "stability": 0.35, "similarity_boost": 0.80, "style": 0.70, "speed": 1.10 },
+          "subtitles": [ { "text": "PADAHAL KEKUATAN GUE CUMA SATU", "hl": "SATU" }, { "text": "BERHENTIIN WAKTU!", "hl": "WAKTU" }, { "text": "CUMA SEPULUH MENIT, SEHARI", "hl": "SEPULUH MENIT" } ],
+          "sfx": ["clock_tick", "magic_chime"]
+        },
+        {
+          "scene_id": "S3", "chapter": 1, "duration_sec": 7, "mode": "NO_CHARACTER",
+          "hud": { "left": "WARGA RT 07 • @ANDAIKANMISALNYA", "right": "⏱ 10:00", "center": "DUNIA: PAUSE" },
+          "camera": { "move": "pan_right_to_left_parallax", "then": "rack_focus_ayam" },
+          "environment_layers": {
+            "background": "langit biru jernih, awan berhenti",
+            "midground": "jalan kampung-kota beku: motor ngambang, ayam nyebrang melayang, kopi tumpah menggantung",
+            "foreground": "tetes air dan daun jatuh menggantung dekat lensa",
+            "lighting": "siang jernih, kontras lembut"
+          },
+          "props": ["motor", "ayam", "gelas kopi"],
+          "character": null,
+          "npcs": ["warga_beku_x5"],
+          "tts": { "text": "Waktu berhenti, dunia jadi patung. Ayam nyebrang, ngambang di udara. Otak gue cuma satu — ini harus jadi duit!", "emotion_cue": "Takjub lalu licik, naik nada", "stability": 0.35, "similarity_boost": 0.80, "style": 0.70, "speed": 1.10 },
+          "subtitles": [ { "text": "WAKTU BERHENTI, DUNIA JADI PATUNG", "hl": "PATUNG" }, { "text": "AYAM NYEBRANG, NGAMBANG", "hl": "NGAMBANG" }, { "text": "INI HARUS JADI DUIT!", "hl": "DUIT" } ],
+          "sfx": ["freeze_reverse_suck", "silence_hum", "idea_ring"]
+        }
+      ]
+    },
+    {
+      "chapter": 2, "title": "Dampak Nyata & Eskalasi", "start_sec": 16, "end_sec": 55,
+      "scenes": [
+        {
+          "scene_id": "S4", "chapter": 2, "duration_sec": 7, "mode": "WITH_CHARACTER",
+          "hud": { "left": "MISI CUAN • @ANDAIKANMISALNYA", "right": "HARI 1 • ⏱ 10:00", "center": "⭐5.0 • BONUS +Rp150.000" },
+          "camera": { "move": "side_tracking_fast", "fx": "speed_lines" },
+          "environment_layers": {
+            "background": "langit kota berkabut hangat, gedung jauh",
+            "midground": "jalan macet total beku, Adit zigzag antar motor dan mobil",
+            "foreground": "spion motor beku",
+            "lighting": "siang kuning"
+          },
+          "props": ["nasi padang berasap", "jaket ojol polos", "motor"],
+          "character": { "preset": "mc_adit", "emotion": "semangat_nyengir", "gesture": "lari sambil angkat bungkusan", "position": { "x": 0.4, "y": 0.70 } },
+          "npcs": ["pengendara_beku_x8"],
+          "tts": { "text": "Hari pertama, jadi ojol! Macet? Buat gue itu tol gratis. Makanan nyampe masih ngebul — bintang lima, bonus masuk!", "emotion_cue": "Semangat, tempo cepat", "stability": 0.35, "similarity_boost": 0.80, "style": 0.70, "speed": 1.10 },
+          "subtitles": [ { "text": "HARI PERTAMA, JADI OJOL!", "hl": "OJOL" }, { "text": "MACET? ITU TOL GRATIS", "hl": "TOL GRATIS" }, { "text": "BINTANG LIMA, BONUS MASUK!", "hl": "LIMA" } ],
+          "sfx": ["footsteps_fast", "ka_ching"]
+        },
+        {
+          "scene_id": "S5", "chapter": 2, "duration_sec": 7, "mode": "NO_CHARACTER",
+          "hud": { "left": "MISI CUAN • @ANDAIKANMISALNYA", "right": "HARI 3 • ⏱ 10:00", "center": "2 TIKET • UNTUNG Rp3.600.000" },
+          "camera": { "move": "pov_whip_pan", "then": "snap_zoom_tiket" },
+          "environment_layers": {
+            "background": "gedung konser, lampu neon, spanduk",
+            "midground": "antrean 100 orang beku, ada yang angkat HP",
+            "foreground": "kaca loket, tangan POV menyambar dua tiket dari petugas beku",
+            "lighting": "neon malam hangat"
+          },
+          "props": ["tiket konser", "kaca loket", "HP"],
+          "character": null,
+          "npcs": ["petugas_loket_beku", "antrean_x100"],
+          "tts": { "text": "Hari ketiga, tiket konser! Gue maju ke loket, ambil dua, balik — sebelum antrean sadar. Dijual ke calo... tiga kali lipat!", "emotion_cue": "Licik, tempo cepat", "stability": 0.35, "similarity_boost": 0.80, "style": 0.70, "speed": 1.10 },
+          "subtitles": [ { "text": "HARI KETIGA, TIKET KONSER!", "hl": "TIKET KONSER" }, { "text": "AMBIL DUA, BALIK SEBELUM SADAR", "hl": "SEBELUM SADAR" }, { "text": "JUAL TIGA KALI LIPAT!", "hl": "LIPAT" } ],
+          "sfx": ["whoosh_hand", "paper_rustle", "ka_ching"]
+        },
+        {
+          "scene_id": "S6", "chapter": 2, "duration_sec": 8, "mode": "WITH_CHARACTER",
+          "hud": { "left": "MISI CUAN • @ANDAIKANMISALNYA", "right": "HARI 5 • ⏱ 10:00", "center": "ENJOY MODE: ON" },
+          "camera": { "move": "triple_cut_whip_pan" },
+          "environment_layers": {
+            "background": "cut 1 tribun VIP stadion, cut 2 showroom mobil sport, cut 3 warung bakso tanpa antre",
+            "midground": "pemain beku di lapangan, mobil sport mengkilap, gerobak bakso",
+            "foreground": "pagar VIP, setir mobil, mangkuk bakso beruap",
+            "lighting": "hangat berganti per cut"
+          },
+          "props": ["kacamata hitam", "mobil sport", "mangkuk bakso", "lembaran uang"],
+          "character": { "preset": "mc_adit", "emotion": "puas_senyum_lebar", "gesture": "kaki selonjor, peluk setir, taruh uang di meja sambil jempol", "position": { "x": 0.5, "y": 0.68 } },
+          "npcs": ["pemain_beku", "tukang_bakso_beku"],
+          "tts": { "text": "Sisa menit? Foya-foya! Duduk di VIP stadion, ngetes mobil sport, makan bakso tanpa antre. Duit tetep gue taro di meja — gue bukan maling!", "emotion_cue": "Sarkas santai, bangga", "stability": 0.50, "similarity_boost": 0.80, "style": 0.50, "speed": 1.00 },
+          "subtitles": [ { "text": "SISA MENIT? FOYA-FOYA!", "hl": "FOYA-FOYA" }, { "text": "VIP STADION, MOBIL SPORT, BAKSO", "hl": "VIP" }, { "text": "DUIT GUE TARO. GUE BUKAN MALING!", "hl": "MALING" } ],
+          "sfx": ["swing_jazz_light", "slurp", "ting_ting"]
+        },
+        {
+          "scene_id": "S7", "chapter": 2, "duration_sec": 8, "mode": "NO_CHARACTER",
+          "hud": { "left": "MISI CUAN • @ANDAIKANMISALNYA", "right": "HARI 6 • ⏱ 10:00", "center": "KEJADIAN ANEH #1" },
+          "camera": { "move": "locked_off", "then": "punch_in_wajah_bu_ijah" },
+          "environment_layers": {
+            "background": "bukit dan sawah sore",
+            "midground": "warung bakso kampung, Bu Ijah duduk di bangku, mangkuk bakso muncul mendadak berasap, tukang bakso melongo di gerobak jauh",
+            "foreground": "tirai plastik warung, toples kerupuk",
+            "lighting": "sore hangat"
+          },
+          "props": ["mangkuk bakso", "toples kerupuk", "gerobak bakso"],
+          "character": null,
+          "npcs": ["bu_ijah", "tukang_bakso", "warga_x3"],
+          "tts": { "text": "Masalahnya, buat warga, gue muncul — ngilang — muncul lagi! Bu Ijah liat baksonya dateng sendiri... tanpa ada yang nganterin!", "emotion_cue": "Kaget, naik nada", "stability": 0.35, "similarity_boost": 0.80, "style": 0.70, "speed": 1.10 },
+          "subtitles": [ { "text": "BUAT WARGA, GUE MUNCUL-NGILANG", "hl": "NGILANG" }, { "text": "BAKSO DATENG SENDIRI", "hl": "SENDIRI" }, { "text": "TANPA ADA YANG NGANTERIN!", "hl": "NGANTERIN" } ],
+          "sfx": ["pop_tuing", "crowd_gasp"]
+        },
+        {
+          "scene_id": "S8", "chapter": 2, "duration_sec": 9, "mode": "WITH_CHARACTER",
+          "hud": { "left": "MISI CUAN • @ANDAIKANMISALNYA", "right": "HARI 7 • ⏱ 10:00", "center": "SALDO MINGGU INI Rp38.500.000 -> GOSIP: 99+" },
+          "camera": { "move": "slow_zoom_in", "end": "dutch_tilt" },
+          "environment_layers": {
+            "background": "langit sore, atap rumah warga",
+            "midground": "halaman rumah Adit, motor baru, kulkas dua pintu di bak pickup, jendela tetangga penuh NPC ngintip",
+            "foreground": "pagar bambu, pot tanaman",
+            "lighting": "sore hangat"
+          },
+          "props": ["motor baru", "kulkas dua pintu", "pickup", "HP notif WA"],
+          "character": { "preset": "mc_adit", "emotion": "songong_lalu_gugup", "gesture": "tepuk motor, lalu garuk tengkuk", "position": { "x": 0.45, "y": 0.70 } },
+          "npcs": ["tetangga_ngintip_x6"],
+          "tts": { "text": "Seminggu, gue beli motor baru dan kulkas dua pintu — padahal nggak pernah ngantor. Bapak-bapak mulai berbisik: pesugihan! Grup WhatsApp RT... panas.", "emotion_cue": "Sarkas lalu menurun", "stability": 0.50, "similarity_boost": 0.80, "style": 0.50, "speed": 1.00 },
+          "subtitles": [ { "text": "MOTOR BARU, KULKAS DUA PINTU", "hl": "KULKAS" }, { "text": "PADAHAL NGGAK PERNAH NGANTOR", "hl": "NGANTOR" }, { "text": "BAPAK-BAPAK BERBISIK: PESUGIHAN!", "hl": "PESUGIHAN" } ],
+          "sfx": ["chat_notif_repeat", "whisper_crowd"]
+        }
+      ]
+    },
+    {
+      "chapter": 3, "title": "Plot Twist / Sisi Gelap", "start_sec": 55, "end_sec": 95,
+      "scenes": [
+        {
+          "scene_id": "S9", "chapter": 3, "duration_sec": 8, "mode": "NO_CHARACTER",
+          "hud": { "left": "RESAH WARGA • @ANDAIKANMISALNYA", "right": "HARI 7 • ⚠ SIDANG", "center": "JATAH WAKTU: 00:00 ❌" },
+          "camera": { "move": "macro_scroll_hp", "then": "pull_back_reveal" },
+          "environment_layers": {
+            "background": "langit gelap kebiruan di atas balai RT",
+            "midground": "layar HP grup WARGA RT 07, lalu balai RT dengan Pak RT di podium, papan tulis 'ADIT: PESUGIHAN / TUYUL?', 30 warga berkipas",
+            "foreground": "siluet kepala warga",
+            "lighting": "lampu neon balai RT, kontras dingin"
+          },
+          "props": ["HP", "papan tulis", "palu", "kipas"],
+          "character": null,
+          "npcs": ["pak_rt", "warga_x30"],
+          "tts": { "text": "Pak RT bikin rapat darurat. Agendanya satu: Adit — pesugihan, atau tuyul? Gue panik... tapi jatah waktu hari itu udah abis!", "emotion_cue": "Tegang, melambat", "stability": 0.65, "similarity_boost": 0.85, "style": 0.35, "speed": 0.90 },
+          "subtitles": [ { "text": "PAK RT BIKIN RAPAT DARURAT", "hl": "DARURAT" }, { "text": "ADIT: PESUGIHAN, ATAU TUYUL?", "hl": "TUYUL" }, { "text": "JATAH WAKTU UDAH ABIS!", "hl": "ABIS" } ],
+          "sfx": ["gavel_hit", "short_buzzer", "clock_tick_stop"]
+        },
+        {
+          "scene_id": "S10", "chapter": 3, "duration_sec": 8, "mode": "WITH_CHARACTER",
+          "hud": { "left": "RESAH WARGA • @ANDAIKANMISALNYA", "right": "HARI 7 • ⚠ SIDANG", "center": "CURIGA WARGA ▓▓▓▓▓▓▓▓░░ 80%" },
+          "camera": { "move": "dolly_circular_slow", "shake": "handheld" },
+          "environment_layers": {
+            "background": "langit malam berawan",
+            "midground": "pos ronda, Adit duduk di tengah dikepung ustadz (peci), dukun (blangkon + dupa), ibu-ibu bawa sapu, bapak bawa ember air kembang",
+            "foreground": "ngengat berputar di lampu petromaks",
+            "lighting": "kuning temaram"
+          },
+          "props": ["petromaks", "dupa", "sapu", "ember air kembang"],
+          "character": { "preset": "mc_adit", "emotion": "keringat_dingin_kikuk", "gesture": "tangan menyerah, telunjuk gemetar", "position": { "x": 0.5, "y": 0.68 } },
+          "npcs": ["ustadz", "dukun", "ibu_ibu_sapu", "bapak_ember", "warga_x16"],
+          "tts": { "text": "Dateng ustadz, dateng dukun, dateng ibu-ibu bawa sapu. Gue dikepung dua puluh warga — dan satu ember air kembang!", "emotion_cue": "Panik, naik nada", "stability": 0.35, "similarity_boost": 0.80, "style": 0.70, "speed": 1.10 },
+          "subtitles": [ { "text": "DATENG USTADZ, DATENG DUKUN", "hl": "DUKUN" }, { "text": "IBU-IBU BAWA SAPU", "hl": "SAPU" }, { "text": "DIKEPUNG DUA PULUH WARGA!", "hl": "DIKEPUNG" } ],
+          "sfx": ["crickets", "incense_hiss", "tension_drum"]
+        },
+        {
+          "scene_id": "S11", "chapter": 3, "duration_sec": 10, "mode": "WITH_CHARACTER",
+          "hud": { "left": "RESAH WARGA • @ANDAIKANMISALNYA", "right": "⏱ 10:00 (diam)", "center": null },
+          "camera": { "move": "slow_pull_out_wide_parallax", "grade": "warm_to_cold_blue" },
+          "environment_layers": {
+            "background": "langit malam penuh bintang gaya Ghibli",
+            "midground": "pos ronda, jam menunjuk 00:00 lalu 10:00 menyala, semua NPC beku mid-gesture, air kembang melayang dengan tetes biru",
+            "foreground": "kunang-kunang",
+            "lighting": "biru dingin, titik cahaya hangat dari petromaks"
+          },
+          "props": ["jam dinding pos ronda", "ember melayang"],
+          "character": { "preset": "mc_adit", "emotion": "lega_lalu_sendu", "gesture": "berdiri, lambai ke ustadz beku, tangan pelan turun", "position": { "x": 0.5, "y": 0.66 } },
+          "npcs": ["warga_beku_x20"],
+          "tts": { "text": "Tengah malam, waktu berhenti lagi. Gue bisa kabur... tapi semua warga mendadak diem. Nggak ada suara. Gue bilang — halo? Nggak ada yang jawab.", "emotion_cue": "Bisik tegang, melambat", "stability": 0.65, "similarity_boost": 0.85, "style": 0.35, "speed": 0.90 },
+          "subtitles": [ { "text": "SEMUA WARGA DIEM", "hl": "DIEM" }, { "text": "NGGAK ADA SUARA", "hl": "SUARA" }, { "text": "GUE BILANG: \"HALO?\"", "hl": "HALO" }, { "text": "NGGAK ADA YANG JAWAB", "hl": "JAWAB" } ],
+          "sfx": ["bgm_drop_to_piano", "silence", "low_hum"]
+        },
+        {
+          "scene_id": "S12", "chapter": 3, "duration_sec": 14, "mode": "WITH_CHARACTER",
+          "hud": { "left": "RESAH WARGA • @ANDAIKANMISALNYA", "right": "HARI 7 • ⏱ 00:03", "center": "3…2…1…0" },
+          "camera": { "move": "chase_tracking", "shake": "handheld", "end": "smash_cut_static_wide" },
+          "environment_layers": {
+            "background": "langit malam",
+            "midground": "atap seng rumah-rumah, Adit berlari di atasnya; cut ke balai RT dengan 20 warga mendongak",
+            "foreground": "genteng, antena TV",
+            "lighting": "malam biru, flash hangat saat waktu menyala"
+          },
+          "props": ["atap seng", "antena TV"],
+          "character": { "preset": "mc_adit", "emotion": "panik_lalu_cengengesan", "gesture": "lari sekuat tenaga, lalu peace sign gugup di pundak Pak RT", "position": { "x": 0.5, "y": 0.62 } },
+          "npcs": ["pak_rt", "warga_x20"],
+          "tts": { "text": "Gue kabur lewat atap, lari sekuat tenaga — tiga... dua... satu... waktu nyala! Dan gue lagi duduk, di pundak Pak RT! Dua puluh warga teriak — TUYUL NAIK TAHTA!", "emotion_cue": "Panik lalu histeris", "stability": 0.25, "similarity_boost": 0.75, "style": 0.85, "speed": 1.15 },
+          "subtitles": [ { "text": "KABUR LEWAT ATAP", "hl": "ATAP" }, { "text": "TIGA... DUA... SATU... NYALA!", "hl": "NYALA" }, { "text": "DUDUK DI PUNDAK PAK RT", "hl": "PAK RT" }, { "text": "TUYUL NAIK TAHTA!", "hl": "TAHTA" } ],
+          "sfx": ["countdown_beep", "glass_bell_ting", "crowd_haaah", "record_scratch", "bass_drop"]
+        }
+      ]
+    },
+    {
+      "chapter": 4, "title": "Konklusi + Pemancing Debat", "start_sec": 95, "end_sec": 112,
+      "scenes": [
+        {
+          "scene_id": "S13", "chapter": 4, "duration_sec": 9, "mode": "WITH_CHARACTER",
+          "hud": { "left": "KESIMPULAN • @ANDAIKANMISALNYA", "right": "10:00 / HARI", "center": "SALDO: BANYAK | TEMEN NGOBROL (10 MENIT): 0" },
+          "camera": { "move": "slow_push_in" },
+          "environment_layers": {
+            "background": "langit malam tenang penuh bintang",
+            "midground": "teras rumah Adit, motor baru terparkir, tawa tetangga terdengar dari kejauhan",
+            "foreground": "pot bunga, lampu teras",
+            "lighting": "titik hangat kecil di tengah biru malam"
+          },
+          "props": ["motor baru", "lampu teras", "pot bunga"],
+          "character": { "preset": "mc_adit", "emotion": "senyum_getir_mata_redup", "gesture": "tangan menopang dagu, menatap bintang", "position": { "x": 0.5, "y": 0.70 } },
+          "npcs": [],
+          "tts": { "text": "Sepuluh menit sehari, gue bisa beli apa aja. Tapi dunia yang diem itu... sepi, bro. Duit nggak bisa beli temen ngobrol.", "emotion_cue": "Reflektif, melambat", "stability": 0.70, "similarity_boost": 0.85, "style": 0.30, "speed": 0.92 },
+          "subtitles": [ { "text": "BISA BELI APA AJA", "hl": "APA AJA" }, { "text": "TAPI DUNIA DIEM ITU... SEPI", "hl": "SEPI" }, { "text": "DUIT NGGAK BISA BELI TEMEN NGOBROL", "hl": "TEMEN NGOBROL" } ],
+          "sfx": ["piano_glockenspiel_warm", "night_wind"]
+        },
+        {
+          "scene_id": "S14", "chapter": 4, "duration_sec": 8, "mode": "NO_CHARACTER",
+          "hud": { "left": "KESIMPULAN • @ANDAIKANMISALNYA", "right": "10:00 / HARI", "center": "CUAN 🆚 SENANG" },
+          "camera": { "move": "pull_back_then_hold" },
+          "environment_layers": {
+            "background": "langit fajar pink-emas",
+            "midground": "atap kampung dengan banner voting 'CUAN 🆚 SENANG'",
+            "foreground": "tangan POV memegang HP, kolom komentar terbuka",
+            "lighting": "fajar hangat lembut"
+          },
+          "props": ["HP", "kolom komentar", "banner voting"],
+          "character": null,
+          "npcs": [],
+          "tts": { "text": "Jadi kalau lu punya sepuluh menit sehari — lu pake buat cuan, atau buat senang-senang? Tulis di komentar: cuan, atau senang!", "emotion_cue": "Menantang, naik nada", "stability": 0.35, "similarity_boost": 0.80, "style": 0.70, "speed": 1.10 },
+          "subtitles": [ { "text": "KALAU LU PUNYA SEPULUH MENIT", "hl": "SEPULUH MENIT" }, { "text": "BUAT CUAN, ATAU SENANG?", "hl": "CUAN" }, { "text": "TULIS DI KOMENTAR!", "hl": "KOMENTAR" } ],
+          "sfx": ["notif_ting", "outro_chime"]
+        }
+      ]
+    }
+  ]
+}

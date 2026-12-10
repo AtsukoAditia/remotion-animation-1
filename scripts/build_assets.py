@@ -2644,7 +2644,135 @@ def generate_all_sfx():
             cdwo[idx] += 0.12 * (0.75 * math.sin(2 * math.pi * freq * dt) + 0.25 * math.sin(2 * math.pi * freq * 2.0 * dt)) * env
     write_wav(SFX_OUT / "comedy_drop_to_warm_outro.wav", [max(-0.9, min(0.9, x)) for x in cdwo])
 
-    print(f"      -> 147 file SFX & BGM selesai di {SFX_OUT}")
+    # 148-156. Electronic Powerbank Loop SFX (oneshot_powerbank_loop)
+    # 148. usb_plug_click.wav (short crisp mechanical USB-C snap)
+    dur = 0.22
+    n = int(SAMPLE_RATE * dur)
+    rng_usb = random.Random(148)
+    usb_buf = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        snap1 = math.sin(2 * math.pi * 2400.0 * t) * math.exp(-t * 95.0)
+        snap2 = math.sin(2 * math.pi * 1150.0 * max(0.0, t - 0.035)) * math.exp(-max(0.0, t - 0.035) * 75.0) if t >= 0.035 else 0.0
+        click_noise = rng_usb.uniform(-1.0, 1.0) * math.exp(-t * 140.0) * 0.45
+        usb_buf.append(max(-0.9, min(0.9, 0.55 * (snap1 + snap2 + click_noise))))
+    write_wav(SFX_OUT / "usb_plug_click.wav", usb_buf)
+
+    # 149. electric_hum_start.wav (0.75s: 60Hz/120Hz clean coil wake hum)
+    dur = 0.75
+    n = int(SAMPLE_RATE * dur)
+    eh_buf = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        env = min(1.0, t / 0.08) * math.exp(-max(0.0, t - 0.35) * 4.5)
+        val = 0.55 * math.sin(2 * math.pi * 60.0 * t) + 0.35 * math.sin(2 * math.pi * 120.0 * t) + 0.15 * math.sin(2 * math.pi * 480.0 * t)
+        eh_buf.append(max(-0.9, min(0.9, 0.5 * env * val)))
+    write_wav(SFX_OUT / "electric_hum_start.wav", eh_buf)
+
+    # 150. whoosh_electric_loop.wav (0.65s: upward glowing synth swirl)
+    dur = 0.65
+    n = int(SAMPLE_RATE * dur)
+    rng_wel = random.Random(150)
+    wel = []
+    phase_wel = 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        freq = 320.0 + 680.0 * math.sin(math.pi * min(1.0, t / dur))
+        phase_wel += 2 * math.pi * freq / SAMPLE_RATE
+        env = math.sin(math.pi * min(1.0, t / dur))
+        wel.append(max(-0.9, min(0.9, 0.42 * env * (0.7 * math.sin(phase_wel) + 0.3 * rng_wel.uniform(-1.0, 1.0)))))
+    write_wav(SFX_OUT / "whoosh_electric_loop.wav", wel)
+
+    # 151. digital_blip_rapid.wav (0.85s: nervous LCD digit flickers 50 -> 51 -> 49 -> 46)
+    dur = 0.85
+    n = int(SAMPLE_RATE * dur)
+    dbr = [0.0] * n
+    freqs_dbr = [880.0, 1046.5, 783.99, 987.77, 739.99, 659.25]
+    for b_idx, b_freq in enumerate(freqs_dbr):
+        st_i = int(b_idx * 0.13 * SAMPLE_RATE)
+        for j in range(int(0.08 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.004) * math.exp(-dt * 38.0)
+            dbr[idx] += 0.48 * (0.7 * math.sin(2 * math.pi * b_freq * dt) + 0.3 * math.sin(2 * math.pi * b_freq * 2.0 * dt)) * env
+    write_wav(SFX_OUT / "digital_blip_rapid.wav", [max(-0.9, min(0.9, x)) for x in dbr])
+
+    # 152. thermal_alarm_pulse.wav (0.8s: twin overheat thermometer warning beeps)
+    dur = 0.8
+    n = int(SAMPLE_RATE * dur)
+    tap_buf = []
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        gate = 1.0 if ((t % 0.36) < 0.18) else 0.0
+        tone = math.sin(2 * math.pi * 1680.0 * t) + 0.45 * math.sin(2 * math.pi * 2520.0 * t)
+        env = min(1.0, t / 0.01) * min(1.0, (dur - t) / 0.04)
+        tap_buf.append(max(-0.9, min(0.9, 0.42 * tone * gate * env)))
+    write_wav(SFX_OUT / "thermal_alarm_pulse.wav", tap_buf)
+
+    # 153. sizzle_heat_soft.wav (0.95s: soft thermal evaporation hiss)
+    dur = 0.95
+    n = int(SAMPLE_RATE * dur)
+    rng_shs = random.Random(153)
+    shs = []
+    prev_n = 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        raw_w = rng_shs.uniform(-1.0, 1.0)
+        hp = raw_w - prev_n * 0.65
+        prev_n = raw_w
+        env = math.sin(math.pi * min(1.0, t / dur)) ** 0.75
+        shs.append(max(-0.9, min(0.9, 0.28 * hp * env)))
+    write_wav(SFX_OUT / "sizzle_heat_soft.wav", shs)
+
+    # 154. battery_drain_descending.wav (0.9s: smooth falling electronic power pitch)
+    dur = 0.9
+    n = int(SAMPLE_RATE * dur)
+    bdd = []
+    phase_bdd = 0.0
+    for i in range(n):
+        t = i / SAMPLE_RATE
+        freq = 720.0 * ((140.0 / 720.0) ** (t / dur))
+        phase_bdd += 2 * math.pi * freq / SAMPLE_RATE
+        env = min(1.0, t / 0.02) * min(1.0, (dur - t) / 0.08)
+        bdd.append(max(-0.9, min(0.9, 0.48 * env * math.sin(phase_bdd))))
+    write_wav(SFX_OUT / "battery_drain_descending.wav", bdd)
+
+    # 155. power_down_double.wav (0.75s: double blink shutdown drop)
+    dur = 0.75
+    n = int(SAMPLE_RATE * dur)
+    pdd = [0.0] * n
+    for p_idx, st_s in enumerate((0.02, 0.34)):
+        st_i = int(st_s * SAMPLE_RATE)
+        phase_p = 0.0
+        for j in range(int(0.28 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            f_p = 440.0 * math.exp(-dt * 6.5) if p_idx == 0 else 360.0 * math.exp(-dt * 8.0)
+            phase_p += 2 * math.pi * f_p / SAMPLE_RATE
+            env = min(1.0, dt / 0.005) * math.exp(-dt * 7.2)
+            pdd[idx] += 0.55 * math.sin(phase_p) * env
+    write_wav(SFX_OUT / "power_down_double.wav", [max(-0.9, min(0.9, x)) for x in pdd])
+
+    # 156. notif_share_chime.wav (0.55s: clean double-note share notification)
+    dur = 0.55
+    n = int(SAMPLE_RATE * dur)
+    nsc = [0.0] * n
+    for n_st, n_f in ((0.0, 783.99), (0.13, 1046.5)):
+        st_i = int(n_st * SAMPLE_RATE)
+        for j in range(int(0.38 * SAMPLE_RATE)):
+            idx = st_i + j
+            if idx >= n:
+                break
+            dt = j / SAMPLE_RATE
+            env = min(1.0, dt / 0.006) * math.exp(-dt * 9.5)
+            nsc[idx] += 0.45 * (math.sin(2 * math.pi * n_f * dt) + 0.25 * math.sin(2 * math.pi * n_f * 2.0 * dt)) * env
+    write_wav(SFX_OUT / "notif_share_chime.wav", [max(-0.9, min(0.9, x)) for x in nsc])
+
+    print(f"      -> 156 file SFX & BGM selesai di {SFX_OUT}")
 
 
 def _pure_python_mp3_duration(path: Path) -> float:
@@ -3136,6 +3264,8 @@ async def build_all_audio(
             resolved_hud_mode = "jump_physics"
         elif story.get("story_id") == "oneshot_belok_kiri":
             resolved_hud_mode = "aura_leftturn"
+        elif story.get("story_id") == "oneshot_powerbank_loop":
+            resolved_hud_mode = "powerbank_loop"
 
     payload = {
         "seriesTitle": story.get("seriesTitle") or story.get("title") or key,
@@ -3247,7 +3377,7 @@ def build_story(story_arg: str, ignore_missing: bool = False, tts_mode: str = "a
     else:
         skip_legacy_sync = (
             story_path.stem.startswith("cowo_sendiri")
-            or story_path.stem in ("oneshot_wapres", "oneshot_salju_indonesia", "oneshot_kucing_hilang", "oneshot_lompat_jawa", "oneshot_belok_kiri")
+            or story_path.stem in ("oneshot_wapres", "oneshot_salju_indonesia", "oneshot_kucing_hilang", "oneshot_lompat_jawa", "oneshot_belok_kiri", "oneshot_powerbank_loop")
         )
         asyncio.run(
             build_all_audio(

@@ -1,0 +1,2236 @@
+{
+  "project": "A8_ghibli",
+  "channel": "@ANDAIKANMISALNYA",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voMasterFile": "generated/audio/oneshot_berhentiin_waktu_10menit/vo_master.wav",
+  "voActualDurationSec": 123.31,
+  "totalDurationInFrames": 3714,
+  "totalDurationSec": 123.8,
+  "safeZone": {
+    "top": 140,
+    "bottom": 420,
+    "side": 90
+  },
+  "placeholderAudioGenerated": [
+    "public/generated/sfx/bass_drop.wav",
+    "public/generated/sfx/bass_hit.wav",
+    "public/generated/sfx/bgm_drop_to_piano.wav",
+    "public/generated/sfx/chat_notif_repeat.wav",
+    "public/generated/sfx/clock_tick_stop.wav",
+    "public/generated/sfx/countdown_beep.wav",
+    "public/generated/sfx/crickets.wav",
+    "public/generated/sfx/crowd_gasp.wav",
+    "public/generated/sfx/crowd_haaah.wav",
+    "public/generated/sfx/footsteps_fast.wav",
+    "public/generated/sfx/freeze_reverse_suck.wav",
+    "public/generated/sfx/gavel_hit.wav",
+    "public/generated/sfx/glass_bell_ting.wav",
+    "public/generated/sfx/idea_ring.wav",
+    "public/generated/sfx/incense_hiss.wav",
+    "public/generated/sfx/ka_ching.wav",
+    "public/generated/sfx/low_hum.wav",
+    "public/generated/sfx/magic_chime.wav",
+    "public/generated/sfx/night_wind.wav",
+    "public/generated/sfx/notif_ting.wav",
+    "public/generated/sfx/outro_chime.wav",
+    "public/generated/sfx/paper_rustle.wav",
+    "public/generated/sfx/piano_glockenspiel_warm.wav",
+    "public/generated/sfx/pop_tuing.wav",
+    "public/generated/sfx/short_buzzer.wav",
+    "public/generated/sfx/silence.wav",
+    "public/generated/sfx/silence_hum.wav",
+    "public/generated/sfx/slurp.wav",
+    "public/generated/sfx/swing_jazz_light.wav",
+    "public/generated/sfx/tension_drum.wav",
+    "public/generated/sfx/ting_ting.wav",
+    "public/generated/sfx/whisper_crowd.wav",
+    "public/generated/sfx/whoosh_hand.wav",
+    "public/generated/sfx/whoosh_slam.wav",
+    "public/generated/sfx/bgm_10min_ch1_marimba.wav",
+    "public/generated/sfx/bgm_10min_ch3_tension.wav",
+    "public/generated/sfx/bgm_10min_piano_s11.wav",
+    "public/generated/sfx/bgm_10min_ch4_glockenspiel.wav"
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "scene_id": "S1",
+      "chapter": 1,
+      "mode": "WITH_CHARACTER",
+      "startFrame": 0,
+      "endFrame": 115,
+      "durationInFrames": 115,
+      "voOffsetSec": 0.0,
+      "audioDurationSec": 3.82,
+      "hud": {
+        "left": "WARGA RT 07 • @ANDAIKANMISALNYA",
+        "right": "⏱ 10:00",
+        "center": "TUDUHAN WARGA: TUYUL"
+      },
+      "camera": {
+        "move": "smash_zoom_in",
+        "from": 1.0,
+        "to": 1.25,
+        "shake": "handheld"
+      },
+      "environment_layers": {
+        "background": "langit sore jingga-ungu, cumulus tebal, bukit hijau, menara masjid kecil",
+        "midground": "gang kampung RT 07, warung, 12 warga NPC menunjuk ke kamera",
+        "foreground": "jemuran buram, daun pisang",
+        "lighting": "golden hour hangat"
+      },
+      "props": [
+        "warung",
+        "jemuran",
+        "daun pisang"
+      ],
+      "character": {
+        "preset": "mc_adit",
+        "emotion": "shocked",
+        "gesture": "kedua tangan terangkat 'bukan gue!'",
+        "position": {
+          "x": 0.5,
+          "y": 0.72
+        }
+      },
+      "npcs": [
+        "warga_x12_menunjuk"
+      ],
+      "tts": {
+        "text": "Hari ketujuh — satu RT sepakat... gue melihara tuyul!",
+        "emotion_cue": "Kaget, naik nada",
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.7,
+        "speed": 1.1
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 0.981,
+          "text": "HARI KETUJUH",
+          "highlight": [
+            "KETUJUH"
+          ]
+        },
+        {
+          "start_sec": 0.981,
+          "end_sec": 2.208,
+          "text": "SATU RT SEPAKAT",
+          "highlight": []
+        },
+        {
+          "start_sec": 2.208,
+          "end_sec": 3.68,
+          "text": "GUE MELIHARA TUYUL",
+          "highlight": [
+            "TUYUL"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "HARI",
+          "startSec": 0.0,
+          "endSec": 0.357
+        },
+        {
+          "text": "KETUJUH",
+          "startSec": 0.357,
+          "endSec": 0.981
+        },
+        {
+          "text": "SATU",
+          "startSec": 0.981,
+          "endSec": 1.359
+        },
+        {
+          "text": "RT",
+          "startSec": 1.359,
+          "endSec": 1.547
+        },
+        {
+          "text": "SEPAKAT",
+          "startSec": 1.547,
+          "endSec": 2.208
+        },
+        {
+          "text": "GUE",
+          "startSec": 2.208,
+          "endSec": 2.484
+        },
+        {
+          "text": "MELIHARA",
+          "startSec": 2.484,
+          "endSec": 3.22
+        },
+        {
+          "text": "TUYUL",
+          "startSec": 3.22,
+          "endSec": 3.68
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch1_marimba.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/whoosh_slam.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/bass_hit.wav",
+          "startFrame": 28,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/crowd_gasp.wav",
+          "startFrame": 55,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "scene_id": "S2",
+      "chapter": 1,
+      "mode": "WITH_CHARACTER",
+      "startFrame": 115,
+      "endFrame": 285,
+      "durationInFrames": 170,
+      "voOffsetSec": 3.82,
+      "audioDurationSec": 5.68,
+      "hud": {
+        "left": "WARGA RT 07 • @ANDAIKANMISALNYA",
+        "right": "⏱ 10:00",
+        "center": null
+      },
+      "camera": {
+        "move": "slow_push_in",
+        "target": "telapak_tangan"
+      },
+      "environment_layers": {
+        "background": "kamar kos pagi, jendela terang, tirai bergoyang",
+        "midground": "jam digital dinding, Adit berdiri di tengah kamar",
+        "foreground": "tumpukan baju di kursi",
+        "lighting": "pagi hangat, flashback pudar lalu menghangat"
+      },
+      "props": [
+        "jam digital",
+        "kursi",
+        "tirai"
+      ],
+      "character": {
+        "preset": "mc_adit",
+        "emotion": "bingung_lalu_takjub",
+        "gesture": "jentik jari, angka 10:00 menyala di telapak",
+        "position": {
+          "x": 0.5,
+          "y": 0.7
+        }
+      },
+      "npcs": [],
+      "tts": {
+        "text": "Padahal kekuatan gue cuma satu — berhentiin waktu! Tapi cuma sepuluh menit, sehari.",
+        "emotion_cue": "Penasaran, tempo cepat",
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.7,
+        "speed": 1.1
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.12,
+          "end_sec": 2.241,
+          "text": "PADAHAL KEKUATAN GUE CUMA SATU",
+          "highlight": [
+            "SATU"
+          ]
+        },
+        {
+          "start_sec": 2.241,
+          "end_sec": 3.442,
+          "text": "BERHENTIIN WAKTU!",
+          "highlight": [
+            "WAKTU"
+          ]
+        },
+        {
+          "start_sec": 3.442,
+          "end_sec": 5.28,
+          "text": "CUMA SEPULUH MENIT, SEHARI",
+          "highlight": [
+            "SEPULUH MENIT"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "PADAHAL",
+          "startSec": 0.12,
+          "endSec": 0.691
+        },
+        {
+          "text": "KEKUATAN",
+          "startSec": 0.691,
+          "endSec": 1.344
+        },
+        {
+          "text": "GUE",
+          "startSec": 1.344,
+          "endSec": 1.588
+        },
+        {
+          "text": "CUMA",
+          "startSec": 1.588,
+          "endSec": 1.915
+        },
+        {
+          "text": "SATU",
+          "startSec": 1.915,
+          "endSec": 2.241
+        },
+        {
+          "text": "BERHENTIIN",
+          "startSec": 2.241,
+          "endSec": 2.992
+        },
+        {
+          "text": "WAKTU!",
+          "startSec": 2.992,
+          "endSec": 3.442
+        },
+        {
+          "text": "CUMA",
+          "startSec": 3.442,
+          "endSec": 3.762
+        },
+        {
+          "text": "SEPULUH",
+          "startSec": 3.762,
+          "endSec": 4.321
+        },
+        {
+          "text": "MENIT,",
+          "startSec": 4.321,
+          "endSec": 4.801
+        },
+        {
+          "text": "SEHARI",
+          "startSec": 4.801,
+          "endSec": 5.28
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch1_marimba.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/clock_tick.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/magic_chime.wav",
+          "startFrame": 61,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "scene_id": "S3",
+      "chapter": 1,
+      "mode": "NO_CHARACTER",
+      "startFrame": 285,
+      "endFrame": 515,
+      "durationInFrames": 230,
+      "voOffsetSec": 9.5,
+      "audioDurationSec": 7.68,
+      "hud": {
+        "left": "WARGA RT 07 • @ANDAIKANMISALNYA",
+        "right": "⏱ 10:00",
+        "center": "DUNIA: PAUSE"
+      },
+      "camera": {
+        "move": "pan_right_to_left_parallax",
+        "then": "rack_focus_ayam"
+      },
+      "environment_layers": {
+        "background": "langit biru jernih, awan berhenti",
+        "midground": "jalan kampung-kota beku: motor ngambang, ayam nyebrang melayang, kopi tumpah menggantung",
+        "foreground": "tetes air dan daun jatuh menggantung dekat lensa",
+        "lighting": "siang jernih, kontras lembut"
+      },
+      "props": [
+        "motor",
+        "ayam",
+        "gelas kopi"
+      ],
+      "character": null,
+      "npcs": [
+        "warga_beku_x5"
+      ],
+      "tts": {
+        "text": "Waktu berhenti, dunia jadi patung. Ayam nyebrang, ngambang di udara. Otak gue cuma satu — ini harus jadi duit!",
+        "emotion_cue": "Takjub lalu licik, naik nada",
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.7,
+        "speed": 1.1
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.44,
+          "end_sec": 3.358,
+          "text": "WAKTU BERHENTI, DUNIA JADI PATUNG",
+          "highlight": [
+            "PATUNG"
+          ]
+        },
+        {
+          "start_sec": 3.358,
+          "end_sec": 5.392,
+          "text": "AYAM NYEBRANG, NGAMBANG",
+          "highlight": [
+            "NGAMBANG"
+          ]
+        },
+        {
+          "start_sec": 5.392,
+          "end_sec": 7.16,
+          "text": "INI HARUS JADI DUIT!",
+          "highlight": [
+            "DUIT"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "WAKTU",
+          "startSec": 0.44,
+          "endSec": 0.943
+        },
+        {
+          "text": "BERHENTI,",
+          "startSec": 0.943,
+          "endSec": 1.849
+        },
+        {
+          "text": "DUNIA",
+          "startSec": 1.849,
+          "endSec": 2.352
+        },
+        {
+          "text": "JADI",
+          "startSec": 2.352,
+          "endSec": 2.754
+        },
+        {
+          "text": "PATUNG",
+          "startSec": 2.754,
+          "endSec": 3.358
+        },
+        {
+          "text": "AYAM",
+          "startSec": 3.358,
+          "endSec": 3.745
+        },
+        {
+          "text": "NYEBRANG,",
+          "startSec": 3.745,
+          "endSec": 4.617
+        },
+        {
+          "text": "NGAMBANG",
+          "startSec": 4.617,
+          "endSec": 5.392
+        },
+        {
+          "text": "INI",
+          "startSec": 5.392,
+          "endSec": 5.704
+        },
+        {
+          "text": "HARUS",
+          "startSec": 5.704,
+          "endSec": 6.224
+        },
+        {
+          "text": "JADI",
+          "startSec": 6.224,
+          "endSec": 6.64
+        },
+        {
+          "text": "DUIT!",
+          "startSec": 6.64,
+          "endSec": 7.16
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch1_marimba.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/freeze_reverse_suck.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/silence_hum.wav",
+          "startFrame": 55,
+          "volume": 0.18
+        },
+        {
+          "file": "generated/sfx/idea_ring.wav",
+          "startFrame": 110,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "scene_id": "S4",
+      "chapter": 2,
+      "mode": "WITH_CHARACTER",
+      "startFrame": 515,
+      "endFrame": 804,
+      "durationInFrames": 289,
+      "voOffsetSec": 17.18,
+      "audioDurationSec": 9.62,
+      "hud": {
+        "left": "MISI CUAN • @ANDAIKANMISALNYA",
+        "right": "HARI 1 • ⏱ 10:00",
+        "center": "⭐5.0 • BONUS +Rp150.000"
+      },
+      "camera": {
+        "move": "side_tracking_fast",
+        "fx": "speed_lines"
+      },
+      "environment_layers": {
+        "background": "langit kota berkabut hangat, gedung jauh",
+        "midground": "jalan macet total beku, Adit zigzag antar motor dan mobil",
+        "foreground": "spion motor beku",
+        "lighting": "siang kuning"
+      },
+      "props": [
+        "nasi padang berasap",
+        "jaket ojol polos",
+        "motor"
+      ],
+      "character": {
+        "preset": "mc_adit",
+        "emotion": "semangat_nyengir",
+        "gesture": "lari sambil angkat bungkusan",
+        "position": {
+          "x": 0.4,
+          "y": 0.7
+        }
+      },
+      "npcs": [
+        "pengendara_beku_x8"
+      ],
+      "tts": {
+        "text": "Hari pertama, jadi ojol! Macet? Buat gue itu tol gratis. Makanan nyampe masih ngebul — bintang lima, bonus masuk!",
+        "emotion_cue": "Semangat, tempo cepat",
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.7,
+        "speed": 1.1
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.52,
+          "end_sec": 3.481,
+          "text": "HARI PERTAMA, JADI OJOL!",
+          "highlight": [
+            "OJOL"
+          ]
+        },
+        {
+          "start_sec": 3.481,
+          "end_sec": 6.072,
+          "text": "MACET? ITU TOL GRATIS",
+          "highlight": [
+            "TOL GRATIS"
+          ]
+        },
+        {
+          "start_sec": 6.072,
+          "end_sec": 9.28,
+          "text": "BINTANG LIMA, BONUS MASUK!",
+          "highlight": [
+            "LIMA"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "HARI",
+          "startSec": 0.52,
+          "endSec": 1.084
+        },
+        {
+          "text": "PERTAMA,",
+          "startSec": 1.084,
+          "endSec": 2.212
+        },
+        {
+          "text": "JADI",
+          "startSec": 2.212,
+          "endSec": 2.776
+        },
+        {
+          "text": "OJOL!",
+          "startSec": 2.776,
+          "endSec": 3.481
+        },
+        {
+          "text": "MACET?",
+          "startSec": 3.481,
+          "endSec": 4.345
+        },
+        {
+          "text": "ITU",
+          "startSec": 4.345,
+          "endSec": 4.777
+        },
+        {
+          "text": "TOL",
+          "startSec": 4.777,
+          "endSec": 5.208
+        },
+        {
+          "text": "GRATIS",
+          "startSec": 5.208,
+          "endSec": 6.072
+        },
+        {
+          "text": "BINTANG",
+          "startSec": 6.072,
+          "endSec": 7.048
+        },
+        {
+          "text": "LIMA,",
+          "startSec": 7.048,
+          "endSec": 7.746
+        },
+        {
+          "text": "BONUS",
+          "startSec": 7.746,
+          "endSec": 8.443
+        },
+        {
+          "text": "MASUK!",
+          "startSec": 8.443,
+          "endSec": 9.28
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch1_marimba.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/footsteps_fast.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/ka_ching.wav",
+          "startFrame": 104,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "scene_id": "S5",
+      "chapter": 2,
+      "mode": "NO_CHARACTER",
+      "startFrame": 804,
+      "endFrame": 1053,
+      "durationInFrames": 249,
+      "voOffsetSec": 26.8,
+      "audioDurationSec": 8.3,
+      "hud": {
+        "left": "MISI CUAN • @ANDAIKANMISALNYA",
+        "right": "HARI 3 • ⏱ 10:00",
+        "center": "2 TIKET • UNTUNG Rp3.600.000"
+      },
+      "camera": {
+        "move": "pov_whip_pan",
+        "then": "snap_zoom_tiket"
+      },
+      "environment_layers": {
+        "background": "gedung konser, lampu neon, spanduk",
+        "midground": "antrean 100 orang beku, ada yang angkat HP",
+        "foreground": "kaca loket, tangan POV menyambar dua tiket dari petugas beku",
+        "lighting": "neon malam hangat"
+      },
+      "props": [
+        "tiket konser",
+        "kaca loket",
+        "HP"
+      ],
+      "character": null,
+      "npcs": [
+        "petugas_loket_beku",
+        "antrean_x100"
+      ],
+      "tts": {
+        "text": "Hari ketiga, tiket konser! Gue maju ke loket, ambil dua, balik — sebelum antrean sadar. Dijual ke calo... tiga kali lipat!",
+        "emotion_cue": "Licik, tempo cepat",
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.7,
+        "speed": 1.1
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.32,
+          "end_sec": 2.9,
+          "text": "HARI KETIGA, TIKET KONSER!",
+          "highlight": [
+            "TIKET KONSER"
+          ]
+        },
+        {
+          "start_sec": 2.9,
+          "end_sec": 5.876,
+          "text": "AMBIL DUA, BALIK SEBELUM SADAR",
+          "highlight": [
+            "SEBELUM SADAR"
+          ]
+        },
+        {
+          "start_sec": 5.876,
+          "end_sec": 7.96,
+          "text": "JUAL TIGA KALI LIPAT!",
+          "highlight": [
+            "LIPAT"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "HARI",
+          "startSec": 0.32,
+          "endSec": 0.769
+        },
+        {
+          "text": "KETIGA,",
+          "startSec": 0.769,
+          "endSec": 1.554
+        },
+        {
+          "text": "TIKET",
+          "startSec": 1.554,
+          "endSec": 2.115
+        },
+        {
+          "text": "KONSER!",
+          "startSec": 2.115,
+          "endSec": 2.9
+        },
+        {
+          "text": "AMBIL",
+          "startSec": 2.9,
+          "endSec": 3.472
+        },
+        {
+          "text": "DUA,",
+          "startSec": 3.472,
+          "endSec": 3.93
+        },
+        {
+          "text": "BALIK",
+          "startSec": 3.93,
+          "endSec": 4.502
+        },
+        {
+          "text": "SEBELUM",
+          "startSec": 4.502,
+          "endSec": 5.304
+        },
+        {
+          "text": "SADAR",
+          "startSec": 5.304,
+          "endSec": 5.876
+        },
+        {
+          "text": "JUAL",
+          "startSec": 5.876,
+          "endSec": 6.339
+        },
+        {
+          "text": "TIGA",
+          "startSec": 6.339,
+          "endSec": 6.802
+        },
+        {
+          "text": "KALI",
+          "startSec": 6.802,
+          "endSec": 7.265
+        },
+        {
+          "text": "LIPAT!",
+          "startSec": 7.265,
+          "endSec": 7.96
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch1_marimba.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/whoosh_hand.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/paper_rustle.wav",
+          "startFrame": 60,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/ka_ching.wav",
+          "startFrame": 120,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "scene_id": "S6",
+      "chapter": 2,
+      "mode": "WITH_CHARACTER",
+      "startFrame": 1053,
+      "endFrame": 1324,
+      "durationInFrames": 271,
+      "voOffsetSec": 35.1,
+      "audioDurationSec": 9.05,
+      "hud": {
+        "left": "MISI CUAN • @ANDAIKANMISALNYA",
+        "right": "HARI 5 • ⏱ 10:00",
+        "center": "ENJOY MODE: ON"
+      },
+      "camera": {
+        "move": "triple_cut_whip_pan"
+      },
+      "environment_layers": {
+        "background": "cut 1 tribun VIP stadion, cut 2 showroom mobil sport, cut 3 warung bakso tanpa antre",
+        "midground": "pemain beku di lapangan, mobil sport mengkilap, gerobak bakso",
+        "foreground": "pagar VIP, setir mobil, mangkuk bakso beruap",
+        "lighting": "hangat berganti per cut"
+      },
+      "props": [
+        "kacamata hitam",
+        "mobil sport",
+        "mangkuk bakso",
+        "lembaran uang"
+      ],
+      "character": {
+        "preset": "mc_adit",
+        "emotion": "puas_senyum_lebar",
+        "gesture": "kaki selonjor, peluk setir, taruh uang di meja sambil jempol",
+        "position": {
+          "x": 0.5,
+          "y": 0.68
+        }
+      },
+      "npcs": [
+        "pemain_beku",
+        "tukang_bakso_beku"
+      ],
+      "tts": {
+        "text": "Sisa menit? Foya-foya! Duduk di VIP stadion, ngetes mobil sport, makan bakso tanpa antre. Duit tetep gue taro di meja — gue bukan maling!",
+        "emotion_cue": "Sarkas santai, bangga",
+        "stability": 0.5,
+        "similarity_boost": 0.8,
+        "style": 0.5,
+        "speed": 1.0
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.36,
+          "end_sec": 2.534,
+          "text": "SISA MENIT? FOYA-FOYA!",
+          "highlight": [
+            "FOYA-FOYA"
+          ]
+        },
+        {
+          "start_sec": 2.534,
+          "end_sec": 5.598,
+          "text": "VIP STADION, MOBIL SPORT, BAKSO",
+          "highlight": [
+            "VIP"
+          ]
+        },
+        {
+          "start_sec": 5.598,
+          "end_sec": 8.76,
+          "text": "DUIT GUE TARO. GUE BUKAN MALING!",
+          "highlight": [
+            "MALING"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "SISA",
+          "startSec": 0.36,
+          "endSec": 0.795
+        },
+        {
+          "text": "MENIT?",
+          "startSec": 0.795,
+          "endSec": 1.447
+        },
+        {
+          "text": "FOYA-FOYA!",
+          "startSec": 1.447,
+          "endSec": 2.534
+        },
+        {
+          "text": "VIP",
+          "startSec": 2.534,
+          "endSec": 2.874
+        },
+        {
+          "text": "STADION,",
+          "startSec": 2.874,
+          "endSec": 3.782
+        },
+        {
+          "text": "MOBIL",
+          "startSec": 3.782,
+          "endSec": 4.35
+        },
+        {
+          "text": "SPORT,",
+          "startSec": 4.35,
+          "endSec": 5.031
+        },
+        {
+          "text": "BAKSO",
+          "startSec": 5.031,
+          "endSec": 5.598
+        },
+        {
+          "text": "DUIT",
+          "startSec": 5.598,
+          "endSec": 6.066
+        },
+        {
+          "text": "GUE",
+          "startSec": 6.066,
+          "endSec": 6.418
+        },
+        {
+          "text": "TARO.",
+          "startSec": 6.418,
+          "endSec": 7.003
+        },
+        {
+          "text": "GUE",
+          "startSec": 7.003,
+          "endSec": 7.355
+        },
+        {
+          "text": "BUKAN",
+          "startSec": 7.355,
+          "endSec": 7.94
+        },
+        {
+          "text": "MALING!",
+          "startSec": 7.94,
+          "endSec": 8.76
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch1_marimba.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/swing_jazz_light.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/slurp.wav",
+          "startFrame": 65,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/ting_ting.wav",
+          "startFrame": 130,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "scene_id": "S7",
+      "chapter": 2,
+      "mode": "NO_CHARACTER",
+      "startFrame": 1324,
+      "endFrame": 1565,
+      "durationInFrames": 241,
+      "voOffsetSec": 44.15,
+      "audioDurationSec": 8.03,
+      "hud": {
+        "left": "MISI CUAN • @ANDAIKANMISALNYA",
+        "right": "HARI 6 • ⏱ 10:00",
+        "center": "KEJADIAN ANEH #1"
+      },
+      "camera": {
+        "move": "locked_off",
+        "then": "punch_in_wajah_bu_ijah"
+      },
+      "environment_layers": {
+        "background": "bukit dan sawah sore",
+        "midground": "warung bakso kampung, Bu Ijah duduk di bangku, mangkuk bakso muncul mendadak berasap, tukang bakso melongo di gerobak jauh",
+        "foreground": "tirai plastik warung, toples kerupuk",
+        "lighting": "sore hangat"
+      },
+      "props": [
+        "mangkuk bakso",
+        "toples kerupuk",
+        "gerobak bakso"
+      ],
+      "character": null,
+      "npcs": [
+        "bu_ijah",
+        "tukang_bakso",
+        "warga_x3"
+      ],
+      "tts": {
+        "text": "Masalahnya, buat warga, gue muncul — ngilang — muncul lagi! Bu Ijah liat baksonya dateng sendiri... tanpa ada yang nganterin!",
+        "emotion_cue": "Kaget, naik nada",
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.7,
+        "speed": 1.1
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.28,
+          "end_sec": 3.256,
+          "text": "BUAT WARGA, GUE MUNCUL-NGILANG",
+          "highlight": [
+            "NGILANG"
+          ]
+        },
+        {
+          "start_sec": 3.256,
+          "end_sec": 5.24,
+          "text": "BAKSO DATENG SENDIRI",
+          "highlight": [
+            "SENDIRI"
+          ]
+        },
+        {
+          "start_sec": 5.24,
+          "end_sec": 7.72,
+          "text": "TANPA ADA YANG NGANTERIN!",
+          "highlight": [
+            "NGANTERIN"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "BUAT",
+          "startSec": 0.28,
+          "endSec": 0.721
+        },
+        {
+          "text": "WARGA,",
+          "startSec": 0.721,
+          "endSec": 1.382
+        },
+        {
+          "text": "GUE",
+          "startSec": 1.382,
+          "endSec": 1.713
+        },
+        {
+          "text": "MUNCUL-NGILANG",
+          "startSec": 1.713,
+          "endSec": 3.256
+        },
+        {
+          "text": "BAKSO",
+          "startSec": 3.256,
+          "endSec": 3.807
+        },
+        {
+          "text": "DATENG",
+          "startSec": 3.807,
+          "endSec": 4.468
+        },
+        {
+          "text": "SENDIRI",
+          "startSec": 4.468,
+          "endSec": 5.24
+        },
+        {
+          "text": "TANPA",
+          "startSec": 5.24,
+          "endSec": 5.804
+        },
+        {
+          "text": "ADA",
+          "startSec": 5.804,
+          "endSec": 6.142
+        },
+        {
+          "text": "YANG",
+          "startSec": 6.142,
+          "endSec": 6.593
+        },
+        {
+          "text": "NGANTERIN!",
+          "startSec": 6.593,
+          "endSec": 7.72
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch1_marimba.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/pop_tuing.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/crowd_gasp.wav",
+          "startFrame": 87,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S8",
+      "scene_id": "S8",
+      "chapter": 2,
+      "mode": "WITH_CHARACTER",
+      "startFrame": 1565,
+      "endFrame": 1881,
+      "durationInFrames": 316,
+      "voOffsetSec": 52.18,
+      "audioDurationSec": 10.52,
+      "hud": {
+        "left": "MISI CUAN • @ANDAIKANMISALNYA",
+        "right": "HARI 7 • ⏱ 10:00",
+        "center": "SALDO MINGGU INI Rp38.500.000 -> GOSIP: 99+"
+      },
+      "camera": {
+        "move": "slow_zoom_in",
+        "end": "dutch_tilt"
+      },
+      "environment_layers": {
+        "background": "langit sore, atap rumah warga",
+        "midground": "halaman rumah Adit, motor baru, kulkas dua pintu di bak pickup, jendela tetangga penuh NPC ngintip",
+        "foreground": "pagar bambu, pot tanaman",
+        "lighting": "sore hangat"
+      },
+      "props": [
+        "motor baru",
+        "kulkas dua pintu",
+        "pickup",
+        "HP notif WA"
+      ],
+      "character": {
+        "preset": "mc_adit",
+        "emotion": "songong_lalu_gugup",
+        "gesture": "tepuk motor, lalu garuk tengkuk",
+        "position": {
+          "x": 0.45,
+          "y": 0.7
+        }
+      },
+      "npcs": [
+        "tetangga_ngintip_x6"
+      ],
+      "tts": {
+        "text": "Seminggu, gue beli motor baru dan kulkas dua pintu — padahal nggak pernah ngantor. Bapak-bapak mulai berbisik: pesugihan! Grup WhatsApp RT... panas.",
+        "emotion_cue": "Sarkas lalu menurun",
+        "stability": 0.5,
+        "similarity_boost": 0.8,
+        "style": 0.5,
+        "speed": 1.0
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.32,
+          "end_sec": 3.464,
+          "text": "MOTOR BARU, KULKAS DUA PINTU",
+          "highlight": [
+            "KULKAS"
+          ]
+        },
+        {
+          "start_sec": 3.464,
+          "end_sec": 6.607,
+          "text": "PADAHAL NGGAK PERNAH NGANTOR",
+          "highlight": [
+            "NGANTOR"
+          ]
+        },
+        {
+          "start_sec": 6.607,
+          "end_sec": 10.2,
+          "text": "BAPAK-BAPAK BERBISIK: PESUGIHAN!",
+          "highlight": [
+            "PESUGIHAN"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "MOTOR",
+          "startSec": 0.32,
+          "endSec": 0.975
+        },
+        {
+          "text": "BARU,",
+          "startSec": 0.975,
+          "endSec": 1.63
+        },
+        {
+          "text": "KULKAS",
+          "startSec": 1.63,
+          "endSec": 2.416
+        },
+        {
+          "text": "DUA",
+          "startSec": 2.416,
+          "endSec": 2.809
+        },
+        {
+          "text": "PINTU",
+          "startSec": 2.809,
+          "endSec": 3.464
+        },
+        {
+          "text": "PADAHAL",
+          "startSec": 3.464,
+          "endSec": 4.344
+        },
+        {
+          "text": "NGGAK",
+          "startSec": 4.344,
+          "endSec": 4.973
+        },
+        {
+          "text": "PERNAH",
+          "startSec": 4.973,
+          "endSec": 5.727
+        },
+        {
+          "text": "NGANTOR",
+          "startSec": 5.727,
+          "endSec": 6.607
+        },
+        {
+          "text": "BAPAK-BAPAK",
+          "startSec": 6.607,
+          "endSec": 7.924
+        },
+        {
+          "text": "BERBISIK:",
+          "startSec": 7.924,
+          "endSec": 9.002
+        },
+        {
+          "text": "PESUGIHAN!",
+          "startSec": 9.002,
+          "endSec": 10.2
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch1_marimba.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/chat_notif_repeat.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/whisper_crowd.wav",
+          "startFrame": 114,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S9",
+      "scene_id": "S9",
+      "chapter": 3,
+      "mode": "NO_CHARACTER",
+      "startFrame": 1881,
+      "endFrame": 2168,
+      "durationInFrames": 287,
+      "voOffsetSec": 62.7,
+      "audioDurationSec": 9.58,
+      "hud": {
+        "left": "RESAH WARGA • @ANDAIKANMISALNYA",
+        "right": "HARI 7 • ⚠ SIDANG",
+        "center": "JATAH WAKTU: 00:00 ❌"
+      },
+      "camera": {
+        "move": "macro_scroll_hp",
+        "then": "pull_back_reveal"
+      },
+      "environment_layers": {
+        "background": "langit gelap kebiruan di atas balai RT",
+        "midground": "layar HP grup WARGA RT 07, lalu balai RT dengan Pak RT di podium, papan tulis 'ADIT: PESUGIHAN / TUYUL?', 30 warga berkipas",
+        "foreground": "siluet kepala warga",
+        "lighting": "lampu neon balai RT, kontras dingin"
+      },
+      "props": [
+        "HP",
+        "papan tulis",
+        "palu",
+        "kipas"
+      ],
+      "character": null,
+      "npcs": [
+        "pak_rt",
+        "warga_x30"
+      ],
+      "tts": {
+        "text": "Pak RT bikin rapat darurat. Agendanya satu: Adit — pesugihan, atau tuyul? Gue panik... tapi jatah waktu hari itu udah abis!",
+        "emotion_cue": "Tegang, melambat",
+        "stability": 0.65,
+        "similarity_boost": 0.85,
+        "style": 0.35,
+        "speed": 0.9
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.32,
+          "end_sec": 3.385,
+          "text": "PAK RT BIKIN RAPAT DARURAT",
+          "highlight": [
+            "DARURAT"
+          ]
+        },
+        {
+          "start_sec": 3.385,
+          "end_sec": 6.686,
+          "text": "ADIT: PESUGIHAN, ATAU TUYUL?",
+          "highlight": [
+            "TUYUL"
+          ]
+        },
+        {
+          "start_sec": 6.686,
+          "end_sec": 9.28,
+          "text": "JATAH WAKTU UDAH ABIS!",
+          "highlight": [
+            "ABIS"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "PAK",
+          "startSec": 0.32,
+          "endSec": 0.738
+        },
+        {
+          "text": "RT",
+          "startSec": 0.738,
+          "endSec": 1.017
+        },
+        {
+          "text": "BIKIN",
+          "startSec": 1.017,
+          "endSec": 1.713
+        },
+        {
+          "text": "RAPAT",
+          "startSec": 1.713,
+          "endSec": 2.41
+        },
+        {
+          "text": "DARURAT",
+          "startSec": 2.41,
+          "endSec": 3.385
+        },
+        {
+          "text": "ADIT:",
+          "startSec": 3.385,
+          "endSec": 4.045
+        },
+        {
+          "text": "PESUGIHAN,",
+          "startSec": 4.045,
+          "endSec": 5.366
+        },
+        {
+          "text": "ATAU",
+          "startSec": 5.366,
+          "endSec": 5.894
+        },
+        {
+          "text": "TUYUL?",
+          "startSec": 5.894,
+          "endSec": 6.686
+        },
+        {
+          "text": "JATAH",
+          "startSec": 6.686,
+          "endSec": 7.369
+        },
+        {
+          "text": "WAKTU",
+          "startSec": 7.369,
+          "endSec": 8.051
+        },
+        {
+          "text": "UDAH",
+          "startSec": 8.051,
+          "endSec": 8.597
+        },
+        {
+          "text": "ABIS!",
+          "startSec": 8.597,
+          "endSec": 9.28
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch3_tension.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/gavel_hit.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/short_buzzer.wav",
+          "startFrame": 69,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/clock_tick_stop.wav",
+          "startFrame": 138,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "scene_id": "S10",
+      "chapter": 3,
+      "mode": "WITH_CHARACTER",
+      "startFrame": 2168,
+      "endFrame": 2432,
+      "durationInFrames": 264,
+      "voOffsetSec": 72.28,
+      "audioDurationSec": 8.77,
+      "hud": {
+        "left": "RESAH WARGA • @ANDAIKANMISALNYA",
+        "right": "HARI 7 • ⚠ SIDANG",
+        "center": "CURIGA WARGA ▓▓▓▓▓▓▓▓░░ 80%"
+      },
+      "camera": {
+        "move": "dolly_circular_slow",
+        "shake": "handheld"
+      },
+      "environment_layers": {
+        "background": "langit malam berawan",
+        "midground": "pos ronda, Adit duduk di tengah dikepung ustadz (peci), dukun (blangkon + dupa), ibu-ibu bawa sapu, bapak bawa ember air kembang",
+        "foreground": "ngengat berputar di lampu petromaks",
+        "lighting": "kuning temaram"
+      },
+      "props": [
+        "petromaks",
+        "dupa",
+        "sapu",
+        "ember air kembang"
+      ],
+      "character": {
+        "preset": "mc_adit",
+        "emotion": "keringat_dingin_kikuk",
+        "gesture": "tangan menyerah, telunjuk gemetar",
+        "position": {
+          "x": 0.5,
+          "y": 0.68
+        }
+      },
+      "npcs": [
+        "ustadz",
+        "dukun",
+        "ibu_ibu_sapu",
+        "bapak_ember",
+        "warga_x16"
+      ],
+      "tts": {
+        "text": "Dateng ustadz, dateng dukun, dateng ibu-ibu bawa sapu. Gue dikepung dua puluh warga — dan satu ember air kembang!",
+        "emotion_cue": "Panik, naik nada",
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.7,
+        "speed": 1.1
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.28,
+          "end_sec": 3.489,
+          "text": "DATENG USTADZ, DATENG DUKUN",
+          "highlight": [
+            "DUKUN"
+          ]
+        },
+        {
+          "start_sec": 3.489,
+          "end_sec": 5.509,
+          "text": "IBU-IBU BAWA SAPU",
+          "highlight": [
+            "SAPU"
+          ]
+        },
+        {
+          "start_sec": 5.509,
+          "end_sec": 8.48,
+          "text": "DIKEPUNG DUA PULUH WARGA!",
+          "highlight": [
+            "DIKEPUNG"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "DATENG",
+          "startSec": 0.28,
+          "endSec": 1.082
+        },
+        {
+          "text": "USTADZ,",
+          "startSec": 1.082,
+          "endSec": 2.018
+        },
+        {
+          "text": "DATENG",
+          "startSec": 2.018,
+          "endSec": 2.82
+        },
+        {
+          "text": "DUKUN",
+          "startSec": 2.82,
+          "endSec": 3.489
+        },
+        {
+          "text": "IBU-IBU",
+          "startSec": 3.489,
+          "endSec": 4.432
+        },
+        {
+          "text": "BAWA",
+          "startSec": 4.432,
+          "endSec": 4.97
+        },
+        {
+          "text": "SAPU",
+          "startSec": 4.97,
+          "endSec": 5.509
+        },
+        {
+          "text": "DIKEPUNG",
+          "startSec": 5.509,
+          "endSec": 6.589
+        },
+        {
+          "text": "DUA",
+          "startSec": 6.589,
+          "endSec": 6.995
+        },
+        {
+          "text": "PULUH",
+          "startSec": 6.995,
+          "endSec": 7.67
+        },
+        {
+          "text": "WARGA!",
+          "startSec": 7.67,
+          "endSec": 8.48
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch3_tension.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/crickets.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/incense_hiss.wav",
+          "startFrame": 63,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/tension_drum.wav",
+          "startFrame": 127,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "scene_id": "S11",
+      "chapter": 3,
+      "mode": "WITH_CHARACTER",
+      "startFrame": 2432,
+      "endFrame": 2733,
+      "durationInFrames": 301,
+      "voOffsetSec": 81.05,
+      "audioDurationSec": 10.05,
+      "hud": {
+        "left": "RESAH WARGA • @ANDAIKANMISALNYA",
+        "right": "⏱ 10:00 (diam)",
+        "center": null
+      },
+      "camera": {
+        "move": "slow_pull_out_wide_parallax",
+        "grade": "warm_to_cold_blue"
+      },
+      "environment_layers": {
+        "background": "langit malam penuh bintang gaya Ghibli",
+        "midground": "pos ronda, jam menunjuk 00:00 lalu 10:00 menyala, semua NPC beku mid-gesture, air kembang melayang dengan tetes biru",
+        "foreground": "kunang-kunang",
+        "lighting": "biru dingin, titik cahaya hangat dari petromaks"
+      },
+      "props": [
+        "jam dinding pos ronda",
+        "ember melayang"
+      ],
+      "character": {
+        "preset": "mc_adit",
+        "emotion": "lega_lalu_sendu",
+        "gesture": "berdiri, lambai ke ustadz beku, tangan pelan turun",
+        "position": {
+          "x": 0.5,
+          "y": 0.66
+        }
+      },
+      "npcs": [
+        "warga_beku_x20"
+      ],
+      "tts": {
+        "text": "Tengah malam, waktu berhenti lagi. Gue bisa kabur... tapi semua warga mendadak diem. Nggak ada suara. Gue bilang — halo? Nggak ada yang jawab.",
+        "emotion_cue": "Bisik tegang, melambat",
+        "stability": 0.65,
+        "similarity_boost": 0.85,
+        "style": 0.35,
+        "speed": 0.9
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.28,
+          "end_sec": 2.438,
+          "text": "SEMUA WARGA DIEM",
+          "highlight": [
+            "DIEM"
+          ]
+        },
+        {
+          "start_sec": 2.438,
+          "end_sec": 4.461,
+          "text": "NGGAK ADA SUARA",
+          "highlight": [
+            "SUARA"
+          ]
+        },
+        {
+          "start_sec": 4.461,
+          "end_sec": 7.023,
+          "text": "GUE BILANG: \"HALO?\"",
+          "highlight": [
+            "HALO"
+          ]
+        },
+        {
+          "start_sec": 7.023,
+          "end_sec": 9.72,
+          "text": "NGGAK ADA YANG JAWAB",
+          "highlight": [
+            "JAWAB"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "SEMUA",
+          "startSec": 0.28,
+          "endSec": 1.051
+        },
+        {
+          "text": "WARGA",
+          "startSec": 1.051,
+          "endSec": 1.821
+        },
+        {
+          "text": "DIEM",
+          "startSec": 1.821,
+          "endSec": 2.438
+        },
+        {
+          "text": "NGGAK",
+          "startSec": 2.438,
+          "endSec": 3.216
+        },
+        {
+          "text": "ADA",
+          "startSec": 3.216,
+          "endSec": 3.683
+        },
+        {
+          "text": "SUARA",
+          "startSec": 3.683,
+          "endSec": 4.461
+        },
+        {
+          "text": "GUE",
+          "startSec": 4.461,
+          "endSec": 4.913
+        },
+        {
+          "text": "BILANG:",
+          "startSec": 4.913,
+          "endSec": 5.968
+        },
+        {
+          "text": "\"HALO?\"",
+          "startSec": 5.968,
+          "endSec": 7.023
+        },
+        {
+          "text": "NGGAK",
+          "startSec": 7.023,
+          "endSec": 7.816
+        },
+        {
+          "text": "ADA",
+          "startSec": 7.816,
+          "endSec": 8.292
+        },
+        {
+          "text": "YANG",
+          "startSec": 8.292,
+          "endSec": 8.927
+        },
+        {
+          "text": "JAWAB",
+          "startSec": 8.927,
+          "endSec": 9.72
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_piano_s11.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/bgm_drop_to_piano.wav",
+          "startFrame": 2,
+          "volume": 0.18
+        },
+        {
+          "file": "generated/sfx/silence.wav",
+          "startFrame": 72,
+          "volume": 0.18
+        },
+        {
+          "file": "generated/sfx/low_hum.wav",
+          "startFrame": 144,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "scene_id": "S12",
+      "chapter": 3,
+      "mode": "WITH_CHARACTER",
+      "startFrame": 2733,
+      "endFrame": 3166,
+      "durationInFrames": 433,
+      "voOffsetSec": 91.1,
+      "audioDurationSec": 14.45,
+      "hud": {
+        "left": "RESAH WARGA • @ANDAIKANMISALNYA",
+        "right": "HARI 7 • ⏱ 00:03",
+        "center": "3…2…1…0"
+      },
+      "camera": {
+        "move": "chase_tracking",
+        "shake": "handheld",
+        "end": "smash_cut_static_wide"
+      },
+      "environment_layers": {
+        "background": "langit malam",
+        "midground": "atap seng rumah-rumah, Adit berlari di atasnya; cut ke balai RT dengan 20 warga mendongak",
+        "foreground": "genteng, antena TV",
+        "lighting": "malam biru, flash hangat saat waktu menyala"
+      },
+      "props": [
+        "atap seng",
+        "antena TV"
+      ],
+      "character": {
+        "preset": "mc_adit",
+        "emotion": "panik_lalu_cengengesan",
+        "gesture": "lari sekuat tenaga, lalu peace sign gugup di pundak Pak RT",
+        "position": {
+          "x": 0.5,
+          "y": 0.62
+        }
+      },
+      "npcs": [
+        "pak_rt",
+        "warga_x20"
+      ],
+      "tts": {
+        "text": "Gue kabur lewat atap, lari sekuat tenaga — tiga... dua... satu... waktu nyala! Dan gue lagi duduk, di pundak Pak RT! Dua puluh warga teriak — TUYUL NAIK TAHTA!",
+        "emotion_cue": "Panik lalu histeris",
+        "stability": 0.25,
+        "similarity_boost": 0.75,
+        "style": 0.85,
+        "speed": 1.15
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.36,
+          "end_sec": 2.981,
+          "text": "KABUR LEWAT ATAP",
+          "highlight": [
+            "ATAP"
+          ]
+        },
+        {
+          "start_sec": 2.981,
+          "end_sec": 7.731,
+          "text": "TIGA... DUA... SATU... NYALA!",
+          "highlight": [
+            "NYALA"
+          ]
+        },
+        {
+          "start_sec": 7.731,
+          "end_sec": 11.335,
+          "text": "DUDUK DI PUNDAK PAK RT",
+          "highlight": [
+            "PAK RT"
+          ]
+        },
+        {
+          "start_sec": 11.335,
+          "end_sec": 14.12,
+          "text": "TUYUL NAIK TAHTA!",
+          "highlight": [
+            "TAHTA"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "KABUR",
+          "startSec": 0.36,
+          "endSec": 1.296
+        },
+        {
+          "text": "LEWAT",
+          "startSec": 1.296,
+          "endSec": 2.232
+        },
+        {
+          "text": "ATAP",
+          "startSec": 2.232,
+          "endSec": 2.981
+        },
+        {
+          "text": "TIGA...",
+          "startSec": 2.981,
+          "endSec": 4.26
+        },
+        {
+          "text": "DUA...",
+          "startSec": 4.26,
+          "endSec": 5.356
+        },
+        {
+          "text": "SATU...",
+          "startSec": 5.356,
+          "endSec": 6.635
+        },
+        {
+          "text": "NYALA!",
+          "startSec": 6.635,
+          "endSec": 7.731
+        },
+        {
+          "text": "DUDUK",
+          "startSec": 7.731,
+          "endSec": 8.732
+        },
+        {
+          "text": "DI",
+          "startSec": 8.732,
+          "endSec": 9.133
+        },
+        {
+          "text": "PUNDAK",
+          "startSec": 9.133,
+          "endSec": 10.334
+        },
+        {
+          "text": "PAK",
+          "startSec": 10.334,
+          "endSec": 10.935
+        },
+        {
+          "text": "RT",
+          "startSec": 10.935,
+          "endSec": 11.335
+        },
+        {
+          "text": "TUYUL",
+          "startSec": 11.335,
+          "endSec": 12.263
+        },
+        {
+          "text": "NAIK",
+          "startSec": 12.263,
+          "endSec": 13.006
+        },
+        {
+          "text": "TAHTA!",
+          "startSec": 13.006,
+          "endSec": 14.12
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch3_tension.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/countdown_beep.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/glass_bell_ting.wav",
+          "startFrame": 62,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/crowd_haaah.wav",
+          "startFrame": 125,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/record_scratch.wav",
+          "startFrame": 187,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/bass_drop.wav",
+          "startFrame": 249,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "scene_id": "S13",
+      "chapter": 4,
+      "mode": "WITH_CHARACTER",
+      "startFrame": 3166,
+      "endFrame": 3447,
+      "durationInFrames": 281,
+      "voOffsetSec": 105.55,
+      "audioDurationSec": 9.35,
+      "hud": {
+        "left": "KESIMPULAN • @ANDAIKANMISALNYA",
+        "right": "10:00 / HARI",
+        "center": "SALDO: BANYAK | TEMEN NGOBROL (10 MENIT): 0"
+      },
+      "camera": {
+        "move": "slow_push_in"
+      },
+      "environment_layers": {
+        "background": "langit malam tenang penuh bintang",
+        "midground": "teras rumah Adit, motor baru terparkir, tawa tetangga terdengar dari kejauhan",
+        "foreground": "pot bunga, lampu teras",
+        "lighting": "titik hangat kecil di tengah biru malam"
+      },
+      "props": [
+        "motor baru",
+        "lampu teras",
+        "pot bunga"
+      ],
+      "character": {
+        "preset": "mc_adit",
+        "emotion": "senyum_getir_mata_redup",
+        "gesture": "tangan menopang dagu, menatap bintang",
+        "position": {
+          "x": 0.5,
+          "y": 0.7
+        }
+      },
+      "npcs": [],
+      "tts": {
+        "text": "Sepuluh menit sehari, gue bisa beli apa aja. Tapi dunia yang diem itu... sepi, bro. Duit nggak bisa beli temen ngobrol.",
+        "emotion_cue": "Reflektif, melambat",
+        "stability": 0.7,
+        "similarity_boost": 0.85,
+        "style": 0.3,
+        "speed": 0.92
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.32,
+          "end_sec": 2.212,
+          "text": "BISA BELI APA AJA",
+          "highlight": [
+            "APA AJA"
+          ]
+        },
+        {
+          "start_sec": 2.212,
+          "end_sec": 5.216,
+          "text": "TAPI DUNIA DIEM ITU... SEPI",
+          "highlight": [
+            "SEPI"
+          ]
+        },
+        {
+          "start_sec": 5.216,
+          "end_sec": 9.0,
+          "text": "DUIT NGGAK BISA BELI TEMEN NGOBROL",
+          "highlight": [
+            "TEMEN NGOBROL"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "BISA",
+          "startSec": 0.32,
+          "endSec": 0.861
+        },
+        {
+          "text": "BELI",
+          "startSec": 0.861,
+          "endSec": 1.401
+        },
+        {
+          "text": "APA",
+          "startSec": 1.401,
+          "endSec": 1.807
+        },
+        {
+          "text": "AJA",
+          "startSec": 1.807,
+          "endSec": 2.212
+        },
+        {
+          "text": "TAPI",
+          "startSec": 2.212,
+          "endSec": 2.734
+        },
+        {
+          "text": "DUNIA",
+          "startSec": 2.734,
+          "endSec": 3.387
+        },
+        {
+          "text": "DIEM",
+          "startSec": 3.387,
+          "endSec": 3.91
+        },
+        {
+          "text": "ITU...",
+          "startSec": 3.91,
+          "endSec": 4.694
+        },
+        {
+          "text": "SEPI",
+          "startSec": 4.694,
+          "endSec": 5.216
+        },
+        {
+          "text": "DUIT",
+          "startSec": 5.216,
+          "endSec": 5.738
+        },
+        {
+          "text": "NGGAK",
+          "startSec": 5.738,
+          "endSec": 6.39
+        },
+        {
+          "text": "BISA",
+          "startSec": 6.39,
+          "endSec": 6.912
+        },
+        {
+          "text": "BELI",
+          "startSec": 6.912,
+          "endSec": 7.434
+        },
+        {
+          "text": "TEMEN",
+          "startSec": 7.434,
+          "endSec": 8.087
+        },
+        {
+          "text": "NGOBROL",
+          "startSec": 8.087,
+          "endSec": 9.0
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch4_glockenspiel.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/piano_glockenspiel_warm.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/night_wind.wav",
+          "startFrame": 101,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "scene_id": "S14",
+      "chapter": 4,
+      "mode": "NO_CHARACTER",
+      "startFrame": 3447,
+      "endFrame": 3714,
+      "durationInFrames": 267,
+      "voOffsetSec": 114.9,
+      "audioDurationSec": 8.41,
+      "hud": {
+        "left": "KESIMPULAN • @ANDAIKANMISALNYA",
+        "right": "10:00 / HARI",
+        "center": "CUAN 🆚 SENANG"
+      },
+      "camera": {
+        "move": "pull_back_then_hold"
+      },
+      "environment_layers": {
+        "background": "langit fajar pink-emas",
+        "midground": "atap kampung dengan banner voting 'CUAN 🆚 SENANG'",
+        "foreground": "tangan POV memegang HP, kolom komentar terbuka",
+        "lighting": "fajar hangat lembut"
+      },
+      "props": [
+        "HP",
+        "kolom komentar",
+        "banner voting"
+      ],
+      "character": null,
+      "npcs": [],
+      "tts": {
+        "text": "Jadi kalau lu punya sepuluh menit sehari — lu pake buat cuan, atau buat senang-senang? Tulis di komentar: cuan, atau senang!",
+        "emotion_cue": "Menantang, naik nada",
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.7,
+        "speed": 1.1
+      },
+      "subtitles": [
+        {
+          "start_sec": 0.36,
+          "end_sec": 3.59,
+          "text": "KALAU LU PUNYA SEPULUH MENIT",
+          "highlight": [
+            "SEPULUH MENIT"
+          ]
+        },
+        {
+          "start_sec": 3.59,
+          "end_sec": 6.243,
+          "text": "BUAT CUAN, ATAU SENANG?",
+          "highlight": [
+            "CUAN"
+          ]
+        },
+        {
+          "start_sec": 6.243,
+          "end_sec": 8.32,
+          "text": "TULIS DI KOMENTAR!",
+          "highlight": [
+            "KOMENTAR"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "KALAU",
+          "startSec": 0.36,
+          "endSec": 1.033
+        },
+        {
+          "text": "LU",
+          "startSec": 1.033,
+          "endSec": 1.302
+        },
+        {
+          "text": "PUNYA",
+          "startSec": 1.302,
+          "endSec": 1.975
+        },
+        {
+          "text": "SEPULUH",
+          "startSec": 1.975,
+          "endSec": 2.917
+        },
+        {
+          "text": "MENIT",
+          "startSec": 2.917,
+          "endSec": 3.59
+        },
+        {
+          "text": "BUAT",
+          "startSec": 3.59,
+          "endSec": 4.121
+        },
+        {
+          "text": "CUAN,",
+          "startSec": 4.121,
+          "endSec": 4.784
+        },
+        {
+          "text": "ATAU",
+          "startSec": 4.784,
+          "endSec": 5.314
+        },
+        {
+          "text": "SENANG?",
+          "startSec": 5.314,
+          "endSec": 6.243
+        },
+        {
+          "text": "TULIS",
+          "startSec": 6.243,
+          "endSec": 6.892
+        },
+        {
+          "text": "DI",
+          "startSec": 6.892,
+          "endSec": 7.152
+        },
+        {
+          "text": "KOMENTAR!",
+          "startSec": 7.152,
+          "endSec": 8.32
+        }
+      ],
+      "bgmFile": "generated/sfx/bgm_10min_ch4_glockenspiel.wav",
+      "sfxEvents": [
+        {
+          "file": "generated/sfx/notif_ting.wav",
+          "startFrame": 2,
+          "volume": 0.42
+        },
+        {
+          "file": "generated/sfx/outro_chime.wav",
+          "startFrame": 96,
+          "volume": 0.42
+        }
+      ]
+    }
+  ]
+}

@@ -124,6 +124,24 @@ export const ParticleSystem: React.FC<{
       ? 32
       : preset === 'camera_flashes_aura'
       ? 14
+      : preset === 'wood_splinters_dust'
+      ? 28
+      : preset === 'metal_sparks'
+      ? 24
+      : preset === 'comic_sweat_fountain'
+      ? 26
+      : preset === 'confetti_poof'
+      ? 36
+      : preset === 'golden_chain_shatter'
+      ? 34
+      : preset === 'tremor_pebbles'
+      ? 22
+      : preset === 'electric_flow_sparks'
+      ? 28
+      : preset === 'heat_steam_red'
+      ? 24
+      : preset === 'fading_warm_vapor'
+      ? 14
       : preset === 'water_rush'
       ? 52
       : preset === 'meltwater_splash'
@@ -186,6 +204,235 @@ export const ParticleSystem: React.FC<{
             const r1 = seededRandom(i * 11 + 1);
             const r2 = seededRandom(i * 11 + 2);
             const r3 = seededRandom(i * 11 + 3);
+
+            if (preset === 'wood_splinters_dust') {
+              const cx = width * 0.5;
+              const cy = height * 0.61;
+              const cyc = ((frame * (1.8 + r2 * 1.4) + i * 11) % 72) / 72;
+              const ang = r1 * Math.PI * 2;
+              const dist = 30 + cyc * (160 + r3 * 220);
+              const px = cx + Math.cos(ang) * dist;
+              const py = cy + Math.sin(ang) * dist * 0.65 - Math.sin(cyc * Math.PI) * 55;
+              if (i % 3 === 0) {
+                return (
+                  <circle
+                    key={i}
+                    cx={px}
+                    cy={py}
+                    r={18 + cyc * 26}
+                    fill="#FEF3C7"
+                    opacity={(1 - cyc) * 0.52}
+                    filter="url(#particle_soft_blur)"
+                  />
+                );
+              }
+              return (
+                <rect
+                  key={i}
+                  x={px - 10}
+                  y={py - 4}
+                  width={18 + r3 * 16}
+                  height={7 + r2 * 5}
+                  rx="2"
+                  fill={i % 2 === 0 ? '#92400E' : '#B45309'}
+                  stroke="#2B2118"
+                  strokeWidth="1.5"
+                  transform={`rotate(${(frame * (5 + r1 * 8) + i * 33) % 360} ${px} ${py})`}
+                  opacity={(1 - cyc * 0.85) * 0.88}
+                />
+              );
+            }
+
+            if (preset === 'metal_sparks') {
+              const cx = width * 0.5;
+              const cy = height * 0.58;
+              const cyc = ((frame * (2.5 + r2 * 2.0) + i * 7) % 44) / 44;
+              const ang = -Math.PI + r1 * Math.PI * 2;
+              const rStart = cyc * 190;
+              const rEnd = rStart + 26 + r3 * 36;
+              return (
+                <line
+                  key={i}
+                  x1={cx + Math.cos(ang) * rStart}
+                  y1={cy + Math.sin(ang) * rStart}
+                  x2={cx + Math.cos(ang) * rEnd}
+                  y2={cy + Math.sin(ang) * rEnd + cyc * 32}
+                  stroke={i % 2 === 0 ? '#FEF08A' : '#F97316'}
+                  strokeWidth={3.5 - cyc * 2}
+                  strokeLinecap="round"
+                  opacity={(1 - cyc) * 0.92}
+                />
+              );
+            }
+
+            if (preset === 'comic_sweat_fountain') {
+              const side = i % 2 === 0 ? -1 : 1;
+              const ox = width * 0.48 + side * 26;
+              const oy = height * 0.48;
+              const cyc = ((frame * (1.8 + r2 * 1.2) + i * 9) % 52) / 52;
+              const vx = side * (90 + r1 * 180);
+              const px = ox + vx * cyc;
+              const py = oy - Math.sin(cyc * Math.PI) * (135 + r3 * 65) + cyc * cyc * 145;
+              return (
+                <g
+                  key={i}
+                  transform={`translate(${px}, ${py}) rotate(${side * (25 + cyc * 55)})`}
+                  opacity={(1 - cyc * 0.7) * 0.88}
+                >
+                  <path
+                    d="M 0 -14 C 9 -2 11 10 0 15 C -11 10 -9 -2 0 -14 Z"
+                    fill="#38BDF8"
+                    stroke="#0F172A"
+                    strokeWidth="2"
+                  />
+                  <ellipse cx="-2" cy="4" rx="2.5" ry="4" fill="#FFFFFF" opacity="0.85" />
+                </g>
+              );
+            }
+
+            if (preset === 'confetti_poof') {
+              const cx = width * 0.62;
+              const cy = height * 0.56;
+              const cyc = ((frame * (1.4 + r2 * 1.1) + i * 8) % 90) / 90;
+              const ang = -Math.PI * 0.95 + r1 * Math.PI * 0.9;
+              const px = cx + Math.cos(ang) * (40 + cyc * 280);
+              const py = cy + Math.sin(ang) * (50 + cyc * 240) + cyc * cyc * 260;
+              const colors = ['#FACC15', '#F472B6', '#38BDF8', '#4ADE80', '#FB923C'];
+              return (
+                <rect
+                  key={i}
+                  x={px - 9}
+                  y={py - 5}
+                  width="18"
+                  height="10"
+                  rx="2"
+                  fill={colors[i % colors.length]}
+                  stroke="#1E293B"
+                  strokeWidth="1.2"
+                  transform={`rotate(${(frame * (7 + r3 * 9) + i * 27) % 360} ${px} ${py})`}
+                  opacity={(1 - cyc * 0.75) * 0.94}
+                />
+              );
+            }
+
+            if (preset === 'golden_chain_shatter') {
+              const cx = width * 0.52;
+              const cy = height * 0.58;
+              const cyc = ((frame * (1.3 + r2 * 1.4) + i * 6) % 85) / 85;
+              if (i < 12) {
+                const ang = r1 * Math.PI * 2;
+                const px = cx + Math.cos(ang) * (35 + cyc * 260);
+                const py = cy + Math.sin(ang) * (35 + cyc * 180) + cyc * cyc * 140;
+                return (
+                  <g
+                    key={i}
+                    transform={`translate(${px}, ${py}) rotate(${(frame * 9 + i * 41) % 360})`}
+                    opacity={(1 - cyc) * 0.9}
+                  >
+                    <rect
+                      x="-12"
+                      y="-7"
+                      width="24"
+                      height="14"
+                      rx="6"
+                      fill="none"
+                      stroke="#334155"
+                      strokeWidth="5"
+                    />
+                  </g>
+                );
+              }
+              const sx = cx + (r1 - 0.5) * 440 + Math.sin(frame * 0.08 + i) * 28;
+              const sy = cy - cyc * 420 + (r2 - 0.5) * 120;
+              return (
+                <circle
+                  key={i}
+                  cx={sx}
+                  cy={sy}
+                  r={5 + r3 * 12}
+                  fill={i % 2 === 0 ? '#FEF9C3' : '#FACC15'}
+                  opacity={(1 - cyc * 0.8) * 0.85}
+                  filter="url(#particle_soft_blur)"
+                />
+              );
+            }
+
+            if (preset === 'tremor_pebbles') {
+              const px = width * (0.08 + r1 * 0.84);
+              const baseY = height * (0.76 + r2 * 0.14);
+              const thudWave = Math.abs(Math.sin(frame * 0.42));
+              const bounceY = Math.abs(Math.sin(frame * (0.7 + r3 * 0.5) + i * 1.9)) * (6 + 16 * thudWave);
+              return (
+                <g key={i} transform={`translate(${px}, ${baseY - bounceY})`} opacity={0.85}>
+                  <polygon
+                    points="-7,3 -3,-5 6,-3 8,4 -1,6"
+                    fill={i % 2 === 0 ? '#475569' : '#1E293B'}
+                    stroke="#0F172A"
+                    strokeWidth="1.4"
+                  />
+                </g>
+              );
+            }
+
+            if (preset === 'electric_flow_sparks') {
+              const cx = width * 0.5 + (r1 - 0.5) * 420;
+              const cy = height * 0.44 + Math.sin(frame * 0.16 + i) * 75;
+              const twinkle = 0.25 + 0.75 * Math.abs(Math.sin(frame * 0.24 + i * 1.4));
+              return (
+                <g key={i} opacity={twinkle * 0.85}>
+                  <circle
+                    cx={cx}
+                    cy={cy}
+                    r={4 + r3 * 6}
+                    fill={i % 2 === 0 ? '#38BDF8' : '#FACC15'}
+                  />
+                  <line
+                    x1={cx - 10}
+                    y1={cy}
+                    x2={cx + 10}
+                    y2={cy}
+                    stroke="#FFFFFF"
+                    strokeWidth="2"
+                  />
+                </g>
+              );
+            }
+
+            if (preset === 'heat_steam_red') {
+              const x = width * (0.28 + r1 * 0.44) + Math.sin(frame * 0.1 + i) * 24;
+              const cyc = ((frame * (1.8 + r2 * 1.2) + i * 13) % 110) / 110;
+              const y = height * 0.56 - cyc * (height * 0.28);
+              const rad = 14 + cyc * 24;
+              return (
+                <circle
+                  key={i}
+                  cx={x}
+                  cy={y}
+                  r={rad}
+                  fill={i % 2 === 0 ? '#EF4444' : '#F97316'}
+                  opacity={(1 - cyc) * 0.45}
+                  filter="url(#particle_soft_blur)"
+                />
+              );
+            }
+
+            if (preset === 'fading_warm_vapor') {
+              const x = width * (0.3 + r1 * 0.4) + Math.sin(frame * 0.06 + i * 2) * 28;
+              const cyc = ((frame * (0.9 + r2 * 0.6) + i * 19) % 130) / 130;
+              const y = height * 0.58 - cyc * (height * 0.24);
+              return (
+                <ellipse
+                  key={i}
+                  cx={x}
+                  cy={y}
+                  rx={16 + cyc * 22}
+                  ry={10 + cyc * 14}
+                  fill={i % 2 === 0 ? '#E2E8F0' : '#FDE68A'}
+                  opacity={(1 - cyc) * 0.36}
+                  filter="url(#particle_soft_blur)"
+                />
+              );
+            }
 
             if (preset === 'purple_gold_aura_flames') {
               const x = width * (0.28 + r1 * 0.44) + Math.sin(frame * 0.14 + i) * 28;

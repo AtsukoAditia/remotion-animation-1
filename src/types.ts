@@ -11,7 +11,8 @@ export type CharacterMood =
   | 'worried'
   | 'disgusted'
   | 'smirk'
-  | 'panic';
+  | 'panic'
+  | 'deadpan';
 
 export type CharacterAgeStage =
   | 'part1'
@@ -112,7 +113,15 @@ export type CharacterPose =
   | 'lean_left_90deg_kick_aura_sunglasses_drop'
   | 'casual_left_step_aura_farming'
   | 'bounce_off_right_barrier_confused'
-  | 'lower_sunglasses_point_camera';
+  | 'lower_sunglasses_point_camera'
+  | 'morning_stretch_then_bed_collapse_crush'
+  | 'cut_chain_scissors_bend_then_wide_eyed_freeze'
+  | 'slam_gate_jawdrop_carrying_sack'
+  | 'read_phone_delighted_grin'
+  | 'tap_pay_chains_shatter_deep_relief'
+  | 'free_leap_arms_wide_open'
+  | 'turn_slowly_toward_alley_dread'
+  | 'stare_deadpan_at_camera_final_hold';
 
 export type CharacterOutfit =
   | 'sleepwear'
@@ -290,7 +299,7 @@ export interface SnowFloatingCardSpec {
   enabled: boolean;
   appear_at_sec?: number;
   label?: string;
-  tone?: 'warning' | 'danger' | 'gold';
+  tone?: 'normal' | 'warning' | 'danger' | 'gold';
 }
 
 export interface SnowHudSpec {
@@ -522,6 +531,40 @@ export interface WapresHudState {
 export type CozyEcosystemHudSpec = SnowHudSpec;
 export type JumpPhysicsHudSpec = SnowHudSpec;
 export type AuraLeftTurnHudSpec = SnowHudSpec;
+export type DebtPhysicalHudSpec = SnowHudSpec;
+export type PowerbankLoopHudSpec = SnowHudSpec;
+
+export interface PowerbankTelemetrySpec {
+  pb_a_from: number;
+  pb_a_to: number;
+  pb_b_from: number;
+  pb_b_to: number;
+  temp_c_from: number;
+  temp_c_to: number;
+  flicker_sequence?: number[];
+}
+
+export interface CrowdCharacterSpec {
+  enabled: boolean;
+  count: number;
+  type: string;
+}
+
+export interface VoiceoverTrackSpec {
+  track_id: string;
+  file: string;
+  start_sec: number;
+  end_sec: number;
+}
+
+export interface VoiceoverConfigSpec {
+  provider?: string;
+  model_id?: string;
+  voice_id?: string;
+  voice_name?: string;
+  mode?: string;
+  tracks?: VoiceoverTrackSpec[];
+}
 
 export type HudMode =
   | 'default'
@@ -534,6 +577,8 @@ export type HudMode =
   | 'cozy_ecosystem'
   | 'jump_physics'
   | 'aura_leftturn'
+  | 'debt_physical'
+  | 'powerbank_loop'
   | 'last_man';
 
 export type AnyHudState = HudState | XRayCuanHudState | WapresHudState | SnowHudSpec;
@@ -633,7 +678,16 @@ export type ParticlePreset =
   | 'falling_flipflops'
   | 'purple_gold_aura_flames'
   | 'anime_speed_lines'
-  | 'camera_flashes_aura';
+  | 'camera_flashes_aura'
+  | 'wood_splinters_dust'
+  | 'metal_sparks'
+  | 'comic_sweat_fountain'
+  | 'confetti_poof'
+  | 'golden_chain_shatter'
+  | 'tremor_pebbles'
+  | 'electric_flow_sparks'
+  | 'heat_steam_red'
+  | 'fading_warm_vapor';
 
 export type SceneTransitionType = 'slide' | 'fade' | 'wipe' | 'blackout' | 'shock_cut';
 
@@ -650,11 +704,15 @@ export interface SceneItem {
   id: string;
   scene_id?: string;
   chapter?: number;
+  vo_track?: string;
+  beats?: string[];
+  start_sec?: number;
   duration_sec?: number;
   mode?: SceneMode;
   background: string;
   environment_layers?: SnowEnvironmentLayersSpec;
   props?: string[];
+  crowd_characters?: CrowdCharacterSpec;
   visualNotes?: string;
   timeBadge?: string;
   timeBadgeBeat2?: string;
@@ -686,6 +744,7 @@ export interface SceneItem {
   freezeNpc?: boolean;
   snapFrame?: number;
   camera?: CameraSpec;
+  telemetry?: PowerbankTelemetrySpec;
   xrayEffect?: XRayEffectSpec;
   characters?: CharacterSpec[];
   figurans?: CharacterSpec[];
@@ -732,7 +791,42 @@ export interface TimelineData {
   fps: number;
   transitionFrames: number;
   defaultCharacter?: string;
+  voiceover_config?: VoiceoverConfigSpec;
   totalDurationInFrames: number;
   totalDurationSec: number;
   scenes: SceneItem[];
+}
+
+export interface UtangStoryScene {
+  scene_id: string;
+  chapter: number;
+  vo_track: string;
+  beats: string[];
+  start_sec: number;
+  duration_sec: number;
+  mode: SceneMode;
+  hud: SnowHudSpec;
+  camera: CameraSpec;
+  environment_layers: SnowEnvironmentLayersSpec;
+  props: string[];
+  character: SnowCharacterSpec | null;
+  crowd_characters?: CrowdCharacterSpec;
+  elevenlabs: SnowElevenLabsSpec;
+  subtitles: SnowSubtitleCue[];
+  sfx: SnowSfxCue[];
+}
+
+export interface UtangStoryData {
+  story_id: string;
+  title: string;
+  brand_handle: string;
+  format: string;
+  visual_style: string;
+  hud_mode: HudMode;
+  resolution: { width: number; height: number };
+  fps: number;
+  total_duration_sec: number;
+  voiceover_config: VoiceoverConfigSpec;
+  chapters: SnowChapterSpec[];
+  scenes: UtangStoryScene[];
 }

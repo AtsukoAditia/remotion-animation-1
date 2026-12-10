@@ -1,0 +1,1574 @@
+[
+  {
+    "w": "Salah",
+    "s": 0.16,
+    "e": 0.479,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "pilih",
+    "s": 0.479,
+    "e": 0.798,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "role",
+    "s": 0.798,
+    "e": 1.053,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "di",
+    "s": 1.053,
+    "e": 1.181,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "game",
+    "s": 1.181,
+    "e": 1.436,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "bisa",
+    "s": 1.436,
+    "e": 1.691,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "bikin",
+    "s": 1.691,
+    "e": 2.01,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "tim",
+    "s": 2.01,
+    "e": 2.202,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "kalah",
+    "s": 2.202,
+    "e": 2.521,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "telak.",
+    "s": 2.521,
+    "e": 2.84,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "Tapi,",
+    "s": 3.36,
+    "e": 3.589,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "andaikan",
+    "s": 3.589,
+    "e": 4.047,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "misalnya",
+    "s": 4.047,
+    "e": 4.506,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "role",
+    "s": 4.506,
+    "e": 4.735,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "di",
+    "s": 4.735,
+    "e": 4.849,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "Mobile",
+    "s": 4.849,
+    "e": 5.193,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "Legends",
+    "s": 5.193,
+    "e": 5.594,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "jadi",
+    "s": 5.594,
+    "e": 5.823,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "sistem",
+    "s": 5.823,
+    "e": 6.167,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "pembagian",
+    "s": 6.167,
+    "e": 6.682,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "peran",
+    "s": 6.682,
+    "e": 6.969,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "di",
+    "s": 6.969,
+    "e": 7.083,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "kantor,",
+    "s": 7.083,
+    "e": 7.427,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "satu",
+    "s": 7.427,
+    "e": 7.656,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "negara,",
+    "s": 7.656,
+    "e": 8.0,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "sampai",
+    "s": 8.26,
+    "e": 8.993,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "seluruh",
+    "s": 8.993,
+    "e": 9.849,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "dunia,",
+    "s": 9.849,
+    "e": 10.46,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "anak",
+    "s": 10.86,
+    "e": 11.1,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "roamer",
+    "s": 11.1,
+    "e": 11.46,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "bakal",
+    "s": 11.46,
+    "e": 11.76,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "jadi",
+    "s": 11.76,
+    "e": 12.0,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "orang",
+    "s": 12.0,
+    "e": 12.3,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "paling",
+    "s": 12.3,
+    "e": 12.66,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "dicari.",
+    "s": 12.66,
+    "e": 13.02,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "Bayangin,",
+    "s": 14.64,
+    "e": 15.019,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "bukan",
+    "s": 15.019,
+    "e": 15.255,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "cuma",
+    "s": 15.255,
+    "e": 15.444,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "urusan",
+    "s": 15.444,
+    "e": 15.728,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "bagi",
+    "s": 15.728,
+    "e": 15.918,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "meja",
+    "s": 15.918,
+    "e": 16.107,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "divisi",
+    "s": 16.107,
+    "e": 16.391,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "lagi,",
+    "s": 16.391,
+    "e": 16.58,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "tapi",
+    "s": 16.94,
+    "e": 17.215,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "seluruh",
+    "s": 17.215,
+    "e": 17.696,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "roda",
+    "s": 17.696,
+    "e": 17.97,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "peradaban",
+    "s": 17.97,
+    "e": 18.589,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "jalan",
+    "s": 18.589,
+    "e": 18.932,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "berdasarkan",
+    "s": 18.932,
+    "e": 19.688,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "role",
+    "s": 19.688,
+    "e": 19.963,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "lu.",
+    "s": 19.963,
+    "e": 20.1,
+    "sceneId": "s01_hook_sistem_dunia"
+  },
+  {
+    "w": "Pertama,",
+    "s": 20.52,
+    "e": 21.123,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "roamer.",
+    "s": 21.123,
+    "e": 21.64,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "Di",
+    "s": 22.2,
+    "e": 22.337,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "level",
+    "s": 22.337,
+    "e": 22.679,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "kantor,",
+    "s": 22.679,
+    "e": 23.089,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "dia",
+    "s": 23.089,
+    "e": 23.294,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "jadi",
+    "s": 23.294,
+    "e": 23.568,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "HR",
+    "s": 23.568,
+    "e": 23.704,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "sekaligus",
+    "s": 23.704,
+    "e": 24.32,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "support",
+    "s": 24.32,
+    "e": 24.798,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "yang",
+    "s": 24.798,
+    "e": 25.072,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "muter",
+    "s": 25.072,
+    "e": 25.414,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "ke",
+    "s": 25.414,
+    "e": 25.551,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "semua",
+    "s": 25.551,
+    "e": 25.892,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "divisi",
+    "s": 25.892,
+    "e": 26.303,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "nutupin",
+    "s": 26.303,
+    "e": 26.781,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "masalah.",
+    "s": 26.781,
+    "e": 27.26,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "Di",
+    "s": 27.82,
+    "e": 27.925,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "level",
+    "s": 27.925,
+    "e": 28.187,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "negara",
+    "s": 28.187,
+    "e": 28.501,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "dan",
+    "s": 28.501,
+    "e": 28.658,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "dunia?",
+    "s": 28.658,
+    "e": 28.92,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "Roamer",
+    "s": 29.46,
+    "e": 29.838,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "jadi",
+    "s": 29.838,
+    "e": 30.09,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "kepala",
+    "s": 30.09,
+    "e": 30.468,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "krisis,",
+    "s": 30.468,
+    "e": 30.846,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "diplomat",
+    "s": 30.846,
+    "e": 31.35,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "penyelamat,",
+    "s": 31.35,
+    "e": 31.98,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "dan",
+    "s": 32.28,
+    "e": 32.48,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "pengawal",
+    "s": 32.48,
+    "e": 33.015,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "utama",
+    "s": 33.015,
+    "e": 33.349,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "yang",
+    "s": 33.349,
+    "e": 33.616,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "bikin",
+    "s": 33.616,
+    "e": 33.95,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "semua",
+    "s": 33.95,
+    "e": 34.285,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "pihak",
+    "s": 34.285,
+    "e": 34.619,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "tetap",
+    "s": 34.619,
+    "e": 34.953,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "aman.",
+    "s": 34.953,
+    "e": 35.22,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "Tanpa",
+    "s": 36.06,
+    "e": 36.444,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "roamer,",
+    "s": 36.444,
+    "e": 36.905,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "tim",
+    "s": 36.905,
+    "e": 37.136,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "auto",
+    "s": 37.136,
+    "e": 37.443,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "buta",
+    "s": 37.443,
+    "e": 37.751,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "map",
+    "s": 37.751,
+    "e": 37.981,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "dan",
+    "s": 37.981,
+    "e": 38.212,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "berantakan.",
+    "s": 38.212,
+    "e": 38.98,
+    "sceneId": "s02_roamer_penyelamat_dunia"
+  },
+  {
+    "w": "Lanjut",
+    "s": 39.38,
+    "e": 39.764,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "ke",
+    "s": 39.764,
+    "e": 39.892,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "jungler.",
+    "s": 39.892,
+    "e": 40.34,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "Di",
+    "s": 40.8,
+    "e": 40.917,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "kantor",
+    "s": 40.917,
+    "e": 41.267,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "dia",
+    "s": 41.267,
+    "e": 41.442,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "jadi",
+    "s": 41.442,
+    "e": 41.676,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "project",
+    "s": 41.676,
+    "e": 42.085,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "manager",
+    "s": 42.085,
+    "e": 42.494,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "paling",
+    "s": 42.494,
+    "e": 42.844,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "tegas",
+    "s": 42.844,
+    "e": 43.136,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "yang",
+    "s": 43.136,
+    "e": 43.37,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "nge-secure",
+    "s": 43.37,
+    "e": 43.954,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "target",
+    "s": 43.954,
+    "e": 44.305,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "sebelum",
+    "s": 44.305,
+    "e": 44.713,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "deadline",
+    "s": 44.713,
+    "e": 45.181,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "disambar",
+    "s": 45.181,
+    "e": 45.648,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "orang.",
+    "s": 45.648,
+    "e": 45.94,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "Di",
+    "s": 46.44,
+    "e": 46.571,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "skala",
+    "s": 46.571,
+    "e": 46.9,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "global,",
+    "s": 46.9,
+    "e": 47.294,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "jungler",
+    "s": 47.294,
+    "e": 47.753,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "adalah",
+    "s": 47.753,
+    "e": 48.147,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "pemegang",
+    "s": 48.147,
+    "e": 48.672,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "kendali",
+    "s": 48.672,
+    "e": 49.132,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "momen",
+    "s": 49.132,
+    "e": 49.46,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "krusial.",
+    "s": 49.46,
+    "e": 49.92,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "Pas",
+    "s": 50.3,
+    "e": 50.477,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "objektif",
+    "s": 50.477,
+    "e": 50.95,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "besar",
+    "s": 50.95,
+    "e": 51.245,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "dipertaruhkan,",
+    "s": 51.245,
+    "e": 52.012,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "dialah",
+    "s": 52.012,
+    "e": 52.367,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "yang",
+    "s": 52.367,
+    "e": 52.603,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "menentukan",
+    "s": 52.603,
+    "e": 53.193,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "arah",
+    "s": 53.193,
+    "e": 53.43,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "kemenangan.",
+    "s": 53.43,
+    "e": 54.02,
+    "sceneId": "s03_jungler_eksekutor_objektif"
+  },
+  {
+    "w": "Nah,",
+    "s": 54.94,
+    "e": 55.141,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "marksman",
+    "s": 55.141,
+    "e": 55.678,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "nih",
+    "s": 55.678,
+    "e": 55.879,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "yang",
+    "s": 55.879,
+    "e": 56.147,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "sering",
+    "s": 56.147,
+    "e": 56.549,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "bikin",
+    "s": 56.549,
+    "e": 56.885,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "kaget.",
+    "s": 56.885,
+    "e": 57.22,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "Di",
+    "s": 57.72,
+    "e": 57.836,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "awal",
+    "s": 57.836,
+    "e": 58.068,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "kelihatan",
+    "s": 58.068,
+    "e": 58.59,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "kalem",
+    "s": 58.59,
+    "e": 58.88,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "dan",
+    "s": 58.88,
+    "e": 59.054,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "butuh",
+    "s": 59.054,
+    "e": 59.344,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "perlindungan.",
+    "s": 59.344,
+    "e": 60.04,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "Persis",
+    "s": 60.5,
+    "e": 60.88,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "kayak",
+    "s": 60.88,
+    "e": 61.196,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "tim",
+    "s": 61.196,
+    "e": 61.386,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "riset",
+    "s": 61.386,
+    "e": 61.702,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "atau",
+    "s": 61.702,
+    "e": 61.955,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "negosiasi",
+    "s": 61.955,
+    "e": 62.525,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "yang",
+    "s": 62.525,
+    "e": 62.778,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "pelan-pelan",
+    "s": 62.778,
+    "e": 63.474,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "nyusun",
+    "s": 63.474,
+    "e": 63.854,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "kekuatan.",
+    "s": 63.854,
+    "e": 64.36,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "Tapi",
+    "s": 64.94,
+    "e": 65.207,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "begitu",
+    "s": 65.207,
+    "e": 65.607,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "masuk",
+    "s": 65.607,
+    "e": 65.94,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "fase",
+    "s": 65.94,
+    "e": 66.207,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "akhir,",
+    "s": 66.207,
+    "e": 66.54,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "marksman",
+    "s": 66.84,
+    "e": 67.313,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "maju",
+    "s": 67.313,
+    "e": 67.55,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "ke",
+    "s": 67.55,
+    "e": 67.668,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "garis",
+    "s": 67.668,
+    "e": 67.964,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "depan",
+    "s": 67.964,
+    "e": 68.26,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "dan",
+    "s": 68.26,
+    "e": 68.437,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "jadi",
+    "s": 68.437,
+    "e": 68.674,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "penentu",
+    "s": 68.674,
+    "e": 69.088,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "kemenangan",
+    "s": 69.088,
+    "e": 69.679,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "terbesar",
+    "s": 69.679,
+    "e": 70.153,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "di",
+    "s": 70.153,
+    "e": 70.271,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "panggung",
+    "s": 70.271,
+    "e": 70.744,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "dunia.",
+    "s": 70.744,
+    "e": 71.04,
+    "sceneId": "s04_marksman_late_game_stage"
+  },
+  {
+    "w": "Jangan",
+    "s": 71.46,
+    "e": 71.914,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "lupakan",
+    "s": 71.914,
+    "e": 72.443,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "EXP",
+    "s": 72.443,
+    "e": 72.67,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "laner",
+    "s": 72.67,
+    "e": 73.048,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "dan",
+    "s": 73.048,
+    "e": 73.275,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "mid",
+    "s": 73.275,
+    "e": 73.502,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "laner.",
+    "s": 73.502,
+    "e": 73.88,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "EXP",
+    "s": 74.44,
+    "e": 74.643,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "laner",
+    "s": 74.643,
+    "e": 74.982,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "berdiri",
+    "s": 74.982,
+    "e": 75.457,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "sendirian",
+    "s": 75.457,
+    "e": 76.067,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "di",
+    "s": 76.067,
+    "e": 76.202,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "garis",
+    "s": 76.202,
+    "e": 76.541,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "depan,",
+    "s": 76.541,
+    "e": 76.88,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "nahan",
+    "s": 77.26,
+    "e": 77.588,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "tekanan",
+    "s": 77.588,
+    "e": 78.048,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "berat",
+    "s": 78.048,
+    "e": 78.376,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "dan",
+    "s": 78.376,
+    "e": 78.573,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "menjaga",
+    "s": 78.573,
+    "e": 79.033,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "benteng",
+    "s": 79.033,
+    "e": 79.493,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "tetap",
+    "s": 79.493,
+    "e": 79.821,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "kokoh",
+    "s": 79.821,
+    "e": 80.149,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "tanpa",
+    "s": 80.149,
+    "e": 80.478,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "banyak",
+    "s": 80.478,
+    "e": 80.872,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "drama.",
+    "s": 80.872,
+    "e": 81.2,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "Sementara",
+    "s": 81.78,
+    "e": 82.337,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "mid",
+    "s": 82.337,
+    "e": 82.522,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "laner",
+    "s": 82.522,
+    "e": 82.831,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "jadi",
+    "s": 82.831,
+    "e": 83.079,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "pengatur",
+    "s": 83.079,
+    "e": 83.573,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "ritme",
+    "s": 83.573,
+    "e": 83.882,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "dan",
+    "s": 83.882,
+    "e": 84.068,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "komunikasi",
+    "s": 84.068,
+    "e": 84.686,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "lintas",
+    "s": 84.686,
+    "e": 85.057,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "wilayah",
+    "s": 85.057,
+    "e": 85.49,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "yang",
+    "s": 85.49,
+    "e": 85.738,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "bikin",
+    "s": 85.738,
+    "e": 86.047,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "rotasi",
+    "s": 86.047,
+    "e": 86.418,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "seluruh",
+    "s": 86.418,
+    "e": 86.851,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "tim",
+    "s": 86.851,
+    "e": 87.036,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "tetap",
+    "s": 87.036,
+    "e": 87.345,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "nyambung.",
+    "s": 87.345,
+    "e": 87.84,
+    "sceneId": "s05_exp_dan_mid_laner"
+  },
+  {
+    "w": "Lucunya,",
+    "s": 88.4,
+    "e": 89.108,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "di",
+    "s": 89.108,
+    "e": 89.311,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "dunia",
+    "s": 89.311,
+    "e": 89.816,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "ini,",
+    "s": 89.816,
+    "e": 90.12,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "enggak",
+    "s": 90.46,
+    "e": 90.775,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "ada",
+    "s": 90.775,
+    "e": 90.932,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "lagi",
+    "s": 90.932,
+    "e": 91.142,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "istilah",
+    "s": 91.142,
+    "e": 91.509,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "role",
+    "s": 91.509,
+    "e": 91.718,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "enggak",
+    "s": 91.718,
+    "e": 92.033,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "berguna.",
+    "s": 92.033,
+    "e": 92.4,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "Setiap",
+    "s": 92.96,
+    "e": 93.32,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "role",
+    "s": 93.32,
+    "e": 93.56,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "punya",
+    "s": 93.56,
+    "e": 93.86,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "kebanggaan",
+    "s": 93.86,
+    "e": 94.46,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "sendiri",
+    "s": 94.46,
+    "e": 94.88,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "yang",
+    "s": 94.88,
+    "e": 95.12,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "bikin",
+    "s": 95.12,
+    "e": 95.42,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "lu",
+    "s": 95.42,
+    "e": 95.54,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "layak",
+    "s": 95.54,
+    "e": 95.84,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "disombongin",
+    "s": 95.84,
+    "e": 96.5,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "ke",
+    "s": 96.5,
+    "e": 96.62,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "temen",
+    "s": 96.62,
+    "e": 96.92,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "satu",
+    "s": 96.92,
+    "e": 97.16,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "tongkrongan",
+    "s": 97.16,
+    "e": 97.82,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "lu.",
+    "s": 97.82,
+    "e": 97.94,
+    "sceneId": "s06_kebanggaan_semua_role"
+  },
+  {
+    "w": "Kira-kira",
+    "s": 98.32,
+    "e": 98.808,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "konten",
+    "s": 98.808,
+    "e": 99.133,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "apa",
+    "s": 99.133,
+    "e": 99.296,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "lagi",
+    "s": 99.296,
+    "e": 99.513,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "yang",
+    "s": 99.513,
+    "e": 99.729,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "harus",
+    "s": 99.729,
+    "e": 100.001,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "gua",
+    "s": 100.001,
+    "e": 100.163,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "buat?",
+    "s": 100.163,
+    "e": 100.38,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "Komen",
+    "s": 100.76,
+    "e": 101.081,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "ya,",
+    "s": 101.081,
+    "e": 101.209,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "dan",
+    "s": 101.209,
+    "e": 101.402,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "tag",
+    "s": 101.402,
+    "e": 101.594,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "temen",
+    "s": 101.594,
+    "e": 101.915,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "lu",
+    "s": 101.915,
+    "e": 102.043,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "yang",
+    "s": 102.043,
+    "e": 102.3,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "role-nya",
+    "s": 102.3,
+    "e": 102.813,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "paling",
+    "s": 102.813,
+    "e": 103.198,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "sering",
+    "s": 103.198,
+    "e": 103.583,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "lu",
+    "s": 103.583,
+    "e": 103.711,
+    "sceneId": "s07_outro_cta_komen_tag"
+  },
+  {
+    "w": "andelin.",
+    "s": 103.711,
+    "e": 104.16,
+    "sceneId": "s07_outro_cta_komen_tag"
+  }
+]

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520">
+  <rect width="1280" height="520" fill="#FAF5E8" />
+  <text x="640" y="54" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#1C2541">
+    B2-Colorful Hand-Drawn · Pure Stickman Cast (oneshot_mlbb_role_dunia)
+  </text>
+  <text x="640" y="86" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#434E6B">
+    100% New Pure Stickman · Charcoal Ink #1C2541 · Pure White Head · Zero Legacy Presets
+  </text>
+
+  <!-- 1. Roamer -->
+  <g transform="translate(150, 420)">
+    <path d="M 0 -88 L -20 -44 L -30 0 M 0 -88 L 20 -44 L 30 0 M 0 -88 L 0 -158 M 0 -154 L -30 -126 L -48 -144 M 0 -154 L 36 -144 L 58 -136" stroke="#1C2541" stroke-width="5" stroke-linecap="round" fill="none" />
+    <rect x="-11" y="-146" width="22" height="22" rx="6" fill="#2E9E5B" stroke="#1C2541" stroke-width="2.4" />
+    <path d="M 52 -164 L 74 -172 L 96 -164 L 93 -124 L 74 -106 L 55 -124 Z" fill="#DCF2E4" stroke="#2E9E5B" stroke-width="3.5" />
+    <circle cx="0" cy="-206" r="40" fill="#FFFFFF" stroke="#1C2541" stroke-width="5" />
+    <circle cx="-11" cy="-210" r="3.8" fill="#1C2541" />
+    <circle cx="11" cy="-210" r="3.8" fill="#1C2541" />
+    <path d="M -6 -191 Q 2 -188 9 -195" fill="none" stroke="#1C2541" stroke-width="3.2" stroke-linecap="round" />
+    <text x="0" y="40" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#2E9E5B">Roamer</text>
+  </g>
+
+  <!-- 2. Jungler -->
+  <g transform="translate(390, 420)">
+    <path d="M 0 -88 L -20 -44 L -30 0 M 0 -88 L 20 -44 L 30 0 M 0 -88 L 0 -158 M 0 -154 L -30 -132 L -46 -154 M 0 -154 L 44 -130 L 62 -102" stroke="#1C2541" stroke-width="5" stroke-linecap="round" fill="none" />
+    <rect x="-11" y="-146" width="22" height="22" rx="6" fill="#F4B942" stroke="#1C2541" stroke-width="2.4" />
+    <circle cx="0" cy="-206" r="40" fill="#FFFFFF" stroke="#1C2541" stroke-width="5" />
+    <circle cx="-11" cy="-210" r="3.8" fill="#1C2541" />
+    <circle cx="11" cy="-210" r="3.8" fill="#1C2541" />
+    <line x1="-6" y1="-191" x2="6" y2="-191" stroke="#1C2541" stroke-width="3.2" stroke-linecap="round" />
+    <text x="0" y="40" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#D49520">Jungler</text>
+  </g>
+
+  <!-- 3. Marksman -->
+  <g transform="translate(630, 420)">
+    <path d="M 0 -88 L -20 -44 L -30 0 M 0 -88 L 20 -44 L 30 0 M 0 -88 L 0 -158 M 0 -154 L -28 -122 L -16 -88 M 0 -154 L 40 -156 L 74 -156" stroke="#1C2541" stroke-width="5" stroke-linecap="round" fill="none" />
+    <rect x="-11" y="-146" width="22" height="22" rx="6" fill="#E64833" stroke="#1C2541" stroke-width="2.4" />
+    <circle cx="0" cy="-206" r="40" fill="#FFFFFF" stroke="#1C2541" stroke-width="5" />
+    <circle cx="-11" cy="-210" r="3.8" fill="#1C2541" />
+    <circle cx="11" cy="-210" r="3.8" fill="#1C2541" />
+    <path d="M -9 -193 Q 0 -184 9 -193" fill="none" stroke="#1C2541" stroke-width="3.2" stroke-linecap="round" />
+    <text x="0" y="40" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#E64833">Marksman</text>
+  </g>
+
+  <!-- 4. EXP Laner -->
+  <g transform="translate(870, 420)">
+    <path d="M 0 -88 L -24 -42 L -38 0 M 0 -88 L 20 -44 L 30 0 M 0 -88 L 10 -152 M 10 -148 L 36 -144 L 62 -150 M 10 -148 L 34 -120 L 62 -122" stroke="#1C2541" stroke-width="5" stroke-linecap="round" fill="none" />
+    <rect x="-1" y="-140" width="22" height="22" rx="6" fill="#E64833" stroke="#1C2541" stroke-width="2.4" />
+    <circle cx="12" cy="-198" r="40" fill="#FFFFFF" stroke="#1C2541" stroke-width="5" />
+    <circle cx="1" cy="-202" r="3.8" fill="#1C2541" />
+    <circle cx="23" cy="-202" r="3.8" fill="#1C2541" />
+    <line x1="6" y1="-183" x2="18" y2="-183" stroke="#1C2541" stroke-width="3.2" stroke-linecap="round" />
+    <text x="10" y="40" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#B54632">EXP Laner</text>
+  </g>
+
+  <!-- 5. Mid Laner -->
+  <g transform="translate(1110, 420)">
+    <path d="M 0 -88 L -20 -44 L -30 0 M 0 -88 L 20 -44 L 30 0 M 0 -88 L 0 -158 M 0 -154 L -36 -146 L -58 -168 M 0 -154 L 36 -146 L 58 -168" stroke="#1C2541" stroke-width="5" stroke-linecap="round" fill="none" />
+    <rect x="-11" y="-146" width="22" height="22" rx="6" fill="#7B61FF" stroke="#1C2541" stroke-width="2.4" />
+    <circle cx="0" cy="-206" r="40" fill="#FFFFFF" stroke="#1C2541" stroke-width="5" />
+    <circle cx="-11" cy="-210" r="3.8" fill="#1C2541" />
+    <circle cx="11" cy="-210" r="3.8" fill="#1C2541" />
+    <path d="M -8 -193 Q 0 -185 8 -193" fill="none" stroke="#1C2541" stroke-width="3.2" stroke-linecap="round" />
+    <text x="0" y="40" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#7B61FF">Mid Laner</text>
+  </g>
+</svg>

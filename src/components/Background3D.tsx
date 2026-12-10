@@ -1,5 +1,6 @@
 import React from 'react';
 import { useCurrentFrame } from 'remotion';
+import { PowerbankTelemetrySpec } from '../types';
 import { renderAct1Scene } from './backgrounds/Act1CityScenes';
 import { renderAct2Scene } from './backgrounds/Act2CollapseScenes';
 import { renderAct3Scene } from './backgrounds/Act3SurvivalScenes';
@@ -16,6 +17,7 @@ import { renderGhibliSeriesBackground } from './backgrounds/ghibli';
 import { renderSaljuIndonesiaBackground } from './backgrounds/ghibli/SaljuIndonesiaBackgrounds';
 import { renderLompatJawaBackground } from './backgrounds/ghibli/LompatJawaBackgrounds';
 import { renderBelokKiriBackground } from './backgrounds/ghibli/BelokKiriBackgrounds';
+import { renderPowerbankLoopBackground } from './backgrounds/ghibli/PowerbankLoopScenes';
 import { renderKucingBackground } from './backgrounds/cozy/KucingHilangBackgrounds';
 
 interface Background3DProps {
@@ -27,6 +29,8 @@ interface Background3DProps {
   frozen?: boolean;
   freezeFrame?: number;
   figuransNode?: React.ReactNode;
+  telemetry?: PowerbankTelemetrySpec;
+  durationInFrames?: number;
 }
 
 /**
@@ -43,6 +47,8 @@ export const Background3D: React.FC<Background3DProps> = ({
   frozen = false,
   freezeFrame = 0,
   figuransNode,
+  telemetry,
+  durationInFrames,
 }) => {
   const rawFrame = useCurrentFrame();
   const frame = frozen ? freezeFrame : rawFrame;
@@ -59,6 +65,13 @@ export const Background3D: React.FC<Background3DProps> = ({
 
   const belokKiriBg = renderBelokKiriBackground(type, props);
   if (belokKiriBg !== null) return <>{belokKiriBg}</>;
+
+  const powerbankBg = renderPowerbankLoopBackground(type, {
+    ...props,
+    telemetry,
+    durationInFrames,
+  });
+  if (powerbankBg !== null) return <>{powerbankBg}</>;
 
   const kucingBg = renderKucingBackground(type, { ...props, figuransNode });
   if (kucingBg !== null) return <>{kucingBg}</>;

@@ -14,6 +14,7 @@ import timelineOneshotSaljuRaw from './generated/timeline_oneshot_salju_indonesi
 import timelineOneshotKucingRaw from './generated/timeline_oneshot_kucing_hilang.json';
 import timelineOneshotLompatJawaRaw from './generated/timeline_oneshot_lompat_jawa.json';
 import timelineOneshotBelokKiriRaw from './generated/timeline_oneshot_belok_kiri.json';
+import timelineOneshotPowerbankRaw from './generated/timeline_oneshot_powerbank_loop.json';
 import timelineCowoPart1Raw from './generated/timeline_cowo_sendiri_part1.json';
 import timelineCowoPart2Raw from './generated/timeline_cowo_sendiri_part2.json';
 import timelineCowoPart3Raw from './generated/timeline_cowo_sendiri_part3.json';
@@ -32,12 +33,22 @@ import {
   StickmanMlbbRankGaji,
   stickmanMlbbRankGajiSchema,
 } from './components/StickmanMlbbRankGaji';
+import {
+  StickmanMlbbRoleDunia,
+  stickmanMlbbRoleDuniaSchema,
+} from './components/StickmanMlbbRoleDunia';
 import { OneShotXRayFull9x16 } from './components/OneShotXRayFull9x16';
 import { OneShotWapresFull9x16 } from './components/OneShotWapresFull9x16';
 import { OneShotSalju9x16 } from './components/OneShotSalju9x16';
 import { OneShotKucing9x16 } from './components/OneShotKucing9x16';
 import { OneShotLompatJawa9x16 } from './components/OneShotLompatJawa9x16';
 import { OneShotBelokKiri9x16 } from './components/OneShotBelokKiri9x16';
+import { OneShotPowerbank9x16 } from './components/OneShotPowerbank9x16';
+import {
+  OneShotBerhentiinWaktu,
+  OneShotBerhentiinWaktuPreviewC1,
+} from './components/OneShotBerhentiinWaktu';
+import timelineBerhentiinWaktuRaw from './generated/timeline_berhentiin_waktu_10menit.json';
 import { SKILL_PRODUCTIONS, SkillProductionEntry } from './productions/registry';
 import {
   CharacterShowcase,
@@ -64,6 +75,7 @@ const timelineOneshotSalju = timelineOneshotSaljuRaw as unknown as TimelineData;
 const timelineOneshotKucing = timelineOneshotKucingRaw as unknown as TimelineData;
 const timelineOneshotLompatJawa = timelineOneshotLompatJawaRaw as unknown as TimelineData;
 const timelineOneshotBelokKiri = timelineOneshotBelokKiriRaw as unknown as TimelineData;
+const timelineOneshotPowerbank = timelineOneshotPowerbankRaw as unknown as TimelineData;
 const timelineCowoPart1 = timelineCowoPart1Raw as unknown as TimelineData;
 const timelineCowoPart2 = timelineCowoPart2Raw as unknown as TimelineData;
 const timelineCowoPart3 = timelineCowoPart3Raw as unknown as TimelineData;
@@ -465,6 +477,54 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
       />
 
+      {/* Oneshot Dua Powerbank Saling Ngecas (7 Scene Full-Screen 9:16 A8 Ghibli Tabletop, 100% Tanpa Karakter) */}
+      <Composition
+        id="OneShotPowerbank9x16"
+        component={OneShotPowerbank9x16}
+        schema={studioSchema}
+        defaultProps={{
+          ...defaultStudioProps,
+          artStyle: 'ghibli_cel',
+        }}
+        durationInFrames={Math.max(1, timelineOneshotPowerbank.totalDurationInFrames || 300)}
+        fps={timelineOneshotPowerbank.fps || 30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OneShotPowerbank16x9"
+        component={makeMasterComponent(timelineOneshotPowerbank)}
+        schema={studioSchema}
+        defaultProps={{
+          ...defaultStudioProps,
+          artStyle: 'ghibli_cel',
+        }}
+        durationInFrames={Math.max(1, timelineOneshotPowerbank.totalDurationInFrames || 300)}
+        fps={timelineOneshotPowerbank.fps || 30}
+        width={1920}
+        height={1080}
+      />
+
+      {/* Oneshot Berhentiin Waktu 10 Menit/Hari (14 Scene Three.js A8 Ghibli 9:16 + Preview C1) */}
+      <Composition
+        id="OneShotBerhentiinWaktuPreviewC1"
+        component={OneShotBerhentiinWaktuPreviewC1}
+        durationInFrames={
+          timelineBerhentiinWaktuRaw.scenes[2]?.endFrame || 515
+        }
+        fps={timelineBerhentiinWaktuRaw.fps || 30}
+        width={540}
+        height={960}
+      />
+      <Composition
+        id="OneShotBerhentiinWaktu9x16"
+        component={OneShotBerhentiinWaktu}
+        durationInFrames={timelineBerhentiinWaktuRaw.totalDurationInFrames || 3714}
+        fps={timelineBerhentiinWaktuRaw.fps || 30}
+        width={1080}
+        height={1920}
+      />
+
       {/* Full Series Combined 16:9 for YouTube (Part 1-4 active chapters) */}
       <Composition
         id="FullSeries-YouTube16x9"
@@ -585,6 +645,22 @@ export const RemotionRoot: React.FC = () => {
             schema={stickmanMlbbRankGajiSchema}
             defaultProps={{
               showSubtitles: true,
+              enablePaperGrain: true,
+            }}
+            durationInFrames={prod.durationInFrames}
+            fps={prod.fps}
+            width={prod.width}
+            height={prod.height}
+          />
+        ) : prod.renderMode === 'native' && prod.id === 'Stickman-MlbbRoleDunia' ? (
+          <Composition
+            key={prod.id}
+            id={prod.id}
+            component={StickmanMlbbRoleDunia}
+            schema={stickmanMlbbRoleDuniaSchema}
+            defaultProps={{
+              showSubtitles: true,
+              showHud: true,
               enablePaperGrain: true,
             }}
             durationInFrames={prod.durationInFrames}
