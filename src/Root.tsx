@@ -37,6 +37,18 @@ import {
   StickmanMlbbRoleDunia,
   stickmanMlbbRoleDuniaSchema,
 } from './components/StickmanMlbbRoleDunia';
+import {
+  StickmanBebanHutang,
+  stickmanBebanHutangSchema,
+} from './components/StickmanBebanHutang';
+import {
+  JalanBerlubangReel,
+  jalanBerlubangSchema,
+} from './components/JalanBerlubangReel';
+import {
+  Saldo10MiliarReel,
+  saldo10MiliarSchema,
+} from './components/Saldo10MiliarReel';
 import { OneShotXRayFull9x16 } from './components/OneShotXRayFull9x16';
 import { OneShotWapresFull9x16 } from './components/OneShotWapresFull9x16';
 import { OneShotSalju9x16 } from './components/OneShotSalju9x16';
@@ -658,6 +670,50 @@ export const RemotionRoot: React.FC = () => {
             id={prod.id}
             component={StickmanMlbbRoleDunia}
             schema={stickmanMlbbRoleDuniaSchema}
+            defaultProps={{
+              showSubtitles: true,
+              showHud: true,
+              enablePaperGrain: true,
+            }}
+            durationInFrames={prod.durationInFrames}
+            fps={prod.fps}
+            width={prod.width}
+            height={prod.height}
+          />
+        ) : prod.renderMode === 'native' && prod.id === 'Animation-JalanBerlubang' ? (
+          <Composition
+            key={prod.id}
+            id={prod.id}
+            component={JalanBerlubangReel}
+            schema={jalanBerlubangSchema}
+            defaultProps={{
+              showSubtitles: true,
+            }}
+            durationInFrames={prod.durationInFrames}
+            fps={prod.fps}
+            width={prod.width}
+            height={prod.height}
+          />
+        ) : prod.renderMode === 'native' && prod.id === 'Animation-Saldo10Miliar' ? (
+          <Composition
+            key={prod.id}
+            id={prod.id}
+            component={Saldo10MiliarReel}
+            schema={saldo10MiliarSchema}
+            defaultProps={{
+              showSubtitles: true,
+            }}
+            durationInFrames={prod.durationInFrames}
+            fps={prod.fps}
+            width={prod.width}
+            height={prod.height}
+          />
+        ) : prod.renderMode === 'native' && prod.id === 'Stickman-BebanHutang' ? (
+          <Composition
+            key={prod.id}
+            id={prod.id}
+            component={StickmanBebanHutang}
+            schema={stickmanBebanHutangSchema}
             defaultProps={{
               showSubtitles: true,
               showHud: true,

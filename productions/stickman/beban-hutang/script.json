@@ -1,0 +1,33 @@
+{
+  "title": "Andaikan Beban Hutang Punya Bentuk Fisik di Leher",
+  "slug": "beban-hutang",
+  "style": "B2-Colorful Hand-Drawn",
+  "format": "9:16",
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "s01_hook_kalung_hutang",
+      "text": "Andaikan misalnya, setiap hutang yang lu punya berubah jadi beban fisik yang nempel di leher kayak kalung anjing. Hari ini, semua orang bisa ngelihat seberapa berat hutang lu dengan jelas."
+    },
+    {
+      "id": "s02_beban_kecil_vs_besar",
+      "text": "Yang cuma nyicil kopi atau paylater receh, kalungnya cuma seberat batu kerikil. Jalan santai, kepala tegak. Tapi yang hobinya gali lubang tutup lubang? Rantainya tebel, dan bandul besinya udah segede galon air."
+    },
+    {
+      "id": "s03_efek_sosial_terlihat",
+      "text": "Bayangin pas lagi nongkrong atau masuk kantor. Nggak ada lagi tuh yang bisa pamer gaya hidup mewah, padahal lehernya lagi ketarik beban seratus kilo sampe jalannya bungkuk."
+    },
+    {
+      "id": "s04_tekanan_dan_keseimbangan",
+      "text": "Mau lari ngejar mimpi juga susah, soalnya tiap nambah cicilan baru, bandul di leher ikut nambah berat. Salah langkah dikit aja, lu bisa langsung ketarik sama gaya hidup lu sendiri."
+    },
+    {
+      "id": "s05_pelunasan_dan_lega",
+      "text": "Tapi kerennya, tiap kali lu nyicil dan lunasin satu per satu, beban itu pelan-pelan rontok. Sampai akhirnya kalungnya lepas, dan lu bisa bernapas lega lagi."
+    },
+    {
+      "id": "s06_outro_cta",
+      "text": "Menurut lu, kalau aturan ini beneran ada, siapa temen lu yang lehernya paling berat? Komen dan tag orangnya sekarang!"
+    }
+  ]
+}

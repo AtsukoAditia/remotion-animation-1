@@ -1,0 +1,411 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSec": 84.0,
+  "totalDurationInFrames": 2520,
+  "scenes": [
+    {
+      "sceneId": "s01_hook_kalung_hutang",
+      "startSec": 0.0,
+      "endSec": 13.378,
+      "durationSec": 13.378,
+      "startFrame": 0,
+      "durationInFrames": 401
+    },
+    {
+      "sceneId": "s02_beban_kecil_vs_besar",
+      "startSec": 13.378,
+      "endSec": 32.305,
+      "durationSec": 18.927,
+      "startFrame": 401,
+      "durationInFrames": 568
+    },
+    {
+      "sceneId": "s03_efek_sosial_terlihat",
+      "startSec": 32.305,
+      "endSec": 44.99,
+      "durationSec": 12.685,
+      "startFrame": 969,
+      "durationInFrames": 381
+    },
+    {
+      "sceneId": "s04_tekanan_dan_keseimbangan",
+      "startSec": 44.99,
+      "endSec": 59.626,
+      "durationSec": 14.636,
+      "startFrame": 1350,
+      "durationInFrames": 439
+    },
+    {
+      "sceneId": "s05_pelunasan_dan_lega",
+      "startSec": 59.626,
+      "endSec": 72.585,
+      "durationSec": 12.959,
+      "startFrame": 1789,
+      "durationInFrames": 389
+    },
+    {
+      "sceneId": "s06_outro_cta",
+      "startSec": 72.585,
+      "endSec": 84.0,
+      "durationSec": 11.415,
+      "startFrame": 2178,
+      "durationInFrames": 342
+    }
+  ],
+  "subtitles": [
+    {
+      "id": "cue-001",
+      "sceneId": "s01_hook_kalung_hutang",
+      "startSec": 0.1,
+      "endSec": 2.708,
+      "text": "Andaikan misalnya, setiap hutang yang",
+      "highlight": [
+        "hutang"
+      ]
+    },
+    {
+      "id": "cue-002",
+      "sceneId": "s01_hook_kalung_hutang",
+      "startSec": 2.588,
+      "endSec": 4.21,
+      "text": "lu punya berubah jadi beban",
+      "highlight": [
+        "beban"
+      ]
+    },
+    {
+      "id": "cue-003",
+      "sceneId": "s01_hook_kalung_hutang",
+      "startSec": 4.09,
+      "endSec": 5.809,
+      "text": "fisik yang nempel di leher",
+      "highlight": [
+        "fisik",
+        "leher"
+      ]
+    },
+    {
+      "id": "cue-004",
+      "sceneId": "s01_hook_kalung_hutang",
+      "startSec": 5.689,
+      "endSec": 7.239,
+      "text": "kayak kalung anjing.",
+      "highlight": [
+        "kalung",
+        "anjing."
+      ]
+    },
+    {
+      "id": "cue-005",
+      "sceneId": "s01_hook_kalung_hutang",
+      "startSec": 8.2,
+      "endSec": 10.532,
+      "text": "Hari ini, semua orang bisa",
+      "highlight": []
+    },
+    {
+      "id": "cue-006",
+      "sceneId": "s01_hook_kalung_hutang",
+      "startSec": 10.412,
+      "endSec": 12.262,
+      "text": "ngelihat seberapa berat hutang lu",
+      "highlight": [
+        "hutang"
+      ]
+    },
+    {
+      "id": "cue-007",
+      "sceneId": "s01_hook_kalung_hutang",
+      "startSec": 12.142,
+      "endSec": 13.248,
+      "text": "dengan jelas.",
+      "highlight": [
+        "jelas."
+      ]
+    },
+    {
+      "id": "cue-008",
+      "sceneId": "s02_beban_kecil_vs_besar",
+      "startSec": 14.212,
+      "endSec": 16.003,
+      "text": "Yang cuma nyicil kopi atau",
+      "highlight": []
+    },
+    {
+      "id": "cue-009",
+      "sceneId": "s02_beban_kecil_vs_besar",
+      "startSec": 15.883,
+      "endSec": 18.659,
+      "text": "paylater receh, kalungnya cuma seberat",
+      "highlight": []
+    },
+    {
+      "id": "cue-010",
+      "sceneId": "s02_beban_kecil_vs_besar",
+      "startSec": 18.539,
+      "endSec": 21.942,
+      "text": "batu kerikil. Jalan santai,",
+      "highlight": [
+        "kerikil."
+      ]
+    },
+    {
+      "id": "cue-011",
+      "sceneId": "s02_beban_kecil_vs_besar",
+      "startSec": 22.11,
+      "endSec": 25.242,
+      "text": "kepala tegak. Tapi yang hobinya",
+      "highlight": [
+        "tegak."
+      ]
+    },
+    {
+      "id": "cue-012",
+      "sceneId": "s02_beban_kecil_vs_besar",
+      "startSec": 25.122,
+      "endSec": 26.84,
+      "text": "gali lubang tutup lubang?",
+      "highlight": [
+        "gali",
+        "lubang"
+      ]
+    },
+    {
+      "id": "cue-013",
+      "sceneId": "s02_beban_kecil_vs_besar",
+      "startSec": 27.524,
+      "endSec": 30.36,
+      "text": "Rantainya tebel, dan bandul besinya",
+      "highlight": []
+    },
+    {
+      "id": "cue-014",
+      "sceneId": "s02_beban_kecil_vs_besar",
+      "startSec": 30.24,
+      "endSec": 32.175,
+      "text": "udah segede galon air.",
+      "highlight": [
+        "galon",
+        "air."
+      ]
+    },
+    {
+      "id": "cue-015",
+      "sceneId": "s03_efek_sosial_terlihat",
+      "startSec": 33.136,
+      "endSec": 35.287,
+      "text": "Bayangin pas lagi nongkrong atau",
+      "highlight": []
+    },
+    {
+      "id": "cue-016",
+      "sceneId": "s03_efek_sosial_terlihat",
+      "startSec": 35.167,
+      "endSec": 38.141,
+      "text": "masuk kantor. Nggak ada lagi",
+      "highlight": []
+    },
+    {
+      "id": "cue-017",
+      "sceneId": "s03_efek_sosial_terlihat",
+      "startSec": 38.021,
+      "endSec": 39.475,
+      "text": "tuh yang bisa pamer gaya",
+      "highlight": []
+    },
+    {
+      "id": "cue-018",
+      "sceneId": "s03_efek_sosial_terlihat",
+      "startSec": 39.355,
+      "endSec": 41.879,
+      "text": "hidup mewah, padahal lehernya lagi",
+      "highlight": [
+        "mewah,"
+      ]
+    },
+    {
+      "id": "cue-019",
+      "sceneId": "s03_efek_sosial_terlihat",
+      "startSec": 41.759,
+      "endSec": 43.862,
+      "text": "ketarik beban seratus kilo sampe",
+      "highlight": [
+        "ketarik",
+        "beban",
+        "seratus",
+        "kilo"
+      ]
+    },
+    {
+      "id": "cue-020",
+      "sceneId": "s03_efek_sosial_terlihat",
+      "startSec": 43.742,
+      "endSec": 44.86,
+      "text": "jalannya bungkuk.",
+      "highlight": [
+        "bungkuk."
+      ]
+    },
+    {
+      "id": "cue-021",
+      "sceneId": "s04_tekanan_dan_keseimbangan",
+      "startSec": 45.832,
+      "endSec": 47.623,
+      "text": "Mau lari ngejar mimpi juga",
+      "highlight": [
+        "mimpi"
+      ]
+    },
+    {
+      "id": "cue-022",
+      "sceneId": "s04_tekanan_dan_keseimbangan",
+      "startSec": 47.503,
+      "endSec": 50.195,
+      "text": "susah, soalnya tiap nambah cicilan",
+      "highlight": [
+        "cicilan"
+      ]
+    },
+    {
+      "id": "cue-023",
+      "sceneId": "s04_tekanan_dan_keseimbangan",
+      "startSec": 50.075,
+      "endSec": 52.43,
+      "text": "baru, bandul di leher ikut",
+      "highlight": [
+        "leher"
+      ]
+    },
+    {
+      "id": "cue-024",
+      "sceneId": "s04_tekanan_dan_keseimbangan",
+      "startSec": 52.31,
+      "endSec": 55.362,
+      "text": "nambah berat. Salah langkah dikit",
+      "highlight": [
+        "berat."
+      ]
+    },
+    {
+      "id": "cue-025",
+      "sceneId": "s04_tekanan_dan_keseimbangan",
+      "startSec": 55.242,
+      "endSec": 57.597,
+      "text": "aja, lu bisa langsung ketarik",
+      "highlight": [
+        "ketarik"
+      ]
+    },
+    {
+      "id": "cue-026",
+      "sceneId": "s04_tekanan_dan_keseimbangan",
+      "startSec": 57.477,
+      "endSec": 59.496,
+      "text": "sama gaya hidup lu sendiri.",
+      "highlight": [
+        "sendiri."
+      ]
+    },
+    {
+      "id": "cue-027",
+      "sceneId": "s05_pelunasan_dan_lega",
+      "startSec": 60.472,
+      "endSec": 62.707,
+      "text": "Tapi kerennya, tiap kali lu",
+      "highlight": []
+    },
+    {
+      "id": "cue-028",
+      "sceneId": "s05_pelunasan_dan_lega",
+      "startSec": 62.587,
+      "endSec": 64.318,
+      "text": "nyicil dan lunasin satu per",
+      "highlight": [
+        "lunasin"
+      ]
+    },
+    {
+      "id": "cue-029",
+      "sceneId": "s05_pelunasan_dan_lega",
+      "startSec": 64.198,
+      "endSec": 66.77,
+      "text": "satu, beban itu pelan-pelan rontok.",
+      "highlight": [
+        "beban",
+        "rontok."
+      ]
+    },
+    {
+      "id": "cue-030",
+      "sceneId": "s05_pelunasan_dan_lega",
+      "startSec": 67.732,
+      "endSec": 69.931,
+      "text": "Sampai akhirnya kalungnya lepas,",
+      "highlight": [
+        "lepas,"
+      ]
+    },
+    {
+      "id": "cue-031",
+      "sceneId": "s05_pelunasan_dan_lega",
+      "startSec": 70.136,
+      "endSec": 71.903,
+      "text": "dan lu bisa bernapas lega",
+      "highlight": [
+        "bernapas",
+        "lega"
+      ]
+    },
+    {
+      "id": "cue-032",
+      "sceneId": "s05_pelunasan_dan_lega",
+      "startSec": 71.783,
+      "endSec": 72.455,
+      "text": "lagi.",
+      "highlight": [
+        "lagi."
+      ]
+    },
+    {
+      "id": "cue-033",
+      "sceneId": "s06_outro_cta",
+      "startSec": 73.432,
+      "endSec": 75.812,
+      "text": "Menurut lu, kalau aturan ini",
+      "highlight": []
+    },
+    {
+      "id": "cue-034",
+      "sceneId": "s06_outro_cta",
+      "startSec": 75.692,
+      "endSec": 77.927,
+      "text": "beneran ada, siapa temen lu",
+      "highlight": []
+    },
+    {
+      "id": "cue-035",
+      "sceneId": "s06_outro_cta",
+      "startSec": 77.807,
+      "endSec": 79.165,
+      "text": "yang lehernya paling berat?",
+      "highlight": [
+        "paling",
+        "berat?"
+      ]
+    },
+    {
+      "id": "cue-036",
+      "sceneId": "s06_outro_cta",
+      "startSec": 80.14,
+      "endSec": 82.4,
+      "text": "Komen dan tag orangnya sekarang!",
+      "highlight": [
+        "Komen",
+        "tag",
+        "sekarang!"
+      ]
+    }
+  ]
+}
